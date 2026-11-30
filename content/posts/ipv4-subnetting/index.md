@@ -1,0 +1,10 @@
+---
+title: "IPv4 Subnetting"
+date: 2022-03-22T10:49:44
+tags: ["网络", "IPV4", "子网掩码"]
+aliases:
+  - "/2228.html"
+params:
+  original_url: "https://blog.virtualvmw.com:9043/?p=2228"
+---
+![IPv4 Subnetting](/tu/2022/03/22/IPv4_Subnetting.png)

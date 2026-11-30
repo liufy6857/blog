@@ -1,0 +1,67 @@
+baseURL: 'https://liufy6857.github.io/blog/'
+locale: 'zh-cn'
+title: 'Omom'
+theme: 'PaperMod'
+timeZone: 'Asia/Shanghai'
+hasCJKLanguage: true
+enableEmoji: true
+enableRobotsTXT: true
+
+paginate: 10
+
+params:
+  env: production
+  description: 'Omom · Knowledge — 虚拟化 / 网络 / 系统 / 容器 / Linux 技术笔记'
+  author: Omom
+  defaultTheme: auto
+  disableThemeToggle: false
+  DateFormat: '2006-01-02'
+
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: true
+  ShowRssButtonInSectionTermList: true
+  ShowFullTextinRSS: false
+
+  homeInfoParams:
+    Title: 'Omom'
+    Content: '虚拟化 · 网络 · 系统 · 容器 · Linux'
+
+  profileMode:
+    enabled: false
+
+  editPost:
+    URL: ''
+    Text: '编辑'
+    appendFilePath: false
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    codeFences: true
+    guessSyntax: true
+    noClasses: false
+    style: monokai
+
+outputs:
+  home: ['HTML', 'RSS', 'JSON']
+
+menu:
+  main:
+    - identifier: tags
+      name: 标签
+      url: /tags/
+      weight: 10
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 20
+    - identifier: search
+      name: 搜索
+      url: /search/
+      weight: 30
