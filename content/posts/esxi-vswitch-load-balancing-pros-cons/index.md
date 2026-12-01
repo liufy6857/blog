@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["虚拟化", "VMware", "vSwitc", "交换机", "负载均衡"]
 params:
-  original_url: "https://omom.cc:4433/?p=2842"
 aliases:
   - "/posts/esxi-vsphere-vswitch-负载平衡选项-优缺点/"
 ---

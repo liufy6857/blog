@@ -6,7 +6,6 @@ categories:
   - "linux"
 tags: ["系统", "liunx", "删除", "文件", "文件夹", "递归"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2331"
 aliases:
   - "/posts/linux彻底清理空文件夹的方法详解/"
 ---

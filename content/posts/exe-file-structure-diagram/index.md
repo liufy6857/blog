@@ -5,7 +5,6 @@ categories:
   - "linux"
 tags: ["系统", "exe", "软件"]
 params:
-  original_url: "https://omom.cc:4433/?p=4017"
 aliases:
   - "/posts/图解exe文件结构分析/"
 ---

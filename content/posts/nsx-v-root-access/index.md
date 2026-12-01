@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["虚拟化", "NSX", "VMware", "故障排除"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1150"
 aliases:
   - "/posts/如何完全-root-访问nsx-v设备-manager和edge-和nsx-intelligence/"
 ---

@@ -5,7 +5,6 @@ categories:
   - "security"
 tags: ["虚拟化", "SSL", "vCenter", "vcsa", "证书"]
 params:
-  original_url: "https://omom.cc:4433/?p=2700"
 aliases:
   - "/posts/vcsa-7-0更新证书/"
 ---

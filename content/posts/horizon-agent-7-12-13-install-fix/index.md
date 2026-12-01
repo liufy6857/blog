@@ -6,7 +6,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "Agent", "Horizon", "Horizon View", "View", "安装失败", "虚拟桌面"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2183"
 aliases:
   - "/posts/在windows-7安装horizon-agent-7-12和7-13失败的解决方法/"
 ---

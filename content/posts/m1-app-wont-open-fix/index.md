@@ -5,7 +5,6 @@ categories:
   - "linux"
 tags: ["系统", "Mac", "软件"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2104"
 aliases:
   - "/posts/m1-芯片打开软件提示-xxxx-因为出现问题而无法打开-怎么解决/"
 ---

@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["系统", "Mac", "macOS", "扩展", "软件", "驱动"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2150"
 aliases:
   - "/posts/macos-big-sur-m1机型-如何正确启用软件的系统扩展设置/"
 ---

@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["网络", "虚拟化", "NSXT", "交换", "路由"]
 params:
-  original_url: "https://omom.cc:4433/?p=4045"
 aliases:
   - "/posts/nsx-t路由逻辑介绍/"
 ---

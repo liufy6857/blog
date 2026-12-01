@@ -5,7 +5,6 @@ categories:
   - "security"
 tags: ["虚拟化", "esxi", "SSL", "证书"]
 params:
-  original_url: "https://omom.cc:4433/?p=3862"
 aliases:
   - "/posts/重新生成esxi的ssl证书/"
 ---

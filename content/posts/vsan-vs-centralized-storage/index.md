@@ -5,7 +5,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "VDI", "vSAN", "业务", "分布式", "分布式存储", "存储", "数据"]
 params:
-  original_url: "https://omom.cc:4433/?p=3552"
 aliases:
   - "/posts/vsan存储和集中存储对比/"
 ---

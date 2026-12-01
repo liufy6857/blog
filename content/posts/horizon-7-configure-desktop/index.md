@@ -6,7 +6,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "虚拟桌面"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1646"
 aliases:
   - "/posts/在-horizon-7-中设置虚拟桌面/"
 ---

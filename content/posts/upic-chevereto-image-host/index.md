@@ -6,7 +6,6 @@ categories:
   - "tools"
 tags: ["其他", "Chevereto", "URL", "图床", "图片"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2154"
 aliases:
   - "/posts/upic-图床配置教程-chevereto/"
 ---

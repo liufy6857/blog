@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "esxi", "VMware", "兼容性", "硬件", "网卡"]
 params:
-  original_url: "https://omom.cc:4433/?p=3047"
 aliases:
   - "/posts/vmware-兼容性查询使用说明/"
 ---

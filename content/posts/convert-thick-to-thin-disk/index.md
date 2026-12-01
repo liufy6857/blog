@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "vmdk", "磁盘模式", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=2989"
 aliases:
   - "/posts/将厚磁盘转换为精简配置/"
 ---

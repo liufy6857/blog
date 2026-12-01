@@ -6,7 +6,6 @@ categories:
   - "cloud-native"
 tags: ["kubernetes", "网络", "虚拟化", "K8S", "Tanzu"]
 params:
-  original_url: "https://omom.cc:4433/?p=4123"
 aliases:
   - "/posts/怎么登录supervisor-control-plane-vms以及和vcsa通讯/"
 ---

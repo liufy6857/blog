@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "DCUI"]
 params:
-  original_url: "https://omom.cc:4433/?p=3930"
 aliases:
   - "/posts/lockdown模式/"
 ---

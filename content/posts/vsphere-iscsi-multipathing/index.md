@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["网络", "虚拟化", "ISCSI", "VMware", "多路径", "存储"]
 params:
-  original_url: "https://omom.cc:4433/?p=4039"
 aliases:
   - "/posts/vmware-vsphere环境iscsi配置多路径/"
 ---

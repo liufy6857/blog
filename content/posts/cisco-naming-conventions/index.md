@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["虚拟化"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=582"
 aliases:
   - "/posts/cisco命名规则/"
 ---

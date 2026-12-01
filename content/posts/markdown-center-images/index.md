@@ -6,7 +6,6 @@ categories:
   - "tools"
 tags: ["其他", "markdown", "图片", "居中"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1816"
 aliases:
   - "/posts/markdown添加图片并居中/"
 ---

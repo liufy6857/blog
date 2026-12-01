@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "DRS", "VMware", "资源均衡"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=541"
 aliases:
   - "/posts/vsphere-7-改进的drs/"
 ---

@@ -4,8 +4,7 @@ date: 2025-04-21T14:19:30
 categories:
   - "cloud-native"
 tags: ["kubernetes", "虚拟化", "Tanzu", "TKC", "tkg"]
-params:
-  original_url: "https://omom.cc:4433/?p=4173"
+
 ---
 ```yaml
 apiVersion: run.tanzu.vmware.com/v1alpha1 #tkg api endpoint

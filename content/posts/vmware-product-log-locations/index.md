@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "VMware", "日志"]
 params:
-  original_url: "https://omom.cc:4433/?p=2777"
 aliases:
   - "/posts/vmware-产品的日志文件位置/"
 ---

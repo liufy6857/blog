@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "Brocade", "交换机", "存储"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=584"
 aliases:
   - "/posts/brocade-san交换机porterrshow命令输出信息详细解释/"
 ---

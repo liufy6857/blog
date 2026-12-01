@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "esxcli", "esxi", "vSAN"]
 params:
-  original_url: "https://omom.cc:4433/?p=4429"
 aliases:
   - "/posts/有用的-esxcli-vsan-和对象运行状况命令/"
 ---

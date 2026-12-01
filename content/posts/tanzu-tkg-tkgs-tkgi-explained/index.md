@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["kubernetes", "虚拟化", "K8S", "Tanzu", "VCF", "容器"]
 params:
-  original_url: "https://omom.cc:4433/?p=4077"
 aliases:
   - "/posts/搞懂什么是tanzu-tkg-tkgs-tkgi/"
 ---

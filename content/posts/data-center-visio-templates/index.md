@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "虚拟化", "visio", "图标", "工程"]
 params:
-  original_url: "https://omom.cc:4433/?p=2933"
 aliases:
   - "/posts/数据中心规划的-visio-模板/"
 ---

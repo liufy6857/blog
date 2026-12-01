@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["网络", "群晖", "虚拟化", "ISCSI", "存储", "性能", "读写"]
 params:
-  original_url: "https://omom.cc:4433/?p=3025"
 aliases:
   - "/posts/iscsi-10gb-和性能/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "故障排除", "网络故障"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1565"
 aliases:
   - "/posts/科来网络故障诊断图/"
 ---

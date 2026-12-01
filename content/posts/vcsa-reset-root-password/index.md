@@ -6,7 +6,6 @@ categories:
   - "security"
 tags: ["虚拟化", "root", "vCenter", "vcsa", "密码", "重置"]
 params:
-  original_url: "https://omom.cc:4433/?p=2823"
 aliases:
   - "/posts/忘记vcsa的root密码和administrator-vsphere-local密码/"
 ---

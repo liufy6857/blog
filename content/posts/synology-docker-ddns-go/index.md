@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["群晖", "DDNS", "IP", "公网", "映射"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2157"
 aliases:
   - "/posts/群晖docker应用-公网动态域名解析神器ddns-go/"
 ---

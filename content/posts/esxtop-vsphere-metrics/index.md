@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["虚拟化", "CPU", "esxi", "esxtop", "IO", "争用", "内存", "存储", "性能", "磁盘", "网络", "虚拟机", "资源"]
 params:
-  original_url: "https://omom.cc:4433/?p=2937"
 aliases:
   - "/posts/使用esxtop查看vsphere各项关键性能监控指标/"
 ---

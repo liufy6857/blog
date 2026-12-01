@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["虚拟化", "流量", "镜像"]
 params:
-  original_url: "https://omom.cc:4433/?p=4014"
 aliases:
   - "/posts/vsphere-下借助-vds-或-nsx-做端口镜像的方法/"
 ---

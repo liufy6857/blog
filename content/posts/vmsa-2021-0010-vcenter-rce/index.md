@@ -6,7 +6,6 @@ categories:
   - "security"
 tags: ["漏洞", "vCenter", "VMware", "vSAN"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1973"
 aliases:
   - "/posts/vmsa-2021-0010-vmware-vcenter-server-发现远程代码执行漏洞/"
 ---

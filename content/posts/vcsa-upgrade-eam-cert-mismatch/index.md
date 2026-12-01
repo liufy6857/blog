@@ -5,7 +5,6 @@ categories:
   - "security"
 tags: ["虚拟化", "EAM", "vcsa", "证书"]
 params:
-  original_url: "https://omom.cc:4433/?p=3845"
 aliases:
   - "/posts/升级vcsa后-或者升级失败-更新证书后eam证书不匹配/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["未分类"]
 params:
-  original_url: "https://omom.cc:4433/?p=4223"
 aliases:
   - "/posts/ubuntu配置聚合/"
 ---

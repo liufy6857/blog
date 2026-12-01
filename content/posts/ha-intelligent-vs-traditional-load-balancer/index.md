@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "NSX", "NSX-T", "负载均衡"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1896"
 aliases:
   - "/posts/高可用性-智能负载均衡器与传统负载均衡器/"
 ---

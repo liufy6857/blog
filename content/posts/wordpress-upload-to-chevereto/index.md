@@ -6,7 +6,6 @@ categories:
   - "tools"
 tags: ["建站", "wordprss", "图床"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1830"
 aliases:
   - "/posts/wordpress编辑器中添加-上传到chevereto图床/"
 ---

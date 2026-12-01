@@ -6,7 +6,6 @@ categories:
   - "other"
 tags: ["弱电工程", "机房", "电力", "空调", "面积"]
 params:
-  original_url: "https://omom.cc:4433/?p=4356"
 aliases:
   - "/posts/数据中心机房能耗计算方法/"
 ---

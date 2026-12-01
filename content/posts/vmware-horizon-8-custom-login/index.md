@@ -5,7 +5,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "Horiozn", "View", "登陆界面", "自定义", "虚拟桌面"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2171"
 aliases:
   - "/posts/vmware-horizo-n-8-自定义登录页面/"
 ---

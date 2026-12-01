@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "vmtools", "VMware", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=3745"
 aliases:
   - "/posts/无法安装-vmware-tools/"
 ---

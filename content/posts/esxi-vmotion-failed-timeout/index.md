@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "存储", "存储迁移", "虚拟机", "迁移"]
 params:
-  original_url: "https://omom.cc:4433/?p=3724"
 aliases:
   - "/posts/esxi虚拟机vmotion失败-等待迁移数据超时/"
 ---

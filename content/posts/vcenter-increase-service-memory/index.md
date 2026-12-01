@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "CPU", "vcsa", "内存", "资源"]
 params:
-  original_url: "https://omom.cc:4433/?p=3649"
 aliases:
   - "/posts/手动增加vcenter-server服务组件的内存/"
 ---

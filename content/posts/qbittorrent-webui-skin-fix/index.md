@@ -6,7 +6,6 @@ categories:
   - "nas"
 tags: ["建站", "群晖", "BT", "PT", "qb", "下载", "皮肤", "种子"]
 params:
-  original_url: "https://omom.cc:4433/?p=3756"
 aliases:
   - "/posts/修改了qbittorrent-webui的皮肤悲剧了/"
 ---

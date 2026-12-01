@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["群晖", "Docker", "NAS", "去重", "图片", "视频"]
 params:
-  original_url: "https://omom.cc:4433/?p=4150"
 aliases:
   - "/posts/使用docker部署一个用于照片-视频去重工具-全部nas可用/"
 ---

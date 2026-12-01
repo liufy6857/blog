@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["kubernetes", "K8S", "Tanzu", "tkg", "vsphere"]
 params:
-  original_url: "https://omom.cc:4433/?p=2838"
 aliases:
   - "/posts/tanzu-kubernetes-集群网络连接命令/"
 ---

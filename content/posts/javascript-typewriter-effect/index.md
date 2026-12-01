@@ -6,7 +6,6 @@ categories:
   - "tools"
 tags: ["建站", "javascript", "代码", "效果"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1876"
 aliases:
   - "/posts/用javascript实现动态打字机效果/"
 ---

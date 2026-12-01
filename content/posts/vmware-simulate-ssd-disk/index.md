@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "esxcli", "esxi", "ISCSI", "SSD", "vm", "vsphere", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=3399"
 aliases:
   - "/posts/在-vmware-环境中模拟-ssd-虚拟磁盘/"
 ---

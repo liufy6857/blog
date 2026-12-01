@@ -6,7 +6,6 @@ categories:
   - "security"
 tags: ["虚拟化", "esxi", "lock", "vm", "锁定"]
 params:
-  original_url: "https://omom.cc:4433/?p=4188"
 aliases:
   - "/posts/查找虚拟机锁定的主机/"
 ---

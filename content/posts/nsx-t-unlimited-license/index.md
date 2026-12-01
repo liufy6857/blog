@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["虚拟化", "key", "NSX", "许可证"]
 params:
-  original_url: "https://omom.cc:4433/?p=3554"
 aliases:
   - "/posts/nsx-t-全功能可用-无限制-许可证/"
 ---

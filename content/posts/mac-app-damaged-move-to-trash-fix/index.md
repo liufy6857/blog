@@ -6,7 +6,6 @@ categories:
   - "linux"
 tags: ["系统", "Mac", "软件"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2103"
 aliases:
   - "/posts/mac软件打开提示-已损坏-打不开-您应该将它移到废纸娄-怎么解决/"
 ---

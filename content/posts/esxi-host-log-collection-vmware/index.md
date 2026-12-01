@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "case", "VMware", "日志"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1964"
 aliases:
   - "/posts/esxi主机日志收集及上传给vmwarecase/"
 ---

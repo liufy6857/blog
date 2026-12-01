@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["虚拟化", "NSX"]
 params:
-  original_url: "https://omom.cc:4433/?p=4146"
 aliases:
   - "/posts/esxi-显示断开与-nsx-t-控制器平面的连接/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "交换机", "华为", "命令"]
 params:
-  original_url: "https://omom.cc:4433/?p=4373"
 aliases:
   - "/posts/华为交换机常用命令/"
 ---

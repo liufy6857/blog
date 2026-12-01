@@ -6,7 +6,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "appvolume", "Horizon", "VMware", "虚拟应用", "虚拟桌面"]
 params:
-  original_url: "https://omom.cc:4433/?p=3142"
 aliases:
   - "/posts/安装和配置应用程序卷-4-x-管理器/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "OSI", "TCP/IP", "七层模型"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1558"
 aliases:
   - "/posts/tcp-ip协议四层模型/"
 ---

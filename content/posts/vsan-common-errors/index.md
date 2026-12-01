@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "esxcli", "vSAN", "分布式存储", "对象存储", "故障排查"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2056"
 aliases:
   - "/posts/vsan常见错误故障排错/"
 ---

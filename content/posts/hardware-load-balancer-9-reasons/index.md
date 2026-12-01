@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["虚拟化", "AVI", "NSX", "应用交付", "负载均衡"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2100"
 aliases:
   - "/posts/负载均衡器-硬件优于软件的9个理由/"
 ---

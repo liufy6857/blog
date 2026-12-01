@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["kubernetes", "K8S", "Tanzu", "tkg", "vsphere"]
 params:
-  original_url: "https://omom.cc:4433/?p=2840"
 aliases:
   - "/posts/使用-tkgs-v1alpha2-api-置备-tkgs/"
 ---

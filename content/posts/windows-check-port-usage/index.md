@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["漏洞", "系统", "端口", "进程"]
 params:
-  original_url: "https://omom.cc:4433/?p=4139"
 aliases:
   - "/posts/windows查看端口占用情况/"
 ---

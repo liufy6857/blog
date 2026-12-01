@@ -6,7 +6,6 @@ categories:
   - "security"
 tags: ["虚拟化", "SSL", "vCenter", "证书"]
 params:
-  original_url: "https://omom.cc:4433/?p=3360"
 aliases:
   - "/posts/vcenter证书过期解决方法/"
 ---

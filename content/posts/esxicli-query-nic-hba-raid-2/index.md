@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "esxi", "hba", "Raid卡", "固件", "网卡", "驱动"]
 params:
-  original_url: "https://omom.cc:4433/?p=2818"
 aliases:
   - "/posts/使用esxicli命令查询-网卡-hba-riad卡信息/"
 ---

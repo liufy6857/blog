@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "vSAN", "硬件", "驱动"]
 params:
-  original_url: "https://omom.cc:4433/?p=4409"
 aliases:
   - "/posts/一键获取esxi所有hba的驱动和vid-did/"
 ---

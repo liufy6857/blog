@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["网络", "AVI", "NGINX", "反向代理", "负载均衡"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1943"
 aliases:
   - "/posts/f5-收购-nginx/"
 ---

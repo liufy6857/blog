@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["虚拟化", "Docker", "pod", "Tanzu", "vCenter", "VMware"]
 params:
-  original_url: "https://omom.cc:4433/?p=3847"
 aliases:
   - "/posts/因为证书过期的原因导致vcenter界面中-tkg服务-中-默认cni-和-tanzu-mission-control-菜单显示502/"
 ---

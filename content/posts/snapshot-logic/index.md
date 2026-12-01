@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "vmdk", "快照", "磁盘"]
 params:
-  original_url: "https://omom.cc:4433/?p=3902"
 aliases:
   - "/posts/快照的逻辑/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "代理", "安全", "服务器"]
 params:
-  original_url: "https://omom.cc:4433/?p=3867"
 aliases:
   - "/posts/把windows搭建成代理服务器/"
 ---

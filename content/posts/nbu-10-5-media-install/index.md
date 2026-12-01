@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["备份", "NBU"]
 params:
-  original_url: "https://omom.cc:4433/?p=4210"
 aliases:
   - "/posts/nbu10-5-0-1media安装-liunx/"
 ---

@@ -5,7 +5,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "UAG", "VDI", "VPN", "客户端", "注册表"]
 params:
-  original_url: "https://omom.cc:4433/?p=3027"
 aliases:
   - "/posts/同时使用horizon-client和vpn-client/"
 ---

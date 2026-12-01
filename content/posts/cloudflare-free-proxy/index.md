@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["其他", "VPN"]
 params:
-  original_url: "https://omom.cc:4433/?p=3812"
 aliases:
   - "/posts/不用买服务器-利用-cloudflare-搭建免费翻墙服务/"
 ---

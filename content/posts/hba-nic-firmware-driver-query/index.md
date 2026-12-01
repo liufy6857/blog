@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "esxi", "hba", "固件", "网卡", "驱动"]
 params:
-  original_url: "https://omom.cc:4433/?p=2795"
 aliases:
   - "/posts/hba卡和万兆网卡驱动和固件查询方法/"
 ---

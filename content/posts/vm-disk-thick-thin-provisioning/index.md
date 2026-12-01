@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "厚置备", "磁盘", "精简制备", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=3587"
 aliases:
   - "/posts/虚拟机中磁盘格式-厚置备延迟置零-厚置备置零-thin-provision三个的区别/"
 ---

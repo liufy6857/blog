@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "Dell", "EMC", "VMware", "新闻"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2094"
 aliases:
   - "/posts/vmware-开启新时代/"
 ---

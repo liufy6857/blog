@@ -5,7 +5,6 @@ categories:
   - "nas"
 tags: ["建站", "群晖"]
 params:
-  original_url: "https://omom.cc:4433/?p=3751"
 aliases:
   - "/posts/audiobookshelf提示网络无法连接/"
 ---

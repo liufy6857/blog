@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "VMFS", "vsphere", "分区表", "存储"]
 params:
-  original_url: "https://omom.cc:4433/?p=2715"
 aliases:
   - "/posts/vmware-vmfs数据存储恢复/"
 ---

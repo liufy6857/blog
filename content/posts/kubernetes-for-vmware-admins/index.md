@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["kubernetes", "虚拟化", "K8S", "Tanzu", "VMware", "容器"]
 params:
-  original_url: "https://omom.cc:4433/?p=4084"
 aliases:
   - "/posts/写给-vmware-用户看的-kubernetes/"
 ---

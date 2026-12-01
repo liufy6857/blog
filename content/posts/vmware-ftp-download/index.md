@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "VMware", "软件"]
 params:
-  original_url: "https://omom.cc:4433/?p=4407"
 aliases:
   - "/posts/vmware-ftp下载站点/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "华为"]
 params:
-  original_url: "https://omom.cc:4433/?p=4384"
 aliases:
   - "/posts/防火墙配置参考文档/"
 ---

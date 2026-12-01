@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "VVOL", "存储", "虚拟机", "迁移"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1965"
 aliases:
   - "/posts/解决vmware-在数据存储区的当前状态下不允许执行该操作/"
 ---

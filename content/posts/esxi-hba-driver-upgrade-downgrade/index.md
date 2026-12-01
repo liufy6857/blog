@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "esxi", "升级", "固件", "驱动"]
 params:
-  original_url: "https://omom.cc:4433/?p=2798"
 aliases:
   - "/posts/esxi升级或降级hba驱动/"
 ---

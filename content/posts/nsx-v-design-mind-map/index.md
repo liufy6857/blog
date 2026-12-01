@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化"]
 params:
-  original_url: "https://omom.cc:4433/?p=4072"
 aliases:
   - "/posts/nsx-v设计思路思维导图/"
 ---

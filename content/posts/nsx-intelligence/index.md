@@ -4,8 +4,7 @@ date: 2021-11-04T10:56:48
 categories:
   - "network"
 tags: ["虚拟化", "NSX", "NSX Intelligence", "vRealize Network Insight", "VRNI", "安全组", "微分段"]
-params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2097"
+
 ---
 NSX Intelligence 是 NSX Data Center 内置的一个功能，它对整个 NSX 管理下的虚拟化网络环境进行智能分析，从而为管理员推荐安全隔离策略，并对整个网络中的数据流量提供可视化的图形展现。NSX Intelligence 最早是在 NSX-T 2.5 的版本中推出的，并在后续的版本中不断增强和完善。
 

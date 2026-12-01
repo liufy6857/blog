@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "VMware", "案例", "项目"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2337"
 aliases:
   - "/posts/成功案例-石油大学-北京-数据中心云平台构建/"
 ---

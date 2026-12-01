@@ -5,7 +5,6 @@ categories:
   - "tools"
 tags: ["建站", "代码"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1571"
 aliases:
   - "/posts/让网站显示建站时间的js代码/"
 ---

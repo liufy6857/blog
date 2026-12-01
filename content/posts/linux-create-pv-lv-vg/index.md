@@ -6,7 +6,6 @@ categories:
   - "linux"
 tags: ["系统", "liunx"]
 params:
-  original_url: "https://omom.cc:4433/?p=4183"
 aliases:
   - "/posts/liunx创建pv-lv-vg/"
 ---

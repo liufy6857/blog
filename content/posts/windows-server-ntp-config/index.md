@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["系统", "ntp", "Server", "Windows", "时间服务器", "服务器", "注册表"]
 params:
-  original_url: "https://omom.cc:4433/?p=2997"
 aliases:
   - "/posts/在-windows-server-2019-2022-中配置-ntp-服务器/"
 ---

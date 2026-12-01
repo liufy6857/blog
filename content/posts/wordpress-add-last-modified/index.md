@@ -6,7 +6,6 @@ categories:
   - "tools"
 tags: ["建站"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1908"
 aliases:
   - "/posts/wordpress自动为文章添加最后修改时间/"
 ---

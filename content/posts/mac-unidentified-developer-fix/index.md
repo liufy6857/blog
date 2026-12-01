@@ -6,7 +6,6 @@ categories:
   - "linux"
 tags: ["系统", "Mac", "软件"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2102"
 aliases:
   - "/posts/苹果mac电脑显示-打不开-xxx-因为它来着身份不明的开发者-怎么办/"
 ---

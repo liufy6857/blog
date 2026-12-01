@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "tools", "vmtools", "升级", "虚拟机", "重启"]
 params:
-  original_url: "https://omom.cc:4433/?p=3573"
 aliases:
   - "/posts/如何在-vsphere-中不重新引导的情况下升级-vmware-tools/"
 ---

@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["网络", "虚拟化", "esxi", "抓包", "流量", "端口镜像"]
 params:
-  original_url: "https://omom.cc:4433/?p=4030"
 aliases:
   - "/posts/vmware-vsphere平台端口镜像/"
 ---

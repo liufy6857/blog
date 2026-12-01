@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "RDM", "磁盘", "裸映射"]
 params:
-  original_url: "https://omom.cc:4433/?p=3925"
 aliases:
   - "/posts/关于-raw-device-mapping-rdm/"
 ---

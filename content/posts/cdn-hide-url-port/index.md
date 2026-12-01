@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["建站", "CDN", "DDNS", "DNS", "域名", "端口号"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1875"
 aliases:
   - "/posts/利用cdn隐藏url链接中的端口号/"
 ---

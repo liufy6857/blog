@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "内存", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=3917"
 aliases:
   - "/posts/虚拟机内存机制/"
 ---

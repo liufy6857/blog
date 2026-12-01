@@ -6,7 +6,6 @@ categories:
   - "linux"
 tags: ["系统", "liunx", "文件", "时间戳"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1893"
 aliases:
   - "/posts/linux如何查看文件的创建-修改时间/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "tools"
 tags: ["建站", "图片", "放大图片", "灯箱"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2255"
 aliases:
   - "/posts/在wordpress网站上添加图片点击放大效果/"
 ---

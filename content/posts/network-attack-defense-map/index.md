@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "网络安全", "网络攻防"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1562"
 aliases:
   - "/posts/网络攻击与防范图谱/"
 ---

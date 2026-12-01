@@ -6,7 +6,6 @@ categories:
   - "security"
 tags: ["漏洞", "虚拟化", "VMware"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1669"
 aliases:
   - "/posts/高危紧急-vmware漏洞风险-速处置/"
 ---

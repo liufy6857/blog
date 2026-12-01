@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "esxi", "IO", "VMFS", "删除", "存储", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=2973"
 aliases:
   - "/posts/由于存储-i-o-控制-sioc-的原因-无法卸载-删除-vmware-中的-vmfs-数据存储/"
 ---

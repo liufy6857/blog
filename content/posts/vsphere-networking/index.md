@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["网络", "虚拟化", "vMkernel", "虚拟交换机"]
 params:
-  original_url: "https://omom.cc:4433/?p=3908"
 aliases:
   - "/posts/vsphere的网络/"
 ---

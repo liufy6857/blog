@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "powershell", "关机", "脚本", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=3033"
 aliases:
   - "/posts/一键关闭你的vmware实验环境/"
 ---

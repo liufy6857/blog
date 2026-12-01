@@ -5,7 +5,6 @@ categories:
   - "tools"
 tags: ["其他", "chrome", "浏览器", "离线", "谷歌"]
 params:
-  original_url: "https://omom.cc:4433/?p=4004"
 aliases:
   - "/posts/chromium-历史版本离线安装包-下载方法/"
 ---

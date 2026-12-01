@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["系统", "虚拟化", "Windows", "优化", "开机"]
 params:
-  original_url: "https://omom.cc:4433/?p=3030"
 aliases:
   - "/posts/如何在windows-10上禁用第一个登录动画/"
 ---

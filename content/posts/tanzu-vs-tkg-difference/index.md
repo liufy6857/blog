@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["kubernetes", "虚拟化", "K8S", "Tanzu"]
 params:
-  original_url: "https://omom.cc:4433/?p=4119"
 aliases:
   - "/posts/vmware-tanzu与vmware-tanzu-kubernetes-grid-有什么区别/"
 ---

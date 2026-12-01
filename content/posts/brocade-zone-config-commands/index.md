@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["网络", "LUN", "SAN", "Zone", "光纤", "存储"]
 params:
-  original_url: "https://omom.cc:4433/?p=4021"
 aliases:
   - "/posts/博科光纤交换机zone配置及常用命令/"
 ---

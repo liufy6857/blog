@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["虚拟化", "K8S", "Kubernetes", "Tanzu", "VMware", "vsphere"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2095"
 aliases:
   - "/posts/如何申请-vsphere-with-tanzu-试用/"
 ---

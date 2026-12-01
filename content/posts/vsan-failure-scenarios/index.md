@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "vSAN", "vSAN故障", "分布式存储", "存储"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2248"
 aliases:
   - "/posts/vsan-故障场景/"
 ---

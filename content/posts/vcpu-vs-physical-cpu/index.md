@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "CPU", "vcpu"]
 params:
-  original_url: "https://omom.cc:4433/?p=3761"
 aliases:
   - "/posts/vcpu与物理cpu的关系/"
 ---

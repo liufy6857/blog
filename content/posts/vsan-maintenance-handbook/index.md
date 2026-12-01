@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "VMware", "vSAN", "存储", "维护模式"]
 params:
-  original_url: "https://omom.cc:4433/?p=3980"
 aliases:
   - "/posts/维护vsan集群的一些手册/"
 ---

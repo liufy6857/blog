@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["系统", "Raid"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2176"
 aliases:
   - "/posts/raid介绍/"
 ---

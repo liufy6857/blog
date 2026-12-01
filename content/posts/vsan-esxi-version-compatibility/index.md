@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "vSAN", "存储", "磁盘"]
 params:
-  original_url: "https://omom.cc:4433/?p=3253"
 aliases:
   - "/posts/vmware-vsan版本和esxi版本对应关系/"
 ---

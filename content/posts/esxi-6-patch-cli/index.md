@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "esxi", "zip", "升级", "补丁"]
 params:
-  original_url: "https://omom.cc:4433/?p=2765"
 aliases:
   - "/posts/通过命令行给esxi-6-x打补丁/"
 ---

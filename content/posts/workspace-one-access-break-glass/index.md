@@ -6,7 +6,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "Horizon", "vIDM", "ws1"]
 params:
-  original_url: "https://omom.cc:4433/?p=3137"
 aliases:
   - "/posts/workspace-one-access-中启用-break-glass-url/"
 ---

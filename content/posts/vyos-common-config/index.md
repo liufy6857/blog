@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "vyos"]
 params:
-  original_url: "https://omom.cc:4433/?p=4431"
 aliases:
   - "/posts/vyos常用配置/"
 ---

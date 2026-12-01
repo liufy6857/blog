@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "vSAN"]
 params:
-  original_url: "https://omom.cc:4433/?p=4390"
 aliases:
   - "/posts/vsan更新hcl数据库和版本目录/"
 ---

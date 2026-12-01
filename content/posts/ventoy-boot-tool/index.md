@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["系统", "U盘", "ventoy", "Windows", "开源", "引导", "装系统"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2070"
 aliases:
   - "/posts/超级好用的装机神器-ventoy/"
 ---

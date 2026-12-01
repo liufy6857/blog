@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["虚拟化", "ansible", "Github", "liunx", "NSX", "NSX-T", "ubuntu", "vc", "vCenter", "自动化部署"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2098"
 aliases:
   - "/posts/通过ansible自动化部署nsx-t-2-5-1/"
 ---

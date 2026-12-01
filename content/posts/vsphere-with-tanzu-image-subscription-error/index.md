@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["虚拟化", "Docker", "Tanzu", "tkg"]
 params:
-  original_url: "https://omom.cc:4433/?p=3852"
 aliases:
   - "/posts/无法从-vsphere-with-tanzu-的订阅内容库中提取映像-并显示错误-发生常规系统错误-http-请求错误-无法对主机-wp-content-vmware-com-的-ssl-证书进行身份验证/"
 ---

@@ -2,6 +2,7 @@
 <html lang="zh-CN">
 {{- partial "head.html" . }}
 <body>
+  <div class="reading-progress" data-reading-progress aria-hidden="true"></div>
   {{- partial "header.html" . }}
   <main id="main" class="main">
     {{- block "main" . }}{{ end }}

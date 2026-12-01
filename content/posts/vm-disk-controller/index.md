@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "SCSI", "磁盘"]
 params:
-  original_url: "https://omom.cc:4433/?p=3921"
 aliases:
   - "/posts/虚拟机中磁盘控制器/"
 ---

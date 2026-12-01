@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "vim-cmd", "任务", "快照", "整合", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=3647"
 aliases:
   - "/posts/取消-删除快照-任务/"
 ---

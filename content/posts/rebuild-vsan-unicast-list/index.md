@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "vCenter", "VMware", "vSAN", "存储"]
 params:
-  original_url: "https://omom.cc:4433/?p=3430"
 aliases:
   - "/posts/用命令重建vsan主机的单播列表/"
 ---

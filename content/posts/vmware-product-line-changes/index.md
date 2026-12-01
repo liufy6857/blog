@@ -5,7 +5,6 @@ categories:
   - "security"
 tags: ["虚拟化", "VMware", "博通", "授权", "收购"]
 params:
-  original_url: "https://omom.cc:4433/?p=3728"
 aliases:
   - "/posts/vmware产品线和代理商的变化/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "OSI"]
 params:
-  original_url: "https://omom.cc:4433/?p=4362"
 aliases:
   - "/posts/图解osi七层结构模型/"
 ---

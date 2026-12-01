@@ -6,7 +6,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "Horizon", "VDI", "web", "自定义", "虚拟桌面"]
 params:
-  original_url: "https://omom.cc:4433/?p=3011"
 aliases:
   - "/posts/horizon-web客户端自定义/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "vmotion", "vsphere", "内存"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=512"
 aliases:
   - "/posts/vsphere-7-vmotion增强功能/"
 ---

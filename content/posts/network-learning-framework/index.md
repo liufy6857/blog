@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络"]
 params:
-  original_url: "https://omom.cc:4433/?p=4358"
 aliases:
   - "/posts/网络基础学习框架/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "关机", "关闭电源", "无响应", "死机", "虚拟机"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2153"
 aliases:
   - "/posts/在-esxi-主机上关闭无响应的虚拟机电源/"
 ---

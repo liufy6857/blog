@@ -262,4 +262,43 @@
     }, { passive: true });
     toTop.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
   }
+
+  /* ---------- 阅读进度条 ---------- */
+  var progress = document.querySelector("[data-reading-progress]");
+  if (progress) {
+    function updateProgress() {
+      var doc = document.documentElement;
+      var max = doc.scrollHeight - doc.clientHeight;
+      var pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+      progress.style.width = pct + "%";
+    }
+    window.addEventListener("scroll", updateProgress, { passive: true });
+    window.addEventListener("resize", updateProgress);
+    updateProgress();
+  }
+
+  /* ---------- 文章目录高亮 ---------- */
+  var tocBox = document.querySelector("[data-toc]");
+  if (tocBox) {
+    var tocLinks = Array.prototype.slice.call(tocBox.querySelectorAll("a[href^='#']"));
+    var tocTargets = tocLinks.map(function (a) {
+      return document.getElementById(decodeURIComponent(a.getAttribute("href").slice(1)));
+    }).filter(Boolean);
+    var tocActive = -1;
+    function highlightToc() {
+      var pos = window.scrollY + 120;
+      var current = -1;
+      for (var i = 0; i < tocTargets.length; i++) {
+        if (tocTargets[i].offsetTop <= pos) current = i;
+      }
+      if (current !== tocActive) {
+        tocActive = current;
+        tocLinks.forEach(function (a, i) { a.classList.toggle("is-active", i === current); });
+      }
+    }
+    if (tocTargets.length) {
+      window.addEventListener("scroll", highlightToc, { passive: true });
+      highlightToc();
+    }
+  }
 })();

@@ -11,9 +11,10 @@
       {{- $cat := index $p.Params.categories 0 | default "other" }}
       {{- $catName := $cat }}{{ with index hugo.Data.categories $cat }}{{ with .name }}{{ $catName = . }}{{ end }}{{ end }}
       {{- $c := index hugo.Data.categories $cat | default (dict "from" "#6366f1" "to" "#4338ca") }}
+      {{- $cover := $p.Params.cover | default "" }}{{ if not $cover }}{{ with $p.Resources.ByType "image" }}{{ with index . 0 }}{{ $cover = .RelPermalink }}{{ end }}{{ end }}{{ end }}{{ if not $cover }}{{ range findRESubmatch `!\[[^\]]*\]\(\s*([^)\s]+)` $p.RawContent }}{{ $src := index . 1 }}{{ if and (not (in $src "/icons")) (not (hasPrefix $src "img_")) }}{{ $cover = $src }}{{ break }}{{ end }}{{ end }}{{ end }}
       <article class="hero-slide">
-        <div class="hero-bg" style="background-image: linear-gradient(135deg, {{ $c.from }}, {{ $c.to }})"></div>
-        <span class="hero-watermark" aria-hidden="true">{{ replaceRE "^(.).*" "$1" $p.Title }}</span>
+        <div class="hero-bg" style="{{ if $cover }}background-image:url('{{ $cover }}'){{ else }}background-image: linear-gradient(135deg, {{ $c.from }}, {{ $c.to }}){{ end }}"></div>
+        {{- if not $cover }}<span class="hero-watermark" aria-hidden="true">{{ replaceRE "^(.).*" "$1" $p.Title }}</span>{{ end }}
         <a class="hero-copy" href="{{ $p.Permalink }}">
           <span class="hero-badge">{{ $catName }}</span>
           <h2 class="hero-title">{{ $p.Title }}</h2>

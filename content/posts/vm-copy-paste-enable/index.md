@@ -6,7 +6,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "powershell", "复制", "客户机", "粘贴", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=3035"
 aliases:
   - "/posts/启用虚拟机操作系统和远程控制台之间的复制和粘贴/"
 ---

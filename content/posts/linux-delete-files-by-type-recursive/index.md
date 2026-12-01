@@ -5,7 +5,6 @@ categories:
   - "linux"
 tags: ["系统", "find", "liunx", "文件"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2329"
 aliases:
   - "/posts/linux删除某一目录及其子目录下的同类型所有文件/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "vSAN", "存储", "数据", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=3284"
 aliases:
   - "/posts/转-记一次vsan数据救援的经历/"
 ---

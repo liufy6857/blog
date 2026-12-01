@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "VMware", "免费", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=3783"
 aliases:
   - "/posts/vmware-workstation-pro-和-fusion-pro-居然免费啦/"
 ---

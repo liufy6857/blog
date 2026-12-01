@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["未分类", "DRS", "HA", "vCenter", "vCLS", "服务", "集群"]
 params:
-  original_url: "https://omom.cc:4433/?p=2788"
 aliases:
   - "/posts/vcls-撤回模式/"
 ---

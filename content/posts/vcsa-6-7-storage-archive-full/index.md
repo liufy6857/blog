@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "vCenter", "容量", "磁盘"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2163"
 aliases:
   - "/posts/vcsa-6-7-storage-archive空间使用100/"
 ---

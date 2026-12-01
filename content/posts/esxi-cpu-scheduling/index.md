@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "CPU", "NUMA", "虚拟机", "调度"]
 params:
-  original_url: "https://omom.cc:4433/?p=3919"
 aliases:
   - "/posts/esxi中cpu调度机制/"
 ---

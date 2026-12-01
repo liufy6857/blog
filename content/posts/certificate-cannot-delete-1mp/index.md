@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["虚拟化", "NSX-T", "证书"]
 params:
-  original_url: "https://omom.cc:4433/?p=4161"
 aliases:
   - "/posts/证书不能删除-因为它是使用由1mp节点-s/"
 ---

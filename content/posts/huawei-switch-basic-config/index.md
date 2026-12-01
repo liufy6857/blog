@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "VLAN"]
 params:
-  original_url: "https://omom.cc:4433/?p=4377"
 aliases:
   - "/posts/华为交换机基础配置/"
 ---

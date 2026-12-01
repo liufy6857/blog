@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["未分类", "虚拟化", "SDDC", "VCF", "VMware"]
 params:
-  original_url: "https://omom.cc:4433/?p=3858"
 aliases:
   - "/posts/重置vcf的-cloud-builder以便再次使用/"
 ---

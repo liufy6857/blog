@@ -6,7 +6,6 @@ categories:
   - "security"
 tags: ["虚拟化", "SSL", "vCenter", "vcsa", "证书", "过期"]
 params:
-  original_url: "https://omom.cc:4433/?p=2831"
 aliases:
   - "/posts/重置vcenter的ssl证书/"
 ---

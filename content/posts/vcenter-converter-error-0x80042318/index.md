@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "converter", "P2V", "失败", "注册表", "系统", "转换"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2066"
 aliases:
   - "/posts/vmware-vcenter-converter-转换失败-error-code-2147754776-0x80042318/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "vm", "vmtools", "虚拟机"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=295"
 aliases:
   - "/posts/vmtools将淡出江湖/"
 ---

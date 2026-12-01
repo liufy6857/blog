@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["虚拟化", "K8S", "Tanzu", "VMware", "容器"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2185"
 aliases:
   - "/posts/获取tanzu的supervisorcontrolplanevm的root密码/"
 ---

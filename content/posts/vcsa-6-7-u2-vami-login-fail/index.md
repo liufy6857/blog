@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "vcsa", "无效凭证", "无法登陆"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1956"
 aliases:
   - "/posts/将-vcsa-更新到-6-7-u2-或更高版本后-无法登录到-vami-页面-无效凭证-或-无法登录-68149/"
 ---

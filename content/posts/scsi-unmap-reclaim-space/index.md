@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "vSAN", "回收", "存储", "容量"]
 params:
-  original_url: "https://omom.cc:4433/?p=2790"
 aliases:
   - "/posts/使用-scsi-unmap-回收空间/"
 ---

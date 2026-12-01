@@ -5,7 +5,6 @@ categories:
   - "linux"
 tags: ["系统", "liunx"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1168"
 aliases:
   - "/posts/在linux上删除超过x天的文件/"
 ---

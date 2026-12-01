@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "交换机", "华为"]
 params:
-  original_url: "https://omom.cc:4433/?p=4380"
 aliases:
   - "/posts/华为交换机初始配置/"
 ---

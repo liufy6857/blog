@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["系统", "TPM", "Windows11", "注册表"]
 params:
-  original_url: "https://omom.cc:4433/?p=2705"
 aliases:
   - "/posts/全新安装windows-11-绕过tpm方法/"
 ---

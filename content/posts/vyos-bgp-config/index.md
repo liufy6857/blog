@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["网络", "BGP", "vyos"]
 params:
-  original_url: "https://omom.cc:4433/?p=4415"
 aliases:
   - "/posts/vyos配置bgp/"
 ---

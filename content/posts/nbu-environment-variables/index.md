@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["备份", "NBU"]
 params:
-  original_url: "https://omom.cc:4433/?p=4219"
 aliases:
   - "/posts/nbu环境变量/"
 ---

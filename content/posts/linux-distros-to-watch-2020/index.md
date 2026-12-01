@@ -6,7 +6,6 @@ categories:
   - "linux"
 tags: ["系统", "liunx", "开源"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1887"
 aliases:
   - "/posts/2020年最值得期待的linux发行版/"
 ---

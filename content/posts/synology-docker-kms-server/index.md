@@ -6,7 +6,6 @@ categories:
   - "cloud-native"
 tags: ["群晖", "Docker", "KMS", "容器", "激活"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2159"
 aliases:
   - "/posts/群晖docker应用-搭建kms服务器/"
 ---

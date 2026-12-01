@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["系统", "DHCP", "备份", "还原"]
 params:
-  original_url: "https://omom.cc:4433/?p=2713"
 aliases:
   - "/posts/windows-dhcp备份还原命令/"
 ---

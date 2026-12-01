@@ -6,7 +6,6 @@ categories:
   - "linux"
 tags: ["未分类"]
 params:
-  original_url: "https://omom.cc:4433/?p=3956"
 aliases:
   - "/posts/彻底关闭win10-win11系统自带的windows-defender的方法/"
 ---

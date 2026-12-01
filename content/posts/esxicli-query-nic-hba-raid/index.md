@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "esxcli", "esxi", "hba"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1926"
 aliases:
   - "/posts/使用esxicli命令查询-网卡-hba-riad卡信息-1926/"
 ---

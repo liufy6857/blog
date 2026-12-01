@@ -5,8 +5,7 @@ lastmod: 2024-11-25T10:43:58
 categories:
   - "network"
 tags: ["网络", "IP", "ipconfig", "数据包", "端口"]
-params:
-  original_url: "https://omom.cc:4433/?p=4006"
+
 ---
 # 原来 ifconfig 的字段是这样的含义
 

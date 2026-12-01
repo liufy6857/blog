@@ -5,7 +5,6 @@ categories:
   - "tools"
 tags: ["其他", "浏览器", "火狐", "离线"]
 params:
-  original_url: "https://omom.cc:4433/?p=4002"
 aliases:
   - "/posts/火狐浏览器firefox历史版本官方下载地址/"
 ---

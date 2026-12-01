@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["系统", "虚拟化", "兼容性", "硬件", "设备"]
 params:
-  original_url: "https://omom.cc:4433/?p=3048"
 aliases:
   - "/posts/vid-did-sid-ssid-svid都是些什么东西/"
 ---

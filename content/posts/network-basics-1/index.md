@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "IP", "Mac", "VLAN"]
 params:
-  original_url: "https://omom.cc:4433/?p=4366"
 aliases:
   - "/posts/网络基础知识一/"
 ---

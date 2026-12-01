@@ -6,7 +6,6 @@ categories:
   - "linux"
 tags: ["其他"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1960"
 aliases:
   - "/posts/精品mac应用分享推荐/"
 ---

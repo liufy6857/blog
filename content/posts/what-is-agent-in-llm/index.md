@@ -5,7 +5,6 @@ categories:
   - "other"
 tags: ["其他", "AI", "大模型"]
 params:
-  original_url: "https://omom.cc:4433/?p=4170"
 aliases:
   - "/posts/什么是大模型中提到的agent/"
 ---

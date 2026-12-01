@@ -6,7 +6,6 @@ categories:
   - "linux"
 tags: ["系统", "liunx"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1883"
 aliases:
   - "/posts/选择linux发行版-你在使用那个liunx发行版/"
 ---

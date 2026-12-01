@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "esxi", "内存", "虚拟内存"]
 params:
-  original_url: "https://omom.cc:4433/?p=3886"
 aliases:
   - "/posts/esxi把硬盘当内存用-vmware-内存分层-memory-tiering/"
 ---

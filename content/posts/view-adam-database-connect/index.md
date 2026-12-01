@@ -6,7 +6,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "Horizon", "Horizon View", "View", "数据库", "虚拟桌面"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2192"
 aliases:
   - "/posts/连接到-view-adam-数据库/"
 ---

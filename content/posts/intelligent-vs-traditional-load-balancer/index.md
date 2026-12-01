@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "AVI", "NSX", "弹性扩展", "负载均衡"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1894"
 aliases:
   - "/posts/弹性-智能负载均衡器与传统负载均衡器/"
 ---

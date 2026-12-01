@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=593"
 aliases:
   - "/posts/vcenter-server-appliance-6-0-的-vmdk-列表-大小-挂载点和用途/"
 ---

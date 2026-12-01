@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1560"
 aliases:
   - "/posts/网络通讯协议图2020版/"
 ---

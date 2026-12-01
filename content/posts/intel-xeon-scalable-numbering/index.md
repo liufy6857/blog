@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["其他", "虚拟化", "CPU", "Intel", "命名"]
 params:
-  original_url: "https://omom.cc:4433/?p=3747"
 aliases:
   - "/posts/英特尔-至强-可扩展处理器编号和后缀/"
 ---

@@ -2,8 +2,19 @@
 {{- $cat := index $p.Params.categories 0 | default "other" -}}
 {{- $catName := $cat }}{{ with index hugo.Data.categories $cat }}{{ with .name }}{{ $catName = . }}{{ end }}{{ end -}}
 {{- $c := index hugo.Data.categories $cat | default (dict "from" "#6366f1" "to" "#4338ca") -}}
+{{- $cover := $p.Params.cover | default "" -}}
+{{- if not $cover }}{{ with $p.Resources.ByType "image" }}{{ with index . 0 }}{{ $cover = .RelPermalink }}{{ end }}{{ end }}{{ end -}}
+{{- if not $cover }}{{ range findRESubmatch `!\[[^\]]*\]\(\s*([^)\s]+)` $p.RawContent }}{{ $src := index . 1 }}{{ if and (not (in $src "/icons")) (not (hasPrefix $src "img_")) }}{{ $cover = $src }}{{ break }}{{ end }}{{ end }}{{ end -}}
+{{- if $cover }}
+<div class="cover cover--img">
+  <img class="cover__img" src="{{ $cover }}" alt="" loading="lazy" decoding="async">
+  <span class="cover-cat">{{ $catName }}</span>
+  <span class="cover-shine" aria-hidden="true"></span>
+</div>
+{{- else }}
 <div class="cover" style="background-image: linear-gradient(135deg, {{ $c.from }}, {{ $c.to }})">
   <span class="cover-cat">{{ $catName }}</span>
   <span class="cover-glyph" aria-hidden="true">{{ replaceRE "^(.).*" "$1" $p.Title }}</span>
   <span class="cover-shine" aria-hidden="true"></span>
 </div>
+{{- end }}

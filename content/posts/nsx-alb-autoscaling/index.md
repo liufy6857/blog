@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["虚拟化", "ALB", "AVI", "BGP", "Load Balancer", "性能测试", "扩展"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2101"
 aliases:
   - "/posts/nsx-advanced-load-balancer-自动扩展/"
 ---

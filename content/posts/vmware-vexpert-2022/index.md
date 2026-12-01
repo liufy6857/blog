@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "vExpert", "VMware", "VMware专家", "认证"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2201"
 aliases:
   - "/posts/vmware-vexpert-2022认证/"
 ---

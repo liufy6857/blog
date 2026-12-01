@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "快照"]
 params:
-  original_url: "https://omom.cc:4433/?p=4128"
 aliases:
   - "/posts/vmware虚拟机的3种快照模式区别/"
 ---

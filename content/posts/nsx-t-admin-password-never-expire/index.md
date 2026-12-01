@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "NSXT", "密码过期"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1949"
 aliases:
   - "/posts/nsx-t-3-0-0-admin-账号密码过期-设置密码不过期/"
 ---

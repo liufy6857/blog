@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "VVOL"]
 params:
-  original_url: "https://omom.cc:4433/?p=3928"
 aliases:
   - "/posts/关于vsphere-virtual-volumes/"
 ---

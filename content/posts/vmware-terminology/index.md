@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "VMware"]
 params:
-  original_url: "https://omom.cc:4433/?p=3915"
 aliases:
   - "/posts/vmware-的一些术语/"
 ---

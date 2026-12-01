@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["备份", "air", "NBU", "slp"]
 params:
-  original_url: "https://omom.cc:4433/?p=4396"
 aliases:
   - "/posts/查看nbu得air复制以及取消/"
 ---

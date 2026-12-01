@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "esxi", "NVIDIA", "显卡"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1354"
 aliases:
   - "/posts/vmware-vsphere-下-nvidia-vgpu-驱动的安装和配置/"
 ---

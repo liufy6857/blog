@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "vSAN", "数据", "维护模式", "迁移"]
 params:
-  original_url: "https://omom.cc:4433/?p=2784"
 aliases:
   - "/posts/vsan-集群的成员置于维护模式/"
 ---

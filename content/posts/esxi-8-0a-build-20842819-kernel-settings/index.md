@@ -5,8 +5,7 @@ lastmod: 2022-12-16T19:30:57
 categories:
   - "virtualization"
 tags: ["虚拟化", "esxi", "VMware", "高级设置"]
-params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2317"
+
 ---
 # ESXi 8.0a Build 20842819 Kernel Settings
 

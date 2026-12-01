@@ -5,7 +5,6 @@ categories:
   - "nas"
 tags: ["群晖", "虚拟机"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1957"
 aliases:
   - "/posts/群晖套件-virtual-machine-manager-中的虚拟机安装-qemu-guest-agent/"
 ---

@@ -5,7 +5,6 @@ categories:
   - "security"
 tags: ["系统", "AD", "SSL", "域控", "密码"]
 params:
-  original_url: "https://omom.cc:4433/?p=2684"
 aliases:
   - "/posts/通过iis实现ad帐号密码修改功能/"
 ---

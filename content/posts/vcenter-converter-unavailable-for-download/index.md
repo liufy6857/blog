@@ -4,8 +4,7 @@ date: 2022-08-11T14:40:59
 categories:
   - "virtualization"
 tags: ["虚拟化", "converter", "P2V", "vCenter", "迁移"]
-params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2251"
+
 ---
 ![](https://blogs.vmware.com/vsphere/files/2021/05/2021-vSphere-Family-Icon-576x324.png)
 We have removed vCenter Converter from the list of VMware product downloads. This is a precautionary measure to protect our customers from using legacy technology that does not comply with VMware’s high standards for security and stability. We apologize for any inconvenience this may have caused.

@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "vsphere"]
 params:
-  original_url: "https://omom.cc:4433/?p=3936"
 aliases:
   - "/posts/不同-vsphere-版本的区别和功能区别/"
 ---

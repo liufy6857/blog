@@ -5,8 +5,7 @@ lastmod: 2025-10-14T08:41:04
 categories:
   - "cloud-native"
 tags: ["虚拟化", "K8S", "Tanzu"]
-params:
-  original_url: "https://omom.cc:4433/?p=4177"
+
 ---
 # Lab 8 - Create a Tanzu Kubernetes Cluster
 

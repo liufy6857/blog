@@ -5,8 +5,7 @@ lastmod: 2025-01-07T18:03:41
 categories:
   - "virtualization"
 tags: ["虚拟化", "VCF"]
-params:
-  original_url: "https://omom.cc:4433/?p=4098"
+
 ---
 VMware Cloud Foundation 5.2 introduces a new CLI tool, referred to as the “VCF Import Tool”, to convert or import existing vSphere environments that are not currently managed by the SDDC Manager into a VMware Cloud Foundation private cloud. 
 ![](img_001.png)

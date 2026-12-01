@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "VMware", "vsphere", "内存"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2077"
 aliases:
   - "/posts/vsphere-5-内存管理和监控图表/"
 ---

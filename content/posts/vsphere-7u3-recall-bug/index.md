@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "bug", "esxi", "补丁"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2165"
 aliases:
   - "/posts/vmware-vsphere-7-0-update-3严重bug撤回发布/"
 ---

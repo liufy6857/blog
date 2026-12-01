@@ -5,7 +5,6 @@ categories:
   - "nas"
 tags: ["群晖", "下载"]
 params:
-  original_url: "https://omom.cc:4433/?p=3769"
 aliases:
   - "/posts/群晖反向代qbittorrent使用域名不能访问/"
 ---

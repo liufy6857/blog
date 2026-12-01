@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["未分类"]
 params:
-  original_url: "https://omom.cc:4433/?p=4175"
 aliases:
   - "/posts/跨vsphere区域为v1beta1-tanzu集群创建和应用yaml部署文件/"
 ---

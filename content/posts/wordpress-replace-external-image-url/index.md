@@ -6,7 +6,6 @@ categories:
   - "tools"
 tags: ["建站", "图床", "外链", "链接"]
 params:
-  original_url: "https://omom.cc:4433/?p=2353"
 aliases:
   - "/posts/如何更改wordpress文章中的外链图床的网址/"
 ---

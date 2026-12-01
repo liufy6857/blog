@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "esxi", "vSAN", "数据", "维护模式"]
 params:
-  original_url: "https://omom.cc:4433/?p=2863"
 aliases:
   - "/posts/关于vsan主机维护模式的选项/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "P2V", "V2V", "vCenter", "迁移"]
 params:
-  original_url: "https://omom.cc:4433/?p=2962"
 aliases:
   - "/posts/关闭-vmware-converter-standalone的ssl传输提高p2v的性能/"
 ---

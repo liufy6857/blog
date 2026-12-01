@@ -5,7 +5,6 @@ categories:
   - "linux"
 tags: ["系统", "Centos", "阿里云"]
 params:
-  original_url: "https://omom.cc:4433/?p=4402"
 aliases:
   - "/posts/修改centos源为阿里云源自动化脚本/"
 ---

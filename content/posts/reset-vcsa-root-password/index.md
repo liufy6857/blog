@@ -5,7 +5,6 @@ categories:
   - "security"
 tags: ["虚拟化", "root", "vCenter", "vcsa", "密码", "重置"]
 params:
-  original_url: "https://omom.cc:4433/?p=2857"
 aliases:
   - "/posts/重置-vcenter-server-appliance-root-密码/"
 ---

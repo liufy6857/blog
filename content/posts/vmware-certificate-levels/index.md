@@ -5,7 +5,6 @@ categories:
   - "security"
 tags: ["虚拟化", "VCAP", "VCP", "证书"]
 params:
-  original_url: "https://omom.cc:4433/?p=3913"
 aliases:
   - "/posts/关于vmware证书认证等级/"
 ---

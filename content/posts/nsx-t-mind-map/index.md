@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["虚拟化", "NSXT"]
 params:
-  original_url: "https://omom.cc:4433/?p=4069"
 aliases:
   - "/posts/nsx-t思维导图/"
 ---

@@ -5,7 +5,6 @@ categories:
   - "security"
 tags: ["其他", "chrome", "Google", "SSL", "信任", "网站", "网页"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2048"
 aliases:
   - "/posts/chrome浏览器提示您的连接不是私密连接解决办法/"
 ---

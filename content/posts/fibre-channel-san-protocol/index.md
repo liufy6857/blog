@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2078"
 aliases:
   - "/posts/光纤通道-san-协议解释/"
 ---

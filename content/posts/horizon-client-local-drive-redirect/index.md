@@ -5,7 +5,6 @@ categories:
   - "virtual-desktop"
 tags: ["系统", "虚拟化", "单项传输", "数据", "虚拟桌面", "驱动器"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2247"
 aliases:
   - "/posts/虚拟桌面horizon-client控制本地驱动器单项数据复制/"
 ---

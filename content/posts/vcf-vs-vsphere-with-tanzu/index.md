@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["虚拟化", "Tanzu", "VCF", "vsphere"]
 params:
-  original_url: "https://omom.cc:4433/?p=2769"
 aliases:
   - "/posts/vcf-with-tanzu-和-vsphere-with-tanzu-区别/"
 ---

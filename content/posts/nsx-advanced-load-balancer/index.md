@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["未分类", "AVI", "NSX-T", "负载均衡", "防火墙"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2099"
 aliases:
   - "/posts/软件定义的负载均衡器-nsx-advanced-load-balancer/"
 ---

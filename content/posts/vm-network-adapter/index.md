@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "网卡"]
 params:
-  original_url: "https://omom.cc:4433/?p=3923"
 aliases:
   - "/posts/虚拟机网络适配器/"
 ---

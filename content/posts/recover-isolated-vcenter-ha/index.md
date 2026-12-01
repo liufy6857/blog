@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "HA", "SSH", "vcsa", "快照"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2076"
 aliases:
   - "/posts/如何从隔离的-vcenter-ha-节点恢复/"
 ---

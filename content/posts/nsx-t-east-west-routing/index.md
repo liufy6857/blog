@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["网络", "虚拟化", "NSXT", "路由"]
 params:
-  original_url: "https://omom.cc:4433/?p=4057"
 aliases:
   - "/posts/nsx-t东西向路由/"
 ---

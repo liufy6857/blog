@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "RVC", "vSAN", "容量"]
 params:
-  original_url: "https://omom.cc:4433/?p=2786"
 aliases:
   - "/posts/取消映射功能回收vsan存储空间/"
 ---

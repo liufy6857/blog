@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "shell", "SSH", "vCenter", "vcsa"]
 params:
-  original_url: "https://omom.cc:4433/?p=2829"
 aliases:
   - "/posts/vcsa开启winscp/"
 ---

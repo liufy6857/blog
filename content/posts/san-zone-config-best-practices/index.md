@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["网络", "虚拟化", "SAN", "WWN", "Zone", "存储"]
 params:
-  original_url: "https://omom.cc:4433/?p=3894"
 aliases:
   - "/posts/san交换机zone配置详解及最佳实践/"
 ---

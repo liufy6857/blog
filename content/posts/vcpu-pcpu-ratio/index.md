@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "CPU", "esxi", "pcpu", "vcpu"]
 params:
-  original_url: "https://omom.cc:4433/?p=3018"
 aliases:
   - "/posts/vcpu和pcpu比率/"
 ---

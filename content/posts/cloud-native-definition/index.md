@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["kubernetes", "云", "原生"]
 params:
-  original_url: "https://omom.cc:4433/?p=3809"
 aliases:
   - "/posts/云原生定义/"
 ---

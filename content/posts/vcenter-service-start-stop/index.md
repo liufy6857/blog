@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "vcsa", "服务"]
 params:
-  original_url: "https://omom.cc:4433/?p=4398"
 aliases:
   - "/posts/vcenter-server启动停止服务/"
 ---

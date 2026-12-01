@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "SPBM", "VMware", "vSAN", "存储", "策略", "软件定义"]
 params:
-  original_url: "https://omom.cc:4433/?p=2781"
 aliases:
   - "/posts/vsan-策略/"
 ---

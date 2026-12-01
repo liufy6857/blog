@@ -5,7 +5,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "Horizon", "UAG", "VMware"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1971"
 aliases:
   - "/posts/重置vmware-uag的admin密码/"
 ---

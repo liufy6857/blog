@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "IP", "Mac", "python", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=4027"
 aliases:
   - "/posts/vmware环境中根据虚拟机ip找寻所在esxi主机/"
 ---

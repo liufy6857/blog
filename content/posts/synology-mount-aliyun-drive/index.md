@@ -5,7 +5,6 @@ categories:
   - "nas"
 tags: ["群晖", "webdav", "网盘", "阿里云"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2186"
 aliases:
   - "/posts/群晖挂载阿里云网盘-威联通类似/"
 ---

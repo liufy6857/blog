@@ -5,7 +5,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "Horizon", "View", "虚拟桌面"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2246"
 aliases:
   - "/posts/使用ip登陆horizon控制台报错登陆失败/"
 ---

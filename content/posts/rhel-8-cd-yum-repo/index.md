@@ -6,7 +6,6 @@ categories:
   - "linux"
 tags: ["系统", "CD", "liunx", "yum"]
 params:
-  original_url: "https://omom.cc:4433/?p=4215"
 aliases:
   - "/posts/rhel-8配置光驱cd-yum源/"
 ---

@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["系统", "Windows", "Windows 11", "微软"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1979"
 aliases:
   - "/posts/windows-11-外泄-视觉风格酷似-windows-10x/"
 ---

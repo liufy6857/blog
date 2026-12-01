@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "vmtools", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=3904"
 aliases:
   - "/posts/为什么要安装vmware-tools/"
 ---

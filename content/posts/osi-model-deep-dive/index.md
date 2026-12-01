@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["网络", "OSI"]
 params:
-  original_url: "https://omom.cc:4433/?p=4388"
 aliases:
   - "/posts/深入了解osi模型-计算机网络的七大层次/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "esxcli", "NSXT", "root", "账户锁定"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1948"
 aliases:
   - "/posts/nsx-t-edge和manager节点的管理员帐户被锁定/"
 ---

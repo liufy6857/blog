@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "esxcli", "esxi", "升级", "补丁"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1950"
 aliases:
   - "/posts/esxi忽略驱动强制升级方法/"
 ---

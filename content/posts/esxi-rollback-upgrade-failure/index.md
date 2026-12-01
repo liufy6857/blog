@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "esxi", "回滚", "恢复", "版本"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2164"
 aliases:
   - "/posts/esxi恢复之前版本或者升级失败进行回滚动作/"
 ---

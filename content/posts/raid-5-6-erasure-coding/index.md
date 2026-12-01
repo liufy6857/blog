@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["未分类", "raid5", "raid6", "vSAN", "压缩", "去重"]
 params:
-  original_url: "https://omom.cc:4433/?p=2792"
 aliases:
   - "/posts/raid-5-或-raid-6-纠删码/"
 ---

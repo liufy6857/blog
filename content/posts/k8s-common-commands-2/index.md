@@ -6,7 +6,6 @@ categories:
   - "cloud-native"
 tags: ["kubernetes", "K8S"]
 params:
-  original_url: "https://omom.cc:4433/?p=4422"
 aliases:
   - "/posts/k8s高频命令/"
 ---

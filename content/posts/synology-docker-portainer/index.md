@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["群晖", "Docker", "Portainer", "容器", "面板"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2158"
 aliases:
   - "/posts/群晖docker应用-管理docker的神器portainer中文可视化面板/"
 ---

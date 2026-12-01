@@ -6,7 +6,6 @@ categories:
   - "linux"
 tags: ["系统", "Arm", "brew", "Homebrew", "Mac", "telnet"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1970"
 aliases:
   - "/posts/mac下镜像飞速安装homebrew教程/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "security"
 tags: ["系统", "虚拟化", "SHA1", "SHA2", "vmtools", "签名", "驱动"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=2184"
 aliases:
   - "/posts/windows7签名问题无法安装vmware-tools解决方案/"
 ---

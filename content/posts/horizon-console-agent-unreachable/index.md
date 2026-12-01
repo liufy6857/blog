@@ -6,7 +6,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "Horizon", "vdmadmin", "代理", "虚拟桌面"]
 params:
-  original_url: "https://omom.cc:4433/?p=3775"
 aliases:
   - "/posts/将虚拟机移除网卡后重新添加网卡-horizon控制台显示无法访问代理/"
 ---

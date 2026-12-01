@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "esxi", "vCenter", "vpxa", "vpxd"]
 params:
-  original_url: "https://omom.cc:4433/?p=3932"
 aliases:
   - "/posts/esxi-与-vc-的通信/"
 ---

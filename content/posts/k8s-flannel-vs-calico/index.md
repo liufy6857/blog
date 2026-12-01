@@ -5,7 +5,6 @@ categories:
   - "cloud-native"
 tags: ["kubernetes", "K8S", "容器", "网络"]
 params:
-  original_url: "https://omom.cc:4433/?p=4386"
 aliases:
   - "/posts/在k8s中-flannel和calico的区别/"
 ---

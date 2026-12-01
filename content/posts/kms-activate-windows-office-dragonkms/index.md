@@ -6,7 +6,6 @@ categories:
   - "linux"
 tags: ["未分类"]
 params:
-  original_url: "https://omom.cc:4433/?p=3953"
 aliases:
   - "/posts/kms在线激活win11-10-8-7和office-visio-project-2021-2010之dragonkms神龙版/"
 ---

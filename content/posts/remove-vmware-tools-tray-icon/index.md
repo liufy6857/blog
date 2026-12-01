@@ -5,7 +5,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "vmtools", "注册表", "虚拟机"]
 params:
-  original_url: "https://omom.cc:4433/?p=2987"
 aliases:
   - "/posts/从系统托盘中删除-vmware-tools-图标/"
 ---

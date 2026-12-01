@@ -6,7 +6,6 @@ categories:
   - "tools"
 tags: ["虚拟化"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=168"
 aliases:
   - "/posts/保护你的网站内容-禁止复制wordpress网站的文字/"
 ---

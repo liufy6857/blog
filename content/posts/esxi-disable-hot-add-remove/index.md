@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=586"
 aliases:
   - "/posts/在esxi中对虚拟机禁用热添加-热插拔/"
 ---

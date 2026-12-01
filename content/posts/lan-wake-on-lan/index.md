@@ -5,7 +5,6 @@ categories:
   - "network"
 tags: ["系统", "WOL", "唤醒", "开机", "网络"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1978"
 aliases:
   - "/posts/使用通过网络-lan-唤醒-wol/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "虚拟化", "HA", "主机", "数据", "脑裂", "集群"]
 params:
-  original_url: "https://omom.cc:4433/?p=3455"
 aliases:
   - "/posts/脑裂的来龙去脉/"
 ---

@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["备份", "NBU"]
 params:
-  original_url: "https://omom.cc:4433/?p=4197"
 aliases:
   - "/posts/覆盖nbu安全策略-ssh到控制台/"
 ---

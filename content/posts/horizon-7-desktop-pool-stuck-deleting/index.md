@@ -5,7 +5,6 @@ categories:
   - "virtual-desktop"
 tags: ["虚拟化", "Horizon", "VMware", "云桌面", "桌面池", "虚拟桌面"]
 params:
-  original_url: "https://omom.cc:4433/?p=3794"
 aliases:
   - "/posts/vmware-horizon-7-桌面池无法删除或者一直卡在删除界面问题解决方法/"
 ---

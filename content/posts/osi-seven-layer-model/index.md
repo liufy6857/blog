@@ -6,7 +6,6 @@ categories:
   - "network"
 tags: ["网络", "七层模型"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1556"
 aliases:
   - "/posts/osi七层模型详解/"
 ---

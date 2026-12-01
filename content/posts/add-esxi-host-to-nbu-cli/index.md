@@ -5,7 +5,6 @@ categories:
   - "storage"
 tags: ["备份", "NBU"]
 params:
-  original_url: "https://omom.cc:4433/?p=4195"
 aliases:
   - "/posts/命令行添加esxi主机到nbu控制台/"
 ---

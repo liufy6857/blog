@@ -6,7 +6,6 @@ categories:
   - "storage"
 tags: ["虚拟化", "esxi", "NVME", "SSD"]
 params:
-  original_url: "https://omom.cc:4433/?p=4418"
 aliases:
   - "/posts/esxi无法识别nvme磁盘的原因及解决方式/"
 ---

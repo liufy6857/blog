@@ -6,7 +6,6 @@ categories:
   - "virtualization"
 tags: ["虚拟化", "vCenter", "vcsa", "文件系统"]
 params:
-  original_url: "https://blog.virtualvmw.com:9043/?p=1927"
 aliases:
   - "/posts/vcsa-6-5无法启动文件系统检查和网络服务/"
 ---
