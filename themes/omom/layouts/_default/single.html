@@ -49,12 +49,12 @@
       {{- end }}
     </div>
 
-    {{- if $isPost }}{{ with .TableOfContents }}
+    {{- if $isPost }}{{ with .TableOfContents }}{{ if in (string .) "<ul>" }}
     <aside class="toc" data-toc aria-label="文章目录">
       <span class="toc-title">目录</span>
       {{ . }}
     </aside>
-    {{- end }}{{ end }}
+    {{- end }}{{ end }}{{ end }}
   </div>
 </div>
 {{- end }}
