@@ -1,0 +1,18 @@
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="footer-logo">Omom</span>
+      <span class="footer-tagline">虚拟化 · 网络 · 存储 · 系统 · 容器 · Linux</span>
+    </div>
+    <div class="footer-meta">
+      <span class="footer-copy">© {{ now.Year }} {{ site.Params.author | default site.Title }} · 经验分享与技术笔记</span>
+      {{- if site.Params.beian }}
+      <span class="footer-beian">
+        {{- range site.Params.beian }}
+        <a class="footer-beian__item" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .text }}</a>
+        {{- end }}
+      </span>
+      {{- end }}
+    </div>
+  </div>
+</footer>

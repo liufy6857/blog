@@ -1,0 +1,15 @@
+<script type="application/json" data-posts></script>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="og" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#1e40af"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og)"/>
+  <rect x="72" y="72" width="80" height="80" rx="20" fill="none" stroke="#fff" stroke-width="8"/>
+  <circle cx="112" cy="112" r="24" fill="none" stroke="#fff" stroke-width="8"/>
+  <text x="72" y="300" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="88" font-weight="700" fill="#fff">Omom</text>
+  <text x="72" y="400" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="44" fill="rgba(255,255,255,.9)">虚拟化 · 网络 · 存储 · 系统 · 容器 · Linux</text>
+  <text x="72" y="520" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" fill="rgba(255,255,255,.72)">技术笔记与部署实践</text>
+</svg>

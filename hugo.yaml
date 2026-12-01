@@ -1,16 +1,15 @@
 baseURL: 'https://page.omom.cc/blog/'
-theme: 'PaperMod'
-defaultContentLanguage: zh
-languages:
-  zh:
-    locale: zh-cn
-    label: 中文
-    weight: 1
+theme: 'omom'
 title: 'Omom'
 timeZone: 'Asia/Shanghai'
 hasCJKLanguage: true
 enableEmoji: true
 enableRobotsTXT: true
+defaultContentLanguage: zh
+languages:
+  zh:
+    label: 中文
+    weight: 1
 
 paginate: 10
 
@@ -19,42 +18,14 @@ params:
   description: 'Omom · 技术笔记 — 虚拟化 / 网络 / 存储 / 系统 / 容器 / Linux'
   author: Omom
   defaultTheme: auto
-  label:
-    text: 'Omom'
-    iconSVG: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent, #2563eb)"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#fff" stroke-width="3.2"/></svg>'
-  disableThemeToggle: false
   DateFormat: '2006-01-02'
-
-  ShowReadingTime: true
-  ShowShareButtons: false
-  ShowPostNavLinks: true
-  ShowBreadCrumbs: true
-  ShowCodeCopyButtons: true
-  ShowWordCount: true
-  ShowRssButtonInSectionTermList: true
-  ShowFullTextinRSS: false
-
-  homeInfoParams:
-    Title: 'Omom'
-    Content: |
-      > 虚拟化 · 网络 · 存储 · 系统 · 容器 · Linux
-
-      这里记录我在基础设施与云原生路上的技术笔记、踩坑经验与部署实践,以 VMware 生态为主、兼顾开源软件。
-    AlignSocialIconsTo: left
-
-  socialIcons:
-    - name: github
-      url: 'https://github.com/liufy6857'
-    - name: rss
-      url: 'index.xml'
-
-  profileMode:
-    enabled: false
-
-  editPost:
-    URL: ''
-    Text: '编辑'
-    appendFilePath: false
+  # 首页头条轮播数量 / 侧栏置顶推荐数量
+  heroCount: 4
+  pinnedCount: 4
+  # 备案号(可选,填写后才会在页脚显示)
+  # beian:
+  #   - text: '粤ICP备XXXXXXXX号'
+  #     url: 'https://beian.miit.gov.cn/'
 
 markup:
   goldmark:
@@ -71,19 +42,23 @@ outputs:
 
 menu:
   main:
-    - identifier: categories
-      name: 分类
-      url: /categories/
-      weight: 5
-    - identifier: tags
-      name: 标签
-      url: /tags/
-      weight: 10
+    - identifier: home
+      name: 首页
+      url: /
+      weight: 1
     - identifier: archives
       name: 归档
       url: /archives/
+      weight: 10
+    - identifier: categories
+      name: 分类
+      url: /categories/
       weight: 20
-    - identifier: search
-      name: 搜索
-      url: /search/
+    - identifier: tags
+      name: 标签
+      url: /tags/
       weight: 30
+    - identifier: about
+      name: 关于
+      url: /about/
+      weight: 40

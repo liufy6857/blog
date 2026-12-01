@@ -1,0 +1,48 @@
+{{- define "main" }}
+{{- $cat := index .Params.categories 0 }}
+{{- $isPost := eq .Type "posts" }}
+<div class="container container--article">
+  <nav class="breadcrumb" aria-label="面包屑">
+    <a href="{{ site.Home.RelPermalink }}">首页</a>
+    {{- if $isPost }}{{ with $cat }}<span class="breadcrumb-sep">/</span><a href="{{ (printf "/categories/%s/" (. | urlize)) | relURL }}">{{ . }}</a>{{ end }}{{ end }}
+    <span class="breadcrumb-sep">/</span><span>{{ .Title }}</span>
+  </nav>
+
+  <article class="article">
+    <header class="article-head">
+      {{- if $isPost }}{{ with $cat }}<a class="article-cat" href="{{ (printf "/categories/%s/" (. | urlize)) | relURL }}">{{ . }}</a>{{ end }}{{ end }}
+      <h1 class="article-title">{{ .Title }}</h1>
+      {{- if $isPost }}
+      <div class="article-meta">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+        <span class="meta-sep">·</span>
+        <span>{{ .WordCount }} 字</span>
+        <span class="meta-sep">·</span>
+        <span>约 {{ .ReadingTime }} 分钟</span>
+        {{- with .Params.original_url }}<span class="meta-sep">·</span><a class="article-origin" href="{{ . }}" target="_blank" rel="noopener noreferrer">原文</a>{{ end }}
+      </div>
+      {{- end }}
+    </header>
+
+    <div class="article-content">
+      {{- .Content }}
+    </div>
+
+    {{- if $isPost }}{{ with .Params.tags }}
+    <footer class="article-footer">
+      <span class="article-footer__label">标签</span>
+      <div class="article-tags">
+        {{- range . }}<a class="tag-chip" href="{{ (printf "/tags/%s/" (. | urlize)) | relURL }}">{{ . }}</a>{{ end }}
+      </div>
+    </footer>
+    {{- end }}{{ end }}
+  </article>
+
+  {{- if $isPost }}
+  <nav class="post-nav" aria-label="文章导航">
+    {{- with .PrevInSection }}<a class="post-nav__prev" href="{{ .Permalink }}"><span>‹ 上一篇</span><b>{{ .Title }}</b></a>{{ else }}<span class="post-nav__prev is-empty"></span>{{ end }}
+    {{- with .NextInSection }}<a class="post-nav__next" href="{{ .Permalink }}"><span>下一篇 ›</span><b>{{ .Title }}</b></a>{{ else }}<span class="post-nav__next is-empty"></span>{{ end }}
+  </nav>
+  {{- end }}
+</div>
+{{- end }}

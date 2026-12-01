@@ -1,0 +1,265 @@
+(function () {
+  "use strict";
+  var CONFIG = window.__OMOM__ || { index: "/index.json" };
+  var store = { /* no-op */ };
+
+  function tryGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function trySet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+  /* ---------- 主题 / 字号 ---------- */
+  function applyTheme(mode) {
+    var dark;
+    if (mode === "auto") {
+      dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    } else {
+      dark = mode === "dark";
+    }
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+    document.documentElement.dataset.themeMode = mode;
+  }
+  function applyFont(size) {
+    var scale = { small: "0.9", normal: "1", large: "1.18" }[size] || "1";
+    document.documentElement.style.setProperty("--font-scale", scale);
+    document.documentElement.dataset.font = size;
+  }
+
+  var settingsPanel = document.querySelector("[data-settings-panel]");
+  var settingsTrigger = document.querySelector("[data-settings-trigger]");
+
+  function syncSettingsUI() {
+    if (!settingsPanel) return;
+    var t = document.documentElement.dataset.themeMode || "auto";
+    var f = document.documentElement.dataset.font || "normal";
+    settingsPanel.querySelectorAll("[data-setting]").forEach(function (btn) {
+      var val = btn.getAttribute("data-value");
+      var set = btn.getAttribute("data-setting");
+      var active = set === "theme" ? (val === t) : (val === f);
+      btn.classList.toggle("is-active", active);
+    });
+  }
+
+  document.addEventListener("click", function (e) {
+    if (settingsTrigger && settingsTrigger.contains(e.target)) {
+      var open = settingsPanel.getAttribute("aria-hidden") === "true";
+      closeSearch();
+      settingsPanel.setAttribute("aria-hidden", String(!open));
+      syncSettingsUI();
+      return;
+    }
+    if (settingsPanel && !settingsPanel.contains(e.target)) {
+      settingsPanel.setAttribute("aria-hidden", "true");
+    }
+  });
+
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-setting]");
+    if (!btn) return;
+    var set = btn.getAttribute("data-setting");
+    var val = btn.getAttribute("data-value");
+    if (set === "theme") { trySet("omom-theme", val); applyTheme(val); }
+    else if (set === "font") { trySet("omom-font", val); applyFont(val); }
+    syncSettingsUI();
+  });
+
+  /* ---------- 站内搜索 ---------- */
+  var searchPanel = document.querySelector("[data-search-panel]");
+  var searchTrigger = document.querySelector("[data-search-trigger]");
+  var searchInput = document.querySelector("[data-search-input]");
+  var searchClear = document.querySelector("[data-search-clear]");
+  var searchResults = document.querySelector("[data-search-results]");
+  var searchClose = document.querySelector("[data-search-close]");
+  var INDEX = null;
+  var ACTIVE = -1;
+
+  function loadIndex() {
+    if (INDEX) return Promise.resolve(INDEX);
+    return fetch(CONFIG.index).then(function (r) { return r.json(); }).then(function (data) {
+      INDEX = data || [];
+      return INDEX;
+    }).catch(function () { INDEX = []; return INDEX; });
+  }
+
+  function openSearch() {
+    if (!searchPanel) return;
+    searchPanel.hidden = false;
+    document.body.style.overflow = "hidden";
+    searchInput.value = "";
+    renderSearch("");
+    setTimeout(function () { searchInput.focus(); }, 30);
+  }
+  function closeSearch() {
+    if (searchPanel) { searchPanel.hidden = true; document.body.style.overflow = ""; }
+  }
+
+  function esc(s) { return String(s == null ? "" : s); }
+  function highlight(text, q) {
+    var escText = esc(text);
+    if (!q) return escText;
+    try {
+      var re = new RegExp("(" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig");
+      return escText.replace(re, "<mark>$1</mark>");
+    } catch (e) { return escText; }
+  }
+  function normalize(s) { return esc(s).toLowerCase(); }
+
+  function renderSearch(q) {
+    if (!searchResults) return;
+    ACTIVE = -1;
+    if (!q) {
+      searchResults.innerHTML = '<div class="empty-state">输入关键词开始搜索</div>';
+      return;
+    }
+    loadIndex().then(function (posts) {
+      var kw = normalize(q);
+      var hits = posts.filter(function (p) {
+        var hay = normalize([p.title, p.cat, (p.tags || []).join(" ")].join(" "));
+        return hay.indexOf(kw) >= 0;
+      }).slice(0, 30);
+      if (!hits.length) {
+        searchResults.innerHTML = '<div class="empty-state">没有找到与「' + esc(q) + '」相关的文章</div>';
+        return;
+      }
+      var html = hits.map(function (p, i) {
+        return '<a class="search-result" data-search-result data-idx="' + i + '" href="' + esc(p.url) + '">' +
+          '<div class="search-result-title">' + highlight(p.title, q) + '</div>' +
+          '<div class="search-result-meta">' +
+          (p.cat ? '<span class="search-result-cat">' + esc(p.cat) + '</span>' : '') +
+          '<span>' + esc(p.date) + '</span>' +
+          '</div></a>';
+      }).join("");
+      searchResults.innerHTML = html || '<div class="empty-state">没有找到相关文章</div>';
+    });
+  }
+
+  if (searchInput) {
+    var debounce = null;
+    searchInput.addEventListener("input", function () {
+      clearTimeout(debounce);
+      var v = searchInput.value.trim();
+      searchClear.hidden = !v;
+      debounce = setTimeout(function () { renderSearch(v); }, 120);
+    });
+    searchInput.addEventListener("keydown", function (e) {
+      var items = searchResults.querySelectorAll("[data-search-result]");
+      if (!items.length) return;
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        ACTIVE += e.key === "ArrowDown" ? 1 : -1;
+        if (ACTIVE < 0) ACTIVE = items.length - 1;
+        if (ACTIVE >= items.length) ACTIVE = 0;
+        items.forEach(function (el, i) { el.classList.toggle("is-active", i === ACTIVE); });
+        items[ACTIVE].scrollIntoView({ block: "nearest" });
+      } else if (e.key === "Enter" && ACTIVE >= 0) {
+        e.preventDefault();
+        window.location.href = items[ACTIVE].getAttribute("href");
+      }
+    });
+  }
+  if (searchClear) searchClear.addEventListener("click", function () { searchInput.value = ""; searchClear.hidden = true; renderSearch(""); searchInput.focus(); });
+  if (searchClose) searchClose.addEventListener("click", closeSearch);
+  if (searchPanel) searchPanel.addEventListener("click", function (e) { if (e.target === searchPanel) closeSearch(); });
+  if (searchTrigger) searchTrigger.addEventListener("click", openSearch);
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") { closeSearch(); if (settingsPanel) settingsPanel.setAttribute("aria-hidden", "true"); }
+    if (e.key === "/" && !isTyping(e)) { e.preventDefault(); openSearch(); }
+  });
+  function isTyping(e) {
+    var tag = e.target && e.target.tagName;
+    return tag === "INPUT" || tag === "TEXTAREA" || (e.target && e.target.isContentEditable);
+  }
+
+  /* ---------- 灵感漫游 ---------- */
+  var discoveryLink = document.querySelector("[data-discovery-link]");
+  var discoveryRefresh = document.querySelector("[data-discovery-refresh]");
+  function randomPost() {
+    if (!discoveryLink) return;
+    loadIndex().then(function (posts) {
+      if (!posts.length) return;
+      var p = posts[Math.floor(Math.random() * posts.length)];
+      discoveryLink.textContent = p.title || "去看看";
+      discoveryLink.href = p.url || "#";
+    });
+  }
+  if (discoveryRefresh) discoveryRefresh.addEventListener("click", randomPost);
+  if (discoveryLink) randomPost();
+
+  /* ---------- 头条轮播 ---------- */
+  var carousel = document.querySelector("[data-carousel]");
+  if (carousel) {
+    var track = carousel.querySelector("[data-track]");
+    var prev = carousel.querySelector("[data-carousel-prev]");
+    var next = carousel.querySelector("[data-carousel-next]");
+    var dotsWrap = carousel.querySelector("[data-dots]");
+    var dots = carousel.querySelectorAll("[data-carousel-dot]");
+    var slides = carousel.querySelectorAll(".hero-slide");
+
+    function currentIndex() {
+      var w = track.clientWidth || 1;
+      return Math.round(track.scrollLeft / w);
+    }
+    function updateDots() {
+      var idx = currentIndex();
+      dots.forEach(function (d, i) { d.classList.toggle("is-active", i === idx); });
+    }
+    function slideBy(dir) {
+      var w = track.clientWidth;
+      var idx = currentIndex();
+      var target = (idx + dir + slides.length) % slides.length;
+      track.scrollTo({ left: target * w, behavior: "smooth" });
+    }
+    if (prev) prev.addEventListener("click", function () { slideBy(-1); });
+    if (next) next.addEventListener("click", function () { slideBy(1); });
+    track.addEventListener("scroll", function () { if (dotsWrap) updateDots(); }, { passive: true });
+  }
+
+  /* ---------- 无限加载 ---------- */
+  var infinite = document.querySelector("[data-infinite]");
+  if (infinite) {
+    var loadBtn = infinite.querySelector("[data-load-more]");
+    var label = infinite.querySelector("[data-infinite-label]");
+    var note = infinite.querySelector("[data-infinite-note]");
+    var grid = document.querySelector("[data-card-grid]");
+
+    if (loadBtn) loadBtn.addEventListener("click", function () {
+      var url = infinite.getAttribute("data-next");
+      if (!url) return;
+      loadBtn.disabled = true;
+      if (label) label.textContent = "加载中…";
+      fetch(url).then(function (r) { return r.text(); }).then(function (htmlText) {
+        var doc = new DOMParser().parseFromString(htmlText, "text/html");
+        var newGrid = doc.querySelector("[data-card-grid]");
+        var nextWrap = doc.querySelector("[data-infinite]");
+        if (newGrid) {
+          Array.from(newGrid.children).forEach(function (node) { grid.appendChild(node); });
+        }
+        if (nextWrap && nextWrap.getAttribute("data-next")) {
+          infinite.setAttribute("data-next", nextWrap.getAttribute("data-next"));
+        } else {
+          infinite.setAttribute("data-next", "");
+        }
+        if (!infinite.getAttribute("data-next")) {
+          if (label) label.textContent = "已加载全部";
+          if (note) note.textContent = "共 " + (grid ? grid.children.length : 0) + " 篇文章";
+          loadBtn.disabled = true;
+        } else {
+          if (label) label.textContent = "加载更多";
+          loadBtn.disabled = false;
+        }
+      }).catch(function () {
+        if (label) label.textContent = "加载失败,点击重试";
+        loadBtn.disabled = false;
+      });
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.querySelector("[data-top]");
+  if (toTop) {
+    window.addEventListener("scroll", function () {
+      var show = window.scrollY > 600;
+      toTop.hidden = !show;
+    }, { passive: true });
+    toTop.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+  }
+})();

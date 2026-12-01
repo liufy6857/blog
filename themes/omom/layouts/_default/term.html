@@ -1,0 +1,14 @@
+{{- define "main" }}
+<div class="container">
+  <header class="page-head">
+    <p class="page-eyebrow">{{ if eq .Data.Singular "tag" }}标签{{ else }}分类{{ end }}</p>
+    <h1 class="page-title">{{ .Title }}</h1>
+    <p class="page-desc">共 {{ len .Pages }} 篇文章</p>
+  </header>
+  <div class="card-grid">
+    {{- range .Pages.ByDate.Reverse }}
+    {{- partial "post-card.html" . }}
+    {{- end }}
+  </div>
+</div>
+{{- end }}

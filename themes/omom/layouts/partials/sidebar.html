@@ -1,0 +1,81 @@
+<aside class="rail">
+  {{- $pages := where site.RegularPages "Type" "posts" }}
+  {{- $heroCount := site.Params.heroCount | default 4 }}
+  {{- $cats := slice }}
+  {{- range $name, $ps := site.Taxonomies.categories }}{{ $cats = $cats | append (dict "name" $name "count" (len $ps)) }}{{ end }}
+  {{- $tags := slice }}
+  {{- range $name, $ps := site.Taxonomies.tags }}{{ $tags = $tags | append (dict "name" $name "count" (len $ps)) }}{{ end }}
+
+  {{/* 灵感漫游 */}}
+  <section class="rail-card rail-card--discovery">
+    <div class="discovery-orbit" aria-hidden="true"><span class="discovery-orbit__core">✦</span></div>
+    <p class="rail-eyebrow">EXPLORE THE ARCHIVE</p>
+    <h2 class="rail-title">灵感漫游</h2>
+    <p class="rail-intro">换个方向，发现一篇好文章。</p>
+    <div class="discovery-pick">
+      <span class="discovery-pick__label">随手拾一篇</span>
+      <a class="discovery-pick__link" data-discovery-link href="#">{{ if $pages }}{{ (index $pages 0).Title }}{{ end }}</a>
+    </div>
+    <div class="discovery-actions">
+      <button class="discovery-refresh" type="button" data-discovery-refresh>↻ 换一篇</button>
+      <a class="discovery-archive" href="{{ "archives/" | relURL }}">浏览全部 ↗</a>
+    </div>
+  </section>
+
+  {{/* 置顶推荐 */}}
+  <section class="rail-card rail-card--pinned">
+    <div class="rail-card__head">
+      <div>
+        <span class="rail-eyebrow">EDITOR'S PICKS</span>
+        <h2 class="rail-title">置顶推荐</h2>
+      </div>
+      <a class="rail-more" href="{{ "archives/" | relURL }}">全部文章</a>
+    </div>
+    <ol class="rail-list">
+      {{- $pinned := first (site.Params.pinnedCount | default 4) (after $heroCount $pages) }}
+      {{- range $i, $p := $pinned }}
+      <li class="rail-item{{ if lt $i 3 }} is-top{{ end }}">
+        <span class="rail-rank" aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span>
+        <a class="rail-link" href="{{ $p.Permalink }}" title="{{ $p.Title }}">{{ $p.Title }}</a>
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+
+  {{/* 热门标签 */}}
+  <section class="rail-card rail-card--tags">
+    <div class="rail-card__head">
+      <div>
+        <span class="rail-eyebrow">TOPICS</span>
+        <h2 class="rail-title">热门标签</h2>
+      </div>
+      <a class="rail-more" href="{{ "tags/" | relURL }}">全部标签</a>
+    </div>
+    <div class="tag-cloud">
+      {{- range first 16 (sort $tags "count" "desc") }}
+      <a class="tag-chip" href="{{ (printf "/tags/%s/" (.name | urlize)) | relURL }}"><span>{{ .name }}</span><span class="tag-chip-count">{{ .count }}</span></a>
+      {{- end }}
+    </div>
+  </section>
+
+  {{/* 内容频道 = 分类 */}}
+  <section class="rail-card rail-card--channels">
+    <div class="rail-card__head">
+      <div>
+        <span class="rail-eyebrow">EXPLORE</span>
+        <h2 class="rail-title">内容频道</h2>
+      </div>
+      <a class="rail-more" href="{{ "categories/" | relURL }}">分类总览</a>
+    </div>
+    <ul class="channel-list">
+      {{- range sort $cats "count" "desc" }}
+      <li class="channel-item">
+        <a class="channel-link" href="{{ (printf "/categories/%s/" (.name | urlize)) | relURL }}">
+          <span class="channel-name">{{ .name }}</span>
+          <span class="channel-count">{{ .count }}</span>
+        </a>
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+</aside>

@@ -1,0 +1,46 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+  {{- $desc := or .Description .Summary site.Params.description }}
+  <meta name="description" content="{{ $desc | plainify | truncate 160 }}">
+  <meta name="author" content="{{ site.Params.author | default site.Title }}">
+  <meta name="color-scheme" content="light dark">
+  {{- $canonical := or (.Params.canonical) .Permalink }}
+  <link rel="canonical" href="{{ $canonical }}">
+  <link rel="icon" type="image/svg+xml" href="{{ "images/logo.svg" | relURL }}">
+  {{- with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
+  <link rel="alternate" type="application/atom+xml" href="{{ "index.xml" | relURL }}" title="{{ site.Title }}">
+
+  {{/* Open Graph / Twitter */}}
+  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:description" content="{{ $desc | plainify | truncate 160 }}">
+  <meta property="og:url" content="{{ $canonical }}">
+  <meta property="og:site_name" content="{{ site.Title }}">
+  <meta property="og:image" content="{{ "images/og-image.svg" | relURL | absURL }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+
+  <script>
+    (function () {
+      try {
+        var m = localStorage.getItem('omom-theme') || 'auto';
+        var sys = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var dark = m === 'auto' ? sys : (m === 'dark');
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        document.documentElement.dataset.themeMode = m;
+        var fs = localStorage.getItem('omom-font') || 'normal';
+        var scale = { small: '0.9', normal: '1', large: '1.18' }[fs] || '1';
+        document.documentElement.style.setProperty('--font-scale', scale);
+        document.documentElement.dataset.font = fs;
+      } catch (e) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    })();
+  </script>
+
+  {{- $css := resources.Get "css/main.css" | resources.Minify | resources.Fingerprint }}
+  <link rel="preload" href="{{ $css.RelPermalink }}" as="style">
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+</head>

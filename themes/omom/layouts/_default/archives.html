@@ -1,0 +1,22 @@
+{{- define "main" }}
+<div class="container">
+  <header class="page-head">
+    <h1 class="page-title">{{ .Title }}</h1>
+  </header>
+  {{- $pages := where site.RegularPages "Type" "posts" }}
+  {{- range $pages.GroupByDate "2006" }}
+  <section class="archive-year">
+    <h2 class="archive-year__title">{{ .Key }} <span class="archive-year__count">{{ len .Pages }} 篇</span></h2>
+    <ul class="archive-list">
+      {{- range .Pages.ByDate.Reverse }}
+      <li class="archive-item">
+        <time class="archive-item__time" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+        <a class="archive-item__link" href="{{ .Permalink }}">{{ .Title }}</a>
+        {{- with index .Params.categories 0 }}<span class="archive-item__cat">{{ . }}</span>{{ end }}
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+</div>
+{{- end }}

@@ -1,0 +1,63 @@
+{{- define "main" }}
+{{- $pages := where site.RegularPages "Type" "posts" }}
+{{- $hero := first (site.Params.heroCount | default 4) $pages }}
+{{- $paginator := .Paginate $pages }}
+
+<div class="container">
+  {{- if and $hero (eq $paginator.PageNumber 1) }}
+  <section class="hero" data-carousel aria-label="头条推荐">
+    <div class="hero-track" data-track>
+      {{- range $i, $p := $hero }}
+      {{- $cat := index $p.Params.categories 0 | default "其他" }}
+      {{- $c := index hugo.Data.categories $cat | default (dict "from" "#6366f1" "to" "#4338ca") }}
+      <article class="hero-slide">
+        <div class="hero-bg" style="background-image: linear-gradient(135deg, {{ $c.from }}, {{ $c.to }})"></div>
+        <span class="hero-watermark" aria-hidden="true">{{ replaceRE "^(.).*" "$1" $p.Title }}</span>
+        <a class="hero-copy" href="{{ $p.Permalink }}">
+          <span class="hero-badge">{{ $cat }}</span>
+          <h2 class="hero-title">{{ $p.Title }}</h2>
+          <div class="hero-meta">
+            <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2006-01-02" }}</time>
+            <span class="meta-sep">·</span>
+            <span>{{ $p.ReadingTime }} 分钟阅读</span>
+          </div>
+        </a>
+      </article>
+      {{- end }}
+    </div>
+    <button class="hero-arrow hero-arrow--prev" type="button" data-carousel-prev aria-label="上一条">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M15 5 8 12l7 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="hero-arrow hero-arrow--next" type="button" data-carousel-next aria-label="下一条">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="hero-dots" data-dots>
+      {{- range $i, $p := $hero }}
+      <button class="hero-dot{{ if eq $i 0 }} is-active{{ end }}" type="button" data-carousel-dot="{{ $i }}" aria-label="第 {{ add $i 1 }} 条"></button>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
+  <div class="layout">
+    <div class="layout__main">
+      <div class="card-grid" data-card-grid>
+        {{- range $paginator.Pages }}
+        {{- partial "post-card.html" . }}
+        {{- end }}
+      </div>
+
+      {{- if $paginator.HasNext }}
+      <div class="feed-more" data-infinite data-next="{{ $paginator.Next.URL }}" data-page="{{ $paginator.PageNumber }}">
+        <button class="feed-more__button" type="button" data-load-more>
+          <span data-infinite-label>加载更多</span>
+        </button>
+        <p class="feed-more__note" data-infinite-note role="status" aria-live="polite"></p>
+      </div>
+      {{- end }}
+    </div>
+
+    {{- partial "sidebar.html" . }}
+  </div>
+</div>
+{{- end }}
