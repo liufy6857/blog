@@ -2,6 +2,8 @@
 title: "VCSA 6.7 \/storage\/archive空间使用100%"
 date: 2021-11-23T10:49:44
 lastmod: 2021-11-23T10:53:18
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "vCenter", "容量", "磁盘"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2163"

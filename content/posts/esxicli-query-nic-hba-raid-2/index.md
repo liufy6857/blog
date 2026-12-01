@@ -1,6 +1,8 @@
 ---
 title: "使用ESXICLI命令查询，网卡，HBA，RIAD卡信息"
 date: 2023-05-24T15:30:46
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "esxi", "hba", "Raid卡", "固件", "网卡", "驱动"]
 params:
   original_url: "https://omom.cc:4433/?p=2818"

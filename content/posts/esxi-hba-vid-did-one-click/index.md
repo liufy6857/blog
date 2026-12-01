@@ -2,6 +2,8 @@
 title: "一键获取ESXi所有HBA的驱动和VID、DID"
 date: 2025-12-05T11:21:35
 lastmod: 2025-12-05T11:28:06
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "vSAN", "硬件", "驱动"]
 params:
   original_url: "https://omom.cc:4433/?p=4409"

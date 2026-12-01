@@ -1,6 +1,8 @@
 ---
 title: "NSX-T思维导图"
 date: 2024-12-25T17:32:10
+categories:
+  - "网络"
 tags: ["虚拟化", "NSXT"]
 params:
   original_url: "https://omom.cc:4433/?p=4069"

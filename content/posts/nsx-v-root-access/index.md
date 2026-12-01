@@ -1,6 +1,8 @@
 ---
 title: "如何完全（root）访问NSX-v设备（Manager和Edge）和NSX Intelligence"
 date: 2021-01-18T17:27:13
+categories:
+  - "网络"
 tags: ["虚拟化", "NSX", "VMware", "故障排除"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1150"

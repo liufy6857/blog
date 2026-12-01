@@ -2,6 +2,8 @@
 title: "VMware ESXI安装"
 date: 2023-05-06T17:05:56
 lastmod: 2023-05-06T18:10:21
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "esxi", "vsphere"]
 params:
   original_url: "https://omom.cc:4433/?p=2527"

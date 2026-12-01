@@ -1,6 +1,8 @@
 ---
 title: "ESXi 与 VC 的通信"
 date: 2024-08-29T16:20:46
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "esxi", "vCenter", "vpxa", "vpxd"]
 params:
   original_url: "https://omom.cc:4433/?p=3932"

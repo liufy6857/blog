@@ -2,6 +2,8 @@
 title: "vSphere 5 内存管理和监控图表"
 date: 2021-10-25T17:39:10
 lastmod: 2024-09-19T11:28:54
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "VMware", "vsphere", "内存"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2077"

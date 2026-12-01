@@ -1,6 +1,8 @@
 ---
 title: "M1 芯片打开软件提示：“XXXX” 因为出现问题而无法打开 怎么解决？"
 date: 2021-11-06T19:02:20
+categories:
+  - "系统与Linux"
 tags: ["系统", "Mac", "软件"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2104"

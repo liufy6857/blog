@@ -2,6 +2,8 @@
 title: "连接到 View ADAM 数据库"
 date: 2022-02-15T16:55:53
 lastmod: 2023-04-21T22:46:48
+categories:
+  - "虚拟桌面"
 tags: ["虚拟化", "Horizon", "Horizon View", "View", "数据库", "虚拟桌面"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2192"

@@ -1,6 +1,8 @@
 ---
 title: "将厚磁盘转换为精简配置"
 date: 2023-07-17T14:49:54
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "vmdk", "磁盘模式", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=2989"

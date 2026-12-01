@@ -1,6 +1,8 @@
 ---
 title: "在Linux上删除超过x天的文件"
 date: 2021-01-18T17:47:40
+categories:
+  - "系统与Linux"
 tags: ["系统", "liunx"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1168"

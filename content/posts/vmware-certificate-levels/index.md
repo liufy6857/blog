@@ -1,6 +1,8 @@
 ---
 title: "关于VMware证书认证等级"
 date: 2024-08-29T15:45:24
+categories:
+  - "安全"
 tags: ["虚拟化", "VCAP", "VCP", "证书"]
 params:
   original_url: "https://omom.cc:4433/?p=3913"

@@ -2,6 +2,8 @@
 title: "网络通讯协议图2020版"
 date: 2021-02-15T12:29:09
 lastmod: 2021-03-20T15:24:32
+categories:
+  - "网络"
 tags: ["网络"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1560"

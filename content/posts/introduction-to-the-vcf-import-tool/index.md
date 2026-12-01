@@ -2,6 +2,8 @@
 title: "Introduction to the VCF Import Tool"
 date: 2025-01-07T17:58:43
 lastmod: 2025-01-07T18:03:41
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "VCF"]
 params:
   original_url: "https://omom.cc:4433/?p=4098"

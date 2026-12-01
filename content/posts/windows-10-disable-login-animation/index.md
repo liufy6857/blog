@@ -1,6 +1,8 @@
 ---
 title: "如何在Windows 10上禁用第一个登录动画"
 date: 2023-08-21T16:29:38
+categories:
+  - "存储与备份"
 tags: ["系统", "虚拟化", "Windows", "优化", "开机"]
 params:
   original_url: "https://omom.cc:4433/?p=3030"

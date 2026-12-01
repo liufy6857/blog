@@ -2,6 +2,8 @@
 title: "WordPress编辑器中添加“上传到Chevereto图床”"
 date: 2021-03-02T18:05:24
 lastmod: 2021-03-22T22:26:52
+categories:
+  - "建站与工具"
 tags: ["建站", "wordprss", "图床"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1830"

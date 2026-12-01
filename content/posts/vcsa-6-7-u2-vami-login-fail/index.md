@@ -2,6 +2,8 @@
 title: "将 vCSA 更新到 6.7 U2 或更高版本后，无法登录到 VAMI 页面-\"无效凭证\" 或 \"无法登录\" (68149)"
 date: 2021-04-08T22:02:19
 lastmod: 2021-04-08T22:03:23
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "vcsa", "无效凭证", "无法登陆"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1956"

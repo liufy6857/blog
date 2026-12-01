@@ -1,6 +1,8 @@
 ---
 title: "关于 Raw Device Mapping (RDM)"
 date: 2024-08-29T16:14:10
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "RDM", "磁盘", "裸映射"]
 params:
   original_url: "https://omom.cc:4433/?p=3925"

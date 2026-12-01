@@ -2,6 +2,8 @@
 title: "VMware vSAN版本和ESXI版本对应关系"
 date: 2023-10-17T11:16:17
 lastmod: 2023-10-17T11:23:01
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "vSAN", "存储", "磁盘"]
 params:
   original_url: "https://omom.cc:4433/?p=3253"

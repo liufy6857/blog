@@ -2,6 +2,8 @@
 title: "K8s高频命令"
 date: 2025-12-24T10:57:22
 lastmod: 2025-12-24T11:06:53
+categories:
+  - "容器与云原生"
 tags: ["kubernetes", "K8S"]
 params:
   original_url: "https://omom.cc:4433/?p=4422"

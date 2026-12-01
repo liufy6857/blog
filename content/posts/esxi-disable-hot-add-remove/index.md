@@ -2,6 +2,8 @@
 title: "在Esxi中对虚拟机禁用热添加\/热插拔"
 date: 2020-06-08T03:32:22
 lastmod: 2021-11-07T16:09:02
+categories:
+  - "虚拟化"
 tags: ["虚拟化"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=586"

@@ -1,6 +1,8 @@
 ---
 title: "深入了解OSI模型：计算机网络的七大层次"
 date: 2025-10-21T13:48:54
+categories:
+  - "网络"
 tags: ["网络", "OSI"]
 params:
   original_url: "https://omom.cc:4433/?p=4388"

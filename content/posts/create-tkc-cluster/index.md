@@ -1,6 +1,8 @@
 ---
 title: "create-tkc-cluster"
 date: 2025-04-21T14:19:30
+categories:
+  - "容器与云原生"
 tags: ["kubernetes", "虚拟化", "Tanzu", "TKC", "tkg"]
 params:
   original_url: "https://omom.cc:4433/?p=4173"

@@ -16,9 +16,12 @@ paginate: 10
 
 params:
   env: production
-  description: 'Omom · Knowledge — 虚拟化 / 网络 / 系统 / 容器 / Linux 技术笔记'
+  description: 'Omom · 技术笔记 — 虚拟化 / 网络 / 存储 / 系统 / 容器 / Linux'
   author: Omom
   defaultTheme: auto
+  label:
+    text: 'Omom'
+    iconSVG: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent, #2563eb)"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#fff" stroke-width="3.2"/></svg>'
   disableThemeToggle: false
   DateFormat: '2006-01-02'
 
@@ -33,7 +36,17 @@ params:
 
   homeInfoParams:
     Title: 'Omom'
-    Content: '虚拟化 · 网络 · 系统 · 容器 · Linux'
+    Content: |
+      > 虚拟化 · 网络 · 存储 · 系统 · 容器 · Linux
+
+      这里记录我在基础设施与云原生路上的技术笔记、踩坑经验与部署实践,以 VMware 生态为主、兼顾开源软件。
+    AlignSocialIconsTo: left
+
+  socialIcons:
+    - name: github
+      url: 'https://github.com/liufy6857'
+    - name: rss
+      url: 'index.xml'
 
   profileMode:
     enabled: false
@@ -58,6 +71,10 @@ outputs:
 
 menu:
   main:
+    - identifier: categories
+      name: 分类
+      url: /categories/
+      weight: 5
     - identifier: tags
       name: 标签
       url: /tags/

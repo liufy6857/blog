@@ -2,6 +2,8 @@
 title: "VMSA-2021-0010  VMware vCenter Server 发现远程代码执行漏洞"
 date: 2021-05-27T21:24:20
 lastmod: 2021-05-27T21:25:28
+categories:
+  - "安全"
 tags: ["漏洞", "vCenter", "VMware", "vSAN"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1973"

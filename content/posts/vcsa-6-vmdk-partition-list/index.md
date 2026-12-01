@@ -1,6 +1,8 @@
 ---
 title: "vCenter Server Appliance 6.0 的 VMDK 列表 - 大小、挂载点和用途"
 date: 2020-06-10T07:01:09
+categories:
+  - "虚拟化"
 tags: ["虚拟化"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=593"

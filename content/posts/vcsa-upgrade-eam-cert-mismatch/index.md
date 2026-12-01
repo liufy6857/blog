@@ -1,6 +1,8 @@
 ---
 title: "升级VCSA后，或者升级失败；更新证书后EAM证书不匹配"
 date: 2024-07-21T22:13:26
+categories:
+  - "安全"
 tags: ["虚拟化", "EAM", "vcsa", "证书"]
 params:
   original_url: "https://omom.cc:4433/?p=3845"

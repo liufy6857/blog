@@ -1,6 +1,8 @@
 ---
 title: "群晖Docker应用——公网动态域名解析神器DDNS-GO"
 date: 2021-11-15T15:36:09
+categories:
+  - "网络"
 tags: ["群晖", "DDNS", "IP", "公网", "映射"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2157"

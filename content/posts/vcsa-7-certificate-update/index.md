@@ -1,6 +1,8 @@
 ---
 title: "VCSA 7.0更新证书"
 date: 2023-05-09T09:22:48
+categories:
+  - "安全"
 tags: ["虚拟化", "SSL", "vCenter", "vcsa", "证书"]
 params:
   original_url: "https://omom.cc:4433/?p=2700"

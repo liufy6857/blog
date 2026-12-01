@@ -1,6 +1,8 @@
 ---
 title: "Tanzu Kubernetes 集群网络连接命令"
 date: 2023-05-24T17:44:10
+categories:
+  - "容器与云原生"
 tags: ["kubernetes", "K8S", "Tanzu", "tkg", "vsphere"]
 params:
   original_url: "https://omom.cc:4433/?p=2838"

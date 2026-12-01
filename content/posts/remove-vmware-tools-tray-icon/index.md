@@ -1,6 +1,8 @@
 ---
 title: "从系统托盘中删除 VMware Tools 图标"
 date: 2023-07-17T14:47:46
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "vmtools", "注册表", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=2987"

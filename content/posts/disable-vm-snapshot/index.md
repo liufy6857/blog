@@ -1,6 +1,8 @@
 ---
 title: "禁用虚拟机创建快照"
 date: 2021-12-15T17:39:43
+categories:
+  - "网络"
 tags: ["虚拟化", "NSX", "vCenter", "快照", "虚拟机"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2172"

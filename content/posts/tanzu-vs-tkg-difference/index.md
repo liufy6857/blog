@@ -1,6 +1,8 @@
 ---
 title: "VMware Tanzu与VMware Tanzu Kubernetes Grid 有什么区别？"
 date: 2025-01-09T12:05:33
+categories:
+  - "容器与云原生"
 tags: ["kubernetes", "虚拟化", "K8S", "Tanzu"]
 params:
   original_url: "https://omom.cc:4433/?p=4119"

@@ -2,6 +2,8 @@
 title: "网络攻击与防范图谱"
 date: 2021-02-17T12:43:13
 lastmod: 2023-04-14T15:04:18
+categories:
+  - "网络"
 tags: ["网络", "网络安全", "网络攻防"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1562"

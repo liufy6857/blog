@@ -2,6 +2,8 @@
 title: "手动增加vCenter Server服务组件的内存"
 date: 2024-01-22T16:57:11
 lastmod: 2024-01-22T16:58:58
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "CPU", "vcsa", "内存", "资源"]
 params:
   original_url: "https://omom.cc:4433/?p=3649"

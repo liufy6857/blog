@@ -2,6 +2,8 @@
 title: "网络基础知识二"
 date: 2025-09-20T10:28:00
 lastmod: 2025-10-17T10:52:24
+categories:
+  - "网络"
 tags: ["网络", "OSPF"]
 params:
   original_url: "https://omom.cc:4433/?p=4371"

@@ -2,6 +2,8 @@
 title: "启用虚拟机操作系统和远程控制台之间的复制和粘贴"
 date: 2023-08-21T16:50:33
 lastmod: 2023-08-21T16:51:11
+categories:
+  - "虚拟桌面"
 tags: ["虚拟化", "powershell", "复制", "客户机", "粘贴", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=3035"

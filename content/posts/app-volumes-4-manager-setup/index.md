@@ -2,6 +2,8 @@
 title: "安装和配置应用程序卷 4.X 管理器"
 date: 2023-09-21T15:55:40
 lastmod: 2023-09-21T15:58:14
+categories:
+  - "虚拟桌面"
 tags: ["虚拟化", "appvolume", "Horizon", "VMware", "虚拟应用", "虚拟桌面"]
 params:
   original_url: "https://omom.cc:4433/?p=3142"

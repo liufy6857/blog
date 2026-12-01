@@ -1,6 +1,8 @@
 ---
 title: "VMware FTP下载站点"
 date: 2025-12-01T21:07:45
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "VMware", "软件"]
 params:
   original_url: "https://omom.cc:4433/?p=4407"

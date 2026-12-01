@@ -2,6 +2,8 @@
 title: "ESXi主机日志收集及上传给VMwareCase"
 date: 2021-04-16T15:32:40
 lastmod: 2023-04-21T22:43:57
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "case", "VMware", "日志"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1964"

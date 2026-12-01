@@ -2,6 +2,8 @@
 title: "查看NBU得AIR复制以及取消"
 date: 2025-11-06T10:44:33
 lastmod: 2025-11-07T13:48:39
+categories:
+  - "存储与备份"
 tags: ["备份", "air", "NBU", "slp"]
 params:
   original_url: "https://omom.cc:4433/?p=4396"

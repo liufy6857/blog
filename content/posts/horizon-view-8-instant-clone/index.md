@@ -1,6 +1,8 @@
 ---
 title: "VMware Horizon View 8.0－创建即时克隆桌面池"
 date: 2021-12-22T15:27:42
+categories:
+  - "虚拟桌面"
 tags: ["虚拟化", "Horizon View", "VDI", "Win10", "Win7", "即使克隆", "桌面", "虚拟桌面"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2177"

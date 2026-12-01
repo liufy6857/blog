@@ -2,6 +2,8 @@
 title: "TCP\/IP协议四层模型"
 date: 2021-02-15T12:23:55
 lastmod: 2021-03-20T15:42:56
+categories:
+  - "网络"
 tags: ["网络", "OSI", "TCP/IP", "七层模型"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1558"

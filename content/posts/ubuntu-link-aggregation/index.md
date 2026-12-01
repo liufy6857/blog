@@ -2,6 +2,8 @@
 title: "ubuntu配置聚合"
 date: 2025-09-16T17:30:26
 lastmod: 2025-10-08T20:02:47
+categories:
+  - "网络"
 tags: ["未分类"]
 params:
   original_url: "https://omom.cc:4433/?p=4223"

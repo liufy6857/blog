@@ -1,6 +1,8 @@
 ---
 title: "关于vSAN主机维护模式的选项"
 date: 2023-05-25T12:22:36
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "esxi", "vSAN", "数据", "维护模式"]
 params:
   original_url: "https://omom.cc:4433/?p=2863"

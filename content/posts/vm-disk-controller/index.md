@@ -1,6 +1,8 @@
 ---
 title: "虚拟机中磁盘控制器"
 date: 2024-08-29T15:59:00
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "SCSI", "磁盘"]
 params:
   original_url: "https://omom.cc:4433/?p=3921"

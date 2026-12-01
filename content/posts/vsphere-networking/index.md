@@ -1,6 +1,8 @@
 ---
 title: "vSphere的网络"
 date: 2024-08-29T15:41:25
+categories:
+  - "网络"
 tags: ["网络", "虚拟化", "vMkernel", "虚拟交换机"]
 params:
   original_url: "https://omom.cc:4433/?p=3908"

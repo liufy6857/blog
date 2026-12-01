@@ -2,6 +2,8 @@
 title: "重置vCenter的SSL证书"
 date: 2023-05-24T17:20:05
 lastmod: 2023-10-18T10:06:09
+categories:
+  - "安全"
 tags: ["虚拟化", "SSL", "vCenter", "vcsa", "证书", "过期"]
 params:
   original_url: "https://omom.cc:4433/?p=2831"

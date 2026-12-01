@@ -2,6 +2,8 @@
 title: "精品Mac应用分享推荐"
 date: 2021-04-14T12:01:31
 lastmod: 2021-04-14T12:35:26
+categories:
+  - "系统与Linux"
 tags: ["其他"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1960"

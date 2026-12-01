@@ -2,6 +2,8 @@
 title: "vCenter Server启动停止服务"
 date: 2025-11-07T10:05:43
 lastmod: 2025-11-07T13:47:10
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "vcsa", "服务"]
 params:
   original_url: "https://omom.cc:4433/?p=4398"

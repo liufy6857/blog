@@ -1,6 +1,8 @@
 ---
 title: "虚拟机网络适配器"
 date: 2024-08-29T16:01:22
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "网卡"]
 params:
   original_url: "https://omom.cc:4433/?p=3923"

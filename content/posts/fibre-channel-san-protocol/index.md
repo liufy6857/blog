@@ -2,6 +2,8 @@
 title: "光纤通道 - SAN 协议解释"
 date: 2021-10-26T18:40:43
 lastmod: 2021-10-26T18:48:11
+categories:
+  - "网络"
 tags: ["网络"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2078"

@@ -2,6 +2,8 @@
 title: "vCPU和pCPU比率"
 date: 2023-08-21T15:55:55
 lastmod: 2023-08-21T16:00:10
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "CPU", "esxi", "pcpu", "vcpu"]
 params:
   original_url: "https://omom.cc:4433/?p=3018"

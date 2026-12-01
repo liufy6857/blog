@@ -1,6 +1,8 @@
 ---
 title: "不用买服务器，利用 Cloudflare 搭建免费翻墙服务"
 date: 2024-07-16T16:58:49
+categories:
+  - "网络"
 tags: ["其他", "VPN"]
 params:
   original_url: "https://omom.cc:4433/?p=3812"

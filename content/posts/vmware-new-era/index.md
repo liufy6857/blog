@@ -1,6 +1,8 @@
 ---
 title: "VMware 开启新时代"
 date: 2021-11-04T10:34:40
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "Dell", "EMC", "VMware", "新闻"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2094"

@@ -1,6 +1,8 @@
 ---
 title: "取消映射功能回收vSAN存储空间"
 date: 2023-05-24T13:27:45
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "RVC", "vSAN", "容量"]
 params:
   original_url: "https://omom.cc:4433/?p=2786"

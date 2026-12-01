@@ -2,6 +2,8 @@
 title: "高危紧急！！！vMware漏洞风险，速处置！"
 date: 2021-02-25T13:10:00
 lastmod: 2021-02-27T21:29:02
+categories:
+  - "安全"
 tags: ["漏洞", "虚拟化", "VMware"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1669"

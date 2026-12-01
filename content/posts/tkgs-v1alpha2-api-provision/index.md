@@ -1,6 +1,8 @@
 ---
 title: "使用 TKGS v1alpha2 API 置备 TKGS"
 date: 2023-05-24T17:45:05
+categories:
+  - "容器与云原生"
 tags: ["kubernetes", "K8S", "Tanzu", "tkg", "vsphere"]
 params:
   original_url: "https://omom.cc:4433/?p=2840"

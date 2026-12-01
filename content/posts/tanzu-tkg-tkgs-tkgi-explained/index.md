@@ -1,6 +1,8 @@
 ---
 title: "搞懂什么是Tanzu、TKG、TKGS、TKGI"
 date: 2025-01-06T16:02:58
+categories:
+  - "容器与云原生"
 tags: ["kubernetes", "虚拟化", "K8S", "Tanzu", "VCF", "容器"]
 params:
   original_url: "https://omom.cc:4433/?p=4077"

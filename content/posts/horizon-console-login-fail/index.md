@@ -1,6 +1,8 @@
 ---
 title: "使用IP登陆Horizon控制台报错登陆失败"
 date: 2022-03-28T11:23:46
+categories:
+  - "虚拟桌面"
 tags: ["虚拟化", "Horizon", "View", "虚拟桌面"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2246"

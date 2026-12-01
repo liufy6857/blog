@@ -1,6 +1,8 @@
 ---
 title: "获取Tanzu的SupervisorControlPlaneVM的Root密码"
 date: 2022-01-10T10:54:20
+categories:
+  - "容器与云原生"
 tags: ["虚拟化", "K8S", "Tanzu", "VMware", "容器"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2185"

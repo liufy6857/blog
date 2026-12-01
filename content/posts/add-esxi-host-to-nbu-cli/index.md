@@ -1,6 +1,8 @@
 ---
 title: "命令行添加ESXI主机到NBU控制台"
 date: 2025-07-14T14:10:39
+categories:
+  - "存储与备份"
 tags: ["备份", "NBU"]
 params:
   original_url: "https://omom.cc:4433/?p=4195"

@@ -2,6 +2,8 @@
 title: "如何更改WordPress文章中的外链图床的网址"
 date: 2023-04-13T14:07:03
 lastmod: 2023-04-13T14:07:47
+categories:
+  - "建站与工具"
 tags: ["建站", "图床", "外链", "链接"]
 params:
   original_url: "https://omom.cc:4433/?p=2353"

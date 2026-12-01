@@ -2,6 +2,8 @@
 title: "vSAN 策略"
 date: 2023-05-24T13:18:29
 lastmod: 2023-05-24T13:19:58
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "SPBM", "VMware", "vSAN", "存储", "策略", "软件定义"]
 params:
   original_url: "https://omom.cc:4433/?p=2781"

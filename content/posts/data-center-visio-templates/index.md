@@ -2,6 +2,8 @@
 title: "数据中心规划的 Visio 模板"
 date: 2023-06-25T15:54:11
 lastmod: 2023-06-25T15:55:55
+categories:
+  - "网络"
 tags: ["网络", "虚拟化", "visio", "图标", "工程"]
 params:
   original_url: "https://omom.cc:4433/?p=2933"

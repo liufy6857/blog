@@ -1,6 +1,8 @@
 ---
 title: "云原生定义"
 date: 2024-06-14T16:09:46
+categories:
+  - "容器与云原生"
 tags: ["kubernetes", "云", "原生"]
 params:
   original_url: "https://omom.cc:4433/?p=3809"

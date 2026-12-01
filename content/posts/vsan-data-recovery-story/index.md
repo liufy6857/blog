@@ -2,6 +2,8 @@
 title: "[转]记一次vsan数据救援的经历"
 date: 2023-10-18T09:46:54
 lastmod: 2023-10-18T10:03:44
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "vSAN", "存储", "数据", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=3284"

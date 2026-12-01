@@ -2,6 +2,8 @@
 title: "Windows7签名问题无法安装VMware Tools解决方案"
 date: 2021-12-25T12:36:32
 lastmod: 2021-12-25T12:38:27
+categories:
+  - "安全"
 tags: ["系统", "虚拟化", "SHA1", "SHA2", "vmtools", "签名", "驱动"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2184"

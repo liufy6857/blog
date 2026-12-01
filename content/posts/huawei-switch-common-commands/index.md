@@ -2,6 +2,8 @@
 title: "华为交换机常用命令"
 date: 2025-09-17T10:31:44
 lastmod: 2025-10-17T10:52:10
+categories:
+  - "网络"
 tags: ["网络", "交换机", "华为", "命令"]
 params:
   original_url: "https://omom.cc:4433/?p=4373"

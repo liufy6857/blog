@@ -1,6 +1,8 @@
 ---
 title: "传思科收购Splunk告吹 双方不再谈判"
 date: 2022-02-14T09:53:56
+categories:
+  - "网络"
 tags: ["其他", "系统", "网络", "Cisco", "Splunk", "收购", "新闻"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2188"

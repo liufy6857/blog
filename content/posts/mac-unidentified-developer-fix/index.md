@@ -2,6 +2,8 @@
 title: "苹果Mac电脑显示“打不开“XXX”，因为它来着身份不明的开发者。”怎么办？"
 date: 2021-11-06T18:35:44
 lastmod: 2021-11-06T18:53:29
+categories:
+  - "系统与Linux"
 tags: ["系统", "Mac", "软件"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2102"

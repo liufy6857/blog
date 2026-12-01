@@ -2,6 +2,8 @@
 title: "NBU10.5.0.1Master\/Media安装（Liunx）"
 date: 2025-08-29T14:35:06
 lastmod: 2025-08-29T15:24:01
+categories:
+  - "存储与备份"
 tags: ["备份", "NBU"]
 params:
   original_url: "https://omom.cc:4433/?p=4207"

@@ -2,6 +2,8 @@
 title: "把windows搭建成代理服务器"
 date: 2024-08-02T16:58:45
 lastmod: 2024-08-02T17:07:47
+categories:
+  - "网络"
 tags: ["网络", "代理", "安全", "服务器"]
 params:
   original_url: "https://omom.cc:4433/?p=3867"

@@ -1,6 +1,8 @@
 ---
 title: "重置VMware UAG的Admin密码"
 date: 2021-05-21T10:24:01
+categories:
+  - "虚拟桌面"
 tags: ["虚拟化", "Horizon", "UAG", "VMware"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1971"

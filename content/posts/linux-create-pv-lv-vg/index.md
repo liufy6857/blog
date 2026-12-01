@@ -2,6 +2,8 @@
 title: "Liunx创建PV、LV、VG"
 date: 2025-05-17T22:27:55
 lastmod: 2025-05-17T22:28:39
+categories:
+  - "系统与Linux"
 tags: ["系统", "liunx"]
 params:
   original_url: "https://omom.cc:4433/?p=4183"

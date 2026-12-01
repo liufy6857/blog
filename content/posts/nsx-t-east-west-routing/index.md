@@ -1,6 +1,8 @@
 ---
 title: "NSX-T东西向路由"
 date: 2024-12-25T16:42:18
+categories:
+  - "网络"
 tags: ["网络", "虚拟化", "NSXT", "路由"]
 params:
   original_url: "https://omom.cc:4433/?p=4057"

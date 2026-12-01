@@ -1,6 +1,8 @@
 ---
 title: "Windows DHCP备份还原命令"
 date: 2023-05-09T09:31:34
+categories:
+  - "存储与备份"
 tags: ["系统", "DHCP", "备份", "还原"]
 params:
   original_url: "https://omom.cc:4433/?p=2713"

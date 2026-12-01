@@ -2,6 +2,8 @@
 title: "彻底关闭win10、win11系统自带的windows defender的方法"
 date: 2024-09-23T10:46:14
 lastmod: 2024-09-23T10:46:51
+categories:
+  - "系统与Linux"
 tags: ["未分类"]
 params:
   original_url: "https://omom.cc:4433/?p=3956"

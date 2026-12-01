@@ -1,6 +1,8 @@
 ---
 title: "Windows查看端口占用情况"
 date: 2025-01-10T15:56:41
+categories:
+  - "网络"
 tags: ["漏洞", "系统", "端口", "进程"]
 params:
   original_url: "https://omom.cc:4433/?p=4139"

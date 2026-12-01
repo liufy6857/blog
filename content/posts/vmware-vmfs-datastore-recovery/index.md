@@ -2,6 +2,8 @@
 title: "VMware VMFS数据存储恢复"
 date: 2023-05-09T10:13:05
 lastmod: 2023-05-09T10:14:11
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "VMFS", "vsphere", "分区表", "存储"]
 params:
   original_url: "https://omom.cc:4433/?p=2715"

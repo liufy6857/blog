@@ -1,6 +1,8 @@
 ---
 title: "确定 View 连接服务器是独立连接服务器还是副本连接服务器？"
 date: 2023-07-17T14:27:16
+categories:
+  - "虚拟桌面"
 tags: ["虚拟化", "CSV", "Horizon", "VMware", "注册表", "虚拟桌面"]
 params:
   original_url: "https://omom.cc:4433/?p=2971"

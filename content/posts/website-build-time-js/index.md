@@ -1,6 +1,8 @@
 ---
 title: "让网站显示建站时间的Js代码"
 date: 2021-02-15T21:32:56
+categories:
+  - "建站与工具"
 tags: ["建站", "代码"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1571"

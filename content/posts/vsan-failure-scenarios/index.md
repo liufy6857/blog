@@ -2,6 +2,8 @@
 title: "vSAN 故障场景"
 date: 2022-05-20T16:22:47
 lastmod: 2023-04-12T19:48:40
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "vSAN", "vSAN故障", "分布式存储", "存储"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2248"

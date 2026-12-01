@@ -2,6 +2,8 @@
 title: "ESXI升级或降级HBA驱动"
 date: 2023-05-24T15:23:01
 lastmod: 2023-05-24T15:27:43
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "esxi", "升级", "固件", "驱动"]
 params:
   original_url: "https://omom.cc:4433/?p=2798"

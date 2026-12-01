@@ -2,6 +2,8 @@
 title: "RHEL 8配置光驱CD yum源"
 date: 2025-09-05T09:46:28
 lastmod: 2025-09-05T09:47:29
+categories:
+  - "系统与Linux"
 tags: ["系统", "CD", "liunx", "yum"]
 params:
   original_url: "https://omom.cc:4433/?p=4215"

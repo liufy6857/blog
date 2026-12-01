@@ -1,6 +1,8 @@
 ---
 title: "VMware vSphere 7.0 Update 3严重bug撤回发布"
 date: 2021-11-23T11:03:51
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "bug", "esxi", "补丁"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2165"

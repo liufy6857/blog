@@ -2,6 +2,8 @@
 title: "怎么登录Supervisor Control Plane VMs以及和VCSA通讯"
 date: 2025-01-10T14:45:14
 lastmod: 2025-01-10T14:45:47
+categories:
+  - "容器与云原生"
 tags: ["kubernetes", "网络", "虚拟化", "K8S", "Tanzu"]
 params:
   original_url: "https://omom.cc:4433/?p=4123"

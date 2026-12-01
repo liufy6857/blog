@@ -2,6 +2,8 @@
 title: "VMware 收购 Avi Networks"
 date: 2021-04-02T11:44:19
 lastmod: 2021-04-02T11:43:53
+categories:
+  - "网络"
 tags: ["网络", "AVI", "F5", "反向代理", "负载均衡"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1944"

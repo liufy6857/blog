@@ -1,6 +1,8 @@
 ---
 title: "如何在 vSphere 中不重新引导的情况下升级 VMware Tools？"
 date: 2023-11-13T17:11:00
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "tools", "vmtools", "升级", "虚拟机", "重启"]
 params:
   original_url: "https://omom.cc:4433/?p=3573"

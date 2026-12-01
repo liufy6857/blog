@@ -2,6 +2,8 @@
 title: "使用ESXICLI命令查询，网卡，HBA，RIAD卡信息"
 date: 2021-03-23T16:19:07
 lastmod: 2021-03-23T16:28:25
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "esxcli", "esxi", "hba"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1926"

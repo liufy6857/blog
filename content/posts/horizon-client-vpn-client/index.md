@@ -1,6 +1,8 @@
 ---
 title: "同时使用Horizon Client和VPN Client"
 date: 2023-08-21T16:13:17
+categories:
+  - "虚拟桌面"
 tags: ["虚拟化", "UAG", "VDI", "VPN", "客户端", "注册表"]
 params:
   original_url: "https://omom.cc:4433/?p=3027"

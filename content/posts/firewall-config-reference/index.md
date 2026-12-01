@@ -2,6 +2,8 @@
 title: "防火墙配置参考文档"
 date: 2025-10-01T10:48:53
 lastmod: 2025-10-17T10:50:33
+categories:
+  - "网络"
 tags: ["网络", "华为"]
 params:
   original_url: "https://omom.cc:4433/?p=4384"

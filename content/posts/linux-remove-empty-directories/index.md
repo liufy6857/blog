@@ -2,6 +2,8 @@
 title: "Linux彻底清理空文件夹的方法详解"
 date: 2023-01-08T12:51:46
 lastmod: 2023-04-14T14:43:29
+categories:
+  - "系统与Linux"
 tags: ["系统", "liunx", "删除", "文件", "文件夹", "递归"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2331"

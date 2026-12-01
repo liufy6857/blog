@@ -1,6 +1,8 @@
 ---
 title: "VCSA开启winscp"
 date: 2023-05-24T17:13:05
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "shell", "SSH", "vCenter", "vcsa"]
 params:
   original_url: "https://omom.cc:4433/?p=2829"

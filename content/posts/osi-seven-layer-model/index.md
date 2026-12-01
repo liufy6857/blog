@@ -2,6 +2,8 @@
 title: "OSI七层模型详解"
 date: 2021-02-15T12:16:19
 lastmod: 2023-04-14T14:59:07
+categories:
+  - "网络"
 tags: ["网络", "七层模型"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1556"

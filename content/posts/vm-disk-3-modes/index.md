@@ -2,6 +2,8 @@
 title: "虚拟机磁盘的3种模式（从属，独立永久，独立非永久）"
 date: 2025-01-10T15:52:11
 lastmod: 2025-01-10T15:53:08
+categories:
+  - "存储与备份"
 tags: ["虚拟化", "vmdk", "磁盘"]
 params:
   original_url: "https://omom.cc:4433/?p=4133"

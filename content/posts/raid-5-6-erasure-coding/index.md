@@ -1,6 +1,8 @@
 ---
 title: "RAID 5 或 RAID 6 纠删码"
 date: 2023-05-24T13:48:43
+categories:
+  - "存储与备份"
 tags: ["未分类", "raid5", "raid6", "vSAN", "压缩", "去重"]
 params:
   original_url: "https://omom.cc:4433/?p=2792"

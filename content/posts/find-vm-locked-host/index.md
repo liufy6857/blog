@@ -2,6 +2,8 @@
 title: "查找虚拟机锁定的主机"
 date: 2025-07-02T15:37:33
 lastmod: 2025-07-02T15:38:23
+categories:
+  - "安全"
 tags: ["虚拟化", "esxi", "lock", "vm", "锁定"]
 params:
   original_url: "https://omom.cc:4433/?p=4188"

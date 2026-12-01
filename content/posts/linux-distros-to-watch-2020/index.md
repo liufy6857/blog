@@ -2,6 +2,8 @@
 title: "2020年最值得期待的Linux发行版"
 date: 2021-03-10T15:34:21
 lastmod: 2021-03-10T15:54:40
+categories:
+  - "系统与Linux"
 tags: ["系统", "liunx", "开源"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1887"

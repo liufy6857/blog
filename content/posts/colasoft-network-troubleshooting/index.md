@@ -2,6 +2,8 @@
 title: "科来网络故障诊断图"
 date: 2021-02-18T12:50:11
 lastmod: 2021-03-20T15:20:35
+categories:
+  - "网络"
 tags: ["网络", "故障排除", "网络故障"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1565"

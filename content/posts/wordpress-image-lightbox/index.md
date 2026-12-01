@@ -2,6 +2,8 @@
 title: "在WordPress网站上添加图片点击放大效果"
 date: 2022-12-06T20:43:31
 lastmod: 2023-04-13T16:54:43
+categories:
+  - "建站与工具"
 tags: ["建站", "图片", "放大图片", "灯箱"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2255"

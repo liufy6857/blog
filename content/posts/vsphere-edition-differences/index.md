@@ -2,6 +2,8 @@
 title: "不同 vSphere 版本的区别和功能区别"
 date: 2024-09-13T10:28:40
 lastmod: 2024-09-13T10:30:38
+categories:
+  - "虚拟化"
 tags: ["虚拟化", "vsphere"]
 params:
   original_url: "https://omom.cc:4433/?p=3936"

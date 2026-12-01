@@ -1,6 +1,8 @@
 ---
 title: "Windows 11 外泄，视觉风格酷似 Windows 10X"
 date: 2021-06-16T16:34:22
+categories:
+  - "存储与备份"
 tags: ["系统", "Windows", "Windows 11", "微软"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1979"

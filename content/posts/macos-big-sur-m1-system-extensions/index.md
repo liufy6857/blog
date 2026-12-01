@@ -1,6 +1,8 @@
 ---
 title: "macOS Big Sur M1机型，如何正确启用软件的系统扩展设置？"
 date: 2021-11-08T13:52:50
+categories:
+  - "存储与备份"
 tags: ["系统", "Mac", "macOS", "扩展", "软件", "驱动"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2150"

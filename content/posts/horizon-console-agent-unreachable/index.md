@@ -2,6 +2,8 @@
 title: "将虚拟机移除网卡后重新添加网卡，Horizon控制台显示无法访问代理"
 date: 2024-05-11T11:01:52
 lastmod: 2024-05-11T11:04:15
+categories:
+  - "虚拟桌面"
 tags: ["虚拟化", "Horizon", "vdmadmin", "代理", "虚拟桌面"]
 params:
   original_url: "https://omom.cc:4433/?p=3775"
