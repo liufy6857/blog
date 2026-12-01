@@ -221,8 +221,6 @@ Linux 的 `ifconfig` 属于 [net-tools](https://github.com/giftnuss/net-tools) �
 
 > [表格部分参考](https://developer.aliyun.com/article/222535)
 
-![网络分层](https://i.stack.imgur.com/Zknbj.png)
-
 > [图片来源](https://stackoverflow.com/a/62208683/2752670)
 
 参考：
@@ -241,8 +239,6 @@ Linux 的 `ifconfig` 属于 [net-tools](https://github.com/giftnuss/net-tools) �
 - Bit（比特）：属第 1 层物理层，就是原始的二进制信号传播。（[物理层包括如：电气特性电压、机械特性网线水晶头等](https://www.cnblogs.com/zhangyinhua/p/7607633.html)）
 
 上述单位就像洋葱被逐步包裹（见上图），越往底层，Header 越多。下一层的 payload（负载）就是上一层的 Header + Payload。分层概念本身不难理解，难的可能是实际应用时搞清楚各数据对应哪一层。
-
-![](https://i.stack.imgur.com/6dKkj.gif)
 
 > [图片来源](https://networkengineering.stackexchange.com/a/50098)
 
@@ -435,8 +431,6 @@ TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 - Socket Buffer 是实际存储包数据的地方
 - Ring Buffer 和 Socket Buffer 都属于 Linux 的内存
 
-![](https://i.stack.imgur.com/HignO.png)
-
 > [↑ 接收数据时：Linux 网络 Ring Buffer、Socket Buffer 与网卡（NIC）的关系](https://stackoverflow.com/a/59491902/2752670)
 
 ## 发送数据流程
@@ -465,7 +459,7 @@ User Space
 - 发送数据的流程大致就是接收数据流程的反转
 - 不同主要在于发送的流程多了一个 qdisc（为了控制网络流量）
 
-![](http://www.linuxjournal.com/files/linuxjournal.com/ufiles/imagecache/large-550px-centered/u1002061/11476f2.jpg)
+![](/blog/images/external/ipconfig-linuxjournal-skb.jpg)
 
 > [↑ 发送数据时：Queueing Disciplines（Qdisc） 与 Driver Queue（Ring Buffer）与 SKB（Socket Buffer 或 sk_buff）与 NIC（网卡）的关系](https://www.linuxjournal.com/content/queueing-linux-network-stack)
 
@@ -488,8 +482,6 @@ Every packet sent or received is handled using this data structure.
 ```
 
 > ↑ [How SKBs work](http://vger.kernel.org/~davem/skb.html)
-
-![](https://github.com/vikyd/note-bigfile/blob/master/ifconfig/understanding_linux_network_internals_figure2-8_sk_buff.png)
 
 > [↑ 发送数据时：sk_buff 从 TCP 层到链路层的变化 -《Understanding Linux Network Internals》](https://doc.lagout.org/operating%20system%20/linux/Understanding%20Linux%20Network%20Internals.pdf)
 
@@ -1070,15 +1062,9 @@ IPv6 地址 `fe80::4001:aff:feaa:3` 实际代表：`fe8000000000000040010afffeaa
 
 转换过程大致可见下面 3 个图。
 
-![](https://packetlife.net/media/blog/attachments/69/eui64_step1.png)
-
 > ↑ 48bit 拆开为两部分 - [来源](https://packetlife.net/blog/2008/aug/4/eui-64-ipv6/)
 
-![](https://packetlife.net/media/blog/attachments/69/eui64_step1.png)
-
 > ↑ 第 7 bit 取反 - [来源](https://packetlife.net/blog/2008/aug/4/eui-64-ipv6/)
-
-![](https://mrncciew.files.wordpress.com/2013/04/ipv6-05.png)
 
 > ↑ 48bit Mac 转换到 64bit EUI-64 - [来源](https://mrncciew.com/2013/04/05/ipv6-basics/)
 
@@ -1122,7 +1108,7 @@ IPv6 地址 `fe80::4001:aff:feaa:3` 实际代表：`fe8000000000000040010afffeaa
 
 从结论说，`txqueuelen` 是 **发送数据** 时 qdisc 的允许队列大小。
 
-![](http://www.linuxjournal.com/files/linuxjournal.com/ufiles/imagecache/large-550px-centered/u1002061/11476f2.jpg)
+![](/blog/images/external/ipconfig-linuxjournal-skb.jpg)
 
 > [↑ 发送数据时：Queueing Disciplines（Qdisc） 与 Driver Queue（Ring Buffer）与 SKB（Socket Buffer 或 sk_buff）与 NIC（网卡）的关系](https://www.linuxjournal.com/content/queueing-linux-network-stack)
 
@@ -1497,8 +1483,6 @@ if (status &amp; (TxError | TxFIFOUnder)) {
 - rx ring buffer：是一个 [FIFO（先进先出）队列](<https://en.wikipedia.org/wiki/FIFO_(computing_and_electronics)>)，队列的内容并不是真正的网络数据，而是一些指向 sk_buff 的描述符
 
 再次看下这个图可能会更清晰：
-
-![](https://i.stack.imgur.com/HignO.png)
 
 > [↑ 接收数据时：Linux 网络 Ring Buffer、Socket Buffer 与网卡（NIC）的关系](https://stackoverflow.com/a/59491902/2752670)
 

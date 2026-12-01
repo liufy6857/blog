@@ -8,5 +8,5 @@ params:
 aliases:
   - "/posts/如何在windows-10上禁用第一个登录动画/"
 ---
-![](https://static1.howtogeekimages.com/wordpress/wp-content/uploads/2020/01/disable-first-signin-animation-windows-10.png)
+![](/blog/images/external/windows-10-disable-login-animation-disable-signin.png)
 https://www.howtogeek.com/492003/how-to-disable-the-first-sign-in-animation-on-windows-10/

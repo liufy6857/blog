@@ -11,7 +11,7 @@ aliases:
 ---
 ## Awesome Mac 精品Mac应用分享推荐
 
-[![jaywcjlove/sb](/blog/icons/awesome.svg)](https://github.com/sindresorhus/awesome) [![jaywcjlove/sb](/blog/icons/english.svg)](https://wangchujiang.com/sb/index.html) [![Gitter](/blog/icons/gitter.svg)](https://gitter.im/awesome-mac/en?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=body_badge) [![SegmentFault](/blog/icons/segmentfault.svg)](https://segmentfault.com/g/1570000010622746) [![](/blog/icons/weibo.svg)](http://weibo.com/pc175) [![Backers](https://opencollective.com/awesome-mac/backers/badge.svg)](#backers) [![Sponsors](https://opencollective.com/awesome-mac/sponsors/badge.svg)](#sponsors)
+[![jaywcjlove/sb](/blog/icons/awesome.svg)](https://github.com/sindresorhus/awesome) [![jaywcjlove/sb](/blog/icons/english.svg)](https://wangchujiang.com/sb/index.html) [![Gitter](/blog/icons/gitter.svg)](https://gitter.im/awesome-mac/en?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=body_badge) [![SegmentFault](/blog/icons/segmentfault.svg)](https://segmentfault.com/g/1570000010622746) [![](/blog/icons/weibo.svg)](http://weibo.com/pc175)
 
  现在我们变得非常大，与最初的想法不同，如今我们需要收集各种类别非常好用的 Mac 应用程序、软件以及工具。通过 Pull Request 或者 [issues](https://github.com/jaywcjlove/awesome-mac/issues/new/choose) 给我推荐优秀好用的Mac应用，很显然我是一个资深 Mac 用户，我需要它们帮助我快乐、高效的工作，同时也分享给你。文档格式参照 [awesome](https://github.com/sindresorhus/awesome)。
 
@@ -604,7 +604,7 @@ aliases:
 - [有道云笔记](http://note.youdao.com/) - 支持多目录，Markdown，iWork/Office 预览。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [为知笔记](http://www.wiz.cn/download.html) - 支持 Markdown，搜集整理图片链接导入文档。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [阿里语雀](https://www.yuque.com/install/desktop) - 云笔记类知识管理、协作平台，基于Markdown写作，支持内嵌流程图、脑图、时序、代码渲染以及Sketch画板创作，个人知识分享等！相比有道云笔记、印象笔记同类产品，包含其全部的功能以外，支持知识分享以及更强大的创作、协作、编辑器，它来自阿里巴巴蚂蚁金服。![Freeware](/blog/icons/min-free.svg "免费软件")
-  
+
   ## 制作电子书
 - [Calibre](http://calibre-ebook.com/) - 丑陋的软件，但强大的软件电子书管理和转换。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/kovidgoyal/calibre) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Sigil](https://sigil-ebook.com/) - 多平台 EPUB 编辑器。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/Sigil-Ebook/Sigil) ![Freeware](/blog/icons/min-free.svg "免费软件")

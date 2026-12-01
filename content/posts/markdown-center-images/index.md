@@ -35,7 +35,6 @@ aliases:
     padding: 2px;">这里输入题注</div>
 </center>
 
-
 ------------
 
 方式二
@@ -44,7 +43,7 @@ aliases:
 ```c
 &lt;center&gt;
 	
-![](https://img2020.cnblogs.com/blog/1735896/202004/1735896-20200412161804598-1907913658.png)
+![](/blog/images/external/markdown-center-images-center.png)
 &lt;/center&gt;
 ```
 效果图：
@@ -52,7 +51,6 @@ aliases:
 	
 ![](img_001.jpg)
 </center>
-
 
 ------------
 - 方式三、

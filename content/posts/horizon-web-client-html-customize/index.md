@@ -10,7 +10,7 @@ aliases:
   - "/posts/horizon-web客户端自定义/"
 ---
 您可以对Connection Brokers进行与HTML页面访问相关的自定义
-![](https://blog.pollaio.site/wp-content/uploads/2020/12/image001-711748-300x279.jpg)
+![](/blog/images/external/horizon-web-client-html-customize-image001.jpg)
 详细说明：:
 
 背景
