@@ -2,12 +2,10 @@
 title: "Broadcom to Acquire VMware for Approximately $61 Billion in Cash and Stock"
 date: 2022-05-27T13:35:37
 tags: ["其他", "Broadcom", "VMware", "博通", "并购", "收购"]
-aliases:
-  - "/2249.html"
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2249"
 ---
-![](/tu/2022/05/27/aq0Ine.jpg)
+![](/images/2022/05/27/aq0Ine.jpg)
 Advances Broadcom's strategy to build the world's leading infrastructure technology company, with track record of acquiring established, mission-critical platforms
 
 Brings together two engineering-first, innovation-centric cultures

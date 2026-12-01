@@ -3,8 +3,6 @@ title: "Create a Tanzu Kubernetes Cluster"
 date: 2025-04-28T15:38:04
 lastmod: 2025-10-14T08:41:04
 tags: ["虚拟化", "K8S", "Tanzu"]
-aliases:
-  - "/4177.html"
 params:
   original_url: "https://omom.cc:4433/?p=4177"
 ---

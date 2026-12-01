@@ -3,8 +3,6 @@ title: "Workspace ONE Advanced-key"
 date: 2024-08-02T17:34:02
 lastmod: 2024-08-02T17:34:51
 tags: ["虚拟化", "key"]
-aliases:
-  - "/3883.html"
 params:
   original_url: "https://omom.cc:4433/?p=3883"
 ---

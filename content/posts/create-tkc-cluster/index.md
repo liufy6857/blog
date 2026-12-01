@@ -2,8 +2,6 @@
 title: "create-tkc-cluster"
 date: 2025-04-21T14:19:30
 tags: ["kubernetes", "虚拟化", "Tanzu", "TKC", "tkg"]
-aliases:
-  - "/4173.html"
 params:
   original_url: "https://omom.cc:4433/?p=4173"
 ---
