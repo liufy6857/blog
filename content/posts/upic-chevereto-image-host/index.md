@@ -21,12 +21,12 @@ aliases:
 3. 使用 Base64: 勾选
 4. 文件字段名: source
 5. URL 路径: 上传完成后获取图片链接的路径。`['image', 'url']`
-![](/images/2021/11/13/xlP6tM.png)
-![](/images/2021/11/13/4xsWQp.png)
+![](/blog/images/2021/11/13/xlP6tM.png)
+![](/blog/images/2021/11/13/4xsWQp.png)
 # 扩展配置
 - Headers
 `Content-Type: multipart/form-data; charset=utf-8;`
 - Bodys
 key: 填写上面准备好的 [API Key]
 `action: upload`
-![](/images/2021/11/13/T4oeCY.jpg)
+![](/blog/images/2021/11/13/T4oeCY.jpg)

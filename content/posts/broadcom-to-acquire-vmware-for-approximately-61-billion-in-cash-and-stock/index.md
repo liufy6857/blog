@@ -5,7 +5,7 @@ tags: ["其他", "Broadcom", "VMware", "博通", "并购", "收购"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2249"
 ---
-![](/images/2022/05/27/aq0Ine.jpg)
+![](/blog/images/2022/05/27/aq0Ine.jpg)
 Advances Broadcom's strategy to build the world's leading infrastructure technology company, with track record of acquiring established, mission-critical platforms
 
 Brings together two engineering-first, innovation-centric cultures

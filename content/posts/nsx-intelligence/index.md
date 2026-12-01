@@ -21,13 +21,13 @@ NSX Intelligence 主要有以下几种应用场景：
 
 # NSX Intelligence 功能一览
 下图展现的就是 NSX Intelligence 所收集到的网络安全姿态 (Security Posture)，可以看到大部分虚机都已经归在不同的安全组中，但是也有2个虚机还不属于任何一个安全组 (中间浅蓝色标注)，这2个虚机值得管理员进一步分析，然后把它们归到对应的安全组中去。
-![Visualize-Groups-Flows-Between-Them](/images/2021/11/04/Visualize-Groups-Flows-Between-Them.png)
+![Visualize-Groups-Flows-Between-Them](/blog/images/2021/11/04/Visualize-Groups-Flows-Between-Them.png)
 并且可以进一步把所有未分类的虚机展示出来，我们可以看到下图中有些虚机之间是存在网络通信的，但是这些通信还没有受到 NSX 微分段的保护。
-![Easily-Filter-Uncategorized-Hosts](/images/2021/11/04/Easily-Filter-Uncategorized-Hosts.png)
+![Easily-Filter-Uncategorized-Hosts](/blog/images/2021/11/04/Easily-Filter-Uncategorized-Hosts.png)
 NSX Intelligence 也可以把某一个虚机和它所有关联的虚机展现出来，这个拓扑结构是 NSX 根据对于网络流量的观察而得出的，可以以此为依据来让 NSX Intelligence 推荐防火墙规则。
-![Recommend-Groups-and-Policies-2048x1044](/images/2021/11/04/Recommend-Groups-and-Policies-2048x1044.png)
+![Recommend-Groups-and-Policies-2048x1044](/blog/images/2021/11/04/Recommend-Groups-and-Policies-2048x1044.png)
 下面就是一个推荐的防火墙规则，根据 NSX Intelligence 所观察的结果，Group-1 和 Group-2 之间存在 SSH 数据包通信，所以推荐一条仅允许这两个组之间进行 SSH 通信的防火墙规则。
-![Simple-Workflows-to-Modify-Enforce-Recommended-Policies](/images/2021/11/04/Simple-Workflows-to-Modify-Enforce-Recommended-Policies.png)
+![Simple-Workflows-to-Modify-Enforce-Recommended-Policies](/blog/images/2021/11/04/Simple-Workflows-to-Modify-Enforce-Recommended-Policies.png)
 # NSX Intelligence 和 vRealize Network Insight
 熟悉 VMware 产品的小伙伴可能发现 NSX Intelligence 跟 [vRealize Network Insight](https://blogs.vmware.com/china/2020/03/04/%e9%80%8f%e8%bf%87-vrni-nsx-intelligence-log-insight-%e7%ad%89%e5%a4%a7%e6%95%b0%e6%8d%ae%e7%bb%b4%e8%bf%90%e5%b7%a5%e5%85%b7%ef%bc%8c%e5%8a%a9%e5%8a%9b%e5%be%ae%e5%88%86%e6%ae%b5%e9%83%a8/) (vRNI) 的很多功能类似，的确是这样的，但是这两个模块的定位有所不同：
 

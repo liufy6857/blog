@@ -14,7 +14,7 @@ aliases:
 
 如果win10、win11系统自带的windows defender误报病毒，请参考：
 
->[彻底关闭win10、win11系统自带的windows defender的方法](/posts/disable-windows-defender/)
+>[彻底关闭win10、win11系统自带的windows defender的方法](/blog/posts/disable-windows-defender/)
 
 DragonKMS下载地址1：https://wwod.lanzout.com/imJQq2aj5jhi
 

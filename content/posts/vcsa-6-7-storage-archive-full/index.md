@@ -12,7 +12,7 @@ aliases:
 
 # 清理
 偶然返现VCSA 6.7的 /storage/archive空间使用100%，想着给清理一下。
-![](/images/2021/11/23/RjD7if.png)
+![](/blog/images/2021/11/23/RjD7if.png)
 ```C
 root@vcenter [ ~ ]# df -h
 Filesystem                                Size  Used Avail Use% Mounted on
@@ -100,5 +100,5 @@ sdo                              8:224  0   25G  0 disk
 sdp                              8:240  0  100G  0 disk 
 └─lifecycle_vg-lifecycle       254:12   0  100G  0 lvm  /storage/lifecycle
 ```
-在vSphere Client中为VC虚拟机调大已有磁盘空间[VCSA磁盘作用参考](/posts/vcsa-6-vmdk-partition-list/)，然后SSH执行命令：
+在vSphere Client中为VC虚拟机调大已有磁盘空间[VCSA磁盘作用参考](/blog/posts/vcsa-6-vmdk-partition-list/)，然后SSH执行命令：
 `/usr/lib/applmgmt/support/scripts/autogrow.sh`

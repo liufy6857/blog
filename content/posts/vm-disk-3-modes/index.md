@@ -14,7 +14,7 @@ aliases:
 从属磁盘是虚拟硬盘的默认设置。
 VM快照包含从属硬盘。
 当你对有依赖磁盘的VM创建快照时，快照会保留磁盘在快照创建时的状态。
-创建VM快照后，所有数据变更都会另外存储到一个单独的增量文件中（delta vmdk，快照原理可以参考[VMware虚拟机的3种快照模式区别](/posts/vmware-3-snapshot-modes/)
+创建VM快照后，所有数据变更都会另外存储到一个单独的增量文件中（delta vmdk，快照原理可以参考[VMware虚拟机的3种快照模式区别](/blog/posts/vmware-3-snapshot-modes/)
 
 # 独立持久模式（Independent – Persistent)
 独立-持久磁盘是为了持久性而设计。

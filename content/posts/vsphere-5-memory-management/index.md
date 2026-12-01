@@ -15,4 +15,4 @@ aliases:
 
 
 ![vSphere 6 内存管理和监控图表](img_002.png)
-[vSphere 6 内存管理和监控图表-源文件](/attachments/2021/10/1726716261-ESXTOP_vSphere6.pdf "1726716261-ESXTOP_vSphere6")
+[vSphere 6 内存管理和监控图表-源文件](/blog/attachments/2021/10/1726716261-ESXTOP_vSphere6.pdf "1726716261-ESXTOP_vSphere6")

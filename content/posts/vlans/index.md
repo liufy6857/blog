@@ -5,4 +5,4 @@ tags: ["网络", "VLAN", "隔离"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2235"
 ---
-![VLANs](/images/2022/03/22/VLANs.png)
+![VLANs](/blog/images/2022/03/22/VLANs.png)

@@ -30,7 +30,7 @@ SVID=8086
 SSID=0008
 ```
 
-这四个参数可用参考[VID、DID、SID/SSID、SVID都是些什么东西](/posts/vid-did-sid-ssid-svid-explained/)文章
+这四个参数可用参考[VID、DID、SID/SSID、SVID都是些什么东西](/blog/posts/vid-did-sid-ssid-svid-explained/)文章
 有了这四个参数就在[VMware兼容性列表网站](https://www.vmware.com/resources/compatibility/search.php)查找
 因为要查的网络适配器的兼容性属于IO类型，所以要切换到【IO Device】菜单选项。
 ![](img_003.png)

@@ -8,4 +8,4 @@ params:
 aliases:
   - "/posts/在-horizon-7-中设置虚拟桌面/"
 ---
-[在 Horizon 7 中设置虚拟桌 面](/attachments/2021/02/%E5%9C%A8-Horizon-7-%E4%B8%AD%E8%AE%BE%E7%BD%AE%E8%99%9A%E6%8B%9F%E6%A1%8C-%E9%9D%A2.pdf)
+[在 Horizon 7 中设置虚拟桌 面](/blog/attachments/2021/02/%E5%9C%A8-Horizon-7-%E4%B8%AD%E8%AE%BE%E7%BD%AE%E8%99%9A%E6%8B%9F%E6%A1%8C-%E9%9D%A2.pdf)

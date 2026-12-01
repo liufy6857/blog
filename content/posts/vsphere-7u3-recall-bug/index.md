@@ -8,7 +8,7 @@ aliases:
   - "/posts/vmware-vsphere-7-0-update-3严重bug撤回发布/"
 ---
 VMware发出的严重问题邮件，也请各位已经安装vSphere 7.0 Update 3、Update 3a 和 Update 3b的用户注意。
-![](/images/2021/11/23/RfRFdd.jpg)
+![](/blog/images/2021/11/23/RfRFdd.jpg)
 主要问题来源于
 
 [vSphere 7.0 Update 3 Critical Known Issues and Workarounds (86287)](https://kb.vmware.com/s/article/86287)

@@ -5,4 +5,4 @@ tags: ["网络", "voip", "电话"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2236"
 ---
-![VOIP Basics](/images/2022/03/22/VOIP_Basics.png)
+![VOIP Basics](/blog/images/2022/03/22/VOIP_Basics.png)
