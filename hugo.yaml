@@ -1,7 +1,12 @@
 baseURL: 'https://page.omom.cc/blog/'
-locale: 'zh-cn'
-title: 'Omom'
 theme: 'PaperMod'
+defaultContentLanguage: zh
+languages:
+  zh:
+    locale: zh-cn
+    label: 中文
+    weight: 1
+title: 'Omom'
 timeZone: 'Asia/Shanghai'
 hasCJKLanguage: true
 enableEmoji: true
