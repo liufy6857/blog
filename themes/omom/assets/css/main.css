@@ -438,6 +438,7 @@ button { font-family: inherit; cursor: pointer; }
   background: rgba(0,0,0,.45); backdrop-filter: blur(3px);
   display: flex; align-items: flex-start; justify-content: center; padding: 12vh 20px 0;
 }
+.panel-overlay[hidden] { display: none; }
 .search-dialog {
   width: 100%; max-width: 620px; border-radius: 16px; overflow: hidden;
   background: var(--bg-elevated); box-shadow: var(--shadow-lg); border: 1px solid var(--border);
@@ -465,6 +466,7 @@ button { font-family: inherit; cursor: pointer; }
   width: 240px; border-radius: 14px; overflow: hidden;
   background: var(--bg-elevated); border: 1px solid var(--border); box-shadow: var(--shadow-md);
 }
+.settings-popover[aria-hidden="true"] { display: none; }
 .settings-popover-inner { padding: 16px; }
 .settings-label { font-size: .78rem; color: var(--text-muted); margin-bottom: 8px; }
 .settings-segment { display: flex; background: var(--bg-soft); border-radius: 9px; padding: 3px; gap: 3px; }
