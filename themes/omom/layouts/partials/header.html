@@ -8,7 +8,9 @@
     <nav class="main-nav" aria-label="主导航">
       {{- $current := .RelPermalink }}
       {{- range site.Menus.main }}
-      <a class="nav-link{{ if eq $current .URL }} is-active{{ end }}" href="{{ .URL | relURL }}">
+      {{- $u := .URL | relURL }}
+      {{- if eq .URL "/" }}{{ $u = site.Home.RelPermalink }}{{ end }}
+      <a class="nav-link{{ if eq $current $u }} is-active{{ end }}" href="{{ $u }}">
         <span>{{ .Name }}</span>
       </a>
       {{- end }}

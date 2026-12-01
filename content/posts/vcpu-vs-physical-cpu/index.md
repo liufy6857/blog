@@ -2,7 +2,7 @@
 title: "VCPU与物理CPU的关系"
 date: 2024-04-25T14:35:38
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "CPU", "vcpu"]
 params:
   original_url: "https://omom.cc:4433/?p=3761"

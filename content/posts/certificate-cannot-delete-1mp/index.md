@@ -2,7 +2,7 @@
 title: "证书不能删除，因为它是使用由1MP节点(s)"
 date: 2025-01-23T15:23:56
 categories:
-  - "网络"
+  - "network"
 tags: ["虚拟化", "NSX-T", "证书"]
 params:
   original_url: "https://omom.cc:4433/?p=4161"

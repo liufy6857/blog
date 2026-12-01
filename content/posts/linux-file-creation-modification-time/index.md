@@ -3,7 +3,7 @@ title: "Linux如何查看文件的创建、修改时间？"
 date: 2021-03-19T17:44:48
 lastmod: 2021-03-20T16:33:26
 categories:
-  - "系统与Linux"
+  - "linux"
 tags: ["系统", "liunx", "文件", "时间戳"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1893"

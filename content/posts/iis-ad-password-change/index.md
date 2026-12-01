@@ -2,7 +2,7 @@
 title: "通过IIS实现AD帐号密码修改功能"
 date: 2023-05-09T09:14:55
 categories:
-  - "安全"
+  - "security"
 tags: ["系统", "AD", "SSL", "域控", "密码"]
 params:
   original_url: "https://omom.cc:4433/?p=2684"

@@ -3,7 +3,7 @@ title: "HBA卡和万兆网卡驱动和固件查询方法"
 date: 2023-05-24T15:18:12
 lastmod: 2023-05-24T15:19:35
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "esxi", "hba", "固件", "网卡", "驱动"]
 params:
   original_url: "https://omom.cc:4433/?p=2795"

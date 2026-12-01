@@ -2,7 +2,7 @@
 title: "使用Docker部署一个用于照片、视频去重工具，全部NAS可用"
 date: 2025-01-23T11:08:35
 categories:
-  - "容器与云原生"
+  - "cloud-native"
 tags: ["群晖", "Docker", "NAS", "去重", "图片", "视频"]
 params:
   original_url: "https://omom.cc:4433/?p=4150"

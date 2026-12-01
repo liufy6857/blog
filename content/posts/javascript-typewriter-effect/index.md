@@ -3,7 +3,7 @@ title: "用JavaScript实现动态打字机效果"
 date: 2021-03-10T10:27:41
 lastmod: 2023-06-26T09:35:16
 categories:
-  - "建站与工具"
+  - "tools"
 tags: ["建站", "javascript", "代码", "效果"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1876"

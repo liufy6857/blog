@@ -2,7 +2,7 @@
 title: "群晖挂载阿里云网盘(威联通类似)"
 date: 2022-02-01T20:53:00
 categories:
-  - "NAS与家庭"
+  - "nas"
 tags: ["群晖", "webdav", "网盘", "阿里云"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2186"

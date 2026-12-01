@@ -2,7 +2,7 @@
 title: "ESXi忽略驱动强制升级方法"
 date: 2021-04-06T14:49:42
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "esxcli", "esxi", "升级", "补丁"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1950"

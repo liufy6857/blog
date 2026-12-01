@@ -3,7 +3,7 @@ title: "vSAN更新HCL数据库和版本目录"
 date: 2025-10-29T09:52:30
 lastmod: 2025-10-29T09:55:16
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "vSAN"]
 params:
   original_url: "https://omom.cc:4433/?p=4390"

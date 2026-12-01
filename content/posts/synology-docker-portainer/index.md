@@ -2,7 +2,7 @@
 title: "群晖Docker应用——管理Docker的神器Portainer中文可视化面板"
 date: 2021-11-15T15:44:20
 categories:
-  - "容器与云原生"
+  - "cloud-native"
 tags: ["群晖", "Docker", "Portainer", "容器", "面板"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2158"

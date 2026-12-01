@@ -3,7 +3,7 @@ title: "华为交换机初始配置"
 date: 2025-10-05T07:47:00
 lastmod: 2025-10-17T10:51:39
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "交换机", "华为"]
 params:
   original_url: "https://omom.cc:4433/?p=4380"

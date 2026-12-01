@@ -2,7 +2,7 @@
 title: "VMware Workstation Pro 和 Fusion Pro 居然免费啦！"
 date: 2024-05-15T10:04:32
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "VMware", "免费", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=3783"

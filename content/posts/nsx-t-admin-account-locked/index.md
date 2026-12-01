@@ -3,7 +3,7 @@ title: "NSX-T Edge和Manager节点的管理员帐户被锁定"
 date: 2021-04-02T22:55:05
 lastmod: 2021-04-02T22:55:57
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "esxcli", "NSXT", "root", "账户锁定"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1948"

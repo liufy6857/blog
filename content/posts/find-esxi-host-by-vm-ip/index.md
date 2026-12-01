@@ -3,7 +3,7 @@ title: "VMware环境中根据虚拟机IP找寻所在ESXi主机"
 date: 2024-12-25T15:43:23
 lastmod: 2024-12-25T15:44:15
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "IP", "Mac", "python", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=4027"

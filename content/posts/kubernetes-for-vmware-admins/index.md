@@ -2,7 +2,7 @@
 title: "写给 VMware 用户看的 Kubernetes"
 date: 2025-01-07T14:38:47
 categories:
-  - "容器与云原生"
+  - "cloud-native"
 tags: ["kubernetes", "虚拟化", "K8S", "Tanzu", "VMware", "容器"]
 params:
   original_url: "https://omom.cc:4433/?p=4084"

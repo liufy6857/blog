@@ -3,7 +3,7 @@ title: "vSphere 7 – vMotion增强功能"
 date: 2020-05-14T13:54:30
 lastmod: 2021-03-27T02:21:57
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "vmotion", "vsphere", "内存"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=512"

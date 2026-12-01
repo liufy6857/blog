@@ -2,7 +2,7 @@
 title: "使用esxtop查看vSphere各项关键性能监控指标"
 date: 2023-06-26T09:32:12
 categories:
-  - "网络"
+  - "network"
 tags: ["虚拟化", "CPU", "esxi", "esxtop", "IO", "争用", "内存", "存储", "性能", "磁盘", "网络", "虚拟机", "资源"]
 params:
   original_url: "https://omom.cc:4433/?p=2937"

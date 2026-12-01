@@ -3,7 +3,7 @@ title: "在Windows 7安装Horizon Agent 7.12和7.13失败的解决方法"
 date: 2021-12-25T12:30:06
 lastmod: 2021-12-25T12:31:21
 categories:
-  - "虚拟桌面"
+  - "virtual-desktop"
 tags: ["虚拟化", "Agent", "Horizon", "Horizon View", "View", "安装失败", "虚拟桌面"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2183"

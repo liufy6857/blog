@@ -3,7 +3,7 @@ title: "Horizon Web客户端自定义"
 date: 2023-08-21T15:23:14
 lastmod: 2023-08-21T17:05:05
 categories:
-  - "虚拟桌面"
+  - "virtual-desktop"
 tags: ["虚拟化", "Horizon", "VDI", "web", "虚拟桌面"]
 params:
   original_url: "https://omom.cc:4433/?p=3007"

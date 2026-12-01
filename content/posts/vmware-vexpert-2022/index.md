@@ -3,7 +3,7 @@ title: "VMware vExpert 2022认证"
 date: 2022-03-14T16:30:48
 lastmod: 2022-03-14T16:32:49
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "vExpert", "VMware", "VMware专家", "认证"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2201"

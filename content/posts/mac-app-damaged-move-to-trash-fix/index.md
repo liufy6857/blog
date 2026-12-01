@@ -3,7 +3,7 @@ title: "Mac软件打开提示：已损坏，打不开。您应该将它移到废
 date: 2021-11-06T18:52:14
 lastmod: 2021-11-06T18:53:17
 categories:
-  - "系统与Linux"
+  - "linux"
 tags: ["系统", "Mac", "软件"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2103"

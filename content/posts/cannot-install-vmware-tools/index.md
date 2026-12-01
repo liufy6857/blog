@@ -2,7 +2,7 @@
 title: "无法安装 VMware Tools"
 date: 2024-04-01T16:48:12
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "vmtools", "VMware", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=3745"

@@ -3,7 +3,7 @@ title: "ESXi vSphere vSwitch 负载平衡选项：优缺点"
 date: 2023-05-25T11:57:34
 lastmod: 2023-05-25T11:59:13
 categories:
-  - "网络"
+  - "network"
 tags: ["虚拟化", "VMware", "vSwitc", "交换机", "负载均衡"]
 params:
   original_url: "https://omom.cc:4433/?p=2842"

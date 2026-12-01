@@ -3,7 +3,7 @@ title: "修改了qBittorrent WebUI的皮肤悲剧了"
 date: 2024-04-22T22:11:03
 lastmod: 2024-04-22T22:15:29
 categories:
-  - "NAS与家庭"
+  - "nas"
 tags: ["建站", "群晖", "BT", "PT", "qb", "下载", "皮肤", "种子"]
 params:
   original_url: "https://omom.cc:4433/?p=3756"

@@ -1,31 +1,42 @@
-# 每个分类的封面渐变配色(from 左上 → to 右下)，供封面图/卡片徽章使用
-网络:
+# 分类 slug → 中文显示名 + 封面渐变配色(from 左上 → to 右下)
+# 站内分类 URL 用 slug(英文),页面显示用 name(中文),封面取色用 from/to。
+network:
+  name: "网络"
   from: "#2563eb"
   to: "#1e40af"
-虚拟化:
+virtualization:
+  name: "虚拟化"
   from: "#7c3aed"
   to: "#5b21b6"
-存储与备份:
+storage:
+  name: "存储与备份"
   from: "#d97706"
   to: "#92400e"
-容器与云原生:
+cloud-native:
+  name: "容器与云原生"
   from: "#0e7490"
   to: "#155e75"
-虚拟桌面:
+virtual-desktop:
+  name: "虚拟桌面"
   from: "#059669"
   to: "#065f46"
-系统与Linux:
+linux:
+  name: "系统与Linux"
   from: "#475569"
   to: "#1e293b"
-安全:
+security:
+  name: "安全"
   from: "#dc2626"
   to: "#991b1b"
-建站与工具:
+tools:
+  name: "建站与工具"
   from: "#db2777"
   to: "#9d174d"
-NAS与家庭:
+nas:
+  name: "NAS与家庭"
   from: "#0f766e"
   to: "#134e4a"
-其他:
+other:
+  name: "其他"
   from: "#6b7280"
   to: "#374151"

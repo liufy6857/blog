@@ -2,7 +2,7 @@
 title: "跨vSphere区域为v1beta1 Tanzu集群创建和应用YAML部署文件"
 date: 2025-04-28T15:11:40
 categories:
-  - "容器与云原生"
+  - "cloud-native"
 tags: ["未分类"]
 params:
   original_url: "https://omom.cc:4433/?p=4175"

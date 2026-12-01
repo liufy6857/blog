@@ -3,7 +3,7 @@ title: "图解OSI七层结构模型"
 date: 2025-10-16T10:06:10
 lastmod: 2025-10-17T10:52:54
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "OSI"]
 params:
   original_url: "https://omom.cc:4433/?p=4362"

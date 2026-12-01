@@ -2,7 +2,7 @@
 title: "在 Windows Server 2019\/2022 中配置 NTP 服务器"
 date: 2023-07-26T11:45:05
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["系统", "ntp", "Server", "Windows", "时间服务器", "服务器", "注册表"]
 params:
   original_url: "https://omom.cc:4433/?p=2997"

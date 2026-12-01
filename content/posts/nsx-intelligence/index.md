@@ -2,7 +2,7 @@
 title: "NSX Intelligence"
 date: 2021-11-04T10:56:48
 categories:
-  - "网络"
+  - "network"
 tags: ["虚拟化", "NSX", "NSX Intelligence", "vRealize Network Insight", "VRNI", "安全组", "微分段"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2097"

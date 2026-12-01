@@ -3,7 +3,7 @@ title: "VCSA 6.5无法启动文件系统检查和网络服务"
 date: 2021-04-02T13:00:22
 lastmod: 2021-06-19T20:34:38
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "vCenter", "vcsa", "文件系统"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1927"

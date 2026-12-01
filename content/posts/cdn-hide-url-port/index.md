@@ -3,7 +3,7 @@ title: "利用CDN隐藏URL链接中的端口号"
 date: 2021-03-10T10:24:26
 lastmod: 2021-03-10T10:24:27
 categories:
-  - "网络"
+  - "network"
 tags: ["建站", "CDN", "DDNS", "DNS", "域名", "端口号"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1875"

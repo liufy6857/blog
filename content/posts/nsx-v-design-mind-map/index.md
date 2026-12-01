@@ -2,7 +2,7 @@
 title: "NSX-V设计思路思维导图"
 date: 2024-12-25T17:35:15
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化"]
 params:
   original_url: "https://omom.cc:4433/?p=4072"

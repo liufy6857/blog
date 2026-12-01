@@ -3,7 +3,7 @@ title: "VMware vSphere 下 NVIDIA vGPU 驱动的安装和配置"
 date: 2021-02-01T14:20:02
 lastmod: 2021-03-20T16:26:07
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "esxi", "NVIDIA", "显卡"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1354"

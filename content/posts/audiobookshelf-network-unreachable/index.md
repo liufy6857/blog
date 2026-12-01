@@ -2,7 +2,7 @@
 title: "Audiobookshelf提示网络无法连接"
 date: 2024-04-07T10:44:25
 categories:
-  - "NAS与家庭"
+  - "nas"
 tags: ["建站", "群晖"]
 params:
   original_url: "https://omom.cc:4433/?p=3751"

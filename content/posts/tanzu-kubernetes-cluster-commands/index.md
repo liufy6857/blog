@@ -2,7 +2,7 @@
 title: "Tanzu Kubernetes 集群操作命令"
 date: 2023-05-24T17:43:12
 categories:
-  - "容器与云原生"
+  - "cloud-native"
 tags: ["kubernetes", "K8S", "Tanzu", "tkg", "vsphere"]
 params:
   original_url: "https://omom.cc:4433/?p=2836"

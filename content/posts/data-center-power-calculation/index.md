@@ -3,7 +3,7 @@ title: "数据中心机房能耗计算方法"
 date: 2025-09-26T09:38:10
 lastmod: 2025-10-17T10:53:20
 categories:
-  - "其他"
+  - "other"
 tags: ["弱电工程", "机房", "电力", "空调", "面积"]
 params:
   original_url: "https://omom.cc:4433/?p=4356"

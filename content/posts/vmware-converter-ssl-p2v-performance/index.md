@@ -3,7 +3,7 @@ title: "关闭 VMware Converter Standalone的SSL传输提高P2V的性能"
 date: 2023-07-14T15:19:15
 lastmod: 2023-07-14T15:21:54
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "P2V", "V2V", "vCenter", "迁移"]
 params:
   original_url: "https://omom.cc:4433/?p=2962"

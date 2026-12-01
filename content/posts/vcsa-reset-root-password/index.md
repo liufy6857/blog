@@ -3,7 +3,7 @@ title: "忘记VCSA的root密码和administrator@vsphere.local密码"
 date: 2023-05-24T16:41:22
 lastmod: 2023-05-24T16:44:57
 categories:
-  - "安全"
+  - "security"
 tags: ["虚拟化", "root", "vCenter", "vcsa", "密码", "重置"]
 params:
   original_url: "https://omom.cc:4433/?p=2823"

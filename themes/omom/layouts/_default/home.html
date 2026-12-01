@@ -8,13 +8,14 @@
   <section class="hero" data-carousel aria-label="头条推荐">
     <div class="hero-track" data-track>
       {{- range $i, $p := $hero }}
-      {{- $cat := index $p.Params.categories 0 | default "其他" }}
+      {{- $cat := index $p.Params.categories 0 | default "other" }}
+      {{- $catName := $cat }}{{ with index hugo.Data.categories $cat }}{{ with .name }}{{ $catName = . }}{{ end }}{{ end }}
       {{- $c := index hugo.Data.categories $cat | default (dict "from" "#6366f1" "to" "#4338ca") }}
       <article class="hero-slide">
         <div class="hero-bg" style="background-image: linear-gradient(135deg, {{ $c.from }}, {{ $c.to }})"></div>
         <span class="hero-watermark" aria-hidden="true">{{ replaceRE "^(.).*" "$1" $p.Title }}</span>
         <a class="hero-copy" href="{{ $p.Permalink }}">
-          <span class="hero-badge">{{ $cat }}</span>
+          <span class="hero-badge">{{ $catName }}</span>
           <h2 class="hero-title">{{ $p.Title }}</h2>
           <div class="hero-meta">
             <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2006-01-02" }}</time>

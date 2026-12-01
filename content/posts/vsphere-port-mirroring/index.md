@@ -2,7 +2,7 @@
 title: "VMware vSphere平台端口镜像"
 date: 2024-12-25T15:50:42
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "虚拟化", "esxi", "抓包", "流量", "端口镜像"]
 params:
   original_url: "https://omom.cc:4433/?p=4030"

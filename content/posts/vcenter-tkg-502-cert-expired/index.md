@@ -2,7 +2,7 @@
 title: "因为证书过期的原因导致vCenter界面中[TKG服务]中[默认CNI]和[Tanzu Mission Control]菜单显示502"
 date: 2024-07-23T10:36:35
 categories:
-  - "容器与云原生"
+  - "cloud-native"
 tags: ["虚拟化", "Docker", "pod", "Tanzu", "vCenter", "VMware"]
 params:
   original_url: "https://omom.cc:4433/?p=3847"

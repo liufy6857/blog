@@ -2,7 +2,7 @@
 title: "维护vSAN集群的一些手册"
 date: 2024-09-29T17:29:50
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "VMware", "vSAN", "存储", "维护模式"]
 params:
   original_url: "https://omom.cc:4433/?p=3980"

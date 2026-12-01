@@ -3,7 +3,7 @@ title: "如何从隔离的 vCenter HA 节点恢复"
 date: 2021-10-25T17:20:08
 lastmod: 2021-10-25T17:22:01
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "HA", "SSH", "vcsa", "快照"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2076"

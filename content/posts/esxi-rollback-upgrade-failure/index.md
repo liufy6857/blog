@@ -2,7 +2,7 @@
 title: "ESXi恢复之前版本或者升级失败进行回滚动作"
 date: 2021-11-23T10:59:10
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "esxi", "回滚", "恢复", "版本"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2164"

@@ -2,7 +2,7 @@
 title: "NSX-T路由逻辑介绍"
 date: 2024-12-25T16:37:39
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "虚拟化", "NSXT", "交换", "路由"]
 params:
   original_url: "https://omom.cc:4433/?p=4045"

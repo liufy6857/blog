@@ -2,7 +2,7 @@
 title: "Common Ports"
 date: 2022-03-22T10:46:21
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "端口"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2226"

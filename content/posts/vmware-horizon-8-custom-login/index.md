@@ -2,7 +2,7 @@
 title: "VMware Horizo​​n 8：自定义登录页面"
 date: 2021-12-02T15:45:40
 categories:
-  - "虚拟桌面"
+  - "virtual-desktop"
 tags: ["虚拟化", "Horiozn", "View", "登陆界面", "自定义", "虚拟桌面"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2171"

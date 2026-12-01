@@ -3,7 +3,7 @@ title: "VMware 兼容性查询使用说明"
 date: 2023-09-01T15:20:40
 lastmod: 2024-01-30T11:11:16
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "esxi", "VMware", "兼容性", "硬件", "网卡"]
 params:
   original_url: "https://omom.cc:4433/?p=3047"

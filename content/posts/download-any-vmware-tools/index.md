@@ -2,7 +2,7 @@
 title: "下载任何版本的 VMWare Tools"
 date: 2023-07-17T14:32:31
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "esxi", "vmtools", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=2975"

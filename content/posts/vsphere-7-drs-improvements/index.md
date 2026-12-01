@@ -3,7 +3,7 @@ title: "vSphere 7 –改进的DRS"
 date: 2020-05-20T06:20:58
 lastmod: 2023-09-04T14:57:09
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "DRS", "VMware", "资源均衡"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=541"

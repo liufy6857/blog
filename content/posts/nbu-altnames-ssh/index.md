@@ -3,7 +3,7 @@ title: "覆盖NBU安全策略，SSH到控制台"
 date: 2025-07-14T16:04:31
 lastmod: 2025-10-31T15:01:14
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["备份", "NBU"]
 params:
   original_url: "https://omom.cc:4433/?p=4197"

@@ -3,7 +3,7 @@ title: "快照的逻辑"
 date: 2024-08-29T15:26:46
 lastmod: 2024-08-29T15:30:00
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "vmdk", "快照", "磁盘"]
 params:
   original_url: "https://omom.cc:4433/?p=3902"

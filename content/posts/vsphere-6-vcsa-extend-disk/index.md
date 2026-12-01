@@ -2,7 +2,7 @@
 title: "增加 vSphere 6.0 中 VMware vCenter Server Appliance 的磁盘空间"
 date: 2020-06-10T07:08:05
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=597"

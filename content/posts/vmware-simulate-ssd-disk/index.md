@@ -3,7 +3,7 @@ title: "在 VMware 环境中模拟 SSD 虚拟磁盘"
 date: 2023-10-23T09:18:20
 lastmod: 2023-10-23T11:08:42
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "esxcli", "esxi", "ISCSI", "SSD", "vm", "vsphere", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=3399"

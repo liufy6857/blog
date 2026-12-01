@@ -3,7 +3,7 @@ title: "重置VCF的 Cloud Builder以便再次使用"
 date: 2024-07-30T15:03:14
 lastmod: 2024-07-30T15:03:37
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["未分类", "虚拟化", "SDDC", "VCF", "VMware"]
 params:
   original_url: "https://omom.cc:4433/?p=3858"

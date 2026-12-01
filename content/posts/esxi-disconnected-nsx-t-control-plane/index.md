@@ -2,7 +2,7 @@
 title: "ESXi 显示断开与 NSX-T 控制器平面的连接"
 date: 2025-01-20T14:59:59
 categories:
-  - "网络"
+  - "network"
 tags: ["虚拟化", "NSX"]
 params:
   original_url: "https://omom.cc:4433/?p=4146"

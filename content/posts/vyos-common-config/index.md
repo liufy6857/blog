@@ -3,7 +3,7 @@ title: "Vyos常用配置"
 date: 2026-04-09T09:47:37
 lastmod: 2026-04-09T09:50:14
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "vyos"]
 params:
   original_url: "https://omom.cc:4433/?p=4431"

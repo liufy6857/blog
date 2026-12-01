@@ -2,7 +2,7 @@
 title: "NSX Advanced Load Balancer 自动扩展"
 date: 2021-11-04T11:47:37
 categories:
-  - "网络"
+  - "network"
 tags: ["虚拟化", "ALB", "AVI", "BGP", "Load Balancer", "性能测试", "扩展"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2101"

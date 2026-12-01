@@ -2,7 +2,7 @@
 title: "在K8S中，flannel和calico的区别"
 date: 2025-10-21T09:38:45
 categories:
-  - "容器与云原生"
+  - "cloud-native"
 tags: ["kubernetes", "K8S", "容器", "网络"]
 params:
   original_url: "https://omom.cc:4433/?p=4386"

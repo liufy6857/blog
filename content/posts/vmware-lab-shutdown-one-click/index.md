@@ -2,7 +2,7 @@
 title: "一键关闭你的VMware实验环境"
 date: 2023-08-21T16:43:19
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "powershell", "关机", "脚本", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=3033"

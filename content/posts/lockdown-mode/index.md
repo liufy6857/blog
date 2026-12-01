@@ -2,7 +2,7 @@
 title: "Lockdown模式"
 date: 2024-08-29T16:19:13
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "DCUI"]
 params:
   original_url: "https://omom.cc:4433/?p=3930"

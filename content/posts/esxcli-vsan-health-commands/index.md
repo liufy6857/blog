@@ -2,7 +2,7 @@
 title: "有用的 esxcli VSAN 和对象运行状况命令"
 date: 2026-02-28T19:08:37
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "esxcli", "esxi", "vSAN"]
 params:
   original_url: "https://omom.cc:4433/?p=4429"

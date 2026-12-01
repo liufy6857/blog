@@ -3,7 +3,7 @@ title: "通过ansible自动化部署NSX-T 2.5.1"
 date: 2021-11-04T11:19:37
 lastmod: 2021-11-04T11:22:52
 categories:
-  - "网络"
+  - "network"
 tags: ["虚拟化", "ansible", "Github", "liunx", "NSX", "NSX-T", "ubuntu", "vc", "vCenter", "自动化部署"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2098"

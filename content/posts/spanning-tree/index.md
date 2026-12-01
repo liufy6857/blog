@@ -2,7 +2,7 @@
 title: "Spanning Tree"
 date: 2022-03-22T10:37:25
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "协议", "路由"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2222"

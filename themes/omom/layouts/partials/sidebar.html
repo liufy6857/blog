@@ -3,13 +3,13 @@
   {{- $heroCount := site.Params.heroCount | default 4 }}
   {{- $cats := slice }}
   {{- range $name, $ps := site.Taxonomies.categories }}
-    {{- $tp := site.GetPage (printf "/categories/%s" $name) }}{{ $disp := $name }}{{ with $tp }}{{ $disp = .Title }}{{ end }}
-    {{- $cats = $cats | append (dict "disp" $disp "url" $name "count" (len $ps)) }}
+    {{- $tp := site.GetPage (printf "/categories/%s" $name) }}{{ $disp := $name }}{{ with index hugo.Data.categories $name }}{{ with .name }}{{ $disp = . }}{{ end }}{{ end }}{{ $url := $name }}{{ with $tp }}{{ $url = .RelPermalink }}{{ end }}
+    {{- $cats = $cats | append (dict "disp" $disp "url" $url "count" (len $ps)) }}
   {{- end }}
   {{- $tags := slice }}
   {{- range $name, $ps := site.Taxonomies.tags }}
-    {{- $tp := site.GetPage (printf "/tags/%s" $name) }}{{ $disp := $name }}{{ with $tp }}{{ $disp = .Title }}{{ end }}
-    {{- $tags = $tags | append (dict "disp" $disp "url" $name "count" (len $ps)) }}
+    {{- $tp := site.GetPage (printf "/tags/%s" $name) }}{{ $disp := $name }}{{ with $tp }}{{ $disp = .Title }}{{ end }}{{ $url := $name }}{{ with $tp }}{{ $url = .RelPermalink }}{{ end }}
+    {{- $tags = $tags | append (dict "disp" $disp "url" $url "count" (len $ps)) }}
   {{- end }}
 
   {{/* 灵感漫游 */}}
@@ -59,7 +59,7 @@
     </div>
     <div class="tag-cloud">
       {{- range first 16 (sort $tags "count" "desc") }}
-      <a class="tag-chip" href="{{ (printf "/tags/%s/" (.url | urlize)) | relURL }}"><span>{{ .disp }}</span><span class="tag-chip-count">{{ .count }}</span></a>
+      <a class="tag-chip" href="{{ .url }}"><span>{{ .disp }}</span><span class="tag-chip-count">{{ .count }}</span></a>
       {{- end }}
     </div>
   </section>
@@ -76,7 +76,7 @@
     <ul class="channel-list">
       {{- range sort $cats "count" "desc" }}
       <li class="channel-item">
-        <a class="channel-link" href="{{ (printf "/categories/%s/" (.url | urlize)) | relURL }}">
+        <a class="channel-link" href="{{ .url }}">
           <span class="channel-name">{{ .disp }}</span>
           <span class="channel-count">{{ .count }}</span>
         </a>

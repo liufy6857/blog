@@ -3,7 +3,7 @@ title: "WordPress自动为文章添加最后修改时间"
 date: 2021-03-20T16:46:00
 lastmod: 2021-03-21T22:17:37
 categories:
-  - "建站与工具"
+  - "tools"
 tags: ["建站"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1908"

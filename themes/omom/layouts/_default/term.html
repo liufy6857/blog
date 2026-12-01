@@ -1,8 +1,9 @@
 {{- define "main" }}
+{{- $title := .Title }}{{ if eq .Data.Singular "category" }}{{ with index hugo.Data.categories (.Title | urlize) }}{{ with .name }}{{ $title = . }}{{ end }}{{ end }}{{ end }}
 <div class="container">
   <header class="page-head">
     <p class="page-eyebrow">{{ if eq .Data.Singular "tag" }}标签{{ else }}分类{{ end }}</p>
-    <h1 class="page-title">{{ .Title }}</h1>
+    <h1 class="page-title">{{ $title }}</h1>
     <p class="page-desc">共 {{ len .Pages }} 篇文章</p>
   </header>
   <div class="card-grid">

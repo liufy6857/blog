@@ -2,7 +2,7 @@
 title: "VMWare: Backup transport mode – good explaination"
 date: 2025-07-14T11:19:58
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["备份", "NBU"]
 params:
   original_url: "https://omom.cc:4433/?p=4193"

@@ -3,7 +3,7 @@ title: "RAID介绍"
 date: 2021-12-19T21:59:39
 lastmod: 2021-12-19T22:00:21
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["系统", "Raid"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2176"

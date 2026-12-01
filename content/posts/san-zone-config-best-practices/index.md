@@ -2,7 +2,7 @@
 title: "SAN交换机Zone配置详解及最佳实践"
 date: 2024-08-21T15:59:33
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "虚拟化", "SAN", "WWN", "Zone", "存储"]
 params:
   original_url: "https://omom.cc:4433/?p=3894"

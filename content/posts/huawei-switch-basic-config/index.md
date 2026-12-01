@@ -3,7 +3,7 @@ title: "华为交换机基础配置"
 date: 2025-10-09T10:40:55
 lastmod: 2025-10-17T10:51:52
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "VLAN"]
 params:
   original_url: "https://omom.cc:4433/?p=4377"

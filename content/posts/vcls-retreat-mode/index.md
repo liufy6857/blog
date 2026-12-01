@@ -2,7 +2,7 @@
 title: "vCLS 撤回模式"
 date: 2023-05-24T13:36:59
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["未分类", "DRS", "HA", "vCenter", "vCLS", "服务", "集群"]
 params:
   original_url: "https://omom.cc:4433/?p=2788"

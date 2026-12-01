@@ -2,7 +2,7 @@
 title: "BGP"
 date: 2022-03-22T10:11:25
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "BGP", "Cisco", "路由协议"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2210"

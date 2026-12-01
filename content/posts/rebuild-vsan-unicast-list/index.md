@@ -2,7 +2,7 @@
 title: "用命令重建vSAN主机的单播列表"
 date: 2023-10-30T16:13:49
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "vCenter", "VMware", "vSAN", "存储"]
 params:
   original_url: "https://omom.cc:4433/?p=3430"

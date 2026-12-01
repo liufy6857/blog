@@ -2,7 +2,7 @@
 title: "虚拟机内存机制"
 date: 2024-08-29T15:52:08
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "内存", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=3917"

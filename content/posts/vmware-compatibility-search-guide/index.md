@@ -2,7 +2,7 @@
 title: "VMWare 兼容性列表引导式搜索向导"
 date: 2023-07-17T14:42:59
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "esxi", "vCenter", "VMware", "兼容性"]
 params:
   original_url: "https://omom.cc:4433/?p=2982"

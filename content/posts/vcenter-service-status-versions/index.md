@@ -2,7 +2,7 @@
 title: "多个版本vCenter 服务启动状态"
 date: 2024-05-20T20:12:18
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "vCenter", "vcsa", "服务"]
 params:
   original_url: "https://omom.cc:4433/?p=3787"

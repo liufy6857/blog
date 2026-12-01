@@ -3,7 +3,7 @@ title: "KMS在线激活Win11 \/ 10 \/ 8 \/ 7和Office \/ Visio \/ Project 2021~2
 date: 2024-09-23T10:44:21
 lastmod: 2024-09-23T10:48:07
 categories:
-  - "系统与Linux"
+  - "linux"
 tags: ["未分类"]
 params:
   original_url: "https://omom.cc:4433/?p=3953"

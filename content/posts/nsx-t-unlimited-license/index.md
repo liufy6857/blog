@@ -3,7 +3,7 @@ title: "NSX-T 全功能可用、无限制 许可证"
 date: 2023-11-10T14:21:12
 lastmod: 2023-11-10T14:26:45
 categories:
-  - "网络"
+  - "network"
 tags: ["虚拟化", "key", "NSX", "许可证"]
 params:
   original_url: "https://omom.cc:4433/?p=3554"

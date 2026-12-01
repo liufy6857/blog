@@ -2,7 +2,7 @@
 title: "取消“删除快照”任务。"
 date: 2024-01-22T10:58:04
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "vim-cmd", "任务", "快照", "整合", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=3647"

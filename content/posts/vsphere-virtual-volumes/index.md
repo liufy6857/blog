@@ -2,7 +2,7 @@
 title: "关于vSphere Virtual Volumes"
 date: 2024-08-29T16:16:15
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "VVOL"]
 params:
   original_url: "https://omom.cc:4433/?p=3928"

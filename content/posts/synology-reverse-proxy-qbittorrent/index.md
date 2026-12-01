@@ -2,7 +2,7 @@
 title: "群晖反向代qBittorrent使用域名不能访问"
 date: 2024-05-09T11:02:18
 categories:
-  - "NAS与家庭"
+  - "nas"
 tags: ["群晖", "下载"]
 params:
   original_url: "https://omom.cc:4433/?p=3769"

@@ -3,7 +3,7 @@ title: "Esxi通过命令行查询VID，DID"
 date: 2020-04-15T10:08:30
 lastmod: 2021-03-22T22:44:27
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=237"

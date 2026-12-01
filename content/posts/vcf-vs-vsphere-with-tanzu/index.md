@@ -2,7 +2,7 @@
 title: "VCF With Tanzu 和 vSphere With Tanzu 区别"
 date: 2023-05-09T10:36:01
 categories:
-  - "容器与云原生"
+  - "cloud-native"
 tags: ["虚拟化", "Tanzu", "VCF", "vsphere"]
 params:
   original_url: "https://omom.cc:4433/?p=2769"

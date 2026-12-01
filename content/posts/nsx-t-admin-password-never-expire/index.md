@@ -3,7 +3,7 @@ title: "NSX-T 3.0.0 admin 账号密码过期，设置密码不过期"
 date: 2021-04-02T23:04:16
 lastmod: 2021-04-02T23:04:43
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "NSXT", "密码过期"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1949"

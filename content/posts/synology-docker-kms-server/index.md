@@ -3,7 +3,7 @@ title: "群晖Docker应用——搭建KMS服务器"
 date: 2021-11-15T15:48:46
 lastmod: 2021-12-22T16:10:21
 categories:
-  - "容器与云原生"
+  - "cloud-native"
 tags: ["群晖", "Docker", "KMS", "容器", "激活"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2159"

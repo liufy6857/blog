@@ -2,7 +2,7 @@
 title: "NAT"
 date: 2022-03-22T10:58:48
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "NAT", "地址转换"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2233"

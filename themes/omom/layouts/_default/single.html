@@ -1,16 +1,18 @@
 {{- define "main" }}
-{{- $cat := index .Params.categories 0 }}
 {{- $isPost := eq .Type "posts" }}
+{{- $cat := "" }}{{ if $isPost }}{{ $cat = index .Params.categories 0 }}{{ end }}
+{{- $catPage := false }}{{ if $isPost }}{{ $catPage = site.GetPage (printf "/categories/%s" $cat) }}{{ end }}
+{{- $catName := $cat }}{{ if $isPost }}{{ with index hugo.Data.categories $cat }}{{ with .name }}{{ $catName = . }}{{ end }}{{ end }}{{ end }}
 <div class="container container--article">
   <nav class="breadcrumb" aria-label="面包屑">
     <a href="{{ site.Home.RelPermalink }}">首页</a>
-    {{- if $isPost }}{{ with $cat }}<span class="breadcrumb-sep">/</span><a href="{{ (printf "/categories/%s/" (. | urlize)) | relURL }}">{{ . }}</a>{{ end }}{{ end }}
+    {{- if $isPost }}{{ with $catPage }}<span class="breadcrumb-sep">/</span><a href="{{ .RelPermalink }}">{{ $catName }}</a>{{ end }}{{ end }}
     <span class="breadcrumb-sep">/</span><span>{{ .Title }}</span>
   </nav>
 
   <article class="article">
     <header class="article-head">
-      {{- if $isPost }}{{ with $cat }}<a class="article-cat" href="{{ (printf "/categories/%s/" (. | urlize)) | relURL }}">{{ . }}</a>{{ end }}{{ end }}
+      {{- if $isPost }}{{ with $catPage }}<a class="article-cat" href="{{ .RelPermalink }}">{{ $catName }}</a>{{ end }}{{ end }}
       <h1 class="article-title">{{ .Title }}</h1>
       {{- if $isPost }}
       <div class="article-meta">
@@ -32,7 +34,7 @@
     <footer class="article-footer">
       <span class="article-footer__label">标签</span>
       <div class="article-tags">
-        {{- range . }}<a class="tag-chip" href="{{ (printf "/tags/%s/" (. | urlize)) | relURL }}">{{ . }}</a>{{ end }}
+        {{- range . }}{{ $tag := . }}{{ with site.GetPage (printf "/tags/%s" ($tag | urlize)) }}<a class="tag-chip" href="{{ .RelPermalink }}">{{ $tag }}</a>{{ end }}{{ end }}
       </div>
     </footer>
     {{- end }}{{ end }}

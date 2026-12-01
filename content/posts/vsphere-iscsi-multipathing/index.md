@@ -2,7 +2,7 @@
 title: "VMware vSphere环境iSCSI配置多路径"
 date: 2024-12-25T16:13:08
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "虚拟化", "ISCSI", "VMware", "多路径", "存储"]
 params:
   original_url: "https://omom.cc:4433/?p=4039"

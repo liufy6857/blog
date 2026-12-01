@@ -3,7 +3,7 @@ title: "ipconfig"
 date: 2024-11-25T10:39:44
 lastmod: 2024-11-25T10:43:58
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "IP", "ipconfig", "数据包", "端口"]
 params:
   original_url: "https://omom.cc:4433/?p=4006"

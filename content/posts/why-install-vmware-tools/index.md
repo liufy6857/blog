@@ -2,7 +2,7 @@
 title: "为什么要安装VMware Tools？"
 date: 2024-08-29T15:29:09
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "vmtools", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=3904"

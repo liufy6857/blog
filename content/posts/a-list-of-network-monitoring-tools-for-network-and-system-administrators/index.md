@@ -2,7 +2,7 @@
 title: "A List of Network Monitoring Tools for Network and System Administrators"
 date: 2023-11-27T12:16:08
 categories:
-  - "网络"
+  - "network"
 tags: ["系统", "网络", "工具", "开源", "扫描", "检查", "检测", "监控", "端口"]
 params:
   original_url: "https://omom.cc:4433/?p=3590"

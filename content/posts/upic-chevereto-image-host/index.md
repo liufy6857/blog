@@ -3,7 +3,7 @@ title: "uPic 图床配置教程 - Chevereto"
 date: 2021-11-13T15:34:19
 lastmod: 2021-11-13T15:35:55
 categories:
-  - "建站与工具"
+  - "tools"
 tags: ["其他", "Chevereto", "URL", "图床", "图片"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2154"

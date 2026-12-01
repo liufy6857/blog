@@ -3,7 +3,7 @@ title: "VMware虚拟机的3种快照模式区别"
 date: 2025-01-10T15:48:15
 lastmod: 2025-01-10T15:52:49
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "快照"]
 params:
   original_url: "https://omom.cc:4433/?p=4128"

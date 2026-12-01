@@ -2,7 +2,7 @@
 title: "如何申请 vSphere with Tanzu 试用"
 date: 2021-11-04T10:42:13
 categories:
-  - "容器与云原生"
+  - "cloud-native"
 tags: ["虚拟化", "K8S", "Kubernetes", "Tanzu", "VMware", "vsphere"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2095"

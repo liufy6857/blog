@@ -3,7 +3,7 @@ title: "Brocade SAN交换机porterrshow命令输出信息详细解释"
 date: 2020-06-05T10:01:01
 lastmod: 2021-03-01T16:38:05
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "Brocade", "交换机", "存储"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=584"

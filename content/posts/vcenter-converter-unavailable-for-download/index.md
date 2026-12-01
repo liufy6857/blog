@@ -2,7 +2,7 @@
 title: "vCenter Converter Unavailable for Download"
 date: 2022-08-11T14:40:59
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "converter", "P2V", "vCenter", "迁移"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2251"

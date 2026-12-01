@@ -2,7 +2,7 @@
 title: "F5 收购 NGINX"
 date: 2021-03-31T10:19:50
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "AVI", "NGINX", "反向代理", "负载均衡"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1943"

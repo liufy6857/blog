@@ -3,7 +3,7 @@ title: "网络基础学习框架"
 date: 2025-09-28T09:44:19
 lastmod: 2025-10-17T10:53:06
 categories:
-  - "网络"
+  - "network"
 tags: ["网络"]
 params:
   original_url: "https://omom.cc:4433/?p=4358"

@@ -1,7 +1,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+  {{- $title := .Title }}{{ if eq .Data.Singular "category" }}{{ with index hugo.Data.categories (.Title | urlize) }}{{ with .name }}{{ $title = . }}{{ end }}{{ end }}{{ end }}
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $title }} | {{ site.Title }}{{ end }}</title>
   {{- $desc := or .Description .Summary site.Params.description }}
   <meta name="description" content="{{ $desc | plainify | truncate 160 }}">
   <meta name="author" content="{{ site.Params.author | default site.Title }}">
@@ -14,13 +15,13 @@
 
   {{/* Open Graph / Twitter */}}
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
-  <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $title }}{{ end }}">
   <meta property="og:description" content="{{ $desc | plainify | truncate 160 }}">
   <meta property="og:url" content="{{ $canonical }}">
   <meta property="og:site_name" content="{{ site.Title }}">
   <meta property="og:image" content="{{ "images/og-image.svg" | relURL | absURL }}">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+  <meta name="twitter:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $title }}{{ end }}">
 
   <script>
     (function () {

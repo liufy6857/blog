@@ -2,7 +2,7 @@
 title: "VSPHERE STANDARD SWITCHES CDP E LLDP"
 date: 2023-08-21T16:02:13
 categories:
-  - "网络"
+  - "network"
 tags: ["虚拟化"]
 params:
   original_url: "https://omom.cc:4433/?p=3023"

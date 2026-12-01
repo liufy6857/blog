@@ -2,7 +2,7 @@
 title: "VID、DID、SID\/SSID、SVID都是些什么东西"
 date: 2023-09-01T15:10:56
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["系统", "虚拟化", "兼容性", "硬件", "设备"]
 params:
   original_url: "https://omom.cc:4433/?p=3048"

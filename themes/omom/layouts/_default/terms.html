@@ -2,8 +2,9 @@
 {{- $plural := .Data.Plural }}
 {{- $terms := slice }}
 {{- range $name, $ps := .Data.Terms }}
-  {{- $tp := site.GetPage (printf "/%s/%s" $plural $name) }}{{ $disp := $name }}{{ with $tp }}{{ $disp = .Title }}{{ end }}
-  {{- $terms = $terms | append (dict "disp" $disp "url" $name "count" (len $ps)) }}
+  {{- $tp := site.GetPage (printf "/%s/%s" $plural $name) }}
+  {{- $disp := $name }}{{ if eq $plural "categories" }}{{ with index hugo.Data.categories $name }}{{ with .name }}{{ $disp = . }}{{ end }}{{ end }}{{ else }}{{ with $tp }}{{ $disp = .Title }}{{ end }}{{ end }}{{ $url := $name }}{{ with $tp }}{{ $url = .RelPermalink }}{{ end }}
+  {{- $terms = $terms | append (dict "disp" $disp "url" $url "count" (len $ps)) }}
 {{- end }}
 <div class="container">
   <header class="page-head">
@@ -12,7 +13,7 @@
   </header>
   <div class="terms-cloud">
     {{- range sort $terms "count" "desc" }}
-    <a class="term-chip" href="{{ (printf "/%s/%s/" $plural (.url | urlize)) | relURL }}">
+    <a class="term-chip" href="{{ .url }}">
       <span class="term-chip-name">{{ .disp }}</span>
       <span class="term-chip-count">{{ .count }}</span>
     </a>

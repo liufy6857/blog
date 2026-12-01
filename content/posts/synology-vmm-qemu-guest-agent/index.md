@@ -2,7 +2,7 @@
 title: "群晖套件 Virtual Machine Manager 中的虚拟机安装 QEMU Guest Agent"
 date: 2021-04-13T14:54:58
 categories:
-  - "NAS与家庭"
+  - "nas"
 tags: ["群晖", "虚拟机"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1957"

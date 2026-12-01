@@ -6,7 +6,8 @@
     <h3 class="card-title"><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
     <div class="card-meta">
       {{- $cat := index .Params.categories 0 }}
-      {{- with $cat }}<a class="card-topic" href="{{ (printf "/categories/%s/" (. | urlize)) | relURL }}">{{ . }}</a><span class="meta-sep">·</span>{{ end }}
+      {{- $catName := $cat }}{{ with index hugo.Data.categories $cat }}{{ with .name }}{{ $catName = . }}{{ end }}{{ end }}
+      {{- with site.GetPage (printf "/categories/%s" $cat) }}<a class="card-topic" href="{{ .RelPermalink }}">{{ $catName }}</a><span class="meta-sep">·</span>{{ end }}
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
       <span class="meta-sep">·</span>
       <span class="card-words" title="全文字数 {{ .WordCount }}">{{ .ReadingTime }} 分钟 · {{ .WordCount }} 字</span>

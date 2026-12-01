@@ -2,7 +2,7 @@
 title: "Cisco命名规则"
 date: 2020-06-05T09:54:08
 categories:
-  - "网络"
+  - "network"
 tags: ["虚拟化"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=582"

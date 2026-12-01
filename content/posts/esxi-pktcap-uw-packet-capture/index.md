@@ -2,7 +2,7 @@
 title: "ESXi主机上使用pktcap-uw进行抓包"
 date: 2024-05-21T15:02:26
 categories:
-  - "网络"
+  - "network"
 tags: ["虚拟化", "esxi", "pktcap-uw", "抓包", "数据包"]
 params:
   original_url: "https://omom.cc:4433/?p=3792"

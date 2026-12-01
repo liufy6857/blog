@@ -3,7 +3,7 @@ title: "K8s高频命令"
 date: 2025-11-21T09:57:24
 lastmod: 2025-11-21T09:57:25
 categories:
-  - "容器与云原生"
+  - "cloud-native"
 tags: ["kubernetes", "Docker", "K8S", "命令", "容器"]
 params:
   original_url: "https://omom.cc:4433/?p=4404"

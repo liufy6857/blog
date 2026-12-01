@@ -2,7 +2,7 @@
 title: "全新安装Windows 11 绕过TPM方法"
 date: 2023-05-09T09:26:47
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["系统", "TPM", "Windows11", "注册表"]
 params:
   original_url: "https://omom.cc:4433/?p=2705"

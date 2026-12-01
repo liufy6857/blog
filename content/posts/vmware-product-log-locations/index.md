@@ -2,7 +2,7 @@
 title: "VMware 产品的日志文件位置"
 date: 2023-05-15T11:38:30
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "VMware", "日志"]
 params:
   original_url: "https://omom.cc:4433/?p=2777"

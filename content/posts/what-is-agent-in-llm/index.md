@@ -2,7 +2,7 @@
 title: "什么是大模型中提到的Agent"
 date: 2025-03-11T16:20:04
 categories:
-  - "其他"
+  - "other"
 tags: ["其他", "AI", "大模型"]
 params:
   original_url: "https://omom.cc:4433/?p=4170"

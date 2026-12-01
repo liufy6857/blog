@@ -3,7 +3,7 @@ title: "mac下镜像飞速安装Homebrew教程"
 date: 2021-05-17T11:20:49
 lastmod: 2021-05-17T11:22:31
 categories:
-  - "系统与Linux"
+  - "linux"
 tags: ["系统", "Arm", "brew", "Homebrew", "Mac", "telnet"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1970"

@@ -2,7 +2,7 @@
 title: "VMware SDDC目录结构"
 date: 2023-05-06T16:34:51
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "SDDC", "VMware"]
 params:
   original_url: "https://omom.cc:4433/?p=2509"

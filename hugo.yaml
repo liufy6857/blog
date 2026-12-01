@@ -46,19 +46,21 @@ menu:
       name: 首页
       url: /
       weight: 1
+    # 注意:menu url 用相对路径(不带前导 /),配合 header.html 的 relURL 才会补上 /blog/ 子路径;
+    # 首页特殊:url 为 "/",在 header.html 里单独映射到 site.Home.RelPermalink。
     - identifier: archives
       name: 归档
-      url: /archives/
+      url: archives/
       weight: 10
     - identifier: categories
       name: 分类
-      url: /categories/
+      url: categories/
       weight: 20
     - identifier: tags
       name: 标签
-      url: /tags/
+      url: tags/
       weight: 30
     - identifier: about
       name: 关于
-      url: /about/
+      url: about/
       weight: 40

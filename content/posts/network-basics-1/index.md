@@ -3,7 +3,7 @@ title: "网络基础知识一"
 date: 2025-10-10T18:14:10
 lastmod: 2025-10-17T10:52:43
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "IP", "Mac", "VLAN"]
 params:
   original_url: "https://omom.cc:4433/?p=4366"

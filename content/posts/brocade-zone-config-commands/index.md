@@ -2,7 +2,7 @@
 title: "博科光纤交换机zone配置及常用命令"
 date: 2024-12-19T09:40:20
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "LUN", "SAN", "Zone", "光纤", "存储"]
 params:
   original_url: "https://omom.cc:4433/?p=4021"

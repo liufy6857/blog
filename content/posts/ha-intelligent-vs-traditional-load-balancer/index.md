@@ -3,7 +3,7 @@ title: "高可用性-智能负载均衡器与传统负载均衡器"
 date: 2021-03-20T14:48:12
 lastmod: 2021-03-20T14:50:14
 categories:
-  - "网络"
+  - "network"
 tags: ["网络", "NSX", "NSX-T", "负载均衡"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1896"

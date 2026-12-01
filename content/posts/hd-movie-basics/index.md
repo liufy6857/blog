@@ -3,7 +3,7 @@ title: "高清电影基础必备知识"
 date: 2022-02-06T15:35:30
 lastmod: 2022-02-06T15:36:36
 categories:
-  - "NAS与家庭"
+  - "nas"
 tags: ["生活", "4K", "枪版", "电影", "电视剧", "蓝光", "高清"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2187"

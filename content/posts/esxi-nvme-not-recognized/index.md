@@ -3,7 +3,7 @@ title: "ESXi无法识别NVME磁盘的原因及解决方式"
 date: 2025-12-22T15:52:50
 lastmod: 2025-12-22T15:57:45
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "esxi", "NVME", "SSD"]
 params:
   original_url: "https://omom.cc:4433/?p=4418"

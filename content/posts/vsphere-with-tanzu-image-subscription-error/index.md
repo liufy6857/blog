@@ -2,7 +2,7 @@
 title: "无法从 vSphere with Tanzu 的订阅内容库中提取映像，并显示错误“发生常规系统错误：HTTP 请求错误：无法对主机 wp-content.vmware.com 的 SSL 证书进行身份验证"
 date: 2024-07-24T16:14:09
 categories:
-  - "容器与云原生"
+  - "cloud-native"
 tags: ["虚拟化", "Docker", "Tanzu", "tkg"]
 params:
   original_url: "https://omom.cc:4433/?p=3852"

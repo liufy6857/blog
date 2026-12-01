@@ -2,7 +2,7 @@
 title: "Kubernetes log Pod"
 date: 2023-08-21T15:53:17
 categories:
-  - "容器与云原生"
+  - "cloud-native"
 tags: ["kubernetes", "K8S", "log", "pod", "容器", "日志"]
 params:
   original_url: "https://omom.cc:4433/?p=3016"

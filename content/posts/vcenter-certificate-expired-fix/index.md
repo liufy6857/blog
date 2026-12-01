@@ -3,7 +3,7 @@ title: "vCenter证书过期解决方法"
 date: 2023-10-18T10:15:40
 lastmod: 2023-10-18T10:20:38
 categories:
-  - "安全"
+  - "security"
 tags: ["虚拟化", "SSL", "vCenter", "证书"]
 params:
   original_url: "https://omom.cc:4433/?p=3360"

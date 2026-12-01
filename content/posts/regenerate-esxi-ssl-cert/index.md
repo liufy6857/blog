@@ -2,7 +2,7 @@
 title: "重新生成ESXi的SSL证书"
 date: 2024-07-31T14:44:58
 categories:
-  - "安全"
+  - "security"
 tags: ["虚拟化", "esxi", "SSL", "证书"]
 params:
   original_url: "https://omom.cc:4433/?p=3862"

@@ -3,7 +3,7 @@ title: "解决VMWARE：在数据存储区的当前状态下不允许执行该操
 date: 2021-04-16T17:02:29
 lastmod: 2021-04-16T17:16:05
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "VVOL", "存储", "虚拟机", "迁移"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=1965"

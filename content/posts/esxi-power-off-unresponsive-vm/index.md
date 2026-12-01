@@ -3,7 +3,7 @@ title: "在 ESXi 主机上关闭无响应的虚拟机电源"
 date: 2021-11-11T14:43:02
 lastmod: 2021-11-11T14:49:11
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "关机", "关闭电源", "无响应", "死机", "虚拟机"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2153"

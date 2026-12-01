@@ -3,7 +3,7 @@ title: "VMTools将淡出江湖"
 date: 2020-04-18T04:30:34
 lastmod: 2021-03-17T23:29:05
 categories:
-  - "虚拟化"
+  - "virtualization"
 tags: ["虚拟化", "vm", "vmtools", "虚拟机"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=295"

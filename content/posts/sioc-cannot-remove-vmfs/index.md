@@ -2,7 +2,7 @@
 title: "由于存储 I\/O 控制 （SIOC） 的原因，无法卸载\/删除 VMWare 中的 VMFS 数据存储"
 date: 2023-07-17T14:31:29
 categories:
-  - "存储与备份"
+  - "storage"
 tags: ["虚拟化", "esxi", "IO", "VMFS", "删除", "存储", "虚拟机"]
 params:
   original_url: "https://omom.cc:4433/?p=2973"

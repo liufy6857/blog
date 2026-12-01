@@ -2,7 +2,7 @@
 title: "Linux删除某一目录及其子目录下的同类型所有文件"
 date: 2023-01-08T12:34:14
 categories:
-  - "系统与Linux"
+  - "linux"
 tags: ["系统", "find", "liunx", "文件"]
 params:
   original_url: "https://blog.virtualvmw.com:9043/?p=2329"
