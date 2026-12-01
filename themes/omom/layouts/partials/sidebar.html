@@ -2,9 +2,15 @@
   {{- $pages := where site.RegularPages "Type" "posts" }}
   {{- $heroCount := site.Params.heroCount | default 4 }}
   {{- $cats := slice }}
-  {{- range $name, $ps := site.Taxonomies.categories }}{{ $cats = $cats | append (dict "name" $name "count" (len $ps)) }}{{ end }}
+  {{- range $name, $ps := site.Taxonomies.categories }}
+    {{- $tp := site.GetPage (printf "/categories/%s" $name) }}{{ $disp := $name }}{{ with $tp }}{{ $disp = .Title }}{{ end }}
+    {{- $cats = $cats | append (dict "disp" $disp "url" $name "count" (len $ps)) }}
+  {{- end }}
   {{- $tags := slice }}
-  {{- range $name, $ps := site.Taxonomies.tags }}{{ $tags = $tags | append (dict "name" $name "count" (len $ps)) }}{{ end }}
+  {{- range $name, $ps := site.Taxonomies.tags }}
+    {{- $tp := site.GetPage (printf "/tags/%s" $name) }}{{ $disp := $name }}{{ with $tp }}{{ $disp = .Title }}{{ end }}
+    {{- $tags = $tags | append (dict "disp" $disp "url" $name "count" (len $ps)) }}
+  {{- end }}
 
   {{/* 灵感漫游 */}}
   <section class="rail-card rail-card--discovery">
@@ -53,7 +59,7 @@
     </div>
     <div class="tag-cloud">
       {{- range first 16 (sort $tags "count" "desc") }}
-      <a class="tag-chip" href="{{ (printf "/tags/%s/" (.name | urlize)) | relURL }}"><span>{{ .name }}</span><span class="tag-chip-count">{{ .count }}</span></a>
+      <a class="tag-chip" href="{{ (printf "/tags/%s/" (.url | urlize)) | relURL }}"><span>{{ .disp }}</span><span class="tag-chip-count">{{ .count }}</span></a>
       {{- end }}
     </div>
   </section>
@@ -70,8 +76,8 @@
     <ul class="channel-list">
       {{- range sort $cats "count" "desc" }}
       <li class="channel-item">
-        <a class="channel-link" href="{{ (printf "/categories/%s/" (.name | urlize)) | relURL }}">
-          <span class="channel-name">{{ .name }}</span>
+        <a class="channel-link" href="{{ (printf "/categories/%s/" (.url | urlize)) | relURL }}">
+          <span class="channel-name">{{ .disp }}</span>
           <span class="channel-count">{{ .count }}</span>
         </a>
       </li>

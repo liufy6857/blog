@@ -1,7 +1,10 @@
 {{- define "main" }}
 {{- $plural := .Data.Plural }}
 {{- $terms := slice }}
-{{- range $name, $ps := .Data.Terms }}{{ $terms = $terms | append (dict "name" $name "count" (len $ps)) }}{{ end }}
+{{- range $name, $ps := .Data.Terms }}
+  {{- $tp := site.GetPage (printf "/%s/%s" $plural $name) }}{{ $disp := $name }}{{ with $tp }}{{ $disp = .Title }}{{ end }}
+  {{- $terms = $terms | append (dict "disp" $disp "url" $name "count" (len $ps)) }}
+{{- end }}
 <div class="container">
   <header class="page-head">
     <h1 class="page-title">{{ .Title }}</h1>
@@ -9,8 +12,8 @@
   </header>
   <div class="terms-cloud">
     {{- range sort $terms "count" "desc" }}
-    <a class="term-chip" href="{{ (printf "/%s/%s/" $plural (.name | urlize)) | relURL }}">
-      <span class="term-chip-name">{{ .name }}</span>
+    <a class="term-chip" href="{{ (printf "/%s/%s/" $plural (.url | urlize)) | relURL }}">
+      <span class="term-chip-name">{{ .disp }}</span>
       <span class="term-chip-count">{{ .count }}</span>
     </a>
     {{- end }}
