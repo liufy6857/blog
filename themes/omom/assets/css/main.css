@@ -109,6 +109,7 @@ button { font-family: inherit; cursor: pointer; }
 .nav-link {
   position: relative; padding: 8px 13px; border-radius: 8px;
   font-size: .95rem; color: var(--text-muted); font-weight: 500;
+  white-space: nowrap; /* 菜单文字永不折成竖排 */
   transition: color .15s, background .15s;
 }
 .nav-link:hover { color: var(--text-strong); background: var(--bg-soft); }
@@ -567,6 +568,11 @@ button { font-family: inherit; cursor: pointer; }
   .layout { grid-template-columns: 1fr; }
   .rail { order: 2; }
   .card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .search-pill-text { display: none; } /* 搜索收成 🔍 / 图标，给菜单让位 */
+}
+@media (max-width: 840px) {
+  .brand-wordmark { display: none; } /* omom 折叠成只剩 logo */
+  .cta-button span { display: none; } /* 订阅收成图标 */
 }
 @media (max-width: 720px) {
   .header-inner { gap: 14px; }
