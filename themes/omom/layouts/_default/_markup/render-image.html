@@ -1,0 +1,5 @@
+{{- /* 图片渲染钩子：统一加懒加载 + 异步解码,避免长文里几十张截图一次性全下 */}}
+{{- $src := .Destination | safeURL }}
+{{- $alt := .PlainText | default "" }}
+{{- $title := .Title }}
+<img src="{{ $src }}"{{ with $alt }} alt="{{ . }}"{{ end }}{{ with $title }} title="{{ . }}"{{ end }} loading="lazy" decoding="async">
