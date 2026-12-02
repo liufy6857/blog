@@ -717,6 +717,29 @@ html { scroll-behavior: smooth; }
   .cat-grid { grid-template-columns: 1fr; }
 }
 
+/* ==========================================================================
+   关于页
+   ========================================================================== */
+.about-prose { max-width: 780px; margin: 0 auto; }
+.about-prose > p:first-of-type { font-size: 1.12rem; color: var(--text-strong); }
+
+.about-section { max-width: 780px; margin: 44px auto 0; }
+.about-section__title {
+  margin: 0 0 16px; font-size: 1.15rem; font-weight: 700;
+  color: var(--text-strong); border-left: 4px solid var(--accent); padding-left: 12px;
+}
+.channel-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.channel-chip {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 15px; border-radius: 999px; color: #fff; text-decoration: none;
+  font-size: .9rem; font-weight: 600;
+  background: linear-gradient(135deg, var(--cf), var(--ct));
+  box-shadow: var(--shadow-sm);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.channel-chip:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); color: #fff; }
+.channel-chip__count { font-size: .76rem; font-weight: 500; opacity: .85; }
+
 /* 尊重用户"减少动态效果"偏好 */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }

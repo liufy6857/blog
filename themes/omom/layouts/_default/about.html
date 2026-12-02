@@ -1,0 +1,50 @@
+{{- define "main" }}
+{{- $posts := where site.RegularPages "Type" "posts" }}
+{{- $total := len $posts }}
+{{- $cats := len site.Taxonomies.categories }}
+{{- $tags := len site.Taxonomies.tags }}
+{{- $words := 0 }}{{ range $posts }}{{ $words = add $words .WordCount }}{{ end }}
+{{- $asc := $posts.ByDate }}{{ $first := "" }}{{ with index $asc 0 }}{{ $first = .Date.Format "2006" }}{{ end }}
+{{- $showWords := lang.FormatNumberCustom 0 $words }}
+<div class="container">
+  <header class="cat-hero" style="--cf:#2563eb;--ct:#1e40af">
+    <div class="cat-hero__glow"></div>
+    <p class="cat-hero__eyebrow">About Omom</p>
+    <h1 class="cat-hero__title">{{ .Title }}</h1>
+    {{- with .Params.tagline }}<p class="cat-hero__desc">{{ . }}</p>{{ end }}
+    <div class="cat-hero__meta">
+      {{- with $first }}<span>始于 {{ . }} 年</span>{{ end }}
+      <span class="cat-hero__sep">·</span>
+      <span>{{ $total }} 篇文章</span>
+      <span class="cat-hero__sep">·</span>
+      <span>亲测可用</span>
+    </div>
+  </header>
+
+  <div class="stat-strip">
+    <div class="stat"><b class="stat__num">{{ $total }}</b><span class="stat__label">文章总数</span></div>
+    <div class="stat"><b class="stat__num">{{ $cats }}</b><span class="stat__label">内容分类</span></div>
+    <div class="stat"><b class="stat__num">{{ $tags }}</b><span class="stat__label">标签</span></div>
+    <div class="stat"><b class="stat__num">{{ $showWords }}</b><span class="stat__label">累计字数</span></div>
+  </div>
+
+  <div class="about-prose article-content">
+    {{ .Content }}
+  </div>
+
+  <section class="about-section">
+    <h2 class="about-section__title">内容频道</h2>
+    <div class="channel-chips">
+      {{- range $slug, $tax := site.Taxonomies.categories }}
+      {{- $name := $slug }}{{ $from := "#2563eb" }}{{ $to := "#1e40af" }}
+      {{- with index hugo.Data.categories $slug }}{{ with .name }}{{ $name = . }}{{ end }}{{ with .from }}{{ $from = . }}{{ end }}{{ with .to }}{{ $to = . }}{{ end }}{{ end }}
+      {{- with site.GetPage (printf "/categories/%s" $slug) }}
+      <a class="channel-chip" style="--cf:{{ $from }};--ct:{{ $to }}" href="{{ .RelPermalink }}">
+        <span>{{ $name }}</span><span class="channel-chip__count">{{ len $tax }} 篇</span>
+      </a>
+      {{- end }}
+      {{- end }}
+    </div>
+  </section>
+</div>
+{{- end }}
