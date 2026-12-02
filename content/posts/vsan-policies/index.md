@@ -4,7 +4,7 @@ date: 2023-05-24T13:18:29
 lastmod: 2023-05-24T13:19:58
 categories:
   - "storage"
-tags: ["虚拟化", "SPBM", "VMware", "vSAN", "存储", "策略", "软件定义"]
+tags: ["虚拟化", "VMware", "vSAN", "存储"]
 params:
 aliases:
   - "/posts/vsan-策略/"

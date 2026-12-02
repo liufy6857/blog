@@ -3,7 +3,7 @@ title: "vSphere 下借助 vDS 或 NSX 做端口镜像的方法"
 date: 2024-12-16T11:55:54
 categories:
   - "network"
-tags: ["虚拟化", "流量", "镜像"]
+tags: ["虚拟化", "流量"]
 params:
 aliases:
   - "/posts/vsphere-下借助-vds-或-nsx-做端口镜像的方法/"

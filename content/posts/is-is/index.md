@@ -3,7 +3,7 @@ title: "IS-IS"
 date: 2022-03-22T10:30:28
 categories:
   - "network"
-tags: ["网络", "Cisco", "IS-IS"]
+tags: ["网络", "Cisco"]
 
 ---
 ![IS-IS-1](/blog/images/2022/03/22/IS-IS__1.png)

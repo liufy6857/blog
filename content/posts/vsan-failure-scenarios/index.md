@@ -4,7 +4,7 @@ date: 2022-05-20T16:22:47
 lastmod: 2023-04-12T19:48:40
 categories:
   - "storage"
-tags: ["虚拟化", "vSAN", "vSAN故障", "分布式存储", "存储"]
+tags: ["虚拟化", "vSAN", "分布式存储", "存储"]
 params:
 aliases:
   - "/posts/vsan-故障场景/"

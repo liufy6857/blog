@@ -3,7 +3,7 @@ title: "关于VMware证书认证等级"
 date: 2024-08-29T15:45:24
 categories:
   - "security"
-tags: ["虚拟化", "VCAP", "VCP", "证书"]
+tags: ["虚拟化", "证书"]
 params:
 aliases:
   - "/posts/关于vmware证书认证等级/"

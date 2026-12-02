@@ -4,7 +4,7 @@ date: 2021-11-13T15:34:19
 lastmod: 2021-11-13T15:35:55
 categories:
   - "tools"
-tags: ["其他", "Chevereto", "URL", "图床", "图片"]
+tags: ["其他", "图床", "图片"]
 params:
 aliases:
   - "/posts/upic-图床配置教程-chevereto/"

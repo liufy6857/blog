@@ -4,7 +4,7 @@ date: 2025-11-06T10:44:33
 lastmod: 2025-11-07T13:48:39
 categories:
   - "storage"
-tags: ["备份", "air", "NBU", "slp"]
+tags: ["备份", "NBU"]
 params:
 aliases:
   - "/posts/查看nbu得air复制以及取消/"

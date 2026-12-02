@@ -3,7 +3,7 @@ title: "Lockdown模式"
 date: 2024-08-29T16:19:13
 categories:
   - "virtualization"
-tags: ["虚拟化", "DCUI"]
+tags: ["虚拟化"]
 params:
 aliases:
   - "/posts/lockdown模式/"

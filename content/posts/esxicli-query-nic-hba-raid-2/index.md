@@ -3,7 +3,7 @@ title: "使用ESXICLI命令查询，网卡，HBA，RIAD卡信息"
 date: 2023-05-24T15:30:46
 categories:
   - "storage"
-tags: ["虚拟化", "esxi", "hba", "Raid卡", "固件", "网卡", "驱动"]
+tags: ["虚拟化", "esxi", "hba", "固件", "网卡", "驱动"]
 params:
 aliases:
   - "/posts/使用esxicli命令查询-网卡-hba-riad卡信息/"

@@ -4,7 +4,7 @@ date: 2021-04-02T22:55:05
 lastmod: 2021-04-02T22:55:57
 categories:
   - "network"
-tags: ["网络", "esxcli", "NSXT", "root", "账户锁定"]
+tags: ["网络", "esxcli", "NSXT", "root"]
 params:
 aliases:
   - "/posts/nsx-t-edge和manager节点的管理员帐户被锁定/"

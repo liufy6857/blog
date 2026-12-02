@@ -3,7 +3,7 @@ title: "通过IIS实现AD帐号密码修改功能"
 date: 2023-05-09T09:14:55
 categories:
   - "security"
-tags: ["系统", "AD", "SSL", "域控", "密码"]
+tags: ["系统", "SSL", "密码"]
 params:
 aliases:
   - "/posts/通过iis实现ad帐号密码修改功能/"

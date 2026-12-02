@@ -3,7 +3,7 @@ title: "Dell Technologies 实验室 Hans On Labs"
 date: 2023-10-20T10:22:04
 categories:
   - "other"
-tags: ["其他", "Dell", "EMC", "实验"]
+tags: ["其他", "Dell", "EMC"]
 params:
 aliases:
   - "/posts/dell-technologies-实验室-hans-on-labs/"

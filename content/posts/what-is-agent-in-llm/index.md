@@ -3,7 +3,7 @@ title: "什么是大模型中提到的Agent"
 date: 2025-03-11T16:20:04
 categories:
   - "other"
-tags: ["其他", "AI", "大模型"]
+tags: ["其他"]
 params:
 aliases:
   - "/posts/什么是大模型中提到的agent/"

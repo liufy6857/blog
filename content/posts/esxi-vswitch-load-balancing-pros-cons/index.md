@@ -4,7 +4,7 @@ date: 2023-05-25T11:57:34
 lastmod: 2023-05-25T11:59:13
 categories:
   - "network"
-tags: ["虚拟化", "VMware", "vSwitc", "交换机", "负载均衡"]
+tags: ["虚拟化", "VMware", "交换机", "负载均衡"]
 params:
 aliases:
   - "/posts/esxi-vsphere-vswitch-负载平衡选项-优缺点/"

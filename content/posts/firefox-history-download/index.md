@@ -3,7 +3,7 @@ title: "火狐浏览器Firefox历史版本官方下载地址"
 date: 2024-11-25T10:27:40
 categories:
   - "tools"
-tags: ["其他", "浏览器", "火狐", "离线"]
+tags: ["其他", "浏览器", "离线"]
 params:
 aliases:
   - "/posts/火狐浏览器firefox历史版本官方下载地址/"

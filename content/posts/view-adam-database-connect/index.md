@@ -4,7 +4,7 @@ date: 2022-02-15T16:55:53
 lastmod: 2023-04-21T22:46:48
 categories:
   - "virtual-desktop"
-tags: ["虚拟化", "Horizon", "Horizon View", "View", "数据库", "虚拟桌面"]
+tags: ["虚拟化", "Horizon", "Horizon View", "View", "虚拟桌面"]
 params:
 aliases:
   - "/posts/连接到-view-adam-数据库/"

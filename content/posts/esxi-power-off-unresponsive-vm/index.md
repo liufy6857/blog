@@ -4,7 +4,7 @@ date: 2021-11-11T14:43:02
 lastmod: 2021-11-11T14:49:11
 categories:
   - "virtualization"
-tags: ["虚拟化", "关机", "关闭电源", "无响应", "死机", "虚拟机"]
+tags: ["虚拟化", "关机", "虚拟机"]
 params:
 aliases:
   - "/posts/在-esxi-主机上关闭无响应的虚拟机电源/"

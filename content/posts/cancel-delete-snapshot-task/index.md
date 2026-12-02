@@ -3,7 +3,7 @@ title: "取消“删除快照”任务。"
 date: 2024-01-22T10:58:04
 categories:
   - "storage"
-tags: ["虚拟化", "vim-cmd", "任务", "快照", "整合", "虚拟机"]
+tags: ["虚拟化", "vim-cmd", "快照", "虚拟机"]
 params:
 aliases:
   - "/posts/取消-删除快照-任务/"

@@ -3,7 +3,7 @@ title: "确定 View 连接服务器是独立连接服务器还是副本连接服
 date: 2023-07-17T14:27:16
 categories:
   - "virtual-desktop"
-tags: ["虚拟化", "CSV", "Horizon", "VMware", "注册表", "虚拟桌面"]
+tags: ["虚拟化", "Horizon", "VMware", "注册表", "虚拟桌面"]
 params:
 aliases:
   - "/posts/确定-view-连接服务器是独立连接服务器还是副本连接服务器/"

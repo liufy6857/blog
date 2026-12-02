@@ -4,7 +4,7 @@ date: 2021-02-18T12:50:11
 lastmod: 2021-03-20T15:20:35
 categories:
   - "network"
-tags: ["网络", "故障排除", "网络故障"]
+tags: ["网络", "故障排除"]
 params:
 aliases:
   - "/posts/科来网络故障诊断图/"

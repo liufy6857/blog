@@ -3,7 +3,7 @@ title: "VID、DID、SID\/SSID、SVID都是些什么东西"
 date: 2023-09-01T15:10:56
 categories:
   - "virtualization"
-tags: ["系统", "虚拟化", "兼容性", "硬件", "设备"]
+tags: ["系统", "虚拟化", "兼容性", "硬件"]
 params:
 aliases:
   - "/posts/vid-did-sid-ssid-svid都是些什么东西/"

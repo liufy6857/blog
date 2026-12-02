@@ -4,7 +4,7 @@ date: 2021-02-15T12:23:55
 lastmod: 2021-03-20T15:42:56
 categories:
   - "network"
-tags: ["网络", "OSI", "TCP/IP", "七层模型"]
+tags: ["网络", "OSI", "七层模型"]
 params:
 aliases:
   - "/posts/tcp-ip协议四层模型/"

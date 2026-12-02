@@ -3,7 +3,7 @@ title: "ESXi恢复之前版本或者升级失败进行回滚动作"
 date: 2021-11-23T10:59:10
 categories:
   - "storage"
-tags: ["虚拟化", "esxi", "回滚", "恢复", "版本"]
+tags: ["虚拟化", "esxi"]
 params:
 aliases:
   - "/posts/esxi恢复之前版本或者升级失败进行回滚动作/"

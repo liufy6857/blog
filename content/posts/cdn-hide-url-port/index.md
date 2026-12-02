@@ -4,7 +4,7 @@ date: 2021-03-10T10:24:26
 lastmod: 2021-03-10T10:24:27
 categories:
   - "network"
-tags: ["建站", "CDN", "DDNS", "DNS", "域名", "端口号"]
+tags: ["建站", "DDNS"]
 params:
 aliases:
   - "/posts/利用cdn隐藏url链接中的端口号/"

@@ -3,7 +3,7 @@ title: "一键关闭你的VMware实验环境"
 date: 2023-08-21T16:43:19
 categories:
   - "virtualization"
-tags: ["虚拟化", "powershell", "关机", "脚本", "虚拟机"]
+tags: ["虚拟化", "powershell", "关机", "虚拟机"]
 params:
 aliases:
   - "/posts/一键关闭你的vmware实验环境/"

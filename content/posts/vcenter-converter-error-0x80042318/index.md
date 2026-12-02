@@ -3,7 +3,7 @@ title: "VMWare vCenter Converter 转换失败 Error code: 2147754776 (0x80042318
 date: 2021-08-26T10:18:43
 categories:
   - "virtualization"
-tags: ["虚拟化", "converter", "P2V", "失败", "注册表", "系统", "转换"]
+tags: ["虚拟化", "converter", "P2V", "注册表", "系统"]
 params:
 aliases:
   - "/posts/vmware-vcenter-converter-转换失败-error-code-2147754776-0x80042318/"

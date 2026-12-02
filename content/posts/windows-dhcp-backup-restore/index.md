@@ -3,7 +3,7 @@ title: "Windows DHCP备份还原命令"
 date: 2023-05-09T09:31:34
 categories:
   - "storage"
-tags: ["系统", "DHCP", "备份", "还原"]
+tags: ["系统", "备份"]
 params:
 aliases:
   - "/posts/windows-dhcp备份还原命令/"

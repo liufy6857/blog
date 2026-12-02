@@ -4,7 +4,7 @@ date: 2023-11-15T10:13:56
 lastmod: 2023-11-15T10:15:15
 categories:
   - "virtualization"
-tags: ["虚拟化", "HA", "vsphere", "优先级", "故障排除", "虚拟机"]
+tags: ["虚拟化", "HA", "vsphere", "故障排除", "虚拟机"]
 params:
 aliases:
   - "/posts/vsphere-ha-重新启动优先级/"

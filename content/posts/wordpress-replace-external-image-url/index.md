@@ -4,7 +4,7 @@ date: 2023-04-13T14:07:03
 lastmod: 2023-04-13T14:07:47
 categories:
   - "tools"
-tags: ["建站", "图床", "外链", "链接"]
+tags: ["建站", "图床"]
 params:
 aliases:
   - "/posts/如何更改wordpress文章中的外链图床的网址/"

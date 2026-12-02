@@ -3,7 +3,7 @@ title: "使用esxtop查看vSphere各项关键性能监控指标"
 date: 2023-06-26T09:32:12
 categories:
   - "network"
-tags: ["虚拟化", "CPU", "esxi", "esxtop", "IO", "争用", "内存", "存储", "性能", "磁盘", "网络", "虚拟机", "资源"]
+tags: ["虚拟化", "CPU", "esxi", "IO", "内存", "存储", "性能", "磁盘", "网络", "虚拟机", "资源"]
 params:
 aliases:
   - "/posts/使用esxtop查看vsphere各项关键性能监控指标/"

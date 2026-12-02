@@ -3,7 +3,7 @@ title: "NSX-T路由逻辑介绍"
 date: 2024-12-25T16:37:39
 categories:
   - "network"
-tags: ["网络", "虚拟化", "NSXT", "交换", "路由"]
+tags: ["网络", "虚拟化", "NSXT", "路由"]
 params:
 aliases:
   - "/posts/nsx-t路由逻辑介绍/"

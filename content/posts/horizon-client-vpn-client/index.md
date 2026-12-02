@@ -3,7 +3,7 @@ title: "同时使用Horizon Client和VPN Client"
 date: 2023-08-21T16:13:17
 categories:
   - "virtual-desktop"
-tags: ["虚拟化", "UAG", "VDI", "VPN", "客户端", "注册表"]
+tags: ["虚拟化", "UAG", "VDI", "VPN", "注册表"]
 params:
 aliases:
   - "/posts/同时使用horizon-client和vpn-client/"

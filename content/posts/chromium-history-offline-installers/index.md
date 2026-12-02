@@ -3,7 +3,7 @@ title: "Chromium 历史版本离线安装包 - 下载方法"
 date: 2024-11-25T10:36:17
 categories:
   - "tools"
-tags: ["其他", "chrome", "浏览器", "离线", "谷歌"]
+tags: ["其他", "chrome", "浏览器", "离线"]
 params:
 aliases:
   - "/posts/chromium-历史版本离线安装包-下载方法/"

@@ -3,7 +3,7 @@ title: "Kubernetes log Pod"
 date: 2023-08-21T15:53:17
 categories:
   - "cloud-native"
-tags: ["kubernetes", "K8S", "log", "pod", "容器", "日志"]
+tags: ["kubernetes", "K8S", "pod", "容器", "日志"]
 
 ---
 查看POD的日志

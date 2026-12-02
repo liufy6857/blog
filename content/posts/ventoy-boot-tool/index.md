@@ -4,7 +4,7 @@ date: 2021-08-31T16:37:35
 lastmod: 2021-08-31T17:08:48
 categories:
   - "storage"
-tags: ["系统", "U盘", "ventoy", "Windows", "开源", "引导", "装系统"]
+tags: ["系统", "Windows", "开源"]
 params:
 aliases:
   - "/posts/超级好用的装机神器-ventoy/"

@@ -3,7 +3,7 @@ title: "ESXi 与 VC 的通信"
 date: 2024-08-29T16:20:46
 categories:
   - "virtualization"
-tags: ["虚拟化", "esxi", "vCenter", "vpxa", "vpxd"]
+tags: ["虚拟化", "esxi", "vCenter"]
 params:
 aliases:
   - "/posts/esxi-与-vc-的通信/"

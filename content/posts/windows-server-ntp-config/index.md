@@ -3,7 +3,7 @@ title: "在 Windows Server 2019\/2022 中配置 NTP 服务器"
 date: 2023-07-26T11:45:05
 categories:
   - "storage"
-tags: ["系统", "ntp", "Server", "Windows", "时间服务器", "服务器", "注册表"]
+tags: ["系统", "ntp", "Windows", "服务器", "注册表"]
 params:
 aliases:
   - "/posts/在-windows-server-2019-2022-中配置-ntp-服务器/"

@@ -4,7 +4,7 @@ date: 2024-12-25T15:43:23
 lastmod: 2024-12-25T15:44:15
 categories:
   - "virtualization"
-tags: ["虚拟化", "IP", "Mac", "python", "虚拟机"]
+tags: ["虚拟化", "IP", "Mac", "虚拟机"]
 params:
 aliases:
   - "/posts/vmware环境中根据虚拟机ip找寻所在esxi主机/"

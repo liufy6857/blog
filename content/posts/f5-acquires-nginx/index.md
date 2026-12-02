@@ -3,7 +3,7 @@ title: "F5 收购 NGINX"
 date: 2021-03-31T10:19:50
 categories:
   - "network"
-tags: ["网络", "AVI", "NGINX", "反向代理", "负载均衡"]
+tags: ["网络", "AVI", "反向代理", "负载均衡"]
 params:
 aliases:
   - "/posts/f5-收购-nginx/"

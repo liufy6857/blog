@@ -3,7 +3,7 @@ title: "群晖Docker应用——管理Docker的神器Portainer中文可视化面
 date: 2021-11-15T15:44:20
 categories:
   - "cloud-native"
-tags: ["群晖", "Docker", "Portainer", "容器", "面板"]
+tags: ["群晖", "Docker", "容器"]
 params:
 aliases:
   - "/posts/群晖docker应用-管理docker的神器portainer中文可视化面板/"

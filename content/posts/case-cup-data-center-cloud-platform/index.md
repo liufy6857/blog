@@ -4,7 +4,7 @@ date: 2023-01-16T15:50:12
 lastmod: 2023-04-15T22:11:47
 categories:
   - "virtualization"
-tags: ["虚拟化", "VMware", "案例", "项目"]
+tags: ["虚拟化", "VMware"]
 params:
 aliases:
   - "/posts/成功案例-石油大学-北京-数据中心云平台构建/"

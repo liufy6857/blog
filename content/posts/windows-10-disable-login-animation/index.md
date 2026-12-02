@@ -3,7 +3,7 @@ title: "如何在Windows 10上禁用第一个登录动画"
 date: 2023-08-21T16:29:38
 categories:
   - "storage"
-tags: ["系统", "虚拟化", "Windows", "优化", "开机"]
+tags: ["系统", "虚拟化", "Windows", "开机"]
 params:
 aliases:
   - "/posts/如何在windows-10上禁用第一个登录动画/"

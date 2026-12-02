@@ -4,7 +4,7 @@ date: 2021-03-19T17:44:48
 lastmod: 2021-03-20T16:33:26
 categories:
   - "linux"
-tags: ["系统", "liunx", "文件", "时间戳"]
+tags: ["系统", "liunx", "文件"]
 params:
 aliases:
   - "/posts/linux如何查看文件的创建-修改时间/"

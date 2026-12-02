@@ -3,7 +3,7 @@ title: "Windows 11 外泄，视觉风格酷似 Windows 10X"
 date: 2021-06-16T16:34:22
 categories:
   - "storage"
-tags: ["系统", "Windows", "Windows 11", "微软"]
+tags: ["系统", "Windows"]
 params:
 aliases:
   - "/posts/windows-11-外泄-视觉风格酷似-windows-10x/"

@@ -4,7 +4,7 @@ date: 2023-09-21T15:55:40
 lastmod: 2023-09-21T15:58:14
 categories:
   - "virtual-desktop"
-tags: ["虚拟化", "appvolume", "Horizon", "VMware", "虚拟应用", "虚拟桌面"]
+tags: ["虚拟化", "Horizon", "VMware", "虚拟桌面"]
 params:
 aliases:
   - "/posts/安装和配置应用程序卷-4-x-管理器/"

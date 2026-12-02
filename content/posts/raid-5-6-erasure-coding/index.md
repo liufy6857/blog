@@ -3,7 +3,7 @@ title: "RAID 5 或 RAID 6 纠删码"
 date: 2023-05-24T13:48:43
 categories:
   - "storage"
-tags: ["未分类", "raid5", "raid6", "vSAN", "压缩", "去重"]
+tags: ["未分类", "vSAN", "去重"]
 params:
 aliases:
   - "/posts/raid-5-或-raid-6-纠删码/"

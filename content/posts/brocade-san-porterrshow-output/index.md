@@ -4,7 +4,7 @@ date: 2020-06-05T10:01:01
 lastmod: 2021-03-01T16:38:05
 categories:
   - "network"
-tags: ["网络", "Brocade", "交换机", "存储"]
+tags: ["网络", "交换机", "存储"]
 params:
 aliases:
   - "/posts/brocade-san交换机porterrshow命令输出信息详细解释/"

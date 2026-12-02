@@ -4,7 +4,7 @@ date: 2021-12-25T12:36:32
 lastmod: 2021-12-25T12:38:27
 categories:
   - "security"
-tags: ["系统", "虚拟化", "SHA1", "SHA2", "vmtools", "签名", "驱动"]
+tags: ["系统", "虚拟化", "vmtools", "驱动"]
 params:
 aliases:
   - "/posts/windows7签名问题无法安装vmware-tools解决方案/"

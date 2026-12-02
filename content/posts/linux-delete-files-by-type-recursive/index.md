@@ -3,7 +3,7 @@ title: "Linux删除某一目录及其子目录下的同类型所有文件"
 date: 2023-01-08T12:34:14
 categories:
   - "linux"
-tags: ["系统", "find", "liunx", "文件"]
+tags: ["系统", "liunx", "文件"]
 params:
 aliases:
   - "/posts/linux删除某一目录及其子目录下的同类型所有文件/"

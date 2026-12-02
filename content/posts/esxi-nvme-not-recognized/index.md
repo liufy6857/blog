@@ -4,7 +4,7 @@ date: 2025-12-22T15:52:50
 lastmod: 2025-12-22T15:57:45
 categories:
   - "storage"
-tags: ["虚拟化", "esxi", "NVME", "SSD"]
+tags: ["虚拟化", "esxi", "SSD"]
 params:
 aliases:
   - "/posts/esxi无法识别nvme磁盘的原因及解决方式/"

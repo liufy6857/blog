@@ -3,7 +3,7 @@ title: "使用 SCSI UNMAP 回收空间"
 date: 2023-05-24T13:40:25
 categories:
   - "storage"
-tags: ["虚拟化", "vSAN", "回收", "存储", "容量"]
+tags: ["虚拟化", "vSAN", "存储", "容量"]
 params:
 aliases:
   - "/posts/使用-scsi-unmap-回收空间/"

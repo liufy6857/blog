@@ -3,7 +3,7 @@ title: "ESXi中CPU调度机制"
 date: 2024-08-29T15:54:52
 categories:
   - "virtualization"
-tags: ["虚拟化", "CPU", "NUMA", "虚拟机", "调度"]
+tags: ["虚拟化", "CPU", "虚拟机"]
 params:
 aliases:
   - "/posts/esxi中cpu调度机制/"

@@ -3,7 +3,7 @@ title: "VCSA开启winscp"
 date: 2023-05-24T17:13:05
 categories:
   - "virtualization"
-tags: ["虚拟化", "shell", "SSH", "vCenter", "vcsa"]
+tags: ["虚拟化", "SSH", "vCenter", "vcsa"]
 params:
 aliases:
   - "/posts/vcsa开启winscp/"

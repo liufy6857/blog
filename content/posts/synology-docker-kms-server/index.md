@@ -4,7 +4,7 @@ date: 2021-11-15T15:48:46
 lastmod: 2021-12-22T16:10:21
 categories:
   - "cloud-native"
-tags: ["群晖", "Docker", "KMS", "容器", "激活"]
+tags: ["群晖", "Docker", "容器"]
 params:
 aliases:
   - "/posts/群晖docker应用-搭建kms服务器/"

@@ -4,7 +4,7 @@ date: 2023-08-21T15:55:55
 lastmod: 2023-08-21T16:00:10
 categories:
   - "virtualization"
-tags: ["虚拟化", "CPU", "esxi", "pcpu", "vcpu"]
+tags: ["虚拟化", "CPU", "esxi", "vcpu"]
 params:
 aliases:
   - "/posts/vcpu和pcpu比率/"

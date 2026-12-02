@@ -3,7 +3,7 @@ title: "vmware horizon 7 桌面池无法删除或者一直卡在删除界面问�
 date: 2024-05-22T09:44:51
 categories:
   - "virtual-desktop"
-tags: ["虚拟化", "Horizon", "VMware", "云桌面", "桌面池", "虚拟桌面"]
+tags: ["虚拟化", "Horizon", "VMware", "虚拟桌面"]
 params:
 aliases:
   - "/posts/vmware-horizon-7-桌面池无法删除或者一直卡在删除界面问题解决方法/"

@@ -4,7 +4,7 @@ date: 2021-05-17T11:20:49
 lastmod: 2021-05-17T11:22:31
 categories:
   - "linux"
-tags: ["系统", "Arm", "brew", "Homebrew", "Mac", "telnet"]
+tags: ["系统", "Mac"]
 params:
 aliases:
   - "/posts/mac下镜像飞速安装homebrew教程/"

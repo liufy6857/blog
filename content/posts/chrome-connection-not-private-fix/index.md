@@ -3,7 +3,7 @@ title: "Chrome浏览器提示您的连接不是私密连接解决办法"
 date: 2021-06-29T11:09:12
 categories:
   - "security"
-tags: ["其他", "chrome", "Google", "SSL", "信任", "网站", "网页"]
+tags: ["其他", "chrome", "SSL"]
 params:
 aliases:
   - "/posts/chrome浏览器提示您的连接不是私密连接解决办法/"

@@ -3,7 +3,7 @@ title: "ESXi把硬盘当内存用？VMware 内存分层(Memory Tiering)"
 date: 2024-08-07T14:23:50
 categories:
   - "virtualization"
-tags: ["虚拟化", "esxi", "内存", "虚拟内存"]
+tags: ["虚拟化", "esxi", "内存"]
 params:
 aliases:
   - "/posts/esxi把硬盘当内存用-vmware-内存分层-memory-tiering/"

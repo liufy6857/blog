@@ -3,7 +3,7 @@ title: "在 VMware 中完全禁用时间同步"
 date: 2023-07-17T14:46:13
 categories:
   - "virtualization"
-tags: ["虚拟化", "ntp", "vsphere", "时间", "虚拟机"]
+tags: ["虚拟化", "ntp", "vsphere", "虚拟机"]
 params:
 aliases:
   - "/posts/在-vmware-中完全禁用时间同步/"

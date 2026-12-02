@@ -3,7 +3,7 @@ title: "macOS Big Sur M1机型，如何正确启用软件的系统扩展设置�
 date: 2021-11-08T13:52:50
 categories:
   - "storage"
-tags: ["系统", "Mac", "macOS", "扩展", "软件", "驱动"]
+tags: ["系统", "Mac", "扩展", "软件", "驱动"]
 params:
 aliases:
   - "/posts/macos-big-sur-m1机型-如何正确启用软件的系统扩展设置/"

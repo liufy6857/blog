@@ -4,7 +4,7 @@ date: 2022-02-06T15:35:30
 lastmod: 2022-02-06T15:36:36
 categories:
   - "nas"
-tags: ["生活", "4K", "枪版", "电影", "电视剧", "蓝光", "高清"]
+tags: ["生活"]
 params:
 aliases:
   - "/posts/高清电影基础必备知识/"

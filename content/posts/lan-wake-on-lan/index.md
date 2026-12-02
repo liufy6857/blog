@@ -3,7 +3,7 @@ title: "使用通过网络(LAN)唤醒 (WOL)"
 date: 2021-06-16T16:08:36
 categories:
   - "network"
-tags: ["系统", "WOL", "唤醒", "开机", "网络"]
+tags: ["系统", "开机", "网络"]
 params:
 aliases:
   - "/posts/使用通过网络-lan-唤醒-wol/"

@@ -4,7 +4,7 @@ date: 2023-11-06T17:47:19
 lastmod: 2023-11-06T18:00:15
 categories:
   - "network"
-tags: ["网络", "虚拟化", "HA", "主机", "数据", "脑裂", "集群"]
+tags: ["网络", "虚拟化", "HA", "数据", "集群"]
 params:
 aliases:
   - "/posts/脑裂的来龙去脉/"

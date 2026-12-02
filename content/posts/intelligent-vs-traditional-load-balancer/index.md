@@ -4,7 +4,7 @@ date: 2021-03-20T14:41:33
 lastmod: 2021-03-20T14:44:54
 categories:
   - "network"
-tags: ["网络", "AVI", "NSX", "弹性扩展", "负载均衡"]
+tags: ["网络", "AVI", "NSX", "负载均衡"]
 params:
 aliases:
   - "/posts/弹性-智能负载均衡器与传统负载均衡器/"

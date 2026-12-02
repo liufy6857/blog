@@ -4,7 +4,7 @@ date: 2022-03-14T16:30:48
 lastmod: 2022-03-14T16:32:49
 categories:
   - "virtualization"
-tags: ["虚拟化", "vExpert", "VMware", "VMware专家", "认证"]
+tags: ["虚拟化", "VMware"]
 params:
 aliases:
   - "/posts/vmware-vexpert-2022认证/"

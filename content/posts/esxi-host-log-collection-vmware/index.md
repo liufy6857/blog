@@ -4,7 +4,7 @@ date: 2021-04-16T15:32:40
 lastmod: 2023-04-21T22:43:57
 categories:
   - "virtualization"
-tags: ["虚拟化", "case", "VMware", "日志"]
+tags: ["虚拟化", "VMware", "日志"]
 params:
 aliases:
   - "/posts/esxi主机日志收集及上传给vmwarecase/"

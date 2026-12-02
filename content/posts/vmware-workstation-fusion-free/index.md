@@ -3,7 +3,7 @@ title: "VMware Workstation Pro 和 Fusion Pro 居然免费啦！"
 date: 2024-05-15T10:04:32
 categories:
   - "virtualization"
-tags: ["虚拟化", "VMware", "免费", "虚拟机"]
+tags: ["虚拟化", "VMware", "虚拟机"]
 params:
 aliases:
   - "/posts/vmware-workstation-pro-和-fusion-pro-居然免费啦/"

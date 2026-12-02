@@ -3,7 +3,7 @@ title: "虚拟机中磁盘格式，厚置备延迟置零、厚置备置零、Thi
 date: 2023-11-18T23:57:11
 categories:
   - "storage"
-tags: ["虚拟化", "厚置备", "磁盘", "精简制备", "虚拟机"]
+tags: ["虚拟化", "磁盘", "虚拟机"]
 params:
 aliases:
   - "/posts/虚拟机中磁盘格式-厚置备延迟置零-厚置备置零-thin-provision三个的区别/"

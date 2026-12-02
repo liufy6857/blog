@@ -3,7 +3,7 @@ title: "Broadcom to Acquire VMware for Approximately $61 Billion in Cash and Sto
 date: 2022-05-27T13:35:37
 categories:
   - "virtualization"
-tags: ["其他", "Broadcom", "VMware", "博通", "并购", "收购"]
+tags: ["其他", "VMware", "博通", "收购"]
 
 ---
 ![](/blog/images/2022/05/27/aq0Ine.jpg)

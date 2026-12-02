@@ -4,7 +4,7 @@ date: 2024-05-11T11:01:52
 lastmod: 2024-05-11T11:04:15
 categories:
   - "virtual-desktop"
-tags: ["虚拟化", "Horizon", "vdmadmin", "代理", "虚拟桌面"]
+tags: ["虚拟化", "Horizon", "代理", "虚拟桌面"]
 params:
 aliases:
   - "/posts/将虚拟机移除网卡后重新添加网卡-horizon控制台显示无法访问代理/"

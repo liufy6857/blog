@@ -3,7 +3,7 @@ title: "vSphere的网络"
 date: 2024-08-29T15:41:25
 categories:
   - "network"
-tags: ["网络", "虚拟化", "vMkernel", "虚拟交换机"]
+tags: ["网络", "虚拟化"]
 params:
 aliases:
   - "/posts/vsphere的网络/"

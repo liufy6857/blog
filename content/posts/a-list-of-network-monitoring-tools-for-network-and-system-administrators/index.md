@@ -3,7 +3,7 @@ title: "A List of Network Monitoring Tools for Network and System Administrators
 date: 2023-11-27T12:16:08
 categories:
   - "network"
-tags: ["系统", "网络", "工具", "开源", "扫描", "检查", "检测", "监控", "端口"]
+tags: ["系统", "网络", "开源", "端口"]
 
 ---
 ![](img_001.png)

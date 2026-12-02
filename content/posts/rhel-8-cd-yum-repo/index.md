@@ -4,7 +4,7 @@ date: 2025-09-05T09:46:28
 lastmod: 2025-09-05T09:47:29
 categories:
   - "linux"
-tags: ["系统", "CD", "liunx", "yum"]
+tags: ["系统", "liunx"]
 params:
 aliases:
   - "/posts/rhel-8配置光驱cd-yum源/"

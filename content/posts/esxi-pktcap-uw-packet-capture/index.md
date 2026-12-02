@@ -3,7 +3,7 @@ title: "ESXi主机上使用pktcap-uw进行抓包"
 date: 2024-05-21T15:02:26
 categories:
   - "network"
-tags: ["虚拟化", "esxi", "pktcap-uw", "抓包", "数据包"]
+tags: ["虚拟化", "esxi", "抓包", "数据包"]
 params:
 aliases:
   - "/posts/esxi主机上使用pktcap-uw进行抓包/"

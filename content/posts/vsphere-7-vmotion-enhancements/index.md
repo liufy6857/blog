@@ -4,7 +4,7 @@ date: 2020-05-14T13:54:30
 lastmod: 2021-03-27T02:21:57
 categories:
   - "virtualization"
-tags: ["虚拟化", "vmotion", "vsphere", "内存"]
+tags: ["虚拟化", "vsphere", "内存"]
 params:
 aliases:
   - "/posts/vsphere-7-vmotion增强功能/"

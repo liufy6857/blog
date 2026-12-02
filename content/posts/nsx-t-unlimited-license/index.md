@@ -4,7 +4,7 @@ date: 2023-11-10T14:21:12
 lastmod: 2023-11-10T14:26:45
 categories:
   - "network"
-tags: ["虚拟化", "key", "NSX", "许可证"]
+tags: ["虚拟化", "key", "NSX"]
 params:
 aliases:
   - "/posts/nsx-t-全功能可用-无限制-许可证/"

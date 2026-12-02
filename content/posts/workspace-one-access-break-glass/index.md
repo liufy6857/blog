@@ -4,7 +4,7 @@ date: 2023-09-15T14:34:45
 lastmod: 2023-09-15T14:35:38
 categories:
   - "virtual-desktop"
-tags: ["虚拟化", "Horizon", "vIDM", "ws1"]
+tags: ["虚拟化", "Horizon"]
 params:
 aliases:
   - "/posts/workspace-one-access-中启用-break-glass-url/"

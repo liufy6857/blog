@@ -4,7 +4,7 @@ date: 2021-04-02T11:44:19
 lastmod: 2021-04-02T11:43:53
 categories:
   - "network"
-tags: ["网络", "AVI", "F5", "反向代理", "负载均衡"]
+tags: ["网络", "AVI", "反向代理", "负载均衡"]
 params:
 aliases:
   - "/posts/vmware-收购-avi-networks/"

@@ -3,7 +3,7 @@ title: "NSX 3.0 发布分布式入侵检测功能"
 date: 2021-11-04T10:48:01
 categories:
   - "network"
-tags: ["虚拟化", "IDS", "IPS", "NSX", "VMware", "入侵检测", "安全", "虚拟机"]
+tags: ["虚拟化", "NSX", "VMware", "安全", "虚拟机"]
 params:
 aliases:
   - "/posts/nsx-3-0-发布分布式入侵检测功能/"

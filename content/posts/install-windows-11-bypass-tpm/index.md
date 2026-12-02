@@ -3,7 +3,7 @@ title: "全新安装Windows 11 绕过TPM方法"
 date: 2023-05-09T09:26:47
 categories:
   - "storage"
-tags: ["系统", "TPM", "Windows11", "注册表"]
+tags: ["系统", "注册表"]
 params:
 aliases:
   - "/posts/全新安装windows-11-绕过tpm方法/"

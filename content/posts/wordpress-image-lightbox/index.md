@@ -4,7 +4,7 @@ date: 2022-12-06T20:43:31
 lastmod: 2023-04-13T16:54:43
 categories:
   - "tools"
-tags: ["建站", "图片", "放大图片", "灯箱"]
+tags: ["建站", "图片"]
 params:
 aliases:
   - "/posts/在wordpress网站上添加图片点击放大效果/"

@@ -3,7 +3,7 @@ title: "将厚磁盘转换为精简配置"
 date: 2023-07-17T14:49:54
 categories:
   - "storage"
-tags: ["虚拟化", "vmdk", "磁盘模式", "虚拟机"]
+tags: ["虚拟化", "vmdk", "虚拟机"]
 params:
 aliases:
   - "/posts/将厚磁盘转换为精简配置/"

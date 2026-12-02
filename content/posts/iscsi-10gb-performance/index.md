@@ -3,7 +3,7 @@ title: "ISCSI 10GB 和性能"
 date: 2023-08-21T16:03:37
 categories:
   - "network"
-tags: ["网络", "群晖", "虚拟化", "ISCSI", "存储", "性能", "读写"]
+tags: ["网络", "群晖", "虚拟化", "ISCSI", "存储", "性能"]
 params:
 aliases:
   - "/posts/iscsi-10gb-和性能/"

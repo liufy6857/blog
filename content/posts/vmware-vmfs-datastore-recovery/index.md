@@ -4,7 +4,7 @@ date: 2023-05-09T10:13:05
 lastmod: 2023-05-09T10:14:11
 categories:
   - "storage"
-tags: ["虚拟化", "VMFS", "vsphere", "分区表", "存储"]
+tags: ["虚拟化", "VMFS", "vsphere", "存储"]
 params:
 aliases:
   - "/posts/vmware-vmfs数据存储恢复/"

@@ -4,7 +4,7 @@ date: 2024-04-22T22:11:03
 lastmod: 2024-04-22T22:15:29
 categories:
   - "nas"
-tags: ["建站", "群晖", "BT", "PT", "qb", "下载", "皮肤", "种子"]
+tags: ["建站", "群晖", "下载"]
 params:
 aliases:
   - "/posts/修改了qbittorrent-webui的皮肤悲剧了/"

@@ -3,7 +3,7 @@ title: "虚拟机中磁盘控制器"
 date: 2024-08-29T15:59:00
 categories:
   - "storage"
-tags: ["虚拟化", "SCSI", "磁盘"]
+tags: ["虚拟化", "磁盘"]
 params:
 aliases:
   - "/posts/虚拟机中磁盘控制器/"

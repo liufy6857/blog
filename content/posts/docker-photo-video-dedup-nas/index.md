@@ -3,7 +3,7 @@ title: "使用Docker部署一个用于照片、视频去重工具，全部NAS可
 date: 2025-01-23T11:08:35
 categories:
   - "cloud-native"
-tags: ["群晖", "Docker", "NAS", "去重", "图片", "视频"]
+tags: ["群晖", "Docker", "去重", "图片"]
 params:
 aliases:
   - "/posts/使用docker部署一个用于照片-视频去重工具-全部nas可用/"

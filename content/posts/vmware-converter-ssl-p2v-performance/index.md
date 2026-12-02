@@ -4,7 +4,7 @@ date: 2023-07-14T15:19:15
 lastmod: 2023-07-14T15:21:54
 categories:
   - "virtualization"
-tags: ["虚拟化", "P2V", "V2V", "vCenter", "迁移"]
+tags: ["虚拟化", "P2V", "vCenter", "迁移"]
 params:
 aliases:
   - "/posts/关闭-vmware-converter-standalone的ssl传输提高p2v的性能/"

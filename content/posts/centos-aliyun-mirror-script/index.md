@@ -3,7 +3,7 @@ title: "修改Centos源为阿里云源自动化脚本"
 date: 2025-11-08T19:18:49
 categories:
   - "linux"
-tags: ["系统", "Centos", "阿里云"]
+tags: ["系统", "阿里云"]
 params:
 aliases:
   - "/posts/修改centos源为阿里云源自动化脚本/"

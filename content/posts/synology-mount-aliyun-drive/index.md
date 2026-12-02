@@ -3,7 +3,7 @@ title: "群晖挂载阿里云网盘(威联通类似)"
 date: 2022-02-01T20:53:00
 categories:
   - "nas"
-tags: ["群晖", "webdav", "网盘", "阿里云"]
+tags: ["群晖", "阿里云"]
 params:
 aliases:
   - "/posts/群晖挂载阿里云网盘-威联通类似/"

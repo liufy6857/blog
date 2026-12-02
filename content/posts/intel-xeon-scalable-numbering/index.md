@@ -3,7 +3,7 @@ title: "英特尔® 至强®可扩展处理器编号和后缀"
 date: 2024-04-07T10:24:55
 categories:
   - "virtualization"
-tags: ["其他", "虚拟化", "CPU", "Intel", "命名"]
+tags: ["其他", "虚拟化", "CPU"]
 params:
 aliases:
   - "/posts/英特尔-至强-可扩展处理器编号和后缀/"

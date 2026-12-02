@@ -4,7 +4,7 @@ date: 2021-12-25T12:30:06
 lastmod: 2021-12-25T12:31:21
 categories:
   - "virtual-desktop"
-tags: ["虚拟化", "Agent", "Horizon", "Horizon View", "View", "安装失败", "虚拟桌面"]
+tags: ["虚拟化", "Horizon", "Horizon View", "View", "虚拟桌面"]
 params:
 aliases:
   - "/posts/在windows-7安装horizon-agent-7-12和7-13失败的解决方法/"

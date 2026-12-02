@@ -3,7 +3,7 @@ title: "虚拟桌面Horizon Client控制本地驱动器单项数据复制"
 date: 2022-03-28T11:28:08
 categories:
   - "virtual-desktop"
-tags: ["系统", "虚拟化", "单项传输", "数据", "虚拟桌面", "驱动器"]
+tags: ["系统", "虚拟化", "数据", "虚拟桌面"]
 params:
 aliases:
   - "/posts/虚拟桌面horizon-client控制本地驱动器单项数据复制/"

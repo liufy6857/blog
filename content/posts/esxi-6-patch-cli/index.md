@@ -3,7 +3,7 @@ title: "通过命令行给ESXi 6.x打补丁"
 date: 2023-05-09T10:22:34
 categories:
   - "virtualization"
-tags: ["虚拟化", "esxi", "zip", "升级", "补丁"]
+tags: ["虚拟化", "esxi", "升级", "补丁"]
 params:
 aliases:
   - "/posts/通过命令行给esxi-6-x打补丁/"

@@ -4,7 +4,7 @@ date: 2021-03-10T10:27:41
 lastmod: 2023-06-26T09:35:16
 categories:
   - "tools"
-tags: ["建站", "javascript", "代码", "效果"]
+tags: ["建站", "代码"]
 params:
 aliases:
   - "/posts/用javascript实现动态打字机效果/"

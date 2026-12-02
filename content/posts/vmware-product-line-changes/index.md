@@ -3,7 +3,7 @@ title: "VMware产品线和代理商的变化"
 date: 2024-03-14T11:09:24
 categories:
   - "security"
-tags: ["虚拟化", "VMware", "博通", "授权", "收购"]
+tags: ["虚拟化", "VMware", "博通", "收购"]
 params:
 aliases:
   - "/posts/vmware产品线和代理商的变化/"

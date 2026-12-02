@@ -3,7 +3,7 @@ title: "List of most common VMware ESXi SSH\/CLI commands"
 date: 2023-07-17T14:41:50
 categories:
   - "virtualization"
-tags: ["虚拟化", "esxcfg", "esxcli", "esxi", "vim-cmd", "命令行", "虚拟机"]
+tags: ["虚拟化", "esxcfg", "esxcli", "esxi", "vim-cmd", "虚拟机"]
 
 ---
 # List of most common VMware ESXi SSH/CLI commands

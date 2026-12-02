@@ -4,7 +4,7 @@ date: 2025-09-26T09:38:10
 lastmod: 2025-10-17T10:53:20
 categories:
   - "other"
-tags: ["弱电工程", "机房", "电力", "空调", "面积"]
+tags: []
 params:
 aliases:
   - "/posts/数据中心机房能耗计算方法/"

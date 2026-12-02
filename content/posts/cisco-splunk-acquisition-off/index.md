@@ -3,7 +3,7 @@ title: "传思科收购Splunk告吹 双方不再谈判"
 date: 2022-02-14T09:53:56
 categories:
   - "network"
-tags: ["其他", "系统", "网络", "Cisco", "Splunk", "收购", "新闻"]
+tags: ["其他", "系统", "网络", "Cisco", "收购", "新闻"]
 params:
 aliases:
   - "/posts/传思科收购splunk告吹-双方不再谈判/"

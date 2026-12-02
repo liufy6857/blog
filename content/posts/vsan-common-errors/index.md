@@ -3,7 +3,7 @@ title: "vSAN常见错误故障排错"
 date: 2021-08-03T11:53:16
 categories:
   - "storage"
-tags: ["虚拟化", "esxcli", "vSAN", "分布式存储", "对象存储", "故障排查"]
+tags: ["虚拟化", "esxcli", "vSAN", "分布式存储"]
 params:
 aliases:
   - "/posts/vsan常见错误故障排错/"

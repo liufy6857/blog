@@ -4,7 +4,7 @@ date: 2023-06-25T15:54:11
 lastmod: 2023-06-25T15:55:55
 categories:
   - "network"
-tags: ["网络", "虚拟化", "visio", "图标", "工程"]
+tags: ["网络", "虚拟化"]
 params:
 aliases:
   - "/posts/数据中心规划的-visio-模板/"

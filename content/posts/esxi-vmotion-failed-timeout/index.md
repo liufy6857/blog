@@ -3,7 +3,7 @@ title: "ESXi虚拟机vMotion失败：等待迁移数据超时"
 date: 2024-03-14T10:44:15
 categories:
   - "storage"
-tags: ["虚拟化", "存储", "存储迁移", "虚拟机", "迁移"]
+tags: ["虚拟化", "存储", "虚拟机", "迁移"]
 params:
 aliases:
   - "/posts/esxi虚拟机vmotion失败-等待迁移数据超时/"

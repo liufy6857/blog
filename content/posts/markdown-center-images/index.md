@@ -4,7 +4,7 @@ date: 2021-03-01T16:24:41
 lastmod: 2023-04-14T14:48:12
 categories:
   - "tools"
-tags: ["其他", "markdown", "图片", "居中"]
+tags: ["其他", "markdown", "图片"]
 params:
 aliases:
   - "/posts/markdown添加图片并居中/"

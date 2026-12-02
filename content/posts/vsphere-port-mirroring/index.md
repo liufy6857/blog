@@ -3,7 +3,7 @@ title: "VMware vSphere平台端口镜像"
 date: 2024-12-25T15:50:42
 categories:
   - "network"
-tags: ["网络", "虚拟化", "esxi", "抓包", "流量", "端口镜像"]
+tags: ["网络", "虚拟化", "esxi", "抓包", "流量"]
 params:
 aliases:
   - "/posts/vmware-vsphere平台端口镜像/"

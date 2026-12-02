@@ -4,7 +4,7 @@ date: 2021-11-04T11:19:37
 lastmod: 2021-11-04T11:22:52
 categories:
   - "network"
-tags: ["虚拟化", "ansible", "Github", "liunx", "NSX", "NSX-T", "ubuntu", "vc", "vCenter", "自动化部署"]
+tags: ["虚拟化", "liunx", "NSX", "NSX-T", "vCenter"]
 params:
 aliases:
   - "/posts/通过ansible自动化部署nsx-t-2-5-1/"

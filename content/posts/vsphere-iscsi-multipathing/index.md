@@ -3,7 +3,7 @@ title: "VMware vSphere环境iSCSI配置多路径"
 date: 2024-12-25T16:13:08
 categories:
   - "network"
-tags: ["网络", "虚拟化", "ISCSI", "VMware", "多路径", "存储"]
+tags: ["网络", "虚拟化", "ISCSI", "VMware", "存储"]
 params:
 aliases:
   - "/posts/vmware-vsphere环境iscsi配置多路径/"

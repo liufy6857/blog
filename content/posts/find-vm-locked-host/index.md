@@ -4,7 +4,7 @@ date: 2025-07-02T15:37:33
 lastmod: 2025-07-02T15:38:23
 categories:
   - "security"
-tags: ["虚拟化", "esxi", "lock", "vm", "锁定"]
+tags: ["虚拟化", "esxi", "vm"]
 params:
 aliases:
   - "/posts/查找虚拟机锁定的主机/"

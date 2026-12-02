@@ -3,7 +3,7 @@ title: "关于 Raw Device Mapping (RDM)"
 date: 2024-08-29T16:14:10
 categories:
   - "storage"
-tags: ["虚拟化", "RDM", "磁盘", "裸映射"]
+tags: ["虚拟化", "磁盘"]
 params:
 aliases:
   - "/posts/关于-raw-device-mapping-rdm/"

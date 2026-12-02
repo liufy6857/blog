@@ -3,7 +3,7 @@ title: "如何申请 vSphere with Tanzu 试用"
 date: 2021-11-04T10:42:13
 categories:
   - "cloud-native"
-tags: ["虚拟化", "K8S", "Kubernetes", "Tanzu", "VMware", "vsphere"]
+tags: ["虚拟化", "K8S", "kubernetes", "Tanzu", "VMware", "vsphere"]
 params:
 aliases:
   - "/posts/如何申请-vsphere-with-tanzu-试用/"
