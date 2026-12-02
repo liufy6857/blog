@@ -743,26 +743,28 @@ html { scroll-behavior: smooth; }
 }
 
 /* ==========================================================================
-   代码块(Chroma 语法高亮 + 行号 + 复制按钮)
+   代码块(Chroma 语法高亮 + 行号 + 复制按钮,亮/深自适应)
+   亮色=GitHub Light(#f7f7f7),深色=Dracula(#282a36);背景与 syntax.css 逐主题对应
    ========================================================================== */
 .article-content .highlight {
   position: relative; margin: 1.5em 0;
   border: 1px solid var(--border);
   border-radius: 12px; overflow: hidden;
   box-shadow: var(--shadow-sm);
-  background: #272822;
+  background: #f7f7f7;
 }
+[data-theme="dark"] .article-content .highlight { background: #282a36; }
 .article-content .highlight .chroma {
-  background: #272822; color: #f8f8f2;
-  overflow-x: auto;
+  background: transparent; overflow-x: auto;
 }
 /* 覆盖旧的浅色 pre/code 样式(适配 chroma 表格结构) */
 .article-content .highlight pre {
   margin: 0; padding: 16px 0;
   background: transparent; border: 0; border-radius: 0;
-  color: #f8f8f2; font-size: .875rem; line-height: 1.7;
+  color: #24292f; font-size: .875rem; line-height: 1.7;
   tab-size: 4;
 }
+[data-theme="dark"] .article-content .highlight pre { color: #f8f8f2; }
 .article-content .highlight pre code {
   background: none; border: 0; padding: 0;
   color: inherit; font-size: inherit;
@@ -771,9 +773,13 @@ html { scroll-behavior: smooth; }
 .article-content .highlight .lntd { vertical-align: top; padding: 0; }
 .article-content .highlight .lntd:first-child {
   padding-right: 12px; text-align: right;
-  color: #7f7f7f; background: rgba(0,0,0,.16);
-  border-right: 1px solid rgba(255,255,255,.07);
+  background: rgba(0,0,0,.045);
+  border-right: 1px solid rgba(0,0,0,.08);
   -webkit-user-select: none; user-select: none;
+}
+[data-theme="dark"] .article-content .highlight .lntd:first-child {
+  background: rgba(255,255,255,.03);
+  border-right: 1px solid rgba(255,255,255,.08);
 }
 .article-content .highlight .lntd:last-child { padding-left: 8px; }
 .article-content .highlight .lntd:first-child pre { padding-left: 16px; }
@@ -783,23 +789,34 @@ html { scroll-behavior: smooth; }
 .code-head {
   display: flex; align-items: center; justify-content: space-between;
   padding: 6px 14px;
+  background: rgba(0,0,0,.03);
+  border-bottom: 1px solid rgba(0,0,0,.07);
+}
+[data-theme="dark"] .code-head {
   background: rgba(255,255,255,.045);
-  border-bottom: 1px solid rgba(255,255,255,.08);
+  border-bottom-color: rgba(255,255,255,.08);
 }
 .code-lang {
   font-family: var(--font-mono); font-size: .7rem; letter-spacing: .08em;
-  color: #9aa0aa; text-transform: uppercase;
+  color: #57606a; text-transform: uppercase;
 }
+[data-theme="dark"] .code-lang { color: #9aa0aa; }
 .code-copy {
   display: inline-flex; align-items: center; gap: 5px;
   padding: 3px 11px; border-radius: 6px; cursor: pointer;
-  border: 1px solid rgba(255,255,255,.16);
-  background: rgba(255,255,255,.06); color: #cdd1d8;
+  border: 1px solid rgba(0,0,0,.14);
+  background: transparent; color: #57606a;
   font-size: .76rem;
   transition: background .15s, color .15s, border-color .15s;
 }
-.code-copy:hover { background: rgba(255,255,255,.14); color: #fff; border-color: rgba(255,255,255,.32); }
-.code-copy.is-copied { color: #a7f3d0; border-color: rgba(167,243,208,.45); }
+.code-copy:hover { background: rgba(0,0,0,.06); color: #24292f; border-color: rgba(0,0,0,.25); }
+[data-theme="dark"] .code-copy {
+  border-color: rgba(255,255,255,.16);
+  background: rgba(255,255,255,.06); color: #cdd1d8;
+}
+[data-theme="dark"] .code-copy:hover { background: rgba(255,255,255,.14); color: #fff; border-color: rgba(255,255,255,.32); }
+.code-copy.is-copied { color: #1a7f37; border-color: rgba(26,127,55,.4); }
+[data-theme="dark"] .code-copy.is-copied { color: #a7f3d0; border-color: rgba(167,243,208,.45); }
 
 /* ==========================================================================
    正文排版微调
