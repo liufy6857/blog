@@ -1,23 +1,81 @@
 {{- define "main" }}
 {{- $plural := .Data.Plural }}
-{{- $terms := slice }}
-{{- range $name, $ps := .Data.Terms }}
-  {{- $tp := site.GetPage (printf "/%s/%s" $plural $name) }}
-  {{- $disp := $name }}{{ if eq $plural "categories" }}{{ with index hugo.Data.categories $name }}{{ with .name }}{{ $disp = . }}{{ end }}{{ end }}{{ else }}{{ with $tp }}{{ $disp = .Title }}{{ end }}{{ end }}{{ $url := $name }}{{ with $tp }}{{ $url = .RelPermalink }}{{ end }}
-  {{- $terms = $terms | append (dict "disp" $disp "url" $url "count" (len $ps)) }}
-{{- end }}
-<div class="container">
-  <header class="page-head">
-    <h1 class="page-title">{{ .Title }}</h1>
-    <p class="page-desc">共 {{ len $terms }} 个{{ if eq .Data.Singular "tag" }}标签{{ else }}分类{{ end }}</p>
-  </header>
-  <div class="terms-cloud">
-    {{- range sort $terms "count" "desc" }}
-    <a class="term-chip" href="{{ .url }}">
-      <span class="term-chip-name">{{ .disp }}</span>
-      <span class="term-chip-count">{{ .count }}</span>
-    </a>
-    {{- end }}
+
+{{- if eq $plural "tags" }}
+  {{/* ================= 标签页：关系图谱 + 折叠列表 ================= */}}
+  {{- $gph := index hugo.Data "tags-graph" }}
+  {{- $nodes := slice }}
+  {{- range $name, $ps := site.Taxonomies.tags }}
+    {{- $tp := site.GetPage (printf "/tags/%s" $name) }}{{ $disp := $name }}{{ with $tp }}{{ $disp = .Title }}{{ end }}{{ $url := $name }}{{ with $tp }}{{ $url = .RelPermalink }}{{ end }}
+    {{- $nodes = $nodes | append (dict "id" $name "name" $disp "count" (len $ps) "url" $url) }}
+  {{- end }}
+  {{- $sorted := sort $nodes "count" "desc" }}
+
+  <div class="container">
+    <header class="page-head">
+      <span class="page-eyebrow">TAG NETWORK</span>
+      <h1 class="page-title">{{ .Title }}</h1>
+      <p class="page-desc">共 {{ len $nodes }} 个标签 · 拖拽节点探索关联，悬停高亮、滚轮缩放、点击进入标签。</p>
+    </header>
+
+    <div class="tag-graph" data-tag-graph>
+      <canvas class="tag-graph__canvas"></canvas>
+      <div class="tag-graph__tooltip" data-tag-tooltip hidden></div>
+      <p class="tag-graph__hint">拖拽移动 · 滚轮缩放 · 悬停高亮 · 点击进入标签</p>
+    </div>
   </div>
-</div>
+
+  <div class="container">
+    <section class="tag-catalog">
+      <div class="tag-catalog__head">
+        <h2 class="tag-catalog__title">热门标签</h2>
+        <span class="tag-catalog__count">按收录文章数排序，共 {{ len $nodes }} 个</span>
+      </div>
+      <div class="terms-cloud">
+        {{- range first 24 $sorted }}
+        <a class="term-chip" href="{{ .url }}"><span class="term-chip-name">{{ .name }}</span><span class="term-chip-count">{{ .count }}</span></a>
+        {{- end }}
+      </div>
+      {{- if gt (len $nodes) 24 }}
+      <details class="tag-more">
+        <summary>展开全部 {{ len $nodes }} 个标签</summary>
+        <div class="terms-cloud">
+          {{- range after 24 $sorted }}
+          <a class="term-chip" href="{{ .url }}"><span class="term-chip-name">{{ .name }}</span><span class="term-chip-count">{{ .count }}</span></a>
+          {{- end }}
+        </div>
+      </details>
+      {{- end }}
+    </section>
+  </div>
+
+  <script>
+    window.__TAG_GRAPH__ = {{ dict "nodes" $nodes "links" $gph.links | jsonify | safeJS }};
+  </script>
+  {{- $graphjs := resources.Get "js/tag-graph.js" | resources.Minify | resources.Fingerprint }}
+  <script src="{{ $graphjs.RelPermalink }}" defer></script>
+
+{{- else }}
+  {{/* ================= 分类页：分类云 ================= */}}
+  {{- $terms := slice }}
+  {{- range $name, $ps := .Data.Terms }}
+    {{- $tp := site.GetPage (printf "/%s/%s" $plural $name) }}
+    {{- $disp := $name }}{{ if eq $plural "categories" }}{{ with index hugo.Data.categories $name }}{{ with .name }}{{ $disp = . }}{{ end }}{{ end }}{{ else }}{{ with $tp }}{{ $disp = .Title }}{{ end }}{{ end }}{{ $url := $name }}{{ with $tp }}{{ $url = .RelPermalink }}{{ end }}
+    {{- $terms = $terms | append (dict "disp" $disp "url" $url "count" (len $ps)) }}
+  {{- end }}
+  <div class="container">
+    <header class="page-head">
+      <h1 class="page-title">{{ .Title }}</h1>
+      <p class="page-desc">共 {{ len $terms }} 个{{ if eq .Data.Singular "tag" }}标签{{ else }}分类{{ end }}</p>
+    </header>
+    <div class="terms-cloud">
+      {{- range sort $terms "count" "desc" }}
+      <a class="term-chip" href="{{ .url }}">
+        <span class="term-chip-name">{{ .disp }}</span>
+        <span class="term-chip-count">{{ .count }}</span>
+      </a>
+      {{- end }}
+    </div>
+  </div>
+{{- end }}
 {{- end }}

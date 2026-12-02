@@ -356,6 +356,38 @@ button { font-family: inherit; cursor: pointer; }
 .term-chip-name { font-weight: 500; }
 .term-chip-count { font-size: .78rem; color: var(--text-faint); background: var(--bg-elevated); border: 1px solid var(--border); padding: 0 6px; border-radius: 6px; }
 
+/* 标签关系图谱 */
+.tag-graph {
+  position: relative; height: 560px; margin-bottom: 8px;
+  border: 1px solid var(--border); border-radius: var(--radius);
+  background:
+    radial-gradient(circle at 20% 20%, var(--accent-soft), transparent 40%),
+    radial-gradient(circle at 80% 70%, var(--accent-soft), transparent 45%),
+    var(--bg-soft);
+  overflow: hidden;
+}
+.tag-graph__canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+.tag-graph__canvas.is-dragging { cursor: grabbing; }
+.tag-graph__tooltip {
+  position: absolute; pointer-events: none; padding: 6px 12px;
+  border-radius: 8px; background: var(--bg-elevated); border: 1px solid var(--border);
+  box-shadow: var(--shadow-md); font-size: .85rem; color: var(--text-strong);
+  white-space: nowrap; transform: translate(-50%, calc(-100% - 14px)); z-index: 5;
+}
+.tag-graph__tooltip-count { color: var(--text-faint); font-size: .75rem; margin-left: 6px; }
+.tag-graph__hint { position: absolute; left: 16px; bottom: 12px; margin: 0; font-size: .78rem; color: var(--text-faint); pointer-events: none; }
+
+/* 标签目录 */
+.tag-catalog { padding: 8px 0 48px; }
+.tag-catalog__head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 14px; }
+.tag-catalog__title { margin: 0; font-size: 1.15rem; font-weight: 700; color: var(--text-strong); }
+.tag-catalog__count { font-size: .82rem; color: var(--text-muted); }
+.tag-more { margin-top: 18px; }
+.tag-more > summary { display: inline-block; cursor: pointer; font-size: .9rem; color: var(--accent); user-select: none; }
+.tag-more > summary:hover { text-decoration: underline; }
+.tag-more .terms-cloud { padding: 14px 0 0; }
+@media (max-width: 720px) { .tag-graph { height: 420px; } }
+
 /* 归档 */
 .archive-year { padding-bottom: 22px; }
 .archive-year__title { margin: 22px 0 12px; font-size: 1.3rem; font-weight: 700; color: var(--text-strong); border-left: 4px solid var(--accent); padding-left: 12px; }
