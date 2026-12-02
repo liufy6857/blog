@@ -732,6 +732,16 @@ html { scroll-behavior: smooth; }
 .channel-chip:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); color: #fff; }
 .channel-chip__count { font-size: .76rem; font-weight: 500; opacity: .85; }
 
+/* ==========================================================================
+   文章页 hero（复用 .cat-hero，略紧凑）
+   ========================================================================== */
+.article-hero { margin-top: 20px; padding: 34px 32px; }
+.article-hero .cat-hero__title { font-size: 1.85rem; }
+@media (max-width: 720px) {
+  .article-hero { padding: 26px 22px; }
+  .article-hero .cat-hero__title { font-size: 1.5rem; }
+}
+
 /* 尊重用户"减少动态效果"偏好 */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
