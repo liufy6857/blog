@@ -742,6 +742,78 @@ html { scroll-behavior: smooth; }
   .article-hero .cat-hero__title { font-size: 1.5rem; }
 }
 
+/* ==========================================================================
+   代码块(Chroma 语法高亮 + 行号 + 复制按钮)
+   ========================================================================== */
+.article-content .highlight {
+  position: relative; margin: 1.5em 0;
+  border: 1px solid var(--border);
+  border-radius: 12px; overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  background: #272822;
+}
+.article-content .highlight .chroma {
+  background: #272822; color: #f8f8f2;
+  overflow-x: auto;
+}
+/* 覆盖旧的浅色 pre/code 样式(适配 chroma 表格结构) */
+.article-content .highlight pre {
+  margin: 0; padding: 16px 0;
+  background: transparent; border: 0; border-radius: 0;
+  color: #f8f8f2; font-size: .875rem; line-height: 1.7;
+  tab-size: 4;
+}
+.article-content .highlight pre code {
+  background: none; border: 0; padding: 0;
+  color: inherit; font-size: inherit;
+}
+.article-content .highlight .lntable { border-spacing: 0; border-collapse: collapse; }
+.article-content .highlight .lntd { vertical-align: top; padding: 0; }
+.article-content .highlight .lntd:first-child {
+  padding-right: 12px; text-align: right;
+  color: #7f7f7f; background: rgba(0,0,0,.16);
+  border-right: 1px solid rgba(255,255,255,.07);
+  -webkit-user-select: none; user-select: none;
+}
+.article-content .highlight .lntd:last-child { padding-left: 8px; }
+.article-content .highlight .lntd:first-child pre { padding-left: 16px; }
+.article-content .highlight .lntd:last-child pre { padding-right: 20px; }
+
+/* 代码块头栏 + 复制按钮(由 JS 注入) */
+.code-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 6px 14px;
+  background: rgba(255,255,255,.045);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.code-lang {
+  font-family: var(--font-mono); font-size: .7rem; letter-spacing: .08em;
+  color: #9aa0aa; text-transform: uppercase;
+}
+.code-copy {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 3px 11px; border-radius: 6px; cursor: pointer;
+  border: 1px solid rgba(255,255,255,.16);
+  background: rgba(255,255,255,.06); color: #cdd1d8;
+  font-size: .76rem;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.code-copy:hover { background: rgba(255,255,255,.14); color: #fff; border-color: rgba(255,255,255,.32); }
+.code-copy.is-copied { color: #a7f3d0; border-color: rgba(167,243,208,.45); }
+
+/* ==========================================================================
+   正文排版微调
+   ========================================================================== */
+.article-content h1, .article-content h2, .article-content h3,
+.article-content h4, .article-content h5, .article-content h6 {
+  scroll-margin-top: calc(var(--header-h) + 20px);
+}
+.article-content h2 { font-size: 1.5rem; padding-bottom: .45em; }
+.article-content li { margin: .45em 0; }
+.article-content p { margin: 1.25em 0; }
+.toc a { padding: 5px 0; line-height: 1.55; }
+.toc li ul { padding-left: 14px; }
+
 /* 尊重用户"减少动态效果"偏好 */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }

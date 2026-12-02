@@ -40,6 +40,8 @@ markup:
     guessSyntax: true
     noClasses: false
     style: monokai
+    lineNos: true
+    lineNumbersInTable: true
 
 outputs:
   home: ['HTML', 'RSS', 'JSON']

@@ -44,4 +44,6 @@
   {{- $css := resources.Get "css/main.css" | resources.Minify | resources.Fingerprint }}
   <link rel="preload" href="{{ $css.RelPermalink }}" as="style">
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+  {{- $syntax := resources.Get "css/syntax.css" | resources.Minify | resources.Fingerprint }}
+  <link rel="stylesheet" href="{{ $syntax.RelPermalink }}">
 </head>

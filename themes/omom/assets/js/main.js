@@ -301,4 +301,60 @@
       highlightToc();
     }
   }
+
+  /* ---------- 代码块：语言头栏 + 一键复制 ---------- */
+  function legacyCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+  function copyCode(block, btn) {
+    var code = block.querySelector("code[data-lang]") ||
+      block.querySelector(".lntd:last-child code") ||
+      block.querySelector("code");
+    var text = code ? code.textContent.replace(/\n$/, "") : "";
+    function ok() {
+      btn.classList.add("is-copied");
+      btn.textContent = "已复制";
+      setTimeout(function () { btn.classList.remove("is-copied"); btn.textContent = "复制"; }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(ok, function () { legacyCopy(text); ok(); });
+    } else {
+      legacyCopy(text); ok();
+    }
+  }
+  function decorateCodeBlock(block) {
+    if (block.querySelector(".code-head")) return;
+    var code = block.querySelector("code[data-lang]") || block.querySelector("code");
+    var lang = code ? code.getAttribute("data-lang") : "";
+    var head = document.createElement("div");
+    head.className = "code-head";
+    var langEl = document.createElement("span");
+    langEl.className = "code-lang";
+    langEl.textContent = lang ? String(lang).toUpperCase() : "";
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "code-copy";
+    btn.textContent = "复制";
+    head.appendChild(langEl);
+    head.appendChild(btn);
+    block.insertBefore(head, block.firstChild);
+    btn.addEventListener("click", function () { copyCode(block, btn); });
+  }
+  document.querySelectorAll(".article-content .highlight").forEach(decorateCodeBlock);
+  document.querySelectorAll(".article-content pre").forEach(function (pre) {
+    if (pre.closest(".highlight")) return;
+    var wrap = document.createElement("div");
+    wrap.className = "highlight";
+    pre.parentNode.insertBefore(wrap, pre);
+    wrap.appendChild(pre);
+    decorateCodeBlock(wrap);
+  });
 })();
