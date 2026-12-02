@@ -8,7 +8,7 @@ params:
 aliases:
   - "/posts/vmware-开启新时代/"
 ---
-![](/blog/images/2021/11/04/515508921a7e.png)
+![](/blog/images/2021/11/04/515508921a7e.webp)
 今天是 VMware 具有里程碑意义的一天。我们再次成为一家独立的公司。
 
 在向美国证券交易委员会提交申请后，VMware 和 Dell Technologies 今天完成了 VMware 正式从 Dell Technologies 的分拆。

@@ -16,7 +16,7 @@ aliases:
 1. 使用 SSH 连接到 VCSA 并进入 Bash shell
 2. 运行以下命令以输出分配给每个服务的内存：
 `cloudvm-ram-size -l`
-![](img_001.png)
+![](img_001.webp)
 3. 例如，使用 vCenter HTML5 Web Client（或“vsphere-ui”）运行以下命令，增加分配给服务的内存量：
 `cloudvm-ram-size -C XXXX vsphere-ui`
 
@@ -38,7 +38,7 @@ XXXX 应替换为所需的内存量（以 MB 为单位）。
  
 2. 运行以下命令以输出分配给它们的服务和堆内存：
 `cloudvm-ram-size.bat -l`
-![](img_002.png)
+![](img_002.webp)
 3. 运行以下命令，以使用 vCenter HTML5 Web Client（或“vsphere-ui”）修改服务内存，例如：
 `cloudvm-ram-size.bat -C XXXX vsphere-ui`
  

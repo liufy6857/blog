@@ -57,7 +57,7 @@ ESXi provides VLAN support by assigning a VLAN ID to a port group.
 - Virtual Guest Tagging (VGT)
 VST是用得最多的一种方式，下面简单介绍一下。
 
-![](img_001.png)
+![](img_001.webp)
 数据包从 vNIC 出去时，还没有打 tag，数据包从 vNIC 出去后，被 VMkernel 截获到，虚拟交换机会对数据包打 tag，然后再通过虚拟交换机找到 uplink 端口，再由物理网卡将数据包传给物理交换机（三层），物理交换机的端口要设置为 trunk 口。数据包回去的时候，在离开虚拟机交换机时，会把 tag 去掉。可以在虚拟交换机配置中，对端口组关联标签（VLAN ID）。
 
 EST 是指在物理交换机上打tag。
@@ -100,7 +100,7 @@ Inbound traffic shaping, VM network port block, Private VLANs, Load-based teamin
 Network traffic shaping is a mechanism for limiting a virtual machine's consumption of available network bandwidth.
 
 Average rate, peak rate, and burst size are configurable.
-![](img_002.png)
+![](img_002.webp)
 红色线表示实时流量，小于平均流量，迸发。
 
 流量整形，标准交换机只能支持外发流量（Outbound）。
@@ -134,7 +134,7 @@ Average rate, peak rate, and burst size are configurable.
 - 管理与生产分离：即用于管理ESXi主机的网络，以及用于生产环境中、负责虚拟机对外流量的网络要分离。最低要求是逻辑分离，管理网络使用一个VLAN，生产网络使用其它的一个或多个VLAN。如果ESXi主机网口数量充足，管理网络与业务网络建议使用不同的上行链路口。
 冗余的原则：无论是管理，还是生产，每个物理网络连接（即上行链路适配器）必须是冗余的。一般是2个网卡，多了也无意义。
 - 负载平衡：不可否认，在虚拟化的数据中心中，由于同时有多个虚拟机的存在，主机的物理网卡，要比普通的未采用虚拟化的物理服务器承担更多的网络流量。如果这些网络流量加在一起，超过了单块网卡的负载能力，那网络的性能会下降。所以，在使用多个网卡时，除了考虑到冗余功能外，还考虑到负载平衡能力。为了提供比单个物理网卡更高的带宽，可以将主机多个网卡进行聚合，以提供更高的带宽，但这需要物理交换机的支持。
-![](img_003.png)
+![](img_003.webp)
 基于 load-based teaming 也需要交换机配置 LACP 802.3 ad.
 
 - Network failure detection

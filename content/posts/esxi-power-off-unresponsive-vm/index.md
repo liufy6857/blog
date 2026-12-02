@@ -21,13 +21,13 @@ aliases:
 vim-cmd vmsvc/getallvms
 ```
 
-![vim-cmd](/blog/images/2021/11/11/rtaImageeidka0f4000000qAMNfeoid00Nf400000Tyi5Crefid0EMf4000001l0CN.png)
+![vim-cmd](/blog/images/2021/11/11/rtaImageeidka0f4000000qAMNfeoid00Nf400000Tyi5Crefid0EMf4000001l0CN.webp)
 3. 记下受影响的虚拟机 ID VMID
 4. 通过运行以下命令获取虚拟机当前的状态：
 ```C
 vim-cmd vmsvc/power.getstate VMID
 ```
-![](/blog/images/2021/11/11/rtaImageeidka0f4000000qAMNfeoid00Nf400000Tyi5Crefid0EMf4000001l0CS.png)
+![](/blog/images/2021/11/11/rtaImageeidka0f4000000qAMNfeoid00Nf400000Tyi5Crefid0EMf4000001l0CS.webp)
 
 5. 通过运行以下命令检查受影响的虚拟机上是否有挂起的任务阻止了机器开机：
 ```C
@@ -90,7 +90,7 @@ vim-cmd vmsvc/power.shutdown VMID
 > 注意：如果虚拟机无法关闭，请运行以下命令：:
 
 `vim-cmd vmsvc/power.off VMID`
-![](/blog/images/2021/11/11/rtaImageeidka0f4000000qAMNfeoid00Nf400000Tyi5Crefid0EMf4000001l0CX.png)
+![](/blog/images/2021/11/11/rtaImageeidka0f4000000qAMNfeoid00Nf400000Tyi5Crefid0EMf4000001l0CX.webp)
 # 使用 ESXi esxcli 命令
 
 1. 使用 SSH 以 root 身份登录到 ESXi。
@@ -98,7 +98,7 @@ vim-cmd vmsvc/power.shutdown VMID
 ```C
 esxcli vm process list
 ```
-![](/blog/images/2021/11/11/rtaImageeidka0f4000000qAMNfeoid00Nf400000Tyi5Crefid0EMf4000001l0CI.png)
+![](/blog/images/2021/11/11/rtaImageeidka0f4000000qAMNfeoid00Nf400000Tyi5Crefid0EMf4000001l0CI.webp)
 3. 记下无响应虚拟机的 World ID。例如，在第 3 步中，World ID 是 750434。
 4. 通过运行以下命令之一关闭列表中的虚拟机：
 

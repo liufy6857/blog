@@ -8,6 +8,6 @@ params:
 aliases:
   - "/posts/图解exe文件结构分析/"
 ---
-![](img_001.png)
+![](img_001.webp)
 
 ![](img_002.png)

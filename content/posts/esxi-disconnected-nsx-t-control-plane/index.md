@@ -8,13 +8,13 @@ params:
 aliases:
   - "/posts/esxi-显示断开与-nsx-t-控制器平面的连接/"
 ---
-![](img_001.png)
+![](img_001.webp)
 
 在 NSX-T UI 控制面板中，NSX 传输节点显示 NSX-T 控制器的“断开连接”状态。
 
 在出现故障的 ESXi 节点上，运行以下命令后，它将显示 NSX 控制器的断开连接状态。
 `nsxcli -c get controllers`
-![](img_002.png)
+![](img_002.webp)
 当您运行以下命令以测试传输控制协议 （TCP） 端口 1235 时，某些 NSX 管理器无法访问。
 `nc -z 192.168.1.1 1235`
 ```shell

@@ -8,4 +8,4 @@ params:
 aliases:
   - "/posts/vsan主机进入维护模式的几种类型/"
 ---
-![](img_001.png)
+![](img_001.webp)

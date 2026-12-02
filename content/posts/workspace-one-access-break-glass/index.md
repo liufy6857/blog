@@ -9,7 +9,7 @@ params:
 aliases:
   - "/posts/workspace-one-access-中启用-break-glass-url/"
 ---
-![](img_001.png)
+![](img_001.webp)
 当 Workspace ONE Access 系统域管理员用户无法从 Workspace ONE Access 登录页面登录到控制台时，请使用由 Workspace ONE Access 设备托管的 break-glass URL 端点 /SAAS/login/0 登录，并解决该问题。
 
 当默认访问策略配置锁定管理员时，系统域管理员用户可以使用 break-glass URL 端点 /SAAS/login/0 访问 Workspace ONE Access 控制台。/SAAS/login/0 URL 使用用户名和密码对系统目录管理员进行身份验证。

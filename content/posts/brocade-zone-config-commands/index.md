@@ -28,9 +28,9 @@ aliases:
 
 2.  依wwn号划zone
   创建别名
-![](img_001.png)
+![](img_001.webp)
   创建zone
- ![](img_002.png)
+ ![](img_002.webp)
  
  创建cfg
 ```c

@@ -11,7 +11,7 @@ aliases:
 重新启动生产服务器始终是一个困难而复杂的过程。如果使用“自动升级”选项从 vSphere 升级 VMware Tools，则生产服务器将在升级完成后自动重新引导。本文将介绍如何防止服务器在升级 VMware Tools 后自动重新引导。
 步骤1：选择“自动升级”选项。
 步骤2：在高级选项中输入以下文本：
-![](img_001.png)
+![](img_001.webp)
 ```c
 /s /v &quot;/qn REBOOT=ReallySuppress&quot;
 ```

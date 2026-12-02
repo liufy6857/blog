@@ -16,7 +16,7 @@ aliases:
 - 健康状态检查：负载均衡器把前端的服务请求转发给后端，所以它对后端服务器的健康状态非常了解，如果后端有一台服务器宕机了，负载均衡器就会把原来发给它的服务请求转发给其他服务器，由此实现了业务的高可用性。实际上，负载均衡器是应用高可用 HA 解决方案中的一个常见设计元素。
 - 高级安全特性：负载均衡器需要开放在公网上，这样它才能被所有的客户端访问到， 而后台应用服务一般都是在内网中，这样也一定程度上提高了应用安全性。因为所有的访问请求都要经过它，很多负载均衡器也内置了一些安全特性，如提供 Web 应用防火墙 WAF (Web Application Firewall) 等。
 - 提高新应用发布的用户体验：现代应用涉及到的用户数量庞大，为了保持良好的用户体验，往往采用蓝绿发布、金丝雀发布这些手段来减少新版本发布对于现有用户的影响，这种场景下负载均衡器就起到了一个很关键的作用，它可以灵活控制服务请求在新旧版本之间的切换，简化新版本的发布过程和优化用户体验。
-![Load-Balancer-sketch-768x434](/blog/images/2021/11/04/Load-Balancer-sketch-768x434.png)
+![Load-Balancer-sketch-768x434](/blog/images/2021/11/04/Load-Balancer-sketch-768x434.webp)
 # 传统负载均衡器的局限
 传统的负载均衡器都是基于硬件的，虽然在性能上能够满足业务需求，但是也逐渐暴露出一些局限性：
 
@@ -30,5 +30,5 @@ aliases:
 弹性架构：当业务量上升的时候，控制器会自动地增加服务引擎来提升系统的处理容量；当业务量下降时，可以降低服务引擎数量来减少资源消耗。
 - 灵活性：基于软件的架构让用户购买的处理能力可以在多个应用间共享，而不存在硬件方案所需要重新部署和配置的问题，大大减少了处理能力闲置的情况。
 - 支持多云环境：Avi 的方案不仅支持私有云，也支持 AWS、Azure 等公有云环境，可以灵活地在多云环境下部署使用。
-![Avi-Networks-Archtecture-1024x454](/blog/images/2021/11/04/Avi-Networks-Archtecture-1024x454.png)
+![Avi-Networks-Archtecture-1024x454](/blog/images/2021/11/04/Avi-Networks-Archtecture-1024x454.webp)
 如果对 VMware NSX Advanced Load Balancer 有兴趣的话，可以做一下云中动手试验 [HOL-2037-91-NET – VMware NSX Advanced Load Balancer (Avi Networks) Lightning Lab](https://labs.hol.vmware.com/HOL/catalogs/lab/6886)，增加一些对于这个产品的感性认识。

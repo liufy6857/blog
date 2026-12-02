@@ -44,4 +44,4 @@ Invoke-SSHCommand -SessionId $session.SessionId -Command &#039;/etc/init.d/hostd
 # Close the SSH session
 Remove-SSHSession -SessionId $session.SessionId
 ```
-![](img_002.png)
+![](img_002.webp)

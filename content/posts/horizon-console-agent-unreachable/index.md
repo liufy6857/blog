@@ -22,8 +22,8 @@ aliases:
 （注意以管理员身份运行上述命令），之后重启虚拟机。
 
 如图：
-![](img_001.png)
+![](img_001.webp)
 如上图，就是win7是桌面池的名称，new-win7是虚拟机的名称。
-![](img_002.png)
+![](img_002.webp)
 为了规避这类问题发生，可以将虚拟机（模板）添加一个参数。
 - 附 <[在Esxi中对虚拟机禁用热添加/热插拔](/blog/posts/esxi-disable-hot-add-remove/)>

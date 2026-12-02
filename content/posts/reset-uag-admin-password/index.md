@@ -14,17 +14,17 @@ aliases:
 
 处理
 1）用root登录uag虚拟机，执行adminpwd，按提示输入密码；注，修改完成后再次登录uag的api admin页面，会提示密码过期，只需要再次重新输入新的密码就可以
-![](/blog/images/2021/05/21/20201222170402231.png)
+![](/blog/images/2021/05/21/20201222170402231.webp)
 2）如果uag的斑斑过低，没有adminpwd这个命令，会提示 “-bash: adminpwd: command not found”
-![](/blog/images/2021/05/21/20201222170642611.png)
+![](/blog/images/2021/05/21/20201222170642611.webp)
 以下这些版本可以使用该命令
-![](/blog/images/2021/05/21/watermarktype_ZmFuZ3poZW5naGVpdGkshadow_10text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3hpbWVuamlhbnh1ZQsize_16color_FFFFFFt_70pic_center.png)
+![](/blog/images/2021/05/21/watermarktype_ZmFuZ3poZW5naGVpdGkshadow_10text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3hpbWVuamlhbnh1ZQsize_16color_FFFFFFt_70pic_center.webp)
 ```c
 echo ‘adminPassword=&lt;Password&gt;’ &gt; /opt/vmware/gateway/conf/firstboot.properties  //3.3版本中不存在该文件
 chown gateway /opt/vmware/gateway/conf/firstboot.properties
 supervisorctl rstart admin
 ```
-![](/blog/images/2021/05/21/20201222171606137.png)
+![](/blog/images/2021/05/21/20201222171606137.webp)
 重启admin后，可在/opt/vmware/gateway/logs/admin.log日志看到如下信息：
 Successfully set initial settings from firstboot.properties.
 

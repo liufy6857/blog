@@ -17,4 +17,4 @@ RDM磁盘不能做快照，也没有磁盘模式的设定。
 RDM兼容模式：
 物理兼容模式：数据直接从OS到LUN，不支持Snapshot, Clone, FT, 最大可设置64TB，文件名是 *-rdmp.vmdk。
 虚拟兼容模式：数据从OS经过VMK到LUN，支持Snapshot, Clone, FT, 最大可设置62TB，文件名是 *-rdm.vmdk。
-![](img_001.png)
+![](img_001.webp)

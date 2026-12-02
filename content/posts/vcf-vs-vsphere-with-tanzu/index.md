@@ -13,4 +13,4 @@ aliases:
 根据VMware官方博客上的说法，Tanzu最开始是给VCF这个产品用的，后来才把Tanzu的一些特性加入到vSphere上面去的。
 
 下面是整理的表格
-![](img_001.jpg)
+![](img_001.webp)

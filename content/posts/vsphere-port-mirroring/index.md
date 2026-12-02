@@ -17,21 +17,21 @@ Cisco将端口镜像分为三种形式:
 - ERSPAN(Encapsulated RSPAN): ERSPAN允许将流量镜像至三层网络设备。ERSPAN将原始流量封装到GRE(Generic Routing Encapsulation)中经由3层网络发送至目标设备。
 
 VMware vSphere的VDS(Virtual Distributed Switch)也能够支持这些特性。VMware VDS有5种可用的端口镜像选项, 如图:
-![](img_001.png)
+![](img_001.webp)
 分布式端口镜像对应SPAN, 它将流量从一个端口镜像到同一分布式交换机的另一端口，两个端口还必须位于同一个宿主机上。
 
 下面我们具体实验来说明，实验环境如图:
-![](img_002.png)
+![](img_002.webp)
 虚拟机t1和t2位于同一个VDS:DSwitch上，我们将t1的流量镜像至t2。
 
 我们在分布式交换机DSwitch上添加一个分布式端口镜像会话，将状态选为已启用。若目标端口不只单纯接收镜像的流量，还有自身的网络流量，则需要将目标端口上的正常I/O选为允许, 如图:
-![](img_003.png)
+![](img_003.webp)
 接下来，选择t1的端口做为源端口, 如图:
-![](img_004.png)
+![](img_004.webp)
 接着选择t2的端口做为目标端口, 如图:
-![](img_005.png)
+![](img_005.webp)
 此时结果如图, 点击完成:
-![](img_006.png)
+![](img_006.webp)
 我们在t2上使用tcpdump抓包, 在t1上执行PING操作。
 
 在t1上执行PING操作:
@@ -64,7 +64,7 @@ listening on ens160, link-type EN10MB (Ethernet), capture size 262144 bytes
 下面，我们将t1的流量镜像到三层网络地址: 10.95.30.43。
 
 创建步骤与上边类似，配置完结果如图:
-![](img_007.png)
+![](img_007.webp)
 我们在目标机器10.95.30.43上抓包，可以看到t1上的以太网帧数据以GRE形式封装镜像了过来(10.95.30.31为t1宿主机IP):
 ```c
 [root@localhost ~]# tcpdump -i br0 -e -nn proto GRE

@@ -54,5 +54,5 @@ Get vmdir log level and mask
 0 #退出
 ```
 登陆vCenter，修改密码为自己的密码即可。
-![](img_001.png)
-![](img_002.png)
+![](img_001.webp)
+![](img_002.webp)

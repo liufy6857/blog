@@ -12,8 +12,8 @@ aliases:
 首先把补丁下载到宿主机上，然后运行下面命令，大家命令下面反正用自己的位置
 然后出现下面一大堆鸡巴玩意
 `esxcli software vib update -d /vmfs/volumes/Data-ESXi1/ESXi670-202103001.zip`
-![](img_001.jpg)
+![](img_001.webp)
 完成之后运行下
 `esxcli software vib list`
 看到下面个日期，我打补丁的日期，打完了，然后就可以重启宿主机了
-![](img_002.jpg)
+![](img_002.webp)

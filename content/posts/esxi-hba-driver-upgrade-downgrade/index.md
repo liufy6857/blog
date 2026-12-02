@@ -11,10 +11,10 @@ aliases:
 ---
 VMware兼容性查询网站
 https://www.vmware.com/resources/compatibility/search.php?deviceCategory=io
-![](img_001.jpg)
-![](img_002.jpg)
-![](img_003.jpg)
-![](img_004.jpg)
+![](img_001.webp)
+![](img_002.webp)
+![](img_003.webp)
+![](img_004.webp)
 
 重新安装驱动
 查看HBA设备

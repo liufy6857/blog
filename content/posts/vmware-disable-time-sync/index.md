@@ -33,5 +33,5 @@ time.synchronize.resume.host = &quot;0&quot;
 对于 ESX 和 ESXi，可以使用 vSphere 客户端添加参数。
 
 关闭计算机电源，然后编辑 VM 的设置。在“选项”选项卡上，查找“常规”（在“高级”下）。单击“配置参数”按钮，然后开始添加行：
-![](img_001.png)
+![](img_001.webp)
 请注意，参数 tools.syncTime 将在您添加并单击“确定”后立即消失。这是正常的，.vmx文件将包含参数作为tools.syncTime = “FALSE”

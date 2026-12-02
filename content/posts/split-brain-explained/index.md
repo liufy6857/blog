@@ -10,4 +10,4 @@ aliases:
   - "/posts/脑裂的来龙去脉/"
 ---
 📎[脑裂的来龙去脉](/blog/attachments/2023/11/%E8%84%91%E8%A3%82%E7%9A%84%E6%9D%A5%E9%BE%99%E5%8E%BB%E8%84%89.pdf "脑裂的来龙去脉")
-![](img_001.png)
+![](img_001.webp)

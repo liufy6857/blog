@@ -8,4 +8,4 @@ params:
 aliases:
   - "/posts/闰周五/"
 ---
-![](img_001.png)
+![](img_001.webp)

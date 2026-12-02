@@ -10,20 +10,20 @@ aliases:
   - "/posts/网络基础知识二/"
 ---
 # 1、网络设备
-![](img_001.png)
+![](img_001.webp)
 # 2、OSPF基础
-![](img_002.png)
-![](img_003.png)
+![](img_002.webp)
+![](img_003.webp)
 # 2、OSPF介绍
-![](img_004.png)
-![](img_005.png)
-![](img_006.png)
+![](img_004.webp)
+![](img_005.webp)
+![](img_006.webp)
 # 2、OSPF路由基础
-![](img_007.png)
-![](img_008.png)
-![](img_009.png)
-![](img_010.png)
+![](img_007.webp)
+![](img_008.webp)
+![](img_009.webp)
+![](img_010.webp)
 # 2、OSPF特殊区域特性
-![](img_011.png)
-![](img_012.png)
-![](img_013.png)
+![](img_011.webp)
+![](img_012.webp)
+![](img_013.webp)

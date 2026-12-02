@@ -22,7 +22,7 @@ $VCInstallHome = [System.Environment]::ExpandEnvironmentVariables(&quot;%VMWARE_
 
 将出现类似于以下内容的输出：
 
-![](img_001.jpg)
+![](img_001.webp)
 
 
 启动 vSphere 6.x Certificate Manager。
@@ -35,7 +35,7 @@ C:\Program Files\VMware\vCenter Server\vmcad\certificate-manager
 选择选项 4（Regenerate a new VMCA Root Certificate and replace all certificates）
 
 > 也可以选择选项 8（Reset all Certificates）。 这两个选项执行相同的功能。(我一般会使用选项8)
-![](img_002.jpg)
+![](img_002.webp)
 
 在系统提示时，提键入 administrator@vsphere.local 密码。
  

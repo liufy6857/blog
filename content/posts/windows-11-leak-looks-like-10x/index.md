@@ -8,7 +8,7 @@ params:
 aliases:
   - "/posts/windows-11-外泄-视觉风格酷似-windows-10x/"
 ---
-![](/blog/images/2021/06/16/53a53600-ce6f-11eb-bee8-ecee5a076b0b.jpg)
+![](/blog/images/2021/06/16/53a53600-ce6f-11eb-bee8-ecee5a076b0b.webp)
 sdra_owen/百度貼吧
 一周后的微软新 Windows 发布活动，在惊喜程度上要大打折扣了。今天早些时候百度贴吧用户 sdra_owen 放出了两张据说是 Windows 11 测试版的系统截图，在那之后不久，更是有人直接上传了完整的 ISO 文件。从被分享到网络上的各种影像来看，这个泄漏出来的 Windows 11 视觉风格酷似 Windows 10X。它的开始菜单和任务列图标都被放到了中间（也有放回左边的选项），另外系统中还有大量圆角元素。
 

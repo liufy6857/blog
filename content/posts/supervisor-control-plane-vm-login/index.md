@@ -10,7 +10,7 @@ aliases:
   - "/posts/怎么登录supervisor-control-plane-vms以及和vcsa通讯/"
 ---
 # vSphere With Tanzu网络通信图
-![](img_001.png)
+![](img_001.webp)
 
 # 登录Supervisor Control Plane VMs虚拟机
 First SSH into vCenter and run /usr/lib/vmware-wcp/decryptK8Pwd.py

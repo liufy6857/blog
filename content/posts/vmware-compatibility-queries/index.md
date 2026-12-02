@@ -34,17 +34,17 @@ SSID=0008
 这四个参数可用参考[VID、DID、SID/SSID、SVID都是些什么东西](/blog/posts/vid-did-sid-ssid-svid-explained/)文章
 有了这四个参数就在[VMware兼容性列表网站](https://www.vmware.com/resources/compatibility/search.php)查找
 因为要查的网络适配器的兼容性属于IO类型，所以要切换到【IO Device】菜单选项。
-![](img_003.png)
+![](img_003.webp)
 此时可用把获取到的四个重要参数放入对应菜单中，如果查询出多个结果，可以填写更多的参数进行精确查找，如【品牌名称】【I/O设备类型】
-![](img_004.png)
+![](img_004.webp)
 参数全部完成后就可以【更新并查看结果】
 此时可以看到网卡的详细名称以及设备类型和能够支持的vSphere版本
-![](img_005.png)
+![](img_005.webp)
 进入网卡的详细界面可以看到这个兼容的驱动版本、固件版本，同时可以切换vSphere版本，不同的vSphere版本对应硬件的固件和驱动版本要求也不一样，
-![](img_006.png)
+![](img_006.webp)
 
 通过使用`esxcli network nic get -n vmnic4`查看网卡的驱动和固件
-![](img_007.png)
+![](img_007.webp)
 此时在Drive Info下可以看到需要的信息
 ```c
    Driver Info: 
@@ -54,15 +54,15 @@ SSID=0008
          Version: 1.14.1.0
 ```
 通过```vmware -v```查到当前的vSphere版本为8.0U1版本
-![](img_008.png)
+![](img_008.webp)
 至此对于网卡的兼容性差和讯完成，可以看到我目前服务器使用的驱动版本和固件版本与ESXi系统版本并不兼容。
 
 # **Raid卡**
 ---
 通过使用`esxcli storage san sas list`获取到服务器Raid卡的hba号
-![](img_009.png)
+![](img_009.webp)
 通过使用`vmkchdev -l | grep vmhba0`获取到VID、DID、SVID、SSID、驱动和固件版本
-![](img_010.png)
+![](img_010.webp)
 0000:03:00.0 1000:005d 1028:1f49 vmkernel vmhba0
 ```c
 VID=1000
@@ -70,21 +70,21 @@ DID=005d
 SVID=1028
 SSID=1f49
 ```
-![](img_011.png)
-![](img_012.png)
-![](img_013.png)
+![](img_011.webp)
+![](img_012.webp)
+![](img_013.webp)
 
 ## **HBA卡**
 ---
 使用`esxcfq-scsidevs -a`获取到主机当前使用的是vmhba2和vmhb3，或者在vCenter、主机标签、存储适配器中却确认。
-![](img_014.png)
+![](img_014.webp)
 使用`vmkchdev -l | grep vmhb2`和`vmkchedev -l | grep vmhba3`查看当前网卡的VID、DID、SVID、SSID
-![](img_015.png)
+![](img_015.webp)
 使用`esxcli storage san fc list`查看当前HBA的驱动和固件版本 
-![](img_016.png)
+![](img_016.webp)
 在VMware的[兼容性列表](https://www.vmware.com/resources/compatibility/search.php)网站中选择【IO Device】
-![](img_017.png)
+![](img_017.webp)
 在菜单中输入从主机上获取到的VID、DID、SVID、SSID
-![](img_018.png)
+![](img_018.webp)
 更新列表查看结果，在结果中筛选出对应的ESXi版本
-![](img_019.png)
+![](img_019.webp)

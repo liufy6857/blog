@@ -27,4 +27,4 @@ DragonKMS下载地址2：https://pan.baidu.com/s/1GUsqAzSzILwam6eDnIYUEg?pwd=666
 
 下面附上DragonKMS软件界面截图：
 
-![](img_001.png)
+![](img_001.webp)

@@ -13,7 +13,7 @@ aliases:
 
 # 清理
 偶然返现VCSA 6.7的 /storage/archive空间使用100%，想着给清理一下。
-![](/blog/images/2021/11/23/RjD7if.png)
+![](/blog/images/2021/11/23/RjD7if.webp)
 ```C
 root@vcenter [ ~ ]# df -h
 Filesystem                                Size  Used Avail Use% Mounted on

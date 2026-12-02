@@ -14,7 +14,7 @@ NSX-T的路由实现与NSX-V有较大不同，本文来简要介绍NSX-T平台�
 
 在NSX-T中，逻辑路由器分为Tier-0网关和Tier-1网关。Tire-0网关用于连接NSX-T虚拟网络与外部网络，主要处理南北向路由。Tier-1网关用于处理不同分段: Segment(以前版本叫做逻辑交换机: Logical Switch, 虚拟二层网络)之间的东西向路由。从概念上来看，Tire-1网关对应NSX-V中的LDR: Logical Distributed Router, Tire-0对应NSX-V中的ESG: Edge Service Gateway。
 典型的部署结构如下图, 图片来自[VMware官方博客](https://blogs.vmware.com/networkvirtualization/2018/02/nsx-t-multi-tiered-routing-architecture.html/):
-![](img_001.png)
+![](img_001.webp)
 在NSX-V中LDR当需要运行动态路由协议时，需要创建Control VM来做为LDR的统一控制面。而在NSX-T的实现，无论是Tire-0网关还是Tire-1网关, 它们都是一个逻辑路由器(Logical Router)，都由SR: Service Router和DR: Distributed Router构成。DR分布在相应传输区域的传输节点上，SR则部署在Edge节点中。SR实例只有在该逻辑路由器上开启不能分布式部署的服务时才会被创建, 如，与外部网络连接、NAT、DHCP、负载均衡等。
 
 对于Tire-1网关来说，当一个分段连接这个逻辑路由器时，它的DR组件就会在所有传输节点上创建。而当它被配置DNAT, 边界防火墙、负载均衡等功能时，SR组件在Edge节点上创建。
@@ -27,13 +27,13 @@ Tire-1网关与Tire-0网关之间不运行动态路由协议，是由NSX-T自动
 我们上边所说的SR组件并不是以虚拟机形式存在，而是在Edge节点中的独立服务，这些Edge节点构成Edge集群来提供Active-Active或Active-Standby形式的高可用能力。Edge节点同时做为Overlay传输区域和VLAN传输区域的传输节点实现Overlay网络到VLAN网络的转发。
 
 在实验中发现，只要Tire-1网关关联上Edge集群，在没有配置NAT等服务时，相应SR组件也会创建，如下图操作:
-![](img_002.png)
+![](img_002.webp)
 这是因为网关防火墙功能默认是开启的，当关联上Edge集群后，SR组件即会自动创建, 可以参考这篇文章。
 
 我的实验环境的网络拓扑如图所示:
-![](img_003.png)
+![](img_003.webp)
 没有给Tire-1网关关联Edge集群时，简化的结构如图:
-![](img_004.png)
+![](img_004.webp)
 从虚拟机t1访问外部时，数据包首先到达T1-GW-01在t1所在ESXi主机上的DR。此时，DR-T1-GW-01的路由表如下:
 ```c
 localhost&gt; get logical-router 9ddc145a-f076-4d2e-9280-bebdbeb250de forwarding
@@ -123,11 +123,11 @@ t0c&gt; * fe80::/64 is directly connected, linked-361, 00:12:13
 因而数据包通过SR-T0-GW-01的上联VLAN接口流向外部网络。
 
 整体过程如图:
-![](img_005.png)
+![](img_005.webp)
 逻辑架构图如下:
-![](img_006.png)
+![](img_006.webp)
 而给T1-GW-01和T1-GW-02两个Tire1网关关联Edge集群后，整体结构变化为:
-![](img_007.png)
+![](img_007.webp)
 此时虚拟机t1访问外部网络的数据包同样到达DR-T1-GW-01, DR-T1-GW-01的路由表如下:
 ```c
 localhost&gt; get logical-router 9ddc145a-f076-4d2e-9280-bebdbeb250de forwarding
@@ -237,11 +237,11 @@ fc15:7264:6244:2801::1/128                                                      
 数据包经由默认路由由上联接口进入到外部网络。
 
 整体的转发路径如图:
-![](img_008.png)
+![](img_008.webp)
 逻辑路径图如下:
-![](img_009.png)
+![](img_009.webp)
 整体上NSX-T的路由逻辑不太容易理解，还可能涉及到Edge集群内多个实例之间的通信，需要多实践多分析。NSX-T平台上有流跟踪功能，该功能对于分析数据包走向非常有价值。
-![](img_010.png)
+![](img_010.webp)
 
 NSX-T安装参考:
 

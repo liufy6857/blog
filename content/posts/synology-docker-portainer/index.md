@@ -13,31 +13,31 @@ Portainer是Docker的图形化管理工具，提供状态显示面板、应用�
 一、下载Portainer中文可视化面板到电脑上；[「链接」](https://wp.gxnas.com/wp-content/uploads/2020/02/public.rar)
 
 二、登录群晖系统，打开File Station，在docker文件夹下，右键把刚才下载的文件public.rar上传到群晖；
-![](/blog/images/2021/11/15/L4fT6T.jpg)
-![](/blog/images/2021/11/15/Xi8n7O.jpg)
-![](/blog/images/2021/11/15/Gr0UWR.jpg)
+![](/blog/images/2021/11/15/L4fT6T.webp)
+![](/blog/images/2021/11/15/Xi8n7O.webp)
+![](/blog/images/2021/11/15/Gr0UWR.webp)
 三、把上传的public.rar解压出来；
-![](/blog/images/2021/11/15/CkF3ju.jpg)
+![](/blog/images/2021/11/15/CkF3ju.webp)
 四、保留解压出来的public的文件夹，删除public.rar这个压缩包；
-![](/blog/images/2021/11/15/AkvPwC.jpg)
+![](/blog/images/2021/11/15/AkvPwC.webp)
 五、以root用户登录群晖的SSH，我这里使用的是xshell这个软件；
-![](/blog/images/2021/11/15/xeASBS.jpg)
+![](/blog/images/2021/11/15/xeASBS.webp)
 六、输入下面的命令（这里需要使用群晖的9999端口，输入本命令之前，请确认群晖的9999端口没有被占用）：
 ```c
 docker run -d --restart=always --name=portainer -p 9999:9000 -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data -v /volume1/docker/public:/public portainer/portainer
 ```
-![](/blog/images/2021/11/15/wyBxbd.jpg)
+![](/blog/images/2021/11/15/wyBxbd.webp)
 七、文件在下载中，需要说明的是：下载等待的时间跟你的网络有关，有可能几分钟，也有可能几个小时。。。如果你做了Docker加速，下载等待的时间就很快，几分钟就可以下好。
-![](/blog/images/2021/11/15/sTZ3xP.jpg)
+![](/blog/images/2021/11/15/sTZ3xP.webp)
 八、下载完成后会回到命令行的状态，这样就是下载好了的，就可以把xshell关掉了；
-![](/blog/images/2021/11/15/7BX9H6.jpg)
+![](/blog/images/2021/11/15/7BX9H6.webp)
 九、回到群晖系统，打开Docker，在容器这里，看到portainer已经在运行了；
-![](/blog/images/2021/11/15/16oxUB.jpg)
+![](/blog/images/2021/11/15/16oxUB.webp)
 十、在浏览器输入http://群晖的IP地址:9999，登录portainer，首次登录需要设置一个8位的密码，点创建用户；
-![](/blog/images/2021/11/15/7Q6zA9.jpg)
+![](/blog/images/2021/11/15/7Q6zA9.webp)
 十一、我们这是管理群晖的docker，所以选Local，点Connect继续；
-![](/blog/images/2021/11/15/ZefEYJ.jpg)
+![](/blog/images/2021/11/15/ZefEYJ.webp)
 十二、好了，中文版的Portainer安装完成
-![](/blog/images/2021/11/15/2pzsHI.jpg)
+![](/blog/images/2021/11/15/2pzsHI.webp)
 十三、在容器这，可以看到Portainer正在运行
-![](/blog/images/2021/11/15/uzQ9Gs.jpg)
+![](/blog/images/2021/11/15/uzQ9Gs.webp)

@@ -7,4 +7,4 @@ categories:
 tags: ["系统", "网络", "虚拟化", "光纤"]
 
 ---
-![Physical Terminations](img_001.png)
+![Physical Terminations](img_001.webp)

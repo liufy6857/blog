@@ -20,7 +20,7 @@ WP-CopyRightPro 安装：WP-CopyRightPro现在在wordpress插件搜索是一个1
 点击download即可下载，不过你需要解压到文件夹再安装，（作者没有单独放置文件夹，解压之后所有的文件都解压到plugins文件夹里面了。。。所以大家还是下载我们提供的网盘版本吧）
 
 插件的使用：
-![](/blog/images/2021/03/22/WP-CopyRightPro.jpg)
+![](/blog/images/2021/03/22/WP-CopyRightPro.webp)
 插件的使用非常简单，安装好了之后进入插件选项界面，勾选所有按钮，即可启用所有保护功能了：
 保护你的网站内容，禁止复制wordpress网站的文字
 设置好了之后，你就可以去你的网站具体页面查看效果了。

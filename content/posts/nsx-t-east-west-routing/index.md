@@ -11,11 +11,11 @@ aliases:
 本文来简要介绍一下两个逻辑交换机之间通过Tire1逻辑路由器通信的东西向路径.
 
 实验拓扑如图:
-![](img_001.png)
+![](img_001.webp)
 虚拟机t1的IP为:6.6.100.11, t2的IP为:6.6.200.12.
 
 N-VDS或者DVS上的端口以Geneve的VNI互相隔离, 因而一个Geneve VNI就决定了一个逻辑交换机/分段. 我的环境的两个逻辑交换机的Geneve VNI如图:
-![](img_002.png)
+![](img_002.webp)
 可以看到ls-geneve-100的VNI为65537, ls-geneve-200的VNI为65536.
 
 使用命令net-vdl2 -l查看VNI:
@@ -195,7 +195,7 @@ pktcap: Vsock connection from port 1096 cid 2.
 因而数据包的路由是在数据包发送方主机上的DR实例来实现, 数据包到达目标主机后, 直接解封装送到目标虚拟机.
 
 整体路径如图:
-![](img_003.png)
+![](img_003.webp)
 所有ESXi主机上的vdrPort的MAC地址都一致, 且vdrport上可以接收到uplink所连接物理网络的数据包. 一般情况下该MAC地址并不会暴露到物理网络中, 但当虚拟交换机上的某uplink接口down掉, 启用standby uplink时, ESXi会广播发送Reverse ARP向物理交换机宣告这些MAC在该端口下, 这种情况下会导致vdrPort的MAC地址暴露到物理网络, 如:
 ```c
 14:53:52.919368 00:50:56:6c:e2:6a &gt; ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 00:50:56:6c:e2:6a tell 00:50:56:6c:e2:6a, length 46

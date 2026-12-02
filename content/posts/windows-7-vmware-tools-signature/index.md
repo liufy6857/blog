@@ -12,11 +12,11 @@ aliases:
 签名错误无法安装VMware Tools
 更新了VMware后想重新安装一下windows7发现VMware Tools无法安装提示以下错误。
 1.签名问题
-![](/blog/images/2021/12/25/sDCMYu.png)
+![](/blog/images/2021/12/25/sDCMYu.webp)
 2.系统无法自动安装
-![](/blog/images/2021/12/25/kqvorE.png)
+![](/blog/images/2021/12/25/kqvorE.webp)
 3.VMware Tools安装失败
-![](/blog/images/2021/12/25/WZqkNB.png)
+![](/blog/images/2021/12/25/WZqkNB.webp)
 析查证：经过一系列的排除故障与查找错误以及问题最后发现最终导致问题的是微软更换了签名算法，导致了签名错误。
 解决方法：
 由于微软更新了驱动程序签名算法，2019年开始弃用SHA1，改用SHA2。最新的VMware Tools驱动程序大概是使用了SHA2算法，而Windows7只支持SHA1导致签名问题无法验证，需要下载安装补丁[KB4474419](https://www.catalog.update.microsoft.com/Search.aspx?q=4474419)来支持SHA2算法即可解决问题。

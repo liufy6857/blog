@@ -69,7 +69,7 @@ delete_empty_dirs &quot;$1&quot;
 ```
 在需要Linux中，将代码通过vim或者cat写入到一个shell脚本文件，如clean.sh，并通过chmod +x赋予该文件可执行权限，然后通过./<脚本文件名> <待清理的路径>执行清理任务 。例如./clean.sh /root/geoscene/geoscene ，注意路径的最后不要带/。
 我是在Mac测试的Liunx相同效果
-![清理输出结果](img_001.png)
+![清理输出结果](img_001.webp)
 本文的脚本会统计最后删除了多少个空文件夹，并将全部的删除记录打印到控制台，同时将删除文件清单输出到脚本所在文件夹下的output.txt文件中。
 
 · 当然Linux还可以实现自下而上的删除空文件夹，下面是实现方法

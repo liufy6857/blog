@@ -14,12 +14,12 @@ aliases:
 操作系统在 4096 字节的扇区大小下提供最佳性能，许多最新设备的默认设置。一些系统和应用程序未能够充分利用 4Kn（原生 4K）硬盘，并且需要重新格式化以实现兼容性，因此在使用前需要将其重新格式化为 512 字节。
 # 确认设备信息
 登录服务器带外管理控制台，确认NVME磁盘硬件可以正常识别。
-![](img_001.png)
+![](img_001.webp)
 登录vCenter控制台，在【存储适配器】选项中确认磁盘可以被ESXi获取到设备信息，【目标】【设备】列显示“0”这个是识别错误的磁盘记录vmhba号。
-![](img_002.png)
+![](img_002.webp)
 # 第一种解决方式（推荐）
 开启主机ssh服务
-![](img_003.png)
+![](img_003.webp)
 执行命令，确认获取到的vmhba数量和ESXi的web控制台获取到的数量一致。
 ```bash
 [root@localhost:~] esxcli nvme device  list
@@ -107,7 +107,7 @@ Format successfully!
 https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_nvme.html
 
 重新回到vCenter的目标主机【存储适配器】选项中确认对应的vmhba号中【目标】列中出现磁盘信息
-![](img_004.png)
+![](img_004.webp)
 # 第二种解决方式（不推荐）
 ```bash
 执行命令，可以看到Format Type字段都是512字节。
@@ -122,13 +122,13 @@ t10.NVMe____INTEL_SSDPE2KX040T8_____________________00010BC433E4D25C            
 [root@localhost:~]
 ```
 在目标ESXi主机【高级系统设置】选择中【编辑】。
-![](img_005.png)
+![](img_005.webp)
 使用筛选功能，找到Disk.Disable4knSSD值默认为1修改为0，不需要重启主机立即生效。
 ```bash
 1  #禁用4kn SSD
 0  #启用4kn SSD
 ```
-![](img_006.png)
+![](img_006.webp)
 执行命令，修改完成后重新获取磁盘信息，可以看到多了一个4Kn SWE 格式的磁盘，此时vCenter上可以看到原来识别错误的磁盘。
 关闭ESXi识别4Kn格式磁盘需要修改Disk.Disable4knSSD值为0，修改完成后需要重启主机生效。
 

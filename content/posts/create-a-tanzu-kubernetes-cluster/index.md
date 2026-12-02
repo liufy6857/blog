@@ -92,7 +92,7 @@ From your terminal run the following command to send the cluster build request t
 ``` bash
 kubectl apply -f alpha-cluster.yaml
 ```
-![](img_001.png)
+![](img_001.webp)
 
 After applying the YAML Manifest it will take several minutes to complete the deployment and configuration of the Tanzu Kubernetes Cluster.
 
@@ -104,7 +104,7 @@ kubectl get cluster alphacluster
 
 When the status shows `Ready` you can move on to the next step.
 
-![](img_002.png)
+![](img_002.webp)
 
 ### Step 4 - Login to the Alphacluster
 
@@ -123,7 +123,7 @@ After successfully authenticating, change your context to the alphacluster by ru
 ``` bash
 kubectl config use-context alphacluster
 ```
-![](img_003.png)
+![](img_003.webp)
 
 ### Step 5 - Run a Kubernetes Command
 
@@ -134,4 +134,4 @@ The command below will display the nodes part of this Kubernetes cluster.
 ``` bash
 kubectl get nodes
 ```
-![](img_004.png)
+![](img_004.webp)

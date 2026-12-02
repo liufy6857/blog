@@ -12,10 +12,10 @@ aliases:
 以下的许可证均不可在 Limited Export (le) 版中使用
 
 可以打开“关于”查看具体的版本 非le版的关于界面没有 Limited Export 的字样
-![](img_001.png)
+![](img_001.webp)
 
 
-![](img_002.png)
+![](img_002.webp)
 
 ---
 NSX-T Enterprise Plus Add-On

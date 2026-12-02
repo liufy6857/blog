@@ -27,7 +27,7 @@ aliases:
 <center>
     <img style="border-radius: 0.3125em;
     box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08);" 
-    src="markdown-e6-b7-bb-e5-8a-a0-e5-9b-be-e7-89-87-e5-b9-b6-e5-b1-85-e4-b8-ad_assets/img_001.jpg">
+    src="markdown-e6-b7-bb-e5-8a-a0-e5-9b-be-e7-89-87-e5-b9-b6-e5-b1-85-e4-b8-ad_assets/img_001.webp">
     <br>
     <div style="color:orange; border-bottom: 1px solid #d9d9d9;
     display: inline-block;
@@ -43,13 +43,13 @@ aliases:
 ```c
 &lt;center&gt;
 	
-![](/blog/images/external/markdown-center-images-center.png)
+![](/blog/images/external/markdown-center-images-center.webp)
 &lt;/center&gt;
 ```
 效果图：
 <center>
 	
-![](img_001.jpg)
+![](img_001.webp)
 </center>
 
 ------------
@@ -59,7 +59,7 @@ aliases:
 ```c
 &lt;div align=&#039;center&#039;&gt;
 
-![](img_001.jpg)
+![](img_001.webp)
 &lt;/div&gt;
 ```
 

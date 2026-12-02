@@ -38,47 +38,47 @@ aliases:
 
 > 再这个位置有时候会遇到加载失败或者到某一个文件时候报错，进度条不在往下走了，一般是因为在刻录过程中缺失文件，或者下载的ISO文件不完整，可以对比下官网的MD5值。
 
-![安装ESXi](img_001.jpg)
+![安装ESXi](img_001.webp)
 
 2. 开始加载安装
-![安装ESXi](img_002.jpg)
+![安装ESXi](img_002.webp)
 
 3.进入欢迎界面，[Enter]回车进入下一步。
-![安装ESXi](img_003.jpg)
+![安装ESXi](img_003.webp)
 
 4.[F11]接受软件协议
-![安装ESXI](img_004.jpg)
+![安装ESXI](img_004.webp)
 
 5.上下键选择安装的磁盘，[Enter]选中磁盘。
 > (F1) Details 检查磁盘详细信息，可以查询磁盘中是否有文件系统或者是否安装过ESXi系统
 
-![安装ESXi](img_005.jpg)
+![安装ESXi](img_005.webp)
 
 6. 选择键盘格式,一般不用改动选择默认的[US Default]即可
-![](img_006.jpg)
+![](img_006.webp)
 
 7.设置root用户密码
-![安装ESXi](img_007.jpg)
+![安装ESXi](img_007.webp)
 
 8.选择[F11]开始安装
-![安装ESXi](img_008.jpg)
+![安装ESXi](img_008.webp)
 
 9.等待安装完成
-![安装ESXi](img_009.jpg)
+![安装ESXi](img_009.webp)
 
 10.安装完成，[Enter]重启服务器
-![安装ESXi](img_010.jpg)
+![安装ESXi](img_010.webp)
 
 11.开始重启服务器
-![](img_011.jpg)
+![](img_011.webp)
 
 12.重启开机后显示灰黄界面证明正常进入系统也叫做DCUI界面
-![](img_012.jpg)
+![](img_012.webp)
 13.[F2]输入root的密码进入系统配置界面
-![](img_013.jpg)
+![](img_013.webp)
 
 14.进入配置界面
-![](img_014.jpg)
+![](img_014.webp)
 
 |  选项 | 翻译|
 | :------------ | :------------ |
@@ -93,11 +93,11 @@ aliases:
 |Reset System Conf iguration ESXi |出厂设置|
 
 15.进入【Configure Management Network】设置一些基本网络信息
-![](img_015.jpg)
+![](img_015.webp)
 
 
 16.进入网络配置，配置网络信息
-![](img_016.jpg)
+![](img_016.webp)
 
 | 选项|翻译|
 | :------------ | :------------ |
@@ -109,22 +109,22 @@ aliases:
 |  Custom DNS Suffixes	 |  自定义DNS |
 
 17.首先先配置网络，可以选择多个网卡，此处配置的网卡是用于管理网络
-![](img_017.jpg)
+![](img_017.webp)
 
 18. 在【IPv4 Configuration】选择中配置IP地址，选择【Set static IPv4 address and network conf iguration】
-![](img_018.jpg)
+![](img_018.webp)
 
 19.【ESC】返回【Y】保存配置
-![](img_019.jpg)
+![](img_019.webp)
 
 20.使用浏览器输入服务器IP地址【https://esxi-ip】
-![](img_020.jpg)
+![](img_020.webp)
 
 21.使用安装时候设置的root密码进行登录
-![](img_021.jpg)
+![](img_021.webp)
 
 22.登陆成功
-![](img_022.jpg)
+![](img_022.webp)
 ### 安装所需要的一些基本信息
 | 信息  | 必选或可选  | 默认  | 备注  |
 | :------------ | :------------ | :------------ | :------------ |

@@ -14,24 +14,24 @@ aliases:
 ## 环境介绍：
 
 此次测试环境为7.0版本，数据存储为新添加的本地磁盘（所有传统存储一样）
-![](img_001.jpg)
-![](img_002.jpg)
+![](img_001.webp)
+![](img_002.webp)
 下面我们先删除存储
-![](img_003.jpg)
-![](img_004.jpg)
+![](img_003.webp)
+![](img_004.webp)
 重点我是删除存储，而不是卸载，为了证明真实性，继续
-![](img_005.jpg)
+![](img_005.webp)
 新建存储能看到我刚才删除的数据存储（正常情况下如果没有删除数据存储，新建存储是不能识别到该数据存储的）
-![](img_006.jpg)
+![](img_006.webp)
 OK 到现在我们已经删除了数据存储，首先，不要惊慌。请勿再次从 vSphere 界面重新创建 VMFS 数据存储，或执行任何其他能够覆盖磁盘 (LUN) 上先前 VMFS 分区的数据的操作。
 
 打开 vCenter 客户端界面，转到存储 -> 设备，然后在列表中找到之前连接的 VMFS 数据存储的磁盘/LUN。获取磁盘的完整路径（带有naa标识符或mpx开头）。在我的屏幕截图中，它是：`mpx.vmhba0:C0:T1:L0`
-![](img_007.jpg)
+![](img_007.webp)
 ## SSH进入主机
-![](img_008.jpg)
+![](img_008.webp)
 获取分区表，注意已经没有显示为vmfs文件系统
 
-![](img_009.jpg)
+![](img_009.webp)
 然后您必须获取磁盘上 VMFS 分区的第一个和最后一个块。
 
 要显示 ESXi 主机中所有可用分区的摘要并找到已删除 VMFS 分区的第一个块，请在 ESXi cli 中运行以下脚本：
@@ -40,18 +40,18 @@ offset=&quot;128 2048&quot;; for dev in &#x60;esxcfg-scsidevs -l | grep &quot;Co
 ```
 
 可以看到我的起始分区为`2048`
-![](img_010.jpg)
+![](img_010.webp)
 在本例中，我们显示了有关已删除分区（testVMFS）的信息，并获得了该分区的第一个块的编号：`2048`。
 
 现在我们需要获取磁盘上 VMFS 分区的最后一个块：`209715166`
-![](img_011.jpg)
+![](img_011.webp)
 然后获取 VMFS 分区的分区表 GUID。它始终是
 `AA31E02A400F11DB9590000C2911D1B8`。
 
 您可以使用以下命令显示所有可能的分区表 GUID：
 
 `partedUtil showGuids`
-![](img_012.jpg)
+![](img_012.webp)
 所以我们得到了以下信息：
 
 `LUN ID — naa.60003ff44dc75adc87daa4e08f467565`
@@ -65,37 +65,37 @@ partedUtil setptbl /vmfs/devices/disks/ mpx.vmhba0:C0:T1:L0 gpt &quot;1 2048 209
 ```
 
 创建一个新的分区
-![](img_013.jpg)
+![](img_013.webp)
 再次检查磁盘上的分区并确保 VMFS 分区现在可见：
 
 `partedUtil getptbl /vmfs/devices/disks/ mpx.vmhba0:C0:T1:L0`
 
 可以看到vmfs信息已经出来了
-![](img_014.jpg)
+![](img_014.webp)
 现在您需要挂载 VMFS 数据存储：
 `vmkfstools -V`
 `esxcli storage core adapter rescan –all`
 重新扫描磁盘
-![](img_015.jpg)
+![](img_015.webp)
 存储 已经出来了
-![](img_016.jpg)
+![](img_016.webp)
 但是不能访问数据，
-![](img_017.jpg)
+![](img_017.webp)
 别急需要挂载存储
-![](img_018.jpg)
-![](img_019.jpg)
+![](img_018.webp)
+![](img_019.webp)
 可以看到数据已经全部出来了
 
 ## VMFS分区丢失也是一样的操作
-![](img_020.jpg)
+![](img_020.webp)
 谁能正常显示存储，但是容量已经为0 且不能正常访问数据
-![](img_021.jpg)
-![](img_022.jpg)
+![](img_021.webp)
+![](img_022.webp)
 重新设置一下分区
-![](img_023.jpg)
+![](img_023.webp)
 现在您需要挂载 VMFS 数据存储：
 `vmkfstools -V`
 `esxcli storage core adapter rescan –all`
 重新扫描磁盘
-![](img_024.jpg)
+![](img_024.webp)
 数据正常可访

@@ -8,6 +8,6 @@ params:
 aliases:
   - "/posts/vsphere-下借助-vds-或-nsx-做端口镜像的方法/"
 ---
-![](img_001.png)
+![](img_001.webp)
 
 >注： 不建议使用端口镜像进行监控，因为长时间使用时，性能会受到影响。

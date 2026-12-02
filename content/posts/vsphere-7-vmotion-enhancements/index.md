@@ -10,7 +10,7 @@ aliases:
   - "/posts/vsphere-7-vmotion增强功能/"
 ---
 &ensp;&ensp;vSphere vMotion功能使客户能够将工作负载从源实时迁移到目标ESXi主机。随着时间的流逝，我们已经开发了vMotion以支持新技术。vSphere 7发行版也不例外，因为我们极大地改进了vMotion功能。vSphere 7中的vMotion增强功能包括在实时迁移过程中降低的性能影响和减少的眩晕时间。这篇博客文章将详细介绍vMotion的改进如何帮助客户轻松使用vMotion处理大型工作负载。
-![](/blog/images/2021/03/27/vmotion-history-2048x463.png)
+![](/blog/images/2021/03/27/vmotion-history-2048x463.webp)
 &ensp;&ensp;要了解我们在vSphere 7中针对vMotion进行了哪些改进，必须了解vMotion内部。阅读高级vMotion流程以了解有关vMotion流程本身的更多信息。
 ## 大型VM vMotion挑战
 &ensp;&ensp;vSphere是托管大型虚拟机（VM）（也称为“ Monster” VM）的理想平台，当前每个VM资源的最大值设置为256个vCPU和6 TB的内存。但是，我们注意到在大型VM中运行工作负载的客户并不总是很乐意实时迁移这些VM。这是由于在vMotion流程中可能会对工作负载性能产生影响，并且切换（stun）时间花费的时间过长。
@@ -19,19 +19,19 @@ aliases:
 
 ## 内存预复制优化
 &ensp;&ensp;如本视频所述，我们需要跟踪VM在vMotion操作期间所有更改的内存页面。由于这是实时迁移，因此VM内的来宾OS将在vMotion期间继续将数据写入内存。我们需要跟踪并重新发送在vMotion期间被覆盖的内存页面。
-![](/blog/images/2021/03/27/vMotion-page-trace-v2-old.png)
+![](/blog/images/2021/03/27/vMotion-page-trace-v2-old.webp)
 &ensp;&ensp;vMotion进程在为虚拟机配置的所有vCPU上安装页面跟踪程序。这样，vMotion可以了解正在覆盖哪些内存页面。在页面跟踪期间，这称为“页面触发”。我们正在将跟踪工作分配给实时迁移的VM的所有vCPU。
 
 &ensp;&ensp;要安装页面跟踪程序并处理页面触发事件，请短暂停止vCPU。只有几微秒，但是停止所有vCPU会破坏工作负载。扩展VM的计算资源会增加vMotion操作的影响。在停止vCPU进行跟踪工作之后，所有内存页面表条目（PTE）都设置为只读，并且刷新了转换后备缓冲区（TLB）以避免TLB命中并迫使页面表遍历，因此vMotion进程可以完全理解哪些内存页已被覆盖。在此博客文章中了解有关这些内存构造的更多信息。此处描述的方法称为“基于停止的页面跟踪安装”。
 
 ## 我们如何在vSphere 7中做到这一点
 &ensp;&ensp;最大的影响来自必须停止所有vCPU进行页面跟踪。如果我们可以在不停止所有vCPU的情况下安装页面跟踪程序，该怎么办？在vSphere 7中，我们引入了“宽松的页面跟踪安装”。页面跟踪的方法基本保持不变，但是现在不使用所有vCPU，而是仅声明一个vCPU来执行所有跟踪工作。有权使用VM的所有其他vCPU只会继续运行工作负载而不会中断。
-![](/blog/images/2021/03/27/vMotion-page-trace-v2-new.png)
+![](/blog/images/2021/03/27/vMotion-page-trace-v2-new.webp)
 &ensp;&ensp;页面跟踪程序将安装在一个声称的vCPU上，并将所有PTE设置为只读。TLB是特定于vCPU的，因此每个vCPU仍需要刷新其TLB。但这发生在不同的时间，以最大程度地减少影响。总体而言，此方法效率更高，因为仅使用一个vCPU进行页面跟踪。
 
 ## 页表粒度
 &ensp;&ensp;因此，我们降低了跟踪的成本，但是如果我们可以提高跟踪效率呢？我们优化了将内存设置为只读的方式，这意味着该部分要做的工作较少。更少的工作意味着更高的效率。在将vSphere 7设置为4KB页面粒度之前，将内存设置为只读的方式。所有单独的4KB页面都需要设置为只读访问。
-![](/blog/images/2021/03/27/pagetableoverviewv2.png)
+![](/blog/images/2021/03/27/pagetableoverviewv2.webp)
 
 &ensp;&ensp;从vSphere 7开始，虚拟机监视器（VMM）进程将在1GB页面上以更大的粒度设置只读标志。如果发生页面火灾（覆盖内存页面），则将1GB PTE分为2MB和4KB页面。VMware工程师已经看到，在vMotion流程中，VM通常不会占用其所有内存。vMotion期间的内存工作集大小通常仅为10％至30％。如果在vMotion时间内使用了更多的内存，则成本效率将会降低。
 
@@ -45,7 +45,7 @@ aliases:
 
 ## vSphere 7如何做到的
 &ensp;&ensp;对于运行6TB内存的VM（或将来可能更多），位图已经是192MB。为了将切换时间保持在1秒以内，我们需要使位图较小，因为发送192MB以上的数据可能需要一秒钟或更长时间。如果我们可以压缩位图并仅发送您真正需要的信息怎么办？
-![](/blog/images/2021/03/27/compactedbitmapv21cd0e1032a720d06.png)
+![](/blog/images/2021/03/27/compactedbitmapv21cd0e1032a720d06.webp)
 
 &ensp;&ensp;在此阶段，我们已经复制了大多数内存页面，因此仅需要发送最后剩余的内存页面。使用压缩的内存位图，vMotion能够在几毫秒内发送大型VM的位图，从而大大减少了眩晕时间。
 
@@ -57,7 +57,7 @@ vSphere 7中对vMotion的这些增强允许实时迁移工作负载，而在vMot
 - 在页面跟踪阶段，我们不再遇到性能影响。
 - 眩晕时间保持在1秒以内，而不是花费数秒。
 - 整个实时迁移时间缩短了将近20秒。
-![](/blog/images/2021/03/27/vmotion7-improvements.png)
+![](/blog/images/2021/03/27/vmotion7-improvements.webp)
 
 &ensp;&ensp;您的里程可能会有所不同，具体取决于vMotion网络配置和VM大小，但这是一个示例性测试，旨在显示这些vMotion改进的潜在好处。
 

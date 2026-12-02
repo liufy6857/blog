@@ -23,7 +23,7 @@ chmod +x fixsts.sh
 ```
 
 会出现如下的成功字样
-![](img_001.jpg)
+![](img_001.webp)
 重启服务，然后看看能不能登录
 `service-control –stop –all`
 `service-control –start –all`
@@ -37,10 +37,10 @@ for i in $(/usr/lib/vmware-vmafd/bin/vecs-cli store list); do echo STORE $i; /us
 然后会发现还有其他证书也过期了也要继续更新
 直接执行下面命令
 `/usr/lib/vmware-vmca/bin/certificate-manager`
-![](img_002.jpg)
+![](img_002.webp)
 选择选项 8 进行操作，重置所有证书
 根据提示，在「Hostname」输入VCSA的FQDN，在VMCA Name输入与Hostname相同的值（如果是以ip部署的vc，请输入ip地址）。
 > 注：一开始其他都是默认，比如us，ca之类的，ip也是先默认，然后到了Hostname和VMCA如果你是用了FQDN，那就用你的域名，否则就是输入IP，这2个一定要一致。
 
 执行完成后，会出现下图自动替换证书，并且启动VC，完成之后就可以登录VC了。
-![](img_003.jpg)
+![](img_003.webp)

@@ -13,25 +13,25 @@ aliases:
 在Windows Server 2019/2022上配置NTP服务器。Windows 时间服务使用网络时间协议 （NTP） 来帮助跨网络同步时间。NTP 是一种互联网时间协议，包括同步时钟所需的规则算法[Microsoft Docs](https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/how-the-windows-time-service-works)
 # 步骤 1：打开注册表编辑器
 单击服务器中的开始图标，然后搜索“运行”应用程序。从“运行”应用程序中，输入“注册表编辑器”并点击“输入”。这将启动我们的注册表编辑器，如下所示。
-![](img_001.png)
+![](img_001.webp)
 将出现一个类似于下面的窗口
-![](img_002.png)
+![](img_002.webp)
 第 2 步：转到 NtpServer 路径
 按照以下注册表树到达目标配置所在的位置。`Computer>HKEY_LOCAL_MACHINE>SYSTEM>CurrentControlSet>Services>W32Time>TimeProviders>NtpServer`.
 下图显示了树的尽头。如您所见，右侧窗格包含的文件是要查找的文件。
-![](img_003.png)
+![](img_003.webp)
 # 步骤 3：启用 NtpServer
 双击“启用”文件，这将打开一个小窗口。在窗口中，有一个名为“值数据”的部分。将值从 0 更改为 1，如下图所示。更改后单击“确定”。
-![](img_004.png)
+![](img_004.webp)
 # 第 4 步：制作公告旗帜 5
 在此路径中：
 `Computer>HKEY_LOCAL_MACHINE>SYSTEM>CurrentControlSet>Services>W32Time>`，进入
 `“Config”`，
 即：
 `Computer>HKEY_LOCAL_MACHINE>SYSTEM>CurrentControlSet>Services>W32Time>Config`。
-![](img_005.png)
+![](img_005.webp)
 在那里，您将在右侧窗格中看到一个名为“AnnounceFlags”的文件，如上所示。您可以猜到，双击它。这将打开一个类似于步骤 3 中的小窗口。在“数值数据”下，将值从 a 更改为 5。
-![](img_006.png)
+![](img_006.webp)
 从Microsoft开始，以下是所有可用公告标志的说明：
 
 条目控制是否将此计算机标记为可靠的时间服务器。除非计算机也被标记为时间服务器，否则不会将其标记为可靠计算机。
@@ -44,7 +44,7 @@ aliases:
 域成员的默认值为 10。独立客户端和服务器的默认值为 10。
 # 步骤5：重新启动NtpServer
 通过点击Windows键并搜索服务来打开“服务”。打开后，查找“窗口时间”。右键单击它，然后单击“重新启动”
-![](img_007.png)
+![](img_007.webp)
 # 步骤 6：在防火墙中打开 UDP 端口 123
 为此，请按照如何在Windows服务器防火墙指南中打开端口进行操作。请记住，此端口是 UDP 而不是 TCP。
 # 使用 PowerShell 在 Windows Server 上配置 NTP Server

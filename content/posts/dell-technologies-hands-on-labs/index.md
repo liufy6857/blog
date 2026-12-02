@@ -10,5 +10,5 @@ aliases:
 ---
 链接：https://www.dell.com/zh-cn/dt/hands-on-labs/index.htm#scroll=off&tab0=5
 
-![](img_001.png)
-![](img_002.png)
+![](img_001.webp)
+![](img_002.webp)

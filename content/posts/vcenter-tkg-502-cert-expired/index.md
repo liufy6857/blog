@@ -8,11 +8,11 @@ params:
 aliases:
   - "/posts/因为证书过期的原因导致vcenter界面中-tkg服务-中-默认cni-和-tanzu-mission-control-菜单显示502/"
 ---
-![](img_001.png)
+![](img_001.webp)
 
 
 vSphere与Tanzu的网络图
-![](img_002.png)
+![](img_002.webp)
 需要先获取到Supervisor Control Plane VMs的Root密码
 ssh到vCenter服务器
 ```c

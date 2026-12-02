@@ -19,13 +19,13 @@ aliases:
  scsiX:Y.virtualSSD = 1
  ```
  其中 X 是控制器 ID，Y 是虚拟磁盘的磁盘 ID。
-![](img_001.png)
+![](img_001.webp)
 
 ## 方法二：
 先将虚拟机关机，然后鼠标右键点击虚拟机，找到编辑设置界面
-![](img_002.png)
+![](img_002.webp)
 在“虚拟机选项”页面找到编辑设置
-![](img_003.png)
+![](img_003.webp)
 添加添加对应的参数，截图所示`scsi0:1.virtualSSD`中的1表示的是第一块盘，若是多快盘添加，记得修改自己的参数
 
 此配置向来宾操作系统显示 SCSI 查询页0xB1的 mediumRotateRate 字段，并将值设置为 1，然后来宾将其报告为固态设备。如您所见，这不仅可以运行嵌套 ESXi，还可以在其他需要“假”SSD 设备的其他来宾操作系统上进行各种测试。
@@ -42,9 +42,9 @@ aliases:
 | Mac OS X | SATA可以识别为SSD，但IDE和SCSI是机械的 |
 
 下面是具有模拟 SSD 设备的嵌套 ESXi 主机的屏幕截图：
-![](img_004.png)
+![](img_004.webp)
 以下是带有模拟 SSD 设备的新 Windows 8.1 预览版的屏幕截图：
-![](img_005.png)
+![](img_005.webp)
 注意：虽然我使用 vSphere 演示了这一点，但这也适用于 VMware Fusion（亲自测试）、工作站和播放器。唯一的要求是您运行的是虚拟硬件 8 或更高版本，并且您的 guestOS 支持报告 SSD 设备。
 
 从嵌套 ESXi 的角度来看，我肯定会使用此方法而不是使用 ESXCLI 来浏览 SATP 声明规则，这更容易记住。我还要感谢Regis Duchesne分享这个技巧，感谢Srinivas Singavarapu和虚拟设备团队开发这个很棒的功能。你们摇滚！

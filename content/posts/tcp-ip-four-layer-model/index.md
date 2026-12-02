@@ -12,7 +12,7 @@ aliases:
 # TCP/IP协议四层模型
 
 TCP/IP协议族是一个四层协议系统：
-![OSI七层图和TCP四层图对比](/blog/images/2021/03/20/1613362928-OSIE4B883E5B182E5928CTCPIPE59B9BE5B182.png)
+![OSI七层图和TCP四层图对比](/blog/images/2021/03/20/1613362928-OSIE4B883E5B182E5928CTCPIPE59B9BE5B182.webp)
 # 数据链路层
 ## 作用
 1. 实现网卡接口的网络驱动，以处理数据在以太网线等物理媒介上的传输

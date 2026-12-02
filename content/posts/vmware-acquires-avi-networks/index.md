@@ -10,7 +10,7 @@ aliases:
   - "/posts/vmware-收购-avi-networks/"
 ---
 VMware网络和安全业务的高级副总裁兼总经理Tom Gillis说：“VMware致力于使数据中心运行起来如同在公共云中一样简单轻松，而将Avi Networks添加到不断壮大的VMware网络和安全产品组合将使我们离这个目标更近了一步。”
-![](/blog/images/2021/03/31/73a6eae5394d45279787c3d27c4a3dd5.jpg)
+![](/blog/images/2021/03/31/73a6eae5394d45279787c3d27c4a3dd5.webp)
 
 VMware称，收购炙手可热的初创公司Avi Networks后，它希望通过打造针对现代多云时代的“业界唯一完整的软件定义网络架构”，将公共云体验引入到数据中心。
 
