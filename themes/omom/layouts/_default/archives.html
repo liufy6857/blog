@@ -1,21 +1,48 @@
 {{- define "main" }}
+{{- $pages := where site.RegularPages "Type" "posts" }}
+{{- $byYear := $pages.GroupByDate "2006" }}
+{{- $total := len $pages }}
+{{- $years := len $byYear }}
+{{- $asc := $pages.ByDate }}
+{{- $desc := $pages.ByDate.Reverse }}
+{{- $first := (index $asc 0).Date.Year }}
+{{- $last := (index $desc 0).Date.Year }}
 <div class="container">
   <header class="page-head">
+    <span class="page-eyebrow">ARCHIVE</span>
     <h1 class="page-title">{{ .Title }}</h1>
+    <p class="page-desc">共 {{ $total }} 篇文章，记录于 {{ $first }} — {{ $last }} 年。按年份倒序归档，点击年份徽章可快速跳转。</p>
   </header>
-  {{- $pages := where site.RegularPages "Type" "posts" }}
-  {{- range $pages.GroupByDate "2006" }}
-  <section class="archive-year">
-    <h2 class="archive-year__title">{{ .Key }} <span class="archive-year__count">{{ len .Pages }} 篇</span></h2>
-    <ul class="archive-list">
+
+  <div class="stat-strip">
+    <div class="stat"><b class="stat__num">{{ $total }}</b><span class="stat__label">文章总数</span></div>
+    <div class="stat"><b class="stat__num">{{ $years }}</b><span class="stat__label">创作年份</span></div>
+    <div class="stat"><b class="stat__num">{{ div $total $years }}</b><span class="stat__label">年均篇数</span></div>
+    <div class="stat"><b class="stat__num">{{ $last }}</b><span class="stat__label">最近更新</span></div>
+  </div>
+
+  <nav class="year-nav">
+    {{- range $byYear }}
+    <a class="year-nav__chip" href="#y-{{ .Key }}">{{ .Key }}</a>
+    {{- end }}
+  </nav>
+
+  {{- range $byYear }}
+  <section class="archive-year" id="y-{{ .Key }}">
+    <h2 class="archive-year__title"><span class="archive-year__num">{{ .Key }}</span><span class="archive-year__count">{{ len .Pages }} 篇</span></h2>
+    <ol class="archive-timeline">
       {{- range .Pages.ByDate.Reverse }}
-      <li class="archive-item">
-        <time class="archive-item__time" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
-        <a class="archive-item__link" href="{{ .Permalink }}">{{ .Title }}</a>
-        {{- with index .Params.categories 0 }}<span class="archive-item__cat">{{ . }}</span>{{ end }}
+      {{- $cat := index .Params.categories 0 }}
+      {{- $catName := $cat }}{{ with index hugo.Data.categories $cat }}{{ with .name }}{{ $catName = . }}{{ end }}{{ end }}
+      {{- $from := "" }}{{ $to := "" }}{{ with index hugo.Data.categories $cat }}{{ $from = .from }}{{ $to = .to }}{{ end }}
+      <li class="tl-item">
+        <time class="tl-time" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "01-02" }}</time>
+        <span class="tl-dot"{{ with $from }} style="background: linear-gradient(135deg, {{ $from }}, {{ $to }})"{{ end }}></span>
+        <a class="tl-link" href="{{ .Permalink }}">{{ .Title }}</a>
+        {{- with site.GetPage (printf "/categories/%s" $cat) }}<a class="tl-cat" href="{{ .RelPermalink }}">{{ $catName }}</a>{{ end }}
       </li>
       {{- end }}
-    </ul>
+    </ol>
   </section>
   {{- end }}
 </div>

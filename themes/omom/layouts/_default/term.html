@@ -1,13 +1,26 @@
 {{- define "main" }}
-{{- $title := .Title }}{{ if eq .Data.Singular "category" }}{{ with index hugo.Data.categories (.Title | urlize) }}{{ with .name }}{{ $title = . }}{{ end }}{{ end }}{{ end }}
+{{- $isCat := eq .Data.Singular "category" }}
+{{- $slug := .Title | urlize }}
+{{- $title := .Title }}{{ $from := "#2563eb" }}{{ $to := "#1e40af" }}{{ $desc := "" }}
+{{- if $isCat }}{{ with index hugo.Data.categories $slug }}{{ with .name }}{{ $title = . }}{{ end }}{{ with .from }}{{ $from = . }}{{ end }}{{ with .to }}{{ $to = . }}{{ end }}{{ with .desc }}{{ $desc = . }}{{ end }}{{ end }}{{ end }}
+{{- $posts := .Pages.ByDate.Reverse }}
+{{- $words := 0 }}{{ range .Pages }}{{ $words = add $words .WordCount }}{{ end }}
+{{- $latest := "" }}{{ with index $posts 0 }}{{ $latest = .Date.Format "2006-01-02" }}{{ end }}
 <div class="container">
-  <header class="page-head">
-    <p class="page-eyebrow">{{ if eq .Data.Singular "tag" }}标签{{ else }}分类{{ end }}</p>
-    <h1 class="page-title">{{ $title }}</h1>
-    <p class="page-desc">共 {{ len .Pages }} 篇文章</p>
+  <header class="cat-hero" style="--cf:{{ $from }};--ct:{{ $to }}">
+    <div class="cat-hero__glow"></div>
+    <p class="cat-hero__eyebrow">{{ if $isCat }}分类 · {{ $slug }}{{ else }}标签{{ end }}</p>
+    <h1 class="cat-hero__title">{{ $title }}</h1>
+    {{- with $desc }}<p class="cat-hero__desc">{{ . }}</p>{{ end }}
+    <div class="cat-hero__meta">
+      <span>{{ len .Pages }} 篇文章</span>
+      {{- if gt $words 0 }}<span class="cat-hero__sep">·</span><span>累计 {{ $words }} 字</span>{{ end }}
+      {{- with $latest }}<span class="cat-hero__sep">·</span><span>更新于 {{ . }}</span>{{ end }}
+    </div>
   </header>
+
   <div class="card-grid">
-    {{- range .Pages.ByDate.Reverse }}
+    {{- range $posts }}
     {{- partial "post-card.html" . }}
     {{- end }}
   </div>

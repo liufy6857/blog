@@ -56,23 +56,51 @@
   <script src="{{ $graphjs.RelPermalink }}" defer></script>
 
 {{- else }}
-  {{/* ================= 分类页：分类云 ================= */}}
-  {{- $terms := slice }}
+  {{/* ================= 分类页：渐变卡片网格 ================= */}}
+  {{- $cats := slice }}
   {{- range $name, $ps := .Data.Terms }}
     {{- $tp := site.GetPage (printf "/%s/%s" $plural $name) }}
-    {{- $disp := $name }}{{ if eq $plural "categories" }}{{ with index hugo.Data.categories $name }}{{ with .name }}{{ $disp = . }}{{ end }}{{ end }}{{ else }}{{ with $tp }}{{ $disp = .Title }}{{ end }}{{ end }}{{ $url := $name }}{{ with $tp }}{{ $url = .RelPermalink }}{{ end }}
-    {{- $terms = $terms | append (dict "disp" $disp "url" $url "count" (len $ps)) }}
+    {{- $disp := $name }}{{ $from := "#2563eb" }}{{ $to := "#1e40af" }}{{ $desc := "" }}
+    {{- with index hugo.Data.categories $name }}{{ with .name }}{{ $disp = . }}{{ end }}{{ with .from }}{{ $from = . }}{{ end }}{{ with .to }}{{ $to = . }}{{ end }}{{ with .desc }}{{ $desc = . }}{{ end }}{{ end }}
+    {{- $url := $name }}{{ with $tp }}{{ $url = .RelPermalink }}{{ end }}
+    {{- $recents := slice }}
+    {{- with $tp }}{{ range first 3 .Pages.ByDate.Reverse }}{{ $recents = $recents | append (dict "title" .Title "url" .Permalink) }}{{ end }}{{ end }}
+    {{- $cats = $cats | append (dict "slug" $name "disp" $disp "url" $url "count" (len $ps) "from" $from "to" $to "desc" $desc "recents" $recents "glyph" (substr $disp 0 1)) }}
   {{- end }}
+  {{- $sorted := sort $cats "count" "desc" }}
+  {{- $totalPosts := 0 }}{{ range $sorted }}{{ $totalPosts = add $totalPosts .count }}{{ end }}
   <div class="container">
     <header class="page-head">
+      <span class="page-eyebrow">CATEGORIES</span>
       <h1 class="page-title">{{ .Title }}</h1>
-      <p class="page-desc">共 {{ len $terms }} 个{{ if eq .Data.Singular "tag" }}标签{{ else }}分类{{ end }}</p>
+      <p class="page-desc">内容按 {{ len $sorted }} 个频道组织，每个频道配渐变色封面，点击进入分类浏览全部相关文章。</p>
     </header>
-    <div class="terms-cloud">
-      {{- range sort $terms "count" "desc" }}
-      <a class="term-chip" href="{{ .url }}">
-        <span class="term-chip-name">{{ .disp }}</span>
-        <span class="term-chip-count">{{ .count }}</span>
+
+    <div class="stat-strip">
+      <div class="stat"><b class="stat__num">{{ len $sorted }}</b><span class="stat__label">分类频道</span></div>
+      <div class="stat"><b class="stat__num">{{ $totalPosts }}</b><span class="stat__label">收录文章</span></div>
+      {{- range first 1 $sorted }}
+      <div class="stat"><b class="stat__num">{{ .count }}</b><span class="stat__label">最多 · {{ .disp }}</span></div>
+      {{- end }}
+      <div class="stat"><b class="stat__num">{{ div $totalPosts (len $sorted) }}</b><span class="stat__label">平均每类</span></div>
+    </div>
+
+    <div class="cat-grid">
+      {{- range $sorted }}
+      <a class="cat-card" href="{{ .url }}" style="--cf:{{ .from }};--ct:{{ .to }}">
+        <div class="cat-card__top">
+          <span class="cat-card__glyph">{{ .glyph }}</span>
+          <span class="cat-card__count">{{ .count }} 篇</span>
+        </div>
+        <div class="cat-card__body">
+          <h3 class="cat-card__name">{{ .disp }}</h3>
+          {{- with .desc }}<p class="cat-card__desc">{{ . }}</p>{{ end }}
+        </div>
+        <ul class="cat-card__recent">
+          {{- range .recents }}
+          <li><span class="cat-card__dot"></span><span class="cat-card__post">{{ .title }}</span></li>
+          {{- end }}
+        </ul>
       </a>
       {{- end }}
     </div>

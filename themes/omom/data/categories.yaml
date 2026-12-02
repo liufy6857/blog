@@ -1,42 +1,52 @@
-# 分类 slug → 中文显示名 + 封面渐变配色(from 左上 → to 右下)
+# 分类 slug → 中文显示名 + 封面渐变配色(from 左上 → to 右下) + 简介
 # 站内分类 URL 用 slug(英文),页面显示用 name(中文),封面取色用 from/to。
 network:
   name: "网络"
   from: "#2563eb"
   to: "#1e40af"
+  desc: "路由交换、VPN、负载均衡、DNS 与网络排障实战"
 virtualization:
   name: "虚拟化"
   from: "#7c3aed"
   to: "#5b21b6"
+  desc: "vSphere、ESXi、vSAN、vCenter 与虚拟化平台运维"
 storage:
   name: "存储与备份"
   from: "#d97706"
   to: "#92400e"
+  desc: "存储协议、NAS/SAN、备份、容灾与数据管理"
 cloud-native:
   name: "容器与云原生"
   from: "#0e7490"
   to: "#155e75"
+  desc: "Docker、Kubernetes、微服务与云原生生态"
 virtual-desktop:
   name: "虚拟桌面"
   from: "#059669"
   to: "#065f46"
+  desc: "Horizon、VDI、桌面虚拟化与终端管理"
 linux:
   name: "系统与Linux"
   from: "#475569"
   to: "#1e293b"
+  desc: "Linux 运维、Shell、系统调优与常见故障排查"
 security:
   name: "安全"
   from: "#dc2626"
   to: "#991b1b"
+  desc: "安全加固、渗透测试、防御体系与安全事件处理"
 tools:
   name: "建站与工具"
   from: "#db2777"
   to: "#9d174d"
+  desc: "博客建站、图床、效率工具与折腾记录"
 nas:
   name: "NAS与家庭"
   from: "#0f766e"
   to: "#134e4a"
+  desc: "NAS、家庭网络、All-in-One 与自托管服务"
 other:
   name: "其他"
   from: "#6b7280"
   to: "#374151"
+  desc: "暂时无法归类的杂谈与随笔"
