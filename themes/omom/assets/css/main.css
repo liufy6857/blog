@@ -212,7 +212,7 @@ button { font-family: inherit; cursor: pointer; }
 .layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; padding: 8px 0 40px; }
 .layout__main { min-width: 0; }
 
-.card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 
 .post-card {
   display: flex; flex-direction: column; border-radius: var(--radius);
@@ -542,7 +542,7 @@ button { font-family: inherit; cursor: pointer; }
 @media (max-width: 960px) {
   .layout { grid-template-columns: 1fr; }
   .rail { order: 2; }
-  .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
   .header-inner { gap: 14px; }
