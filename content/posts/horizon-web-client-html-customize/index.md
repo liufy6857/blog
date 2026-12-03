@@ -13,11 +13,11 @@ aliases:
 ![](/blog/images/external/horizon-web-client-html-customize-image001.webp)
 详细说明：:
 
-背景
+## 背景
 `C:Program FilesVmwareVMware ViewServerbrokerwebappsportalwebclienticons-5622958bg_image.jpg`
 
-Horizon 图标
+## Horizon 图标
 `C:Program FilesVmwareVMware ViewServerbrokerwebappsportalwebclienticons-5622958logo.png`
 
-文本
+## 文本
 `C:Program FilesVmwareViewServerbrokerwebappsportalWEBINFclassescomvmwarevdiinstalleri18nbundle_en.properties`

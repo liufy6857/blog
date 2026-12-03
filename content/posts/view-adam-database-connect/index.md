@@ -9,12 +9,12 @@ params:
 aliases:
   - "/posts/连接到-view-adam-数据库/"
 ---
-1. 在您的 View 连接服务器计算机上启动 ADSI 编辑器 实用程序。
-2. 在控制台树中，选择连接到。
-3. 在“选择或键入标识名或命名上下文”文本框中，键入标识名
+## 在您的 View 连接服务器计算机上启动 ADSI 编辑器 实用程序
+## 在控制台树中，选择连接到
+## 在“选择或键入标识名或命名上下文”文本框中，键入标识名
 `DC=vdi, DC=vmware, DC=int`
-4.在“选择或键入域或服务器”文本框中，选择或键入` localhost:389` 或 View 连接服务器计算机的完全限定域名 (FQDN)，后跟端口 389。
+## 在“选择或键入域或服务器”文本框中，选择或键入 localhost:389 或 View 连接服务器计算机的完全限定域名 (FQDN)，后跟端口 389
 > `例如：localhost:389 或 mycomputer.mydomain.com:389`
-5. 单击确定。
+## 单击确定
 选择并展开 DC=vdi,dc=vmware,dc=int。
 > 注意：如果您无法使用 dc=vdi,dc=vmware,dc=int 进行连接，请尝试使用 dc=vdi;dc=vmware;dc=int。

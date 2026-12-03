@@ -53,7 +53,7 @@ SSID=0008
          Firmware Version: 6.01 0x800035b1 1.1747.0
          Version: 1.14.1.0
 ```
-通过```vmware -v```查到当前的 vSphere 版本为 8.0U1 版本
+通过 `vmware -v` 查到当前的 vSphere 版本为 8.0U1 版本
 ![](img_008.webp)
 至此对于网卡的兼容性差和讯完成，可以看到我目前服务器使用的驱动版本和固件版本与 ESXi 系统版本并不兼容。
 

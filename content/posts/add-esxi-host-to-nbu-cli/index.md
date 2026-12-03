@@ -8,12 +8,16 @@ params:
 aliases:
   - "/posts/命令行添加esxi主机到nbu控制台/"
 ---
+## 问题现象
+
 控制台添加 ESXI 主机提示凭据不正确
 注意：
 
-如果媒体管理器设备守护进程正在运行，请使用 stopltid 命令停止它。
+如果媒体管理器设备守护进程正在运行，请使用 `stopltid` 命令停止它。
 
-从 UNIX Shell 启动 tpconfig
+## 解决办法
+
+从 UNIX Shell 启动 `tpconfig`
 
 在 UNIX Shell 中输入以下命令（你必须具有 root 用户权限）：
 ```bash

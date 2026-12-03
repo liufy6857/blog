@@ -9,8 +9,10 @@ params:
 aliases:
   - "/posts/重置vcenter的ssl证书/"
 ---
+
+## 验证 vCenter 证书
+
 在 vCenter Appliance 中运行以下命令：
-验证 vCenter 证书
 在 vCenter Appliance 中运行以下命令：
 ```c
 for store in $(/usr/lib/vmware-vmafd/bin/vecs-cli store list | grep -v TRUSTED_ROOT_CRLS); do echo "[*] Store :" $store; /usr/lib/vmware-vmafd/bin/vecs-cli entry list --store $store --text | grep -ie "Alias" -ie "Not After";done;
@@ -25,13 +27,15 @@ $VCInstallHome = [System.Environment]::ExpandEnvironmentVariables("%VMWARE_CIS_H
 ![](img_001.webp)
 
 
+## 重新生成证书
+
 启动 vSphere 6.x Certificate Manager。
 对于 vCenter Server 6.x Appliance:
 
-/usr/lib/vmware-vmca/bin/certificate-manager
+`/usr/lib/vmware-vmca/bin/certificate-manager`
 对于 Windows vCenter Server 6.x:
 
-C:\Program Files\VMware\vCenter Server\vmcad\certificate-manager
+`C:\Program Files\VMware\vCenter Server\vmcad\certificate-manager`
 选择选项 4（Regenerate a new VMCA Root Certificate and replace all certificates）
 
 > 也可以选择选项 8（Reset all Certificates）。 这两个选项执行相同的功能。(我一般会使用选项 8)
@@ -39,7 +43,7 @@ C:\Program Files\VMware\vCenter Server\vmcad\certificate-manager
 
 在系统提示时，提键入 administrator@vsphere.local 密码。
 
-如果这是首次在此系统上重新生成 VMCA 证书，则会要求您配置 certool.cfg。 在后续任务中，会建议您重用这些值。
+如果这是首次在此系统上重新生成 VMCA 证书，则会要求您配置 `certool.cfg`。 在后续任务中，会建议您重用这些值。
 
 注意： 这些值将用于定义 VMCA 颁发的证书。
 

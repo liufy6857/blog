@@ -8,6 +8,8 @@ params:
 aliases:
   - "/posts/确定-view-连接服务器是独立连接服务器还是副本连接服务器/"
 ---
+## 通过注册表判断
+
 如果出于任何原因需要确定 VMWare View 连接服务器的特定实例是作为独立服务器还是副本服务器安装，可以通过查看注册表来实现。
 
 在` HKEY_LOCAL_MACHINE\Software\VMware,Inc.\VMware VDM `中，值 `ServerInstanceType `将指示 CS 的类型：

@@ -24,7 +24,7 @@ vSAN 集群出现和分区，可以看到 01 主机的集群 UUID 和 02 及 03 
 使用以下命令查找 “vmk2” 的 IP 地址。
 `esxcli network ip interface ipv4 get | grep vmk2`
 ![](img_004.webp)
-> 注意：此主机上的 vmk2 的 IP 地址是：172.16.15.11
+> 注意：此主机上的 vmk2 的 IP 地址是：`172.16.15.11`
 
 使用以下命令查找主机节点 UUID：
 `cmmds-tool whoami`

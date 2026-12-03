@@ -13,7 +13,7 @@ aliases:
 ![](img_001.webp)
 
 ## 登录 Supervisor Control Plane VMs 虚拟机
-First SSH into vCenter and run /usr/lib/vmware-wcp/decryptK8Pwd.py
+First SSH into vCenter and run `/usr/lib/vmware-wcp/decryptK8Pwd.py`
 
 ```python
 root@vcenter [ ~ ]# /usr/lib/vmware-wcp/decryptK8Pwd.py

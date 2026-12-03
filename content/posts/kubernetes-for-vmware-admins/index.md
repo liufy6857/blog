@@ -13,17 +13,19 @@ aliases:
 我们专门为 VMware 用户写了这篇文章，利用你所熟悉的 vSphere 平台来跟 K8s 作一个类比，从而帮助你快速了解 K8s。
 ![Kubernetes 和 vSphere 的总体架构对比](img_001.webp)
 ## vSphere 平台和 Kubernetes 的总体对比
-那么到底什么是 Kubernetes 呢? 简单来说，K8s 和容器的关系就相当于 vSphere 和虚机的关系。在 VMware 发展早期的时候，那时候只有 VMware Workstation，后来出现了基于 vCenter 和 ESXi 的 VI/vSphere 体系架构，从而使虚拟化步入了数据中心。同样的，容器一开始的时候只有一个简单的容器引擎 Docker，K8s 的出现为容器提供了一个生产级的运行环境。把 vSphere 和 K8s 平台肩并肩放在一起比较的话，你会发现它们的概念有很多类似之处，这可以帮助我们很快地理解 K8s 技术的各种细节。
+那么到底什么是 Kubernetes 呢? 简单来说，K8s 和容器的关系就相当于 vSphere 和虚机的关系。在 VMware 发展早期的时候，那时候只有 VMware Workstation，后来出现了基于 vCenter 和 ESXi 的 VI/vSphere 体系架构，从而使虚拟化步入了数据中心。
+同样的，容器一开始的时候只有一个简单的容器引擎 Docker，K8s 的出现为容器提供了一个生产级的运行环境。把 vSphere 和 K8s 平台肩并肩放在一起比较的话，你会发现它们的概念有很多类似之处，这可以帮助我们很快地理解 K8s 技术的各种细节。
 ![虚拟化技术和容器技术演进的对比](img_002.webp)
 ## 系统架构
 就像 vSphere 平台上的 vCenter 和 ESXi 主机， K8s 平台上也有对应的概念：Master 和节点 (node)， Master 起到的作用就跟 vCenter 一样，对整个 K8s 集群进行管理，它也是工作负载管理 API 的访问入口。跟 ESXi 主机对应的就是 K8s 节点，节点是 K8s 集群中的计算资源，容器就是运行在节点上，节点可以是虚机或者物理服务器。K8s 也有一个类似于 vCenter DB 的数据库 “etcd”，它以的“键-值”方式存储了整个集群的配置和状态。
 ![](img_003.webp)
 跟 vSphere 不同的是，K8s Master 上也能运行容器负载，当然 vCenter Server 上是不运行虚机的。虽然 K8s Master 也是一种计算资源，但是一般只在上面运行系统管理相关的容器应用，普通的应用负载不应该放在 Master 上。
 
-vSphere 有 GUI 管理界面 Web Client 和命令行管理接口 vCLI 和 Power CLI，K8s 也提供了 GUI 界面或命令行来管理 K8s 集群。下面截屏是使用命令 “kubectl.exe” 来管理 K8s 集群的例子，我们可以看到这个集群有一个 Master (vkubemaster007) 和 4 个节点 (vkubemode017~18)，K8s 的版本是 v1.6.5，节点上的操作系统是 Ubuntu 16.04。
+vSphere 有 GUI 管理界面 Web Client 和命令行管理接口 vCLI 和 Power CLI，K8s 也提供了 GUI 界面或命令行来管理 K8s 集群。下面截屏是使用命令 `kubectl.exe` 来管理 K8s 集群的例子，我们可以看到这个集群有一个 Master (vkubemaster007) 和 4 个节点 (vkubemode017~18)，K8s 的版本是 v1.6.5，节点上的操作系统是 Ubuntu 16.04。
 ![截屏：K8s 的命令行管理界面](img_004.webp)
 ## 工作负载
-vSphere 中的工作负载调度单位是虚机， K8s 中的调度单位是 Pod；一台 ESXi 主机上可以运行多个虚机，一个 K8s 节点上也可以运行多个 Pod，每个 Pod 都有一个独立的 IP 地址来跟其他的 Pod 相通讯。在 vSphere 环境中，应用运行在虚机的操作系统中，K8s 平台上应用运行在容器里；一个虚机中只能运行一个操作系统实例，而一个 Pod 中可以运行多个容器实例。K8s 会考虑到 Pod 的关联性而把 Pod 中的容器实例运行在同一个节点上，从而让他们共享同一个运行环境；一般是把一个应用和它相关的辅助模块设计在同一个 Pod 中，然后作为一个整体来进行调度运行。
+vSphere 中的工作负载调度单位是虚机， K8s 中的调度单位是 Pod；一台 ESXi 主机上可以运行多个虚机，一个 K8s 节点上也可以运行多个 Pod，每个 Pod 都有一个独立的 IP 地址来跟其他的 Pod 相通讯。在 vSphere 环境中，应用运行在虚机的操作系统中，K8s 平台上应用运行在容器里；一个虚机中只能运行一个操作系统实例，而一个 Pod 中可以运行多个容器实例。
+K8s 会考虑到 Pod 的关联性而把 Pod 中的容器实例运行在同一个节点上，从而让他们共享同一个运行环境；一般是把一个应用和它相关的辅助模块设计在同一个 Pod 中，然后作为一个整体来进行调度运行。
 ![](img_005.webp)
 ## 系统管理
 我们使用 Web Client 来管理 vSphere 集群，K8s 也有一个图形化的管理界面 Dashboard，同 Web Client 一样，这也是一个基于 Web 的应用。Dashboard 的功能也变得越来越强大，它可以实现大部分的 K8s 集群管理功能，而不用输入很长的 kubectl 命令。
@@ -31,7 +33,7 @@ vSphere 中的工作负载调度单位是虚机， K8s 中的调度单位是 Pod
 ## 系统配置
 K8s 可以通过一个 YAML (Yet Another Markup Language) 文件来定义和描述 K8s 集群的配置和状态，然后就可以基于该文件创建整个 K8s 集群，K8s 会尽力地保持集群运行在指定的状态。例如，如果你指定了某一个 Pod 要有 4 个副本，K8s 就会监控所有这些 Pod 的运行，如果有任何一个 Pod 工作异常的话，它就会设法修复这个状态，实在不行的话就另启一个 Pod 副本。
 
-要理解 YAML 配置文件的话，你可以把它对应为虚机的 .VMX 文件，或是 Virtual Appliance 的 .OVF 文件。当然，YAML 配置文件在 K8s 中不仅用于定义集群，也用于定义其他的组件，如： 副本集合、服务、部署等。
+要理解 YAML 配置文件的话，你可以把它对应为虚机的 `.VMX` 文件，或是 Virtual Appliance 的 `.OVF` 文件。当然，YAML 配置文件在 K8s 中不仅用于定义集群，也用于定义其他的组件，如： 副本集合、服务、部署等。
 ![](img_007.webp)
 ## 虚拟集群
 vSphere 中为了管理资源的分配专门有一个“资源池 (Resource Pool)”的概念，就像是在物理集群中划分出了一些小的虚拟集群，vSphere 利用资源池来控制资源的分配。K8s 也有类似的概念叫“namespaces”，namespace 的主要用途是创建多租户环境，也可以在上面指定资源配额 (Resource Quota) 。

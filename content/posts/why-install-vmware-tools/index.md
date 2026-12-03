@@ -11,7 +11,7 @@ aliases:
 在虚拟机上右击 > 客户机操作系统 > 安装 VMware tools。
 然后在 Guest OS 里通过光驱里安装文件进行安装即可。
 
-安装 tools 有两大好处：增加功能 和 提高性能
+## 安装 tools 有两大好处：增加功能 和 提高性能
 Benefits and features include:
 
 - Device drivers
@@ -24,5 +24,7 @@ Benefits and features include:
 - Guest OS heartbeat service (HA)
 - Time synchronization
 - Ability to shut down the VM
+
+## Windows 还是 Linux
 
 不论是 Windows 还是 Linux，都建议安装 tools，Windows 有性能提升，比如 Windows 使用的网卡驱动是完全虚拟化驱动（模拟驱动），安装了 Tools 后就可以使用半虚拟化驱动，提高性能。Linux 的很多东西都是原生的，不需要向 windows 一样通过 tools 变成半虚拟化形式，性能不见得有提升，但是可以使用高级特性。

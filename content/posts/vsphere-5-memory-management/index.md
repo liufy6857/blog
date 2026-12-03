@@ -9,11 +9,16 @@ params:
 aliases:
   - "/posts/vsphere-5-内存管理和监控图表/"
 ---
+
+## vSphere 5 内存管理和监控图表
+
 ![vSphere 5 内存管理和监控图表](img_001.webp)
 
 
 ------------
 
+
+## vSphere 6 内存管理和监控图表
 
 ![vSphere 6 内存管理和监控图表](img_002.webp)
 [vSphere 6 内存管理和监控图表-源文件](/blog/attachments/2021/10/1726716261-ESXTOP_vSphere6.pdf "1726716261-ESXTOP_vSphere6")

@@ -9,9 +9,13 @@ params:
 aliases:
   - "/posts/保护你的网站内容-禁止复制wordpress网站的文字/"
 ---
+## 插件介绍
+
 WP-CopyRightPro 禁止复制、禁止选择、禁止引用 、保护图片
 
 WP-CopyRightPro 插件安装并设置好了之后，可以让右键禁止，并且文字不可选，这样就无法直接复制文字了，并且具有额外的禁止外部网站 iframes 标签引用你的网站页面，并保护你的图片。
+
+## 安装与使用
 
 WP-CopyRightPro 安装：WP-CopyRightPro 现在在 wordpress 插件搜索是一个 1.8 版本，没有更新到最新版本，
 

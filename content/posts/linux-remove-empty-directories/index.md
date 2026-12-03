@@ -69,7 +69,7 @@ delete_empty_dirs(){
 
 delete_empty_dirs "$1"
 ```
-在需要 Linux 中，将代码通过 vim 或者 cat 写入到一个 shell 脚本文件，如 clean.sh，并通过 chmod +x 赋予该文件可执行权限，然后通过./<脚本文件名> <待清理的路径>执行清理任务 。例如./clean.sh /root/geoscene/geoscene ，注意路径的最后不要带/。
+在需要 Linux 中，将代码通过 `vim` 或者 `cat` 写入到一个 shell 脚本文件，如 `clean.sh`，并通过 `chmod +x` 赋予该文件可执行权限，然后通过 `./<脚本文件名> <待清理的路径>` 执行清理任务 。例如 `./clean.sh /root/geoscene/geoscene` ，注意路径的最后不要带 `/`。
 我是在 Mac 测试的 Liunx 相同效果
 ![清理输出结果](img_001.webp)
 本文的脚本会统计最后删除了多少个空文件夹，并将全部的删除记录打印到控制台，同时将删除文件清单输出到脚本所在文件夹下的 output.txt 文件中。
@@ -124,6 +124,6 @@ delete_empty_dir(){
 
 该方法需要两个参数，第一个参数为需要删除的最下一层文件夹的绝对路径，该文件夹无论是不是为空，都会被删除，第二个参数为停止删除的文件夹的绝对路径。
 
-如：需要删除/root/myApps/laoWang/CSDN/blogs/test/shell 目录，并判定其上层文件夹是否为空文件夹，如果为空也将删除，直到/root/myApps/laoWang 才停止删除操作。
+如：需要删除 `/root/myApps/laoWang/CSDN/blogs/test/shell` 目录，并判定其上层文件夹是否为空文件夹，如果为空也将删除，直到 `/root/myApps/laoWang` 才停止删除操作。
 
-那么完成上述需求的执行代码为：delete_empty_dir /root/myApps/laoWang/CSDN/blogs/test/shell /root/myApps/laoWang
+那么完成上述需求的执行代码为：`delete_empty_dir /root/myApps/laoWang/CSDN/blogs/test/shell /root/myApps/laoWang`

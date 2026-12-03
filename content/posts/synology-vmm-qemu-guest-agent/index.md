@@ -33,4 +33,4 @@ aliases:
 稍等片刻，当前页面会新增出现 Synology_VMM_Guest_Tool 文件，且状态为良好。
 然后，选择侧导航条中的"虚拟机"，选中并编辑 Windows 虚拟机，选择存储，将"其他 ISO 文件"下拉选择"Synology_VMM_Guest_Tool"文件，确认。
 接着，连接到 Windows 虚拟机中，查看是否有 CD 盘出现，若无，则重启 Windows 虚拟机即可看见。
-最后，打开 CD 盘，双击 Synology_VMM_Guest_Tool.msi，根据提示安装即可。
+最后，打开 CD 盘，双击 `Synology_VMM_Guest_Tool.msi`，根据提示安装即可。

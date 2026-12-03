@@ -18,13 +18,13 @@ aliases:
 
 如果无法解决连接问题，请按照以下步骤从隔离的 vCenter HA 节点恢复。
 
-关闭并删除 Passive 节点和 Witness 节点。
-使用 SSH 或通过直接控制台登录到主动节点。
-以 root 用户身份登录并启用 Bash shell： # shell
-运行以下命令以移除 vCenter HA 配置： # destroy-vcha -f
-重新启动主动节点： # reboot
-等待主动节点重新联机。
-主动节点将成为独立的 vCenter Server Appliance。您现在可以再次启动 vCenter HA 集群配置。
+1. 关闭并删除 Passive 节点和 Witness 节点。
+2. 使用 SSH 或通过直接控制台登录到主动节点。
+3. 以 root 用户身份登录并启用 Bash shell： `# shell`
+4. 运行以下命令以移除 vCenter HA 配置： `# destroy-vcha -f`
+5. 重新启动主动节点： `# reboot`
+6. 等待主动节点重新联机。
+7. 主动节点将成为独立的 vCenter Server Appliance。您现在可以再次启动 vCenter HA 集群配置。
 
 ## 常见问题解答：vCenter High Availability
 
@@ -48,11 +48,11 @@ aliases:
 
 确保“vCenter Server 受管地址”未设置为 IP 地址。要验证“vCenter Server 受管地址”，请执行以下步骤：
 登录到 vSphere Web Client。
-选择“主机和群集”视图。
+选择**“主机和群集”**视图。
 在左侧窗格中选择“vCenter Server”。
-选择“配置”选项卡。
-请确保突出显示“设置”下拉列表下的“常规”。
-展开“运行时设置”。
+选择**“配置”**选项卡。
+请确保突出显示**“设置”**下拉列表下的**“常规”**。
+展开**“运行时设置”**。
 确保“vCenter Server 受管地址”未设置为 IP 地址。
 是否需要多个 vCenter Server 许可证才能使用 VCHA？
 

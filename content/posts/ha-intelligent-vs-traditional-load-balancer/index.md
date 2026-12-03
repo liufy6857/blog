@@ -9,6 +9,8 @@ params:
 aliases:
   - "/posts/高可用性-智能负载均衡器与传统负载均衡器/"
 ---
+## 智能负载均衡器与传统负载均衡器
+
 **High Availability- Smart Load Balancer vs Legacy Load Balancer**
 <div class="aspect-ratio">
 <iframe src="//player.bilibili.com/player.html?aid=84215240&bvid=BV1b7411v7z6&cid=144053991&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"> </iframe>

@@ -34,14 +34,14 @@ STS 证书过期时不会触发证书到期警报。安全令牌服务(STS)证�
 脚本文件：
 ![](img_003.webp)
  通过 SCP 协议将脚本问价上传至 vCenter Server
-以 winscp 工具为例，将脚本上传到新建的/tmp2 目录
+以 winscp 工具为例，将脚本上传到新建的`/tmp2` 目录
 ![](img_004.webp)
 ![](img_005.webp)
 通过 SSH 协议登陆 vCenter Server Appliance
 输入 shell，进入 shell 命令视图
-执行 chsh -s /bin/bash root，赋予 root 用户执行脚本权限：
+执行 `chsh -s /bin/bash root`，赋予 root 用户执行脚本权限：
 ![](img_006.webp)
- 执行脚本 python checksts.py
+ 执行脚本 `python checksts.py`
 ![](img_007.webp)
 从结果得知 STS 没有过期。
 注：如果 STS 过期，则执行修复脚本，并重启服务：
@@ -81,7 +81,7 @@ STS 证书过期时不会触发证书到期警报。安全令牌服务(STS)证�
 续订、修复脚本
 ![](img_014.webp)
 上传脚本，使用 SSH 会话连接到 vCenter Server
-导航到存放脚本的 /tmp2 目录：
+导航到存放脚本的 `/tmp2` 目录：
 `cd /tmp2`
 运行`chmod +x fix_encipherment_cert.sh`使文件可执行。
 运行`./fix_encipherment_cert.sh`
@@ -98,7 +98,7 @@ VMware Knowledge Base    https://kb.vmware.com/s/article/82560?lang=en_US
 `for i in $(/usr/lib/vmware-vmafd/bin/vecs-cli store list); do echo STORE $i; /usr/lib/vmware-vmafd/bin/vecs-cli entry list --store $i --text | egrep "Alias|Not After"; done`
 如果 STORE BACKUP_STORE 下有过期或过期证书，请继续运行上传的脚本 clean_backup_stores.sh
 ![](img_016.webp)
-将脚本上传到 VCSA 到 /tmp2/ 目录
+将脚本上传到 VCSA 到 `/tmp2/` 目录
 通过运行使脚本可执行：`chmod +x clean_backup_stores.sh`
 使用以下命令运行脚本：`./clean_backup_stores.sh`
 注意：您可能会收到错误消息：  `-bash: ./clean_backup_stores.sh: /bin/bash^M: bad interpreter: No such file or directory。`

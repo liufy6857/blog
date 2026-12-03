@@ -16,9 +16,9 @@ aliases:
 NSX 账号密码有效期默认 90 天。
 
 ## 解决方法
-此时登录到 nsxcli，提示密码过期需要重新修改密码。
+此时登录到 `nsxcli`，提示密码过期需要重新修改密码。
 
-登录到 nsxcli 的方法：直接 SSH 登录，或者使用 NSX-T Appliance vm 控制台直接登录。
+登录到 `nsxcli` 的方法：直接 SSH 登录，或者使用 NSX-T Appliance vm 控制台直接登录。
 
 使用 admin 账号密码登录即可。
 

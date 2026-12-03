@@ -11,7 +11,7 @@ aliases:
 ## ESXi 网卡点灯(亮灯)定位
 有的时候，我们需要根据报错信息去定位物理网卡位置，此时可以使用 ethtool 的亮灯功能。
 
-首先找到网卡名。网卡名可以在 VC > ESXi 主机 > 配置 > 网络 > 物理适配器 里找到。也可以通过命令行找到：
+首先找到网卡名。网卡名可以在 **VC > ESXi 主机 > 配置 > 网络 > 物理适配器** 里找到。也可以通过命令行找到：
 `esxcli network nic list`
 
 找到网卡名后，就可以 ssh 到 ESXi，使用 ethtool 命令来亮灯了：
@@ -108,7 +108,7 @@ Average rate, peak rate, and burst size are configurable.
 ## 绑定和故障切换（Teaming and failover）
 
 对于标准交换机：
-点击 ESXi 主机 --> 配置 --> 网络 --> 虚拟交换机
+点击 **ESXi 主机 --> 配置 --> 网络 --> 虚拟交换机**
 找到相关标准交换机名，点击 "编辑" ，可以看到 3 种策略。
 
 - Load balancing

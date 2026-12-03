@@ -71,6 +71,6 @@ Open-vm-tools 的功能包括：
 Workstation 和 Fution 中，在 Guest OS 和 Host 之间共享文件夹
 在 Host/桌面客户端和 GuestOS 之间的文本、图像和文件的拷贝粘贴
 用户可以在 Linux 发型版本中选择使用 VMtools 或者 Open-vm-tools，VMware 不提供 open-vm-tools 的 OSPs*
->  *Operating System Specific Packages (OSPs): 提供操作系统升级所需的机制，如 apt，yum 等，以下载、安装和管理组件。
+>  *Operating System Specific Packages (OSPs): 提供操作系统升级所需的机制，如 `apt`，`yum` 等，以下载、安装和管理组件。
 
 Open-vm-tools 项目的 Github 网址：[参考地址](https://github.com/vmware/open-vm-tools "参考地址")

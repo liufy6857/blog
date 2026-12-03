@@ -15,7 +15,7 @@ https://kb.vmware.com/s/article/76719
 如何使用自签名 VMCA 来重新生成 vSphere 6.x 证书 (2112283)
 https://kb.vmware.com/s/article/2112283?lang=zh_cn
 ## 执行 kb76719
-首先下载 kb76719 中的脚本 fixsts.sh 上传到/tmp 目录
+首先下载 kb76719 中的脚本 `fixsts.sh` 上传到 `/tmp` 目录
 ```c
 cd /tmp
 chmod +x fixsts.sh

@@ -9,12 +9,17 @@ params:
 aliases:
   - "/posts/vcpu和pcpu比率/"
 ---
+## 官方建议
+
 **From official doc VMware:**
 
 the following  vcpu:pcpu  ratios can be considered a good starting point for a design:
 1. 1:1 to 3:1 is not typically an issue
 2. With 3:1 to 5:1, you might begin to see performance degradation
 3. 6:1 or greater is often going to cause a significant problem for VM performance
+
+## 通过脚本计算
+
 I have found this script in VMware Community Site:
 ```powershell
 Foreach($esx in Get-VMHost){

@@ -9,7 +9,7 @@ params:
 aliases:
   - "/posts/brocade-san交换机porterrshow命令输出信息详细解释/"
 ---
-Porterrshow 用来展示交换机上面所有端口错误统计信息，详细解释如下：
+`Porterrshow` 用来展示交换机上面所有端口错误统计信息，详细解释如下：
 
 ## Frame(tx/rx)
 

@@ -65,7 +65,8 @@ Website: https://sensu.io/products/core
 
 Cost: Free to start – then monthly charges
 ![](img_006.webp)
-Sensu Core uses service checks and event processing as the main building blocks of its monitoring solution. The services checks monitor resources usage such as memory, CPU utilization and bandwidth, and confirm whether a service such as a Web or database server is running. To accomplish this, Sensu Core utilizes agents, which could be the Sensu client, or SNMP and other protocols. The services checks utilize the same specifications as Nagios, allowing the use of Nagios plugins. Event processing is performed by the Sensu Server and provides a way to take various actions in response to alerts created by the service checks.
+Sensu Core uses service checks and event processing as the main building blocks of its monitoring solution. The services checks monitor resources usage such as memory, CPU utilization and bandwidth, and confirm whether a service such as a Web or database server is running.
+To accomplish this, Sensu Core utilizes agents, which could be the Sensu client, or SNMP and other protocols. The services checks utilize the same specifications as Nagios, allowing the use of Nagios plugins. Event processing is performed by the Sensu Server and provides a way to take various actions in response to alerts created by the service checks.
 
 Observium
 Web Page: http://www.observium.org/
@@ -132,7 +133,11 @@ Website: https://www.helpsystems.com/products/network-monitoring-software
 
 Cost: Free to Try
 ![](img_016.webp)
-Intermapper is powerful, user-friendly network mapping and monitoring software for Windows, Linux, and Mac. The tool offers a free, fully functional 30-day trial, during which technical consultants can help you get started and create your maps. Pricing is by the number of devices you want to monitor (starting at $765 for 25 devices and 1 year of maintenance). Network administrators love the ability to create a live map of their network showing where devices are located and their status, indicated by color-coded icons and interactive elements. You can create custom alerts to notify you of network issues before customers or users are affected. The visual mapping makes troubleshooting much faster because you can identify the source of problems and dig into metrics to monitor. Intermapper supports SNMP and can monitor a wide variety of standard and non-standard network equipment through the online probes library. They also have add-on products for NetFlow monitoring and remote network monitoring.
+Intermapper is powerful, user-friendly network mapping and monitoring software for Windows, Linux, and Mac. The tool offers a free, fully functional 30-day trial, during which technical consultants can help you get started and create your maps. Pricing is by the number of devices you want to monitor (starting at $765 for 25 devices and 1 year of maintenance).
+
+Network administrators love the ability to create a live map of their network showing where devices are located and their status, indicated by color-coded icons and interactive elements. You can create custom alerts to notify you of network issues before customers or users are affected.
+
+The visual mapping makes troubleshooting much faster because you can identify the source of problems and dig into metrics to monitor. Intermapper supports SNMP and can monitor a wide variety of standard and non-standard network equipment through the online probes library. They also have add-on products for NetFlow monitoring and remote network monitoring.
 
 Atom Editor
 Website:  https://atom.io/
@@ -195,7 +200,8 @@ Website: https://www.op5.com/
 
 Cost: Free Trial
 ![](img_024.webp)
-When you are in need of improved control, we have the solution – whether your services run in the cloud, on virtual infrastructure or in the basement.  The IT department will always be held responsible for ensuring up-time. op5 Monitor provides a detailed, single unified overview of all your systems which makes it easy to stay in control.  op5 Monitor was specifically designed to be a flexible and scalable solution, able to handle very large volumes of monitored devices and checks. The performance and capacity of op5 Monitor, together with an easy-to-use interface, provides you with a powerful solution today, and tomorrow.
+When you are in need of improved control, we have the solution – whether your services run in the cloud, on virtual infrastructure or in the basement.  The IT department will always be held responsible for ensuring up-time.
+op5 Monitor provides a detailed, single unified overview of all your systems which makes it easy to stay in control.  op5 Monitor was specifically designed to be a flexible and scalable solution, able to handle very large volumes of monitored devices and checks. The performance and capacity of op5 Monitor, together with an easy-to-use interface, provides you with a powerful solution today, and tomorrow.
 
 SAYMON
 Website: http://saymon.info/en-version/
@@ -305,7 +311,11 @@ Website: http://enterprise.netscout.com/enterprise-network/wireless-network/AirM
 
 Cost: Free Trial
 ![](img_037.webp)
-Wireless network monitor provides real-time accurate, independent and reliable Wi-Fi analysis of 802.11a/b/g/n and ac wireless networks, including 3 X 3 802.11ac wireless network analysis without missing any traffic . Highly portable wireless network analyzer that travels to the source of the wireless network troubleshooting problems enabling faster and accurate fault-finding without any AP downtime.  Dedicated Wi-Fi network monitoring and troubleshooting software solution guaranteeing any wireless network fault detection as compared to “time-slicing monitoring functionality” built inside the wireless network infrastructure.
+Wireless network monitor provides real-time accurate, independent and reliable Wi-Fi analysis of 802.11a/b/g/n and ac wireless networks, including 3 X 3 802.11ac wireless network analysis without missing any traffic .
+
+Highly portable wireless network analyzer that travels to the source of the wireless network troubleshooting problems enabling faster and accurate fault-finding without any AP downtime.
+
+Dedicated Wi-Fi network monitoring and troubleshooting software solution guaranteeing any wireless network fault detection as compared to “time-slicing monitoring functionality” built inside the wireless network infrastructure.
 
 Windows 10 App – Wi-Fi Scanner
 Website: https://www.microsoft.com/en-us/store/p/wifi-analyzer/9nblggh33n0n
@@ -321,11 +331,13 @@ LinSSID is a graphical and functional Wi-Fi scanner for Ubuntu Linux, which is s
 
 Two step install from terminal window:
 
-sudo add-apt-repository ppa:wseverin/ppa
-sudo apt-get update; sudo apt-get install linssid
+`sudo add-apt-repository ppa:wseverin/ppa`
+`sudo apt-get update; sudo apt-get install linssid`
 Once installed, run it:
 ![](img_039.webp)
-LinSSID is written from scratch entirely in C++ using Linux wireless tools and Qt4. It displays the information available from iwlist tool in graphical format. LinSSID displays a table of all of the local wireless networks that your device can receive, and information about them. It also displays charts of the signal strength of each network by channel number and over time. LinSSID will work with more than one wireless device attached to a system, but only one at a time (selectable).  LinSSID requires root privilege to run the iwlist tool. So you’ll be prompt to input the user password when start the program from Unity Dash.
+LinSSID is written from scratch entirely in C++ using Linux wireless tools and Qt4. It displays the information available from iwlist tool in graphical format. LinSSID displays a table of all of the local wireless networks that your device can receive, and information about them.
+It also displays charts of the signal strength of each network by channel number and over time. LinSSID will work with more than one wireless device attached to a system, but only one at a time (selectable).
+LinSSID requires root privilege to run the iwlist tool. So you’ll be prompt to input the user password when start the program from Unity Dash.
 
 Xirrus WiFi Inspector
 Website: https://www.xirrus.com/inspector/
@@ -355,14 +367,20 @@ Website: https://nmap.org/download.html
 
 Cost: Free
 ![](img_043.webp)
-Nmap (“Network Mapper”) is a free and open source (license) utility for network discovery and security auditing. Many systems and network administrators also find it useful for tasks such as network inventory, managing service upgrade schedules, and monitoring host or service uptime.  Nmap uses raw IP packets in novel ways to determine what hosts are available on the network, what services (application name and version) those hosts are offering, what operating systems (and OS versions) they are running, what type of packet filters/firewalls are in use, and dozens of other characteristics. It was designed to rapidly scan large networks, but works fine against single hosts. Nmap runs on all major computer operating systems, and official binary packages are available for Linux, Windows, and Mac OS X. In addition to the classic command-line Nmap executable, the Nmap suite includes an advanced GUI and results viewer (Zenmap), a flexible data transfer, redirection, and debugging tool (Ncat), a utility for comparing scan results (Ndiff), and a packet generation and response analysis tool (Nping).  Nmap was named “Security Product of the Year” by Linux Journal, Info World, LinuxQuestions.Org, and Codetalker Digest. It was even featured in twelve movies, including The Matrix Reloaded, Die Hard 4, Girl With the Dragon Tattoo, and The Bourne Ultimatum.
+Nmap (“Network Mapper”) is a free and open source (license) utility for network discovery and security auditing. Many systems and network administrators also find it useful for tasks such as network inventory, managing service upgrade schedules, and monitoring host or service uptime.
+
+Nmap uses raw IP packets in novel ways to determine what hosts are available on the network, what services (application name and version) those hosts are offering, what operating systems (and OS versions) they are running, what type of packet filters/firewalls are in use, and dozens of other characteristics. It was designed to rapidly scan large networks, but works fine against single hosts. Nmap runs on all major computer operating systems, and official binary packages are available for Linux, Windows, and Mac OS X.
+
+In addition to the classic command-line Nmap executable, the Nmap suite includes an advanced GUI and results viewer (Zenmap), a flexible data transfer, redirection, and debugging tool (Ncat), a utility for comparing scan results (Ndiff), and a packet generation and response analysis tool (Nping).  Nmap was named “Security Product of the Year” by Linux Journal, Info World, LinuxQuestions.Org, and Codetalker Digest. It was even featured in twelve movies, including The Matrix Reloaded, Die Hard 4, Girl With the Dragon Tattoo, and The Bourne Ultimatum.
 
 Ansible
 Website: https://www.ansible.com/
 
 Cost: Free Trial
 ![](img_044.webp)
-No one likes repetitive tasks. With Ansible, IT admins can begin automating away the drudgery from their daily tasks. Automation frees admins up to focus on efforts that help deliver more value to the business by speeding time to application delivery, and building on a culture of success. Ultimately, Ansible gives teams the one thing they can never get enough of: time. Allowing smart people to focus on smart things.  Ansible is a simple automation language that can perfectly describe an IT application infrastructure. It’s easy-to-learn, self-documenting, and doesn’t require a grad-level computer science degree to read. Automation shouldn’t be more complex than the tasks it’s replacing.
+No one likes repetitive tasks. With Ansible, IT admins can begin automating away the drudgery from their daily tasks. Automation frees admins up to focus on efforts that help deliver more value to the business by speeding time to application delivery, and building on a culture of success. Ultimately, Ansible gives teams the one thing they can never get enough of: time. Allowing smart people to focus on smart things.
+
+Ansible is a simple automation language that can perfectly describe an IT application infrastructure. It’s easy-to-learn, self-documenting, and doesn’t require a grad-level computer science degree to read. Automation shouldn’t be more complex than the tasks it’s replacing.
 
 
 
@@ -371,7 +389,11 @@ Website: http://www.netresec.com/?page=NetworkMiner
 
 Cost: Free and Paid
 ![](img_045.png)
-NetworkMiner is a Network Forensic Analysis Tool (NFAT) for Windows (but also works in Linux / Mac OS X / FreeBSD). NetworkMiner can be used as a passive network sniffer/packet capturing tool in order to detect operating systems, sessions, hostnames, open ports etc. without putting any traffic on the network. NetworkMiner can also parse PCAP files for off-line analysis and to regenerate/reassemble transmitted files and certificates from PCAP files.  NetworkMiner makes it easy to perform advanced Network Traffic Analysis (NTA) by providing extracted artifacts in an intuitive user interface. The way data is presented not only makes the analysis simpler, it also saves valuable time for the analyst or forensic investigator.  NetworkMiner has, since the first release in 2007, become a popular tool among incident response teams as well as law enforcement. NetworkMiner is today used by companies and organizations all over the world.
+NetworkMiner is a Network Forensic Analysis Tool (NFAT) for Windows (but also works in Linux / Mac OS X / FreeBSD). NetworkMiner can be used as a passive network sniffer/packet capturing tool in order to detect operating systems, sessions, hostnames, open ports etc. without putting any traffic on the network. NetworkMiner can also parse PCAP files for off-line analysis and to regenerate/reassemble transmitted files and certificates from PCAP files.
+
+NetworkMiner makes it easy to perform advanced Network Traffic Analysis (NTA) by providing extracted artifacts in an intuitive user interface. The way data is presented not only makes the analysis simpler, it also saves valuable time for the analyst or forensic investigator.
+
+NetworkMiner has, since the first release in 2007, become a popular tool among incident response teams as well as law enforcement. NetworkMiner is today used by companies and organizations all over the world.
 
 Colasoft’s Capsa Free Network Analyzer
 Website: http://www.colasoft.com/capsa-free/
@@ -402,7 +424,9 @@ Website: http://www.gfi.com/products-and-solutions/network-security-solutions/gf
 
 Cost: Subscription
 ![](img_049.webp)
-GFI LanGuard is a network security scanner and patch management tool that provides network mapping and risk analysis. You install the software on a single Windows machine, which then scans the network to discover all devices (servers, workstations, laptops, mobile devices, virtual machines, routers, switches, and printers) and interrogate them regarding security issues. Once discovered, the devices can be managed with or without an agent; using an agent will give IT administrators deeper results. While no security security tool is a silver bullet, GFI LanGuard is attractive because it’s notably more mature than many security tools popping on the market and so has a feature depth you won’t find in many other platforms.
+GFI LanGuard is a network security scanner and patch management tool that provides network mapping and risk analysis. You install the software on a single Windows machine, which then scans the network to discover all devices (servers, workstations, laptops, mobile devices, virtual machines, routers, switches, and printers) and interrogate them regarding security issues.
+
+Once discovered, the devices can be managed with or without an agent; using an agent will give IT administrators deeper results. While no security security tool is a silver bullet, GFI LanGuard is attractive because it’s notably more mature than many security tools popping on the market and so has a feature depth you won’t find in many other platforms.
 
 Angry IP Scanner
 Website: http://angryip.org/

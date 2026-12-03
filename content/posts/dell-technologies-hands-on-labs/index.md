@@ -8,6 +8,8 @@ params:
 aliases:
   - "/posts/dell-technologies-实验室-hans-on-labs/"
 ---
+## 在线实验室
+
 链接：https://www.dell.com/zh-cn/dt/hands-on-labs/index.htm#scroll=off&tab0=5
 
 ![](img_001.webp)

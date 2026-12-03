@@ -88,7 +88,7 @@ Perform stop operation. vmon_profile=None, svc_names=['vmware-vpxd'], include_co
 Successfully stopped service vpxd
 root@<vcenter server>[ ~ ]#
 ```
-再次输入 PSQL 提示。连接后，将 tha 数据存储区的值从 1 更改为 0 ：（update vpx_datastore set thin_prov_space_flag=0 where id=<datastore id>;同样不要忘记分号），并在必要时重复。完成使用后 `/q` ，离开 Postgress 提示符并返回 bash shell。之后，启动 Vmware 服务（service-control --start vmware-vpxd）
+再次输入 PSQL 提示。连接后，将 tha 数据存储区的值从 1 更改为 0 ：（`update vpx_datastore set thin_prov_space_flag=0 where id=<datastore id>;` 同样不要忘记分号），并在必要时重复。完成使用后 `/q` ，离开 Postgress 提示符并返回 bash shell。之后，启动 Vmware 服务（`service-control --start vmware-vpxd`）
 ```shell
 root@<vcenter server>[ ~ ]# /opt/vmware/vpostgres/current/bin/psql -d VCDB -U vc
 Password for user vc:

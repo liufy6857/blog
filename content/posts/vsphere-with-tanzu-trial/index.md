@@ -11,7 +11,7 @@ aliases:
 VSphere 7 中内置了 Kubernetes 平台，这一功能使得 vSphere 具有了原生支持容器的能力，vSphere 平台上可以同时运行传统的虚机应用和现代的容器应用。这一功能最早是在 2019 年 VMworld 上宣布的 Project Pacific，现在正式发布后它被命名为 vSphere with Tanzu (以前也曾经叫过 vSphere with Kubernetes)。
 
 ## vSphere 内置的试用申请
-从 vSphere 7 Update 1 开始，内置了 vSphere with Tanzu 的试用申请功能，你可以申请为期 60 天的试用。在 vSphere Client 中点击 “Workload Management (工作负载管理)” (如下）。
+从 vSphere 7 Update 1 开始，内置了 vSphere with Tanzu 的试用申请功能，你可以申请为期 60 天的试用。在 vSphere Client 中点击 “**Workload Management (工作负载管理)**” (如下）。
 ![tanzu](/blog/images/2021/11/04/Workload-Management-Menu-554x1024af895eb250ab3eba.webp)
 然后就会弹出以下的申请表格，填入你的联系方法和其他信息并提交。
 ![tanzu](/blog/images/2021/11/04/Workload-Management-In-product-evaluation-768x798.webp)

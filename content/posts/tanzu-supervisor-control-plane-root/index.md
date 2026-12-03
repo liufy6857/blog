@@ -8,6 +8,8 @@ params:
 aliases:
   - "/posts/获取tanzu的supervisorcontrolplanevm的root密码/"
 ---
+## 获取 root 密码
+
 获得对 Supervisor 控制平面的 SSH 访问权限。通过在 vCSA 上运行以下脚本，可以从 vCenter Server 检索 root 密码：
 ```c
 root@vcenter [ ~ ]# /usr/lib/vmware-wcp/decryptK8Pwd.py
@@ -20,6 +22,9 @@ IP: 192.168.250.50
 PWD: WpDPx87AQpMerTZ0nUN9CUlc6GmroZglczLp4AGFKd+5bUJEc7XolVfMjt9IBhy7gXIMd9tI
 ------------------------------------------------------------
 ```
+
+## 登录 SupervisorControlPlaneVM
+
 使用密码以 root 身份登录 SupervisorControlPlaneVM
 ```c
 ssh root@192.168.250.50

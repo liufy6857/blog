@@ -22,7 +22,7 @@ aliases:
 
 > 注意：
 XXXX 应替换为所需的内存量（以 MB 为单位）。
-例如，cloudvm-ram-size -C 2048 vsphere-ui 会将 vsphere-ui 服务的内存从 768 MB 增加到 2048 MB。
+例如，`cloudvm-ram-size -C 2048 vsphere-ui` 会将 vsphere-ui 服务的内存从 768 MB 增加到 2048 MB。
 
 4. 重新启动已更改的服务，在本例中为 vsphere-ui：
 `service-control --stop vsphere-ui;service-control --start vsphere-ui;`
@@ -42,7 +42,7 @@ XXXX 应替换为所需的内存量（以 MB 为单位）。
 3. 运行以下命令，以使用 vCenter HTML5 Web Client（或“vsphere-ui”）修改服务内存，例如：
 `cloudvm-ram-size.bat -C XXXX vsphere-ui`
 
-> 注意：XXXX 应替换为所需的内存量（以 MB 为单位）。例如，cloudvm-ram-size.bat -C 2048 vsphere-ui 会将 vsphere-ui 服务的内存从 791 MB 增加到 2048 MB。
+> 注意：XXXX 应替换为所需的内存量（以 MB 为单位）。例如，`cloudvm-ram-size.bat -C 2048 vsphere-ui` 会将 vsphere-ui 服务的内存从 791 MB 增加到 2048 MB。
 
 4. 使用命令提示符或通过 Windows 中的“服务”重新启动已更改的服务
 5. 使用以下命令确认服务现在已分配增加的内存：

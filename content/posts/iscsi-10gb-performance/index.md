@@ -8,6 +8,9 @@ params:
 aliases:
   - "/posts/iscsi-10gb-和性能/"
 ---
+
+## 吞吐量参考
+
 快速以太网吞吐量为 100Mb/s
 12 MB/s 速度（理论）
 千兆以太网吞吐量为 1000Mb/s

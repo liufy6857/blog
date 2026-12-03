@@ -147,7 +147,7 @@ aliases:
 - [Gemini](https://macpaw.com/gemini) - 智能的重复文件查找器。
 - [Hosts.prefpane](https://github.com/specialunderwear/Hosts.prefpane) - 编辑 hosts 文件的工具。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/specialunderwear/Hosts.prefpane)
 - [Hex Fiend](https://ridiculousfish.com/hexfiend/) - 快速而聪明的开源十六进制编辑器。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/ridiculousfish/HexFiend/) ![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/hex-fiend/id1342896380)
-- [iHosts](https://en.toolinbox.net/iHosts/) - 唯一上架 Mac App Store 的 /etc/hosts 编辑神器。 ![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/ihosts-%E7%BC%96%E8%BE%91%E7%A5%9E%E5%99%A8/id1102004240)
+- [iHosts](https://en.toolinbox.net/iHosts/) - 唯一上架 Mac App Store 的 `/etc/hosts` 编辑神器。 ![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/ihosts-%E7%BC%96%E8%BE%91%E7%A5%9E%E5%99%A8/id1102004240)
 - [Integrity](http://peacockmedia.software/mac/integrity/free.html) - 轻松找到无效链接。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Koala](http://koala-app.com) - 预处理器语言图形编译工具，支持 Less、Sass、CoffeeScript、Compass framework 的即时编译。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/oklai/koala/) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Kaleidoscope](http://www.kaleidoscopeapp.com/) - 一款很强大的文本文件和图像比较工具，同时和 git、svn 等版本控制工具能够完美的结合。

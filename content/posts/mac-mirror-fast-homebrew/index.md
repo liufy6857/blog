@@ -9,17 +9,19 @@ params:
 aliases:
   - "/posts/mac下镜像飞速安装homebrew教程/"
 ---
-Homebrew 是一款包管理工具，目前支持 macOS 和 linux 系统。主要有四个部分组成: brew、homebrew-core 、homebrew-cask、homebrew-bottles。
+Homebrew 是一款包管理工具，目前支持 macOS 和 linux 系统。主要有四个部分组成: `brew`、`homebrew-core` 、`homebrew-cask`、`homebrew-bottles`。
 ![](/blog/images/2021/05/17/v2-c62ae8d13e72cb89e9e4770bb9a10b64_1440w.webp)
-写在前面
-百度查安装 brew，会告诉你在这个网站 https://brew.sh/
+## 写在前面
+
+百度查安装 `brew`，会告诉你在这个网站 https://brew.sh/
 
 一般会报错这个
 ```c
 curl: (7) Failed to connect to raw.githubusercontent.com port 443: Operation timed out
 ```
 
-建议更换镜像源
+## 建议更换镜像源
+
 官方地址
 https://brew.idayer.com/
 

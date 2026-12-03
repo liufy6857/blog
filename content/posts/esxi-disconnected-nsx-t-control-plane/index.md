@@ -32,5 +32,5 @@ NSX Manager 之间的通信问题通过端口 1234 与 NSX-Proxy 通信。
 在 NSX-T 环境中，NSX-T Manager 还包含 NSX-T 控制器组件。NSX-T 控制器控制虚拟网络和覆盖传输隧道。控制器负责在整个 NSX-T 体系结构中编程部署虚拟网络。
 ## 解决方案
 故障处理步骤：
-查看 ESXi 节点的 nsx-syslog.log。检查节点和 NSX-T 管理器之间是否存在任何错误。
+查看 ESXi 节点的 `nsx-syslog.log`。检查节点和 NSX-T 管理器之间是否存在任何错误。
 用于测试从 ESXi 节点到所有 NSX-T Manager TCP 端口 1234 和 1235 的通信。

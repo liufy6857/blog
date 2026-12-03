@@ -9,7 +9,8 @@ params:
 aliases:
   - "/posts/esxi升级或降级hba驱动/"
 ---
-VMware 兼容性查询网站
+## VMware 兼容性查询网站
+
 https://www.vmware.com/resources/compatibility/search.php?deviceCategory=io
 ![](img_001.webp)
 ![](img_002.webp)
@@ -17,7 +18,8 @@ https://www.vmware.com/resources/compatibility/search.php?deviceCategory=io
 ![](img_004.webp)
 
 重新安装驱动
-查看 HBA 设备
+## 查看 HBA 设备
+
 通过 SSH 登录到 esxi
 ```c
 [root@ESXI03:/tmp] esxcfg-scsidevs -a
@@ -25,19 +27,22 @@ vmhba0 lpfc link-up fc.20000090faa496b7:10000090faa496b7 (0000:95:00.0) Emulex C
 vmhba1 lpfc link-up fc.20000090faa496bc:10000090faa496bc (0000:11:00.0) Emulex Corporation Emulex LPe12000 8Gb PCIe Fibre Channel Adapter
 vmhba2 lsi_mr3 link-n/a sas.500605b00ac00080 (0000:07:00.0) Broadcom MegaRAID SAS Invader Controller
 ```
-查看 HBA 驱动版本
+## 查看 HBA 驱动版本
+
 ```c
 [root@ESXI03:/tmp] vmkload_mod -s lpfc |grep Version
 Version: 12.8.351.29-1OEM.670.0.0.8169922
 ```
-重新安装驱动
-通过 SCP 或者 TFTP 工具上传下载好的驱动包到/tmp 目录
+## 重新安装驱动
+
+通过 SCP 或者 TFTP 工具上传下载好的驱动包到 `/tmp` 目录
 ```c
 [root@ESXI03:/tmp] ls -l
 total 1224
 -rw-r–r-- 1 root root 1241976 Sep 14 06:25 VMW-ESX-6.7.0-lpfc-11.4.341.0-8102018.zip
 ```
-解压驱动
+## 解压驱动
+
 ```c
 [root@ESXI03:/tmp] unzip VMW-ESX-6.7.0-lpfc-11.4.341.0-8102018.zip
 Archive: VMW-ESX-6.7.0-lpfc-11.4.341.0-8102018.zip
@@ -52,7 +57,8 @@ total 2432
 drwxr-xr-x 1 root root 512 Sep 14 06:27 doc
 -rw------- 1 root root 620748 Sep 14 06:27 lpfc-11.4.341.0-1OEM.670.0.0.7535516.x86_64.vib
 ```
-安装驱动，用完整的路径
+## 安装驱动，用完整的路径
+
 ```c
 [root@ESXI03:/tmp] esxcli software vib install -v /tmp/lpfc-11.4.341.0-1OEM.670.0.0.7535516.x86_64.vib
 Installation Result

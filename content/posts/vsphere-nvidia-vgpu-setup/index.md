@@ -16,13 +16,13 @@ ESXi 需要加入 vCenter，vGPU 相关的一些配置都需要在 vCenter 下�
 ![](/blog/images/2021/03/20/2131086977.webp)
 ## 上传 vGPU 驱动包
 
-使用 WinSCP 把驱动 vib 传到 ESXi 的/tmp 目录下
+使用 WinSCP 把驱动 vib 传到 ESXi 的 `/tmp` 目录下
 ![](/blog/images/2021/03/20/1250825920.webp)
 ## 检查并安装驱动
 
-安装驱动之前先检查一下 GPU 是否被正常识别到，SSH 到 ESXi，使用命令：lspci | grep NVIDIA 来检查。
+安装驱动之前先检查一下 GPU 是否被正常识别到，SSH 到 ESXi，使用命令：`lspci | grep NVIDIA` 来检查。
 ![](/blog/images/2021/03/20/1809989337.webp)
-到/tmp 目录下，赋予 vib 驱动包可执行权限，然后使用 esxcli 命令进行安装，注意 ESXi 主机需要处于维护模式，可以在 web client 上修改，也可以在安装时加上--maintenance-mode 参数。
+到 `/tmp` 目录下，赋予 vib 驱动包可执行权限，然后使用 `esxcli` 命令进行安装，注意 ESXi 主机需要处于维护模式，可以在 web client 上修改，也可以在安装时加上 `--maintenance-mode` 参数。
 ```shell
 cd /tmp
 chmod +x NVIDIA*
@@ -33,13 +33,13 @@ esxcli software vib install -v /tmp/NVIDIA*.vib --maintenance-mode
 ![](/blog/images/2021/03/20/1328377712.webp)
 ## 重启并验证驱动
 
-重启完主机以后使用 nvidia-smi 命令来验证驱动是否正常，正常情况下能看到类似如下信息：
+重启完主机以后使用 `nvidia-smi` 命令来验证驱动是否正常，正常情况下能看到类似如下信息：
 ![](/blog/images/2021/03/20/2217482415.webp)
 特别注意 2 点：1、ECC 模式是否显示 off  2、默认情况下 vSphere 会使用 vsga 模式，而不是 vGPU 模式，所以能看到最下面 xorg 条目，这个我们后面改。
 
 ## 关闭 ECC（可选）
 
-在部分时候，特别是使用全新的 GPU，可能会看到 nvidia-smi 信息里面 ECC 区域不是 off 状态，而是 0，这说明你现在的 ECC 是启用的状态，并不是所有 vgpu 都可以使用 ECC，如果你不能确认你的环境是否需要启用 ECC，那建议先关闭 ECC。
+在部分时候，特别是使用全新的 GPU，可能会看到 `nvidia-smi` 信息里面 ECC 区域不是 off 状态，而是 0，这说明你现在的 ECC 是启用的状态，并不是所有 vgpu 都可以使用 ECC，如果你不能确认你的环境是否需要启用 ECC，那建议先关闭 ECC。
 ![](/blog/images/2021/03/20/2654749240.webp)
 使用命令来关闭 ECC，注意，启用或者关闭 ECC 都需要重启主机。
 `nvidia-smi -e 0`

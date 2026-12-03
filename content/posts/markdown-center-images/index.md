@@ -9,7 +9,7 @@ params:
 aliases:
   - "/posts/markdown添加图片并居中/"
 ---
-- 方式一、
+## 方式一
 ```c
 <center>
     <img style="border-radius: 0.3125em;
@@ -37,7 +37,7 @@ aliases:
 
 ------------
 
-方式二
+## 方式二
 必须在`<center>`和`![]`中间隔开一行，否则不能正常识别，有的平台不需要。
 
 ```c
@@ -53,7 +53,7 @@ aliases:
 </center>
 
 ------------
-- 方式三、
+## 方式三
 借助 html 标签`<div>`标签和`align`属性的支持
 
 ```c

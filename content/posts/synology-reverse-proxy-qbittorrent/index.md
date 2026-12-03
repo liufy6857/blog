@@ -8,5 +8,9 @@ params:
 aliases:
   - "/posts/群晖反向代qbittorrent使用域名不能访问/"
 ---
+## 问题现象
+
 使用群晖的反向代理 qBittorrent 后，通过借助群晖可信证书使用域名访问后提示```Unauthorized```
+## 解决办法
+
 需要修改```qBittorrent.conf```文件，增加一行 ```WebUI\HostHeaderValidation=false``` 关闭主机头验证就可以看到登陆界面。

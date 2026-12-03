@@ -127,7 +127,7 @@ kubectl config use-context alphacluster
 
 #### Step 5 - Run a Kubernetes Command
 
-To test your connection to the new Tanzu Kubernetes cluster, run a kubectl command to test access to the API server for that TKC.
+To test your connection to the new Tanzu Kubernetes cluster, run a `kubectl` command to test access to the API server for that TKC.
 
 The command below will display the nodes part of this Kubernetes cluster.
 

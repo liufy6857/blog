@@ -8,6 +8,8 @@ params:
 aliases:
   - "/posts/vmware-ftp下载站点/"
 ---
+## 网页版访问
+
 网页版https://cios.dhitechnical.com
 Username: cios
 Pasword: SuperSecretPassword
@@ -18,6 +20,9 @@ Pasword: SuperSecretPassword
 
 
 果用 FTP 软件，FZ 或者 winscp 也行，这里截图 winscp 的
+
+## FTP 访问
+
 FTP Access:
 Server: cios.dhitechnical.com
 User: anonymous

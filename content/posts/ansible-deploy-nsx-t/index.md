@@ -34,26 +34,26 @@ apt-get install ansible
 apt-get install python-pip
 pip install --upgrade pyvmomi pyvim requests
 ```
-5. 准备 NSX-T 安装包，并将它 copy 到指定的目录/home/vmware
+5. 准备 NSX-T 安装包，并将它 copy 到指定的目录 `/home/vmware`
 
-在 linux 中创建一个目录，/home/vmware/，把 NSX-T 2.5.1 的安装包放到这个目录下。
+在 linux 中创建一个目录，`/home/vmware/`，把 NSX-T 2.5.1 的安装包放到这个目录下。
 
-安装包的文件名：nsx-unified-appliance-2.5.1.0.0.15314292.ova
+安装包的文件名：`nsx-unified-appliance-2.5.1.0.0.15314292.ova`
 
 6. 在 ubuntu 上安装 ovftool
 
-下载 VMware-ovftool-4.3.0-7948156-lin.x86_64.bundle，然后将它 cop 到 linuxe 的 home 目录下
+下载 `VMware-ovftool-4.3.0-7948156-lin.x86_64.bundle`，然后将它 cop 到 linuxe 的 home 目录下
 ```C
 chmod +x VMware-ovftool-4.3.0-7948156-lin.x86_64.bundle
 sudo ./VMware-ovftool-4.3.0-7948156-lin.x86_64.bundle
 ```
-查看 ovftool 版本，ovftool –version
+查看 `ovftool` 版本，`ovftool –version`
 
 ## NSX-T ansible 脚本下载
 
 https://github.com/vmware/ansible-for-nsxt
 
-将 ansible 自动化安装脚本下载到本地 linux 中，并且将它解压到/root/ansible-for-nsxt-master 下，进入 examples 下，里边有两个目录，分别是 deploy_nsx_cluster 和 setup_infra，将这两个目录下的文件全部 copy 到/root/ansible-for-nsxt-master 下，注意，一定要 copy 到/root/ansible-for-nsxt-master/下，否则会出现 ansible 脚本无法执行的情况
+将 ansible 自动化安装脚本下载到本地 linux 中，并且将它解压到 `/root/ansible-for-nsxt-master` 下，进入 `examples` 下，里边有两个目录，分别是 `deploy_nsx_cluster` 和 `setup_infra`，将这两个目录下的文件全部 copy 到 `/root/ansible-for-nsxt-master` 下，注意，一定要 copy 到 `/root/ansible-for-nsxt-master/` 下，否则会出现 ansible 脚本无法执行的情况
 ```C
 cp /root/ansible-for-nsxt-master/examples/deploy_nsx_cluster/* /root/ansible-for-nsxt-master/
 cp /root/ansible-for-nsxt-master/examples/setup_infra/* /root/ansible-for-nsxt-master/
@@ -154,7 +154,7 @@ cp /root/ansible-for-nsxt-master/examples/setup_infra/* /root/ansible-for-nsxt-m
 }
 ```
 
-> 如果通过 ansbile 安装 nsx-t 2.5，需要修改 01_deploy_first_node.yml，将 role 改为 NSX-Manager
+> 如果通过 ansbile 安装 nsx-t 2.5，需要修改 `01_deploy_first_node.yml`，将 role 改为 NSX-Manager
 
 ```C
 # Note: In case of deploying NSX 2.5, the role should be "NSX Manager". The below
@@ -162,7 +162,7 @@ cp /root/ansible-for-nsxt-master/examples/setup_infra/* /root/ansible-for-nsxt-m
 # role: "nsx-manager nsx-controller"
 role: "NSX Manager"
 ```
-2. 创建一个名称为 create_nsxmgr.yml 的文件，文件中包括自动执行 01_deploy_first_node.yml 和 02_configure_compute_manager.yml，文件内容如下：
+2. 创建一个名称为 `create_nsxmgr.yml` 的文件，文件中包括自动执行 `01_deploy_first_node.yml` 和 `02_configure_compute_manager.yml`，文件内容如下：
 ```C
 root@AnsibleVM:~/ansible-for-nsxt-master# cat create_nsxmgr.yml
 ---
@@ -177,7 +177,7 @@ root@AnsibleVM:~/ansible-for-nsxt-master#ansible-planbook create_nsxmgr.yml -v
 
 ### ansible 自动化安装 NSX 其它组件
 
-1. 编辑 setup_infra_vars.yml
+1. 编辑 `setup_infra_vars.yml`
 
 ```C
 # 每台esx主机带4块网卡，vmnic0用于管理，vmnic1用于overlay，vmnic1用于vlan
@@ -772,9 +772,9 @@ root@AnsibleVM:~/ansible-for-nsxt-master#ansible-planbook create_nsxmgr.yml -v
 }
 ```
 
-2. 创建一个名称为 create_everything.yml 的文件，用于自动执行所有的安装工作
+2. 创建一个名称为 `create_everything.yml` 的文件，用于自动执行所有的安装工作
 
-root@AnsibleVM:~/ansible-for-nsxt-master# cat create_everything.yml
+`root@AnsibleVM:~/ansible-for-nsxt-master# cat create_everything.yml`
 ```C
 ---
 - import_playbook: 01_deploy_transport_zone.yml
@@ -797,4 +797,4 @@ ESX 主机变成了传输节点
 
 ## 总结
 
-我们通过 ansible 自动化安装 nsxmgr，只需将相应的参数填入到 yml 文件中即可。我们可以执行 ansible-playbook 自动化安装 nsxmgr、vc 加入到 nsxmgr、加 esx 主机加入到传输节点，edge-node 自动化安装，并加入到 edge-cluster 中。
+我们通过 ansible 自动化安装 nsxmgr，只需将相应的参数填入到 yml 文件中即可。我们可以执行 `ansible-playbook` 自动化安装 nsxmgr、vc 加入到 nsxmgr、加 esx 主机加入到传输节点，edge-node 自动化安装，并加入到 edge-cluster 中。

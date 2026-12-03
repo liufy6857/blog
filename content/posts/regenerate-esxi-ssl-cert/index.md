@@ -8,12 +8,17 @@ params:
 aliases:
   - "/posts/重新生成esxi的ssl证书/"
 ---
+
+## 通过 SSH 重新生成证书
+
 通过 SSH 以 Root 用户登录到 ESXi 主机的命令行，使用以下命令重新生成新的 SSL 证书。
 ```c
 /sbin/generate-certificates
 /etc/init.d/hostd restart && /etc/init.d/vpxa restart
 ```
 ![](img_001.png)
+
+## 通过 PowerShell 脚本重新生成证书
 
 如果你不想一个一个 SSH 登录到 ESXi 主机，也可以运行下面的 Powershell 脚本（管理员身份）来重新生成新的 SSL 证书。
 

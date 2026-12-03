@@ -34,7 +34,7 @@ aliases:
 ![](/blog/images/2021/11/15/jYmXIl.webp)
 6、配置完成后点应用启动容器
 ![](/blog/images/2021/11/15/aXJmrC.webp)
-7、浏览器打开http://<群晖IP地址>:9876/，进入DDNS-GO的设置界面
+7、浏览器打开 `http://<群晖IP地址>:9876/`，进入DDNS-GO的设置界面
 ![](/blog/images/2021/11/15/8r6gqj.webp)
 8、根据你的 dns 服务商填写下面内容；
 ![](/blog/images/2021/11/15/qKzKPr.webp)

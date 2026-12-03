@@ -10,6 +10,9 @@ aliases:
   - "/posts/horizon-web客户端自定义-3007/"
 ---
 过去我们讨论过如何自定义 Horizon Web Client 登录页面。通常，当您登录时，系统会询问您是继续使用 Web 客户端还是下载 Windows 客户端，如果需要，我们可以省略此页面。
+
+## 配置方法
+
 为此，您需要更改以下值：
 `enable.download=true`
 

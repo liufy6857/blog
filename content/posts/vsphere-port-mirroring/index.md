@@ -42,9 +42,9 @@ VMware vSphere 的 VDS(Virtual Distributed Switch)也能够支持这些特性。
 ![](img_006.webp)
 ## 验证镜像结果
 
-我们在 t2 上使用 tcpdump 抓包, 在 t1 上执行 PING 操作。
+我们在 t2 上使用 `tcpdump` 抓包, 在 t1 上执行 `PING` 操作。
 
-在 t1 上执行 PING 操作:
+在 t1 上执行 `PING` 操作:
 ```c
 [root@localhost ~]# ping 114.114.114.114 -c 2
 PING 114.114.114.114 (114.114.114.114) 56(84) bytes of data.
@@ -75,11 +75,11 @@ listening on ens160, link-type EN10MB (Ethernet), capture size 262144 bytes
 
 已封装远程镜像(L3)源对应 ERSPAN, 可以将源端口流量通过三层网络发送到指定的目的设备。
 
-下面，我们将 t1 的流量镜像到三层网络地址: 10.95.30.43。
+下面，我们将 t1 的流量镜像到三层网络地址: `10.95.30.43`。
 
 创建步骤与上边类似，配置完结果如图:
 ![](img_007.webp)
-我们在目标机器 10.95.30.43 上抓包，可以看到 t1 上的以太网帧数据以 GRE 形式封装镜像了过来(10.95.30.31 为 t1 宿主机 IP):
+我们在目标机器 `10.95.30.43` 上抓包，可以看到 t1 上的以太网帧数据以 GRE 形式封装镜像了过来(`10.95.30.31` 为 t1 宿主机 IP):
 ```c
 [root@localhost ~]# tcpdump -i br0 -e -nn proto GRE
 tcpdump: verbose output suppressed, use -v or -vv for full protocol decode

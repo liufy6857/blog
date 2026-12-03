@@ -282,4 +282,4 @@ set firewall name public-private rule 9999 log enable
 ```
 
 
-set zone-policy zone private from public firewall name public-private
+`set zone-policy zone private from public firewall name public-private`

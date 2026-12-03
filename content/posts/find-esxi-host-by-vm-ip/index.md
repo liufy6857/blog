@@ -9,9 +9,11 @@ params:
 aliases:
   - "/posts/vmware环境中根据虚拟机ip找寻所在esxi主机/"
 ---
+## 获取目标虚拟机的 MAC 地址
+
 在 VMware vSphere 虚拟环境中我们有时需要找寻某 IP 所在的虚拟机及 ESXi 宿主机。若 VMware 虚拟机安装了 VMware tools, 则可以通过 API 直接查找该 IP 所在位置，但我们的环境中并不是所有的虚拟机都已安装，因而我们只能通过 MAC 地址来查找。
 
-假设目标 IP 为 10.95.48.11，首先我们从与目标 IP 位于相同二层网络内的虚拟机上获取 10.95.48.11 对应的 MAC 地址:
+假设目标 IP 为 `10.95.48.11`，首先我们从与目标 IP 位于相同二层网络内的虚拟机上获取 `10.95.48.11` 对应的 MAC 地址:
 ```powershell
 [root@localhost ~]# ping 10.95.48.11 -c 2
 PING 10.95.48.11 (10.95.48.11) 56(84) bytes of data.
@@ -24,7 +26,9 @@ rtt min/avg/max/mdev = 0.137/0.139/0.141/0.002 ms
 [root@localhost ~]# ip neighbor |grep 10.95.48.11
 10.95.48.11 dev eth0 lladdr 00:0c:29:26:18:c8 REACHABLE
 ```
-获取到 MAC 地址为```00:0c:29:26:18:c8```。
+获取到 MAC 地址为 `00:0c:29:26:18:c8`。
+
+## 通过 SSH 登录 ESXi 主机查找
 
 若是环境中 ESXi 主机较少，可以通过 SSH 直接登录 ESXi 主机挨个进行查找。
 
@@ -49,6 +53,8 @@ ethernet0.generatedAddressOffset = "0"
 ```powershell
 [root@esxi-01:/vmfs/volumes/595b7497-d8849df8-8d7c-6c92bf585d10] find . -name '*.vmx' | xargs grep '00:0c:29:26:18:c8'./dev01-10.95.48.11/dev01-10.95.48.11.vmx:ethernet0.generatedAddress = "00:0c:29:26:18:c8”
 ```
+## 使用 SDK 编写程序查找
+
 若是环境中 ESXi 主机非常多，一台一台搜索非常低效，我们可以基于 VMware 官方提供的 SDK 来编写程序来找到相应的 MAC 地址。
 
 ```python

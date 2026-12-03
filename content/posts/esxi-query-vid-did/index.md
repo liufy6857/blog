@@ -9,13 +9,13 @@ params:
 aliases:
   - "/posts/esxi通过命令行查询vid-did/"
 ---
-开启主机 SSH 服务
+## 开启主机 SSH 服务
 
 通过 SSH 连接主机。
 
 会看到类似以下内容的输出：
 
-vmkchdev -l
+`vmkchdev -l`
 
 
 ```c
@@ -29,6 +29,8 @@ vmkchdev -l
 000:065:00.1 14e4:1639 103c:7055 vmkernel vmnic3
 ```
 
+## 记下硬件 ID
+
 例如，要检查 vmnic1 和 vmhba0 的兼容性，请记下硬件 ID：
 
 ```c
@@ -36,8 +38,11 @@ vmkchdev -l
 000:069:00.0 103c:323a 103c:3243 vmkernel vmhba0
 ```
 
-或者单独查询某一个，输入命令 vmkchdev -l |grep vmhba 名称，如下图:
-vmhba 名称可以直接在配置->存储适配器中查看或者 esxcfg-scsidevs -a 命令行中查看
+或者单独查询某一个，输入命令 `vmkchdev -l |grep vmhba` 名称，如下图:
+vmhba 名称可以直接在配置->存储适配器中查看或者 `esxcfg-scsidevs -a` 命令行中查看
+
+## 登录 VMware 兼容性网站查询
+
 登录 VMware 兼容性网站在 IO Device 内容中查询
 VID = 供应商 Id
 DID = 设备 Id

@@ -8,6 +8,9 @@ params:
 aliases:
   - "/posts/vmware-兼容性列表引导式搜索向导/"
 ---
+
+## 引导式搜索向导
+
 您可以使用 VMWare 兼容性列表的引导式搜索向导来确定特定服务器或硬件平台是否支持特定版本的 ESX 或功能：
 
 http://www.vmware.com/resources/compatibility/wizard/request.php

@@ -8,16 +8,20 @@ params:
 aliases:
   - "/posts/lockdown模式/"
 ---
-针对 ESXI 主机配置，一般都是 disabled，即不配置。
+## 启用锁定模式
+
+针对 ESXI 主机配置，一般都是 `disabled`，即不配置。
 
 启用锁定模式后可控制访问 ESXi 的途径：
 
-- disabled: 不启用
-- normal: 只能通过 DCUI 和 VC 访问
-- strict: 只能通过 VC 访问
+- `disabled`: 不启用
+- `normal`: 只能通过 DCUI 和 VC 访问
+- `strict`: 只能通过 VC 访问
 
-  - 方法 1：在 VMware Host Client 的 ESXi 主机上右击 > 锁定模式
-  - 方法 2：在 VC 的 ESXi 主机上右击 > 设置 > 系统 > 安全配置文件 > 锁定模式
+  - 方法 1：在 VMware Host Client 的 ESXi 主机上右击 > **锁定模式**
+  - 方法 2：在 VC 的 ESXi 主机上右击 > **设置 > 系统 > 安全配置文件 > 锁定模式**
+
+## 注意事项
 
 第一个 ESXi 主机的 Lockdown 模式不能在 DCUI 下面配置（有这个选项，但是是灰色的），因为这个时候还没有加入 VC，如果误配置的 Lockdown 模式，将导致 ESXi 主机不可管理。
 

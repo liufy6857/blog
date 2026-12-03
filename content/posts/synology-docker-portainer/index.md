@@ -16,19 +16,19 @@ Portainer 是 Docker 的图形化管理工具，提供状态显示面板、应�
 
 ## 上传文件到群晖
 
-登录群晖系统，打开 File Station，在 docker 文件夹下，右键把刚才下载的文件 public.rar 上传到群晖；
+登录群晖系统，打开 File Station，在 docker 文件夹下，右键把刚才下载的文件 `public.rar` 上传到群晖；
 ![](/blog/images/2021/11/15/L4fT6T.webp)
 ![](/blog/images/2021/11/15/Xi8n7O.webp)
 ![](/blog/images/2021/11/15/Gr0UWR.webp)
 
 ## 解压文件
 
-把上传的 public.rar 解压出来；
+把上传的 `public.rar` 解压出来；
 ![](/blog/images/2021/11/15/CkF3ju.webp)
 
 ## 删除压缩包
 
-保留解压出来的 public 的文件夹，删除 public.rar 这个压缩包；
+保留解压出来的 public 的文件夹，删除 `public.rar` 这个压缩包；
 ![](/blog/images/2021/11/15/AkvPwC.webp)
 
 ## 登录群晖 SSH
@@ -38,7 +38,7 @@ Portainer 是 Docker 的图形化管理工具，提供状态显示面板、应�
 
 ## 运行安装命令
 
-> 注意：这里需要使用群晖的 9999 端口，输入本命令之前，请确认群晖的 9999 端口没有被占用。
+> 注意：这里需要使用群晖的 `9999` 端口，输入本命令之前，请确认群晖的 `9999` 端口没有被占用。
 
 ```c
 docker run -d --restart=always --name=portainer -p 9999:9000 -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data -v /volume1/docker/public:/public portainer/portainer
@@ -62,12 +62,12 @@ docker run -d --restart=always --name=portainer -p 9999:9000 -v /var/run/docker.
 
 ## 初始化 Portainer
 
-在浏览器输入http://群晖的IP地址:9999，登录portainer，首次登录需要设置一个8位的密码，点创建用户；
+在浏览器输入http://群晖的IP地址:9999，登录portainer，首次登录需要设置一个8位的密码，点**创建用户**；
 ![](/blog/images/2021/11/15/7Q6zA9.webp)
 
 ## 连接本地 Docker
 
-我们这是管理群晖的 docker，所以选 Local，点 Connect 继续；
+我们这是管理群晖的 docker，所以选 **Local**，点 **Connect** 继续；
 ![](/blog/images/2021/11/15/ZefEYJ.webp)
 
 ## 安装完成

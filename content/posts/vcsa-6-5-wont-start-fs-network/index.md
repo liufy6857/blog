@@ -24,17 +24,17 @@ aliases:
 ![](/blog/images/2021/03/24/vcsa65error03-600x80.webp)
 对有关维修，索引节点和修复问题的所有问题回答“yes”。
 ![](/blog/images/2021/03/24/vcsa65error04-600x668.webp)
-修复所有检测到的问题后，通过 从控制台选择“操作”>“电源”>“重置”选项，重新启动 VCSA 。
+修复所有检测到的问题后，通过 从控制台选择**“操作”>“电源”>“重置”**选项，重新启动 VCSA 。
 
 ![](/blog/images/2021/03/24/vcsa65error05-600x184.webp)
-单击确定进行确认。
+单击**确定**进行确认。
 ![](/blog/images/2021/03/24/vcsa65error06.webp)
 ## 无法启动网络服务
 在启动过程中，您可能会遇到的另一个问题是“无法启动网络服务”错误。
 ![](/blog/images/2021/03/24/vcsa65error07-600x200.webp)
 输入 root 密码并启动 BASH shell。
 
-命令>外壳
+**命令>外壳**
 ![](/blog/images/2021/03/24/vcsa65error08-600x176.webp)
 运行命令：
 `fsck / dev / mapper / log_vg-log`

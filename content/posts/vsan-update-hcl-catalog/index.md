@@ -11,7 +11,9 @@ aliases:
 ---
 ![](img_001.webp)
 
+## HCL 数据库
 https://partnerweb.vmware.com/service/vsan/all.json
 
 ![](img_002.webp)
+## 版本目录
 https://vcsa.vmware.com/ph/api/v1/results?deploymentId=2d02e861-7e93-4954-9a73-b08692a330d1&collectorId=VsanCloudHealth.6_5&objectId=0c3e9009-ba5d-4e5f6-bae8-f25ec506d219&type=vsan-updates-json

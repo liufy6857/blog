@@ -15,7 +15,7 @@ aliases:
 ## 确认设备信息
 登录服务器带外管理控制台，确认 NVME 磁盘硬件可以正常识别。
 ![](img_001.webp)
-登录 vCenter 控制台，在【存储适配器】选项中确认磁盘可以被 ESXi 获取到设备信息，【目标】【设备】列显示“0”这个是识别错误的磁盘记录 vmhba 号。
+登录 vCenter 控制台，在**【存储适配器】**选项中确认磁盘可以被 ESXi 获取到设备信息，**【目标】****【设备】**列显示“0”这个是识别错误的磁盘记录 vmhba 号。
 ![](img_002.webp)
 ## 第一种解决方式（推荐）
 开启主机 ssh 服务
@@ -106,7 +106,7 @@ Format successfully!
 >参考命令
 https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_nvme.html
 
-重新回到 vCenter 的目标主机【存储适配器】选项中确认对应的 vmhba 号中【目标】列中出现磁盘信息
+重新回到 vCenter 的目标主机**【存储适配器】**选项中确认对应的 vmhba 号中**【目标】**列中出现磁盘信息
 ![](img_004.webp)
 ## 第二种解决方式（不推荐）
 ```bash
@@ -121,16 +121,16 @@ naa.500a07512ced9410                                                            
 t10.NVMe____INTEL_SSDPE2KX040T8_____________________00010BC433E4D25C                4096                512           7814037168  3815447 MiB  512e
 [root@localhost:~]
 ```
-在目标 ESXi 主机【高级系统设置】选择中【编辑】。
+在目标 ESXi 主机**【高级系统设置】**选择中**【编辑】**。
 ![](img_005.webp)
-使用筛选功能，找到 Disk.Disable4knSSD 值默认为 1 修改为 0，不需要重启主机立即生效。
+使用筛选功能，找到 `Disk.Disable4knSSD` 值默认为 1 修改为 0，不需要重启主机立即生效。
 ```bash
 1  #禁用4kn SSD
 0  #启用4kn SSD
 ```
 ![](img_006.webp)
 执行命令，修改完成后重新获取磁盘信息，可以看到多了一个 4Kn SWE 格式的磁盘，此时 vCenter 上可以看到原来识别错误的磁盘。
-关闭 ESXi 识别 4Kn 格式磁盘需要修改 Disk.Disable4knSSD 值为 0，修改完成后需要重启主机生效。
+关闭 ESXi 识别 4Kn 格式磁盘需要修改 `Disk.Disable4knSSD` 值为 0，修改完成后需要重启主机生效。
 
 ```bash
 [root@localhost:~] esxcli storage core device capacity list

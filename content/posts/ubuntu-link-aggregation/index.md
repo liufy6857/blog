@@ -9,7 +9,7 @@ params:
 aliases:
   - "/posts/ubuntu配置聚合/"
 ---
-vi /etc/netplan/00-installer-config.yaml
+`vi /etc/netplan/00-installer-config.yaml`
 ```yaml
 # This is the network config written by 'subiquity'
 network:

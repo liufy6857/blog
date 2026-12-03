@@ -12,7 +12,7 @@ aliases:
 ## VCSA 6.7 /storage/archive 空间使用 100%
 
 ## 清理
-偶然返现 VCSA 6.7 的 /storage/archive 空间使用 100%，想着给清理一下。
+偶然返现 VCSA 6.7 的 `/storage/archive` 空间使用 100%，想着给清理一下。
 ![](/blog/images/2021/11/23/RjD7if.webp)
 ```C
 root@vcenter [ ~ ]# df -h
@@ -62,7 +62,7 @@ tmpfs                                      16G  1.9M   16G   1% /tmp
 ```
 适用于 VCSA6.7 和 7.0 版本，其他版本没有测试
 ## 扩容
-SSH 登录 VC，使用 lsblk 命令确定磁盘分区信息
+SSH 登录 VC，使用 `lsblk` 命令确定磁盘分区信息
 ```C
 root@vcenter [ ~ ]# lsblk
 NAME                           MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT

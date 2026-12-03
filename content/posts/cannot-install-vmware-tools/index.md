@@ -8,6 +8,8 @@ params:
 aliases:
   - "/posts/无法安装-vmware-tools/"
 ---
+## 问题现象
+
 如果 VMware Tools 安装在设置 BINDIR 之前停止（发生在第一个提示问题之后），安装程序将提前停止并显示以下消息：
 
 ```
@@ -32,6 +34,8 @@ Uninstall failed. Please correct the failure and re run the install.
 Execution aborted.
 ```
 
+
+## 解决办法
 
 需要删除 locations 文件。`rm f /etc/vmware-tools/locations`
 再次重新安装 VMware Tools。

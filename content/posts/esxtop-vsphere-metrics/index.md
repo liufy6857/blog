@@ -15,8 +15,8 @@ VMware vSphere 提供了一个叫 esxtop 的性能监控与故障排错工具供
 运行模式：
 esxtop 有三种模式：
 - 交互模式，执行 esxtop
-- 批处理模式：执行 esxtop -b
-- 回放模式：执行 esxtop -R
+- 批处理模式：执行 `esxtop -b`
+- 回放模式：执行 `esxtop -R`
 
 交互模式常用命令：
 - 默认是 CPU 监控视图，或者在其他视图下按“c”

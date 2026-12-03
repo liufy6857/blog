@@ -19,7 +19,7 @@ aliases:
 
 ## 三、缓解措施
 目前漏洞细节和利用代码已经部分公开，建议尽快测试漏修复的版本并及时升级。由于在 vROps（vRealizeOperations）中，vCenter Server 为默认安装，建议参考官方加固指南对其禁用，修改配置文件（注意备份）：
-> Linux 系统文件路径：/etc/vmware/vsphere-ui/compatibility-matrix.xml (vCSA)
+> Linux 系统文件路径：`/etc/vmware/vsphere-ui/compatibility-matrix.xml` (vCSA)
 
 > Windows 系统文件路径：C:ProgramDataVMwarevCenterServercfgvsphere-ui (Windows VC)
 
@@ -37,7 +37,7 @@ aliases:
 [VMware vCenter Server Workaround Instructions for CVE-2021-21972 and CVE-2021-21973 (82374)](https://kb.vmware.com/s/article/82374 "VMware vCenter Server Workaround Instructions for CVE-2021-21972 and CVE-2021-21973 (82374)")
 
 同时，针对 OpenSLP 的临时禁用和启用操作参考：
-/etc/init.d/slpd stop（停止）
-/etc/init.d/slpd start（启动）
+`/etc/init.d/slpd stop`（停止）
+`/etc/init.d/slpd start`（启动）
 禁用和启用等更多操作参考 KB：
 [How to Disable/Enable CIM Server on VMware ESXi (76372)](https://kb.vmware.com/s/article/76372 "How to Disable/Enable CIM Server on VMware ESXi (76372)")

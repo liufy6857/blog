@@ -29,8 +29,8 @@ o   Vengono ricevute le informazioni inviarte dallo switch fisico
 –          LLDP da abilitare da riga di comando sul singolo host ESXi
 o   Necessario abilitarlo per inviare informazioni allo switch fisico
 –          è necessario farla da command line configurando il vswitch in modalita “Both”
-o   esxcfg-vswitch <nome vswitch> -B both
+o   `esxcfg-vswitch <nome vswitch> -B both`
 per verificare la configurazione
-o   esxcfg-vswitch <nome vswitch> -b
+o   `esxcfg-vswitch <nome vswitch> -b`
 Il comando da dare sullo switch HPE per verificare su quali porte è attestato il                        nostro ESXi:
-o   show lldp info remote-device
+o   `show lldp info remote-device`

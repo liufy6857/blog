@@ -10,8 +10,10 @@ aliases:
 ---
 DHCP 服务器如果要更换，最简单的方法就是命令导入导出
 
-导出
+## 导出
+
 `netsh dhcp server export e:\dhcp.txt all`
 
-导入
+## 导入
+
 `netsh dhcp server import c:\dhcp.txt all`

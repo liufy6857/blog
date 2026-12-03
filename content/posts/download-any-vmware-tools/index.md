@@ -8,9 +8,13 @@ params:
 aliases:
   - "/posts/下载任何版本的-vmware-tools/"
 ---
+## 下载地址
+
 您可以为每个已发布的 ESX 版本下载任何最新版本的 VMWare Tools 的安装文件和 ISO：
 
 →https://packages.vmware.com/tools/esx/index.html
+
+## 兼容性说明
 
 如果您需要对某个操作系统版本的支持，但无法升级 ESX 主机以获取它（例如，ESX 10.5“非 u5”上的 Windows 3 支持），这将非常有用。
 

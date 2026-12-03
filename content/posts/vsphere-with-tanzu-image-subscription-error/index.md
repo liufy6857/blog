@@ -9,13 +9,19 @@ aliases:
   - "/posts/无法从-vsphere-with-tanzu-的订阅内容库中提取映像-并显示错误-发生常规系统错误-http-请求错误-无法对主机-wp-content-vmware-com-的-ssl-证书进行身份验证/"
 ---
 ![](img_001.webp)
+## 问题现象
+
 在 vmop pod 日志中看到
 ```c
 2024-03-08T00:53:52.148847094Z stderr F E0308 00:53:52.148820 1 contentsource_controller.go:343] controllers/ContentSource "msg"="failed to difference images" "error"="Error exporting file ubuntu-ova.ovf. Reason: HTTP request error: cannot authenticate SSL certificate for host wp-content.vmware.com."
 ```
 
+## 排查定位
+
 这是由于 VMware 向 wp-content.vmware.com 推送的证书更改
 由于这是使用已订阅的内容库，因此在证书更改后，它将不再信任任何已订阅的库。
+
+## 解决办法
 
 需要重新接受证书
 找到内容库

@@ -29,7 +29,7 @@ echo "阿里云源配置完成！"
 
 
 
-将上述脚本保存为change_aliyun_repo.sh，添加执行权限并运行：
+将上述脚本保存为`change_aliyun_repo.sh`，添加执行权限并运行：
 
 
 chmod +x change_aliyun_repo.sh

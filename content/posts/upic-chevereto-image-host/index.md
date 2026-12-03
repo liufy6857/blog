@@ -14,13 +14,13 @@ aliases:
 
 ## 配置参数准备
 - 上传服务地址: [你的 Chevereto 地址]/api/1/upload。例如 https://demo.chevereto.com/api/1/upload
-- API Key: 在浏览器登录你的 Chevereto 后，打开仪表盘->设置->API。拷贝 API v1 Key
+- API Key: 在浏览器登录你的 Chevereto 后，打开**仪表盘->设置->API**。拷贝 API v1 Key
 
 ## 基础配置
 1. API 地址: 填写上面准备好的 [上传服务地址]
 2. 请求方式: POST
 3. 使用 Base64: 勾选
-4. 文件字段名: source
+4. 文件字段名: `source`
 5. URL 路径: 上传完成后获取图片链接的路径。`['image', 'url']`
 ![](/blog/images/2021/11/13/xlP6tM.webp)
 ![](/blog/images/2021/11/13/4xsWQp.webp)

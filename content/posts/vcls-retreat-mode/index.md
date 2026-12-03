@@ -17,13 +17,13 @@ aliases:
 您只需要复制 URL 的 `domain-c<number> `部分。
 例如：在 vSphere Client 中导航到集群时，您的 URL 类似于以下格式：`https://<fqdn-of-vCenter-server>/ui/app/cluster;nav=h/urn:vmomi:ClusterComputeResource:domain-c8:eef257af-fa50-455a-af7a-6899324fabe6/summary。`您只需要复制` domain-c8` 以在下面的步骤中使用。
 
-3. 导航到 vCenter Server，再导航到配置选项卡。
-4. 单击高级设置部分，然后单击编辑设置按钮。
+3. 导航到 vCenter Server，再导航到**配置选项卡**。
+4. 单击高级设置部分，然后单击**编辑设置**按钮。
 5. 添加一个名称为 `config.vcls.clusters.domain-c<number>.enabled` 且值为 `False `的新条目。
 
 注意：`True` 和` False `不区分大小写，因此这两个值采用大小写均可接受。
 
-6. 单击保存。
+6. 单击**保存**。
 7. vCLS 监控服务将启动 vCLS 虚拟机的清理，用户将开始看到删除虚拟机的任务。
 8. 如果此集群启用了 DRS，则它将不起作用，并会在集群摘要中显示额外的警告。在此集群上重新启用 vCLS 之前，DRS 将一直处于禁用状态。
 要从集群中移除撤回模式，请在上面的步骤 5 中将值更改为 `True`。

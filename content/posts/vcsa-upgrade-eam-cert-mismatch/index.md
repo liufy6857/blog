@@ -9,7 +9,7 @@ aliases:
   - "/posts/升级vcsa后-或者升级失败-更新证书后eam证书不匹配/"
 ---
 - ESX Agent Manager solution user fails to log in.
-- In the /var/log/vmware/eam/eam.log (on VCSA) file or the C:\ProgramData\VMware\vCenterServer\logs\eam\eam.log (on Windows) file for the ESX Agent Manager (EAM), you see entries similar to:
+- In the `/var/log/vmware/eam/eam.log` (on VCSA) file or the `C:\ProgramData\VMware\vCenterServer\logs\eam\eam.log` (on Windows) file for the ESX Agent Manager (EAM), you see entries similar to:
 
 
 ```liunx
@@ -67,7 +67,7 @@ YYYY-MM-DDTHH:MM:SS.MSZ | INFO | eam-0 | VcListener.java | 121 | Retrying in 10
 ## On vCenter Server for Windows
 1. Connect to vCenter Server through a Console or Remote desktop session.
 2. Open an elevated command prompt.
-3. Create a temporary directory named c:\certificate.
+3. Create a temporary directory named `c:\certificate`.
 4. Run this command to retrieve the vpxd-extension solution user certificate and key:
 ```
 "%VMWARE_CIS_HOME%"\vmafdd\vecs-cli entry getcert --store vpxd-extension --alias vpxd-extension --output c:\certificate\vpxd-extension.crt
@@ -76,7 +76,7 @@ YYYY-MM-DDTHH:MM:SS.MSZ | INFO | eam-0 | VcListener.java | 121 | Retrying in 10
 "%VMWARE_CIS_HOME%"\vmafdd\vecs-cli entry getkey --store vpxd-extension --alias vpxd-extension --output c:\certificate\vpxd-extension.key
  ```
 
-5. Navigate to C:\Program Files\VMware\vCenter Server\vpxd\scripts:
+5. Navigate to `C:\Program Files\VMware\vCenter Server\vpxd\scripts`:
 
 ```
 cd C:\Program Files\VMware\vCenter Server\vpxd\scripts

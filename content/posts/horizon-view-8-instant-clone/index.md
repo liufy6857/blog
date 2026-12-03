@@ -14,7 +14,7 @@ aliases:
 
 创建即时克隆桌面池之前，需要在连接服务器管理平台中先添加即时克隆时的域管理员账户
 ![](/blog/images/2021/12/22/q84Vjm.webp)
-点添加，输入域管理员账号和密码，确定
+点**添加**，输入域管理员账号和密码，**确定**
 ![](/blog/images/2021/12/22/8deBzG.webp)
 ![](/blog/images/2021/12/22/AgamS5.webp)
 ## 创建父虚拟机并安装 Agent
@@ -32,12 +32,12 @@ instant clone 为即时克隆，composer agent 为链接克隆时需要安装的
 ![](/blog/images/2021/12/22/oFfdcn.webp)
 保持默认
 ![](/blog/images/2021/12/22/TxMUbf.webp)
-安装
+**安装**
 ![](/blog/images/2021/12/22/rBJyCT.webp)
 ![](/blog/images/2021/12/22/FP0Oby.webp)
 ![](/blog/images/2021/12/22/mzzk7p.webp)
 ![](/blog/images/2021/12/22/KKfjDr.webp)
-重启服务器后，登陆 Win10 看一下，没有问题的话，运行 ipconfig /relese 释放掉 IP 地址后，直接关机
+重启服务器后，登陆 Win10 看一下，没有问题的话，运行 `ipconfig /relese` 释放掉 IP 地址后，直接关机
 即时克隆和链接克隆模板虚拟机是不需要加域和修改 IP 地址的，
 即时克隆时虚拟机是不需要开机的
 ## 制作父虚拟机快照
@@ -49,7 +49,7 @@ instant clone 为即时克隆，composer agent 为链接克隆时需要安装的
 ![](/blog/images/2021/12/22/plLiac.webp)
 ## 创建即时克隆桌面池
 
-创建好快照后，访问连接服务器管理平台，在桌面中，点添加，创建即时克隆桌面池
+创建好快照后，访问连接服务器管理平台，在桌面中，点**添加**，创建即时克隆桌面池
 ![](/blog/images/2021/12/22/m6miHO.webp)
 选择自动桌面池
 ![](/blog/images/2021/12/22/XITtml.webp)
@@ -62,29 +62,29 @@ instant clone 为即时克隆，composer agent 为链接克隆时需要安装的
 但浮动和专用在即时克隆桌面池中是没有什么区别的，因为在即时克隆中，注销和重启或者关机后，虚拟机都会再重新生成一个全新的桌面，
 所以此处直接选择浮动
 ![](/blog/images/2021/12/22/rUaoNo.webp)
-因为本环境没有 VSAN，所以直接点下一步
+因为本环境没有 VSAN，所以直接点**下一步**
 ![](/blog/images/2021/12/22/2zMYOP.webp)
 输入 ID 和显示名称
 ![](/blog/images/2021/12/22/1bP5yE.webp)
 按命名模式输入命名规则
 ![](/blog/images/2021/12/22/wqtvdQ.webp)
 克隆时会自动在后面加上数字
-先克隆 2 台虚拟机，点下一步
+先克隆 2 台虚拟机，点**下一步**
 ![](/blog/images/2021/12/22/qPyvQv.webp)
-选定父虚拟机，快照、文件夹位置、群集、资源池、数据存储，点下一步
+选定父虚拟机，快照、文件夹位置、群集、资源池、数据存储，点**下一步**
 ![](/blog/images/2021/12/22/PpaXcR.webp)
 ![](/blog/images/2021/12/22/SSuLHn.webp)
-桌面池保持默认，下一步
+桌面池保持默认，**下一步**
 ![](/blog/images/2021/12/22/2RtANl.webp)
 显示协议保持默认
 ![](/blog/images/2021/12/22/lVcQT2.webp)
 客户机自定义中选择对应的容器
 ![](/blog/images/2021/12/22/Y0qkyw.webp)
-检查下设置选项，如果没有问题勾选添加池后授权用户（也可以后期单独授权），并提交
+检查下设置选项，如果没有问题勾选添加池后授权用户（也可以后期单独授权），并**提交**
 ![](/blog/images/2021/12/22/xihdNl.webp)
-添加 test group 组，点确定
+添加 test group 组，点**确定**
 ![](/blog/images/2021/12/22/HrRygZ.webp)
-点确定
+点**确定**
 ![](/blog/images/2021/12/22/dSAFq8.webp)
 查看 VCSA 和桌面池信息中，发现正在置备虚拟机
 ![](/blog/images/2021/12/22/qmb8A7.webp)

@@ -54,7 +54,7 @@ aliases:
 
 ![安装 ESXi](img_005.webp)
 
-6. 选择键盘格式,一般不用改动选择默认的[US Default]即可
+6. 选择键盘格式,一般不用改动选择默认的**[US Default]**即可
 ![](img_006.webp)
 
 7.设置 root 用户密码
@@ -92,7 +92,7 @@ aliases:
 | View System Logs	  |  查看系统日志 |
 |Reset System Conf iguration ESXi |出厂设置|
 
-15.进入【Configure Management Network】设置一些基本网络信息
+15.进入**【Configure Management Network】**设置一些基本网络信息
 ![](img_015.webp)
 
 
@@ -111,7 +111,7 @@ aliases:
 17.首先先配置网络，可以选择多个网卡，此处配置的网卡是用于管理网络
 ![](img_017.webp)
 
-18. 在【IPv4 Configuration】选择中配置 IP 地址，选择【Set static IPv4 address and network conf iguration】
+18. 在**【IPv4 Configuration】**选择中配置 IP 地址，选择**【Set static IPv4 address and network conf iguration】**
 ![](img_018.webp)
 
 19.【ESC】返回【Y】保存配置

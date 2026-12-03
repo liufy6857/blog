@@ -9,6 +9,8 @@ params:
 aliases:
   - "/posts/一键获取esxi所有hba的驱动和vid-did/"
 ---
+## 获取 HBA 的驱动程序版本和固件
+
 运行此脚本以获取系统中所有 HBA 的驱动程序版本和固件：
 
 ```ssh
