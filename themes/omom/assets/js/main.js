@@ -112,7 +112,7 @@
     loadIndex().then(function (posts) {
       var kw = normalize(q);
       var hits = posts.filter(function (p) {
-        var hay = normalize([p.title, p.cat, (p.tags || []).join(" ")].join(" "));
+        var hay = normalize([p.title, p.cat, (p.tags || []).join(" "), (p.content || "")].join(" "));
         return hay.indexOf(kw) >= 0;
       }).slice(0, 30);
       if (!hits.length) {
