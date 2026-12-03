@@ -9,7 +9,7 @@ params:
 aliases:
   - "/posts/在esxi中对虚拟机禁用热添加-热插拔/"
 ---
-## 在Esxi中对虚拟机禁用热添加/热插拔
+## 在 Esxi 中对虚拟机禁用热添加/热插拔
 
 网卡和 SCSI 控制器显示为可移除设备。
 与该虚拟硬件对应的“安全移除硬件”选项显示在 Windows 系统任务栏中。
@@ -55,5 +55,5 @@ aliases:
 13. 对所有受影响的池重复重组过程。
 
 
-参考官方KB知识库
+参考官方 KB 知识库
 > https://kb.vmware.com/s/article/1012225?lang=zh_CN

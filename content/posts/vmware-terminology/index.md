@@ -32,7 +32,7 @@ Physical computer that provides resources to the ESXi hypervisor
 Company name
 ## vSphere
 
-Sever virtualization product of VMware that combines the ESXi hypervisor and the vCenter Server management platform (简单地说，vSphere是服务器虚拟化套件)
+Sever virtualization product of VMware that combines the ESXi hypervisor and the vCenter Server management platform (简单地说，vSphere 是服务器虚拟化套件)
 ## Cluster
 
 Group of ESXi hosts whose resources are shared by VMs

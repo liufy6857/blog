@@ -15,7 +15,7 @@ aliases:
 
 解决办法：
 
-进入连接服务器，CD到```C:\Program Files\VMware\VMware View\Server\tools\bin```
+进入连接服务器，CD 到```C:\Program Files\VMware\VMware View\Server\tools\bin```
 之后运行 ```vdmadmin -A -d desktop-pool-name -m name-of-machine-in-pool -resetkey```
 
 其中```desktop-pool-name```是池的名称，```name-of-machine-in-pool```是池中计算机的名称
@@ -23,7 +23,7 @@ aliases:
 
 如图：
 ![](img_001.webp)
-如上图，就是win7是桌面池的名称，new-win7是虚拟机的名称。
+如上图，就是 win7 是桌面池的名称，new-win7 是虚拟机的名称。
 ![](img_002.webp)
 为了规避这类问题发生，可以将虚拟机（模板）添加一个参数。
 - 附 <[在Esxi中对虚拟机禁用热添加/热插拔](/blog/posts/esxi-disable-hot-add-remove/)>

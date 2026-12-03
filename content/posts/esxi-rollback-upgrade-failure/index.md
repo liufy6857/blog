@@ -10,8 +10,8 @@ aliases:
 ---
 - 恢复到早期的小版本不会恢复 ESXi 主机上安装的 tools-light vib 的版本。
 - 只有在使用如下方法更新的 ESXi 主机才能进行有效恢复：
- -  安装或删除VIB
- - 安装或删除Profile
+ -  安装或删除 VIB
+ - 安装或删除 Profile
  - 使用 VMware Update Manager 更新 ESXi 主机
  - 从 ISO 进行更新
 - 由于引导设备的分区有所更改，因此在升级到 ESXi 7.0 的情况下，将无法恢复到早期版本。

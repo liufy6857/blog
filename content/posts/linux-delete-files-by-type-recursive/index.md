@@ -8,7 +8,7 @@ params:
 aliases:
   - "/posts/linux删除某一目录及其子目录下的同类型所有文件/"
 ---
-删除当前目录及其子目录下的所有xml文件:
+删除当前目录及其子目录下的所有 xml 文件:
 ```c
 find . -type f -name '*.xml' -exec rm -rf {} \;
 ```

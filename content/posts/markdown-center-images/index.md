@@ -54,7 +54,7 @@ aliases:
 
 ------------
 - 方式三、
-借助html标签`<div>`标签和`align`属性的支持
+借助 html 标签`<div>`标签和`align`属性的支持
 
 ```c
 <div align='center'>

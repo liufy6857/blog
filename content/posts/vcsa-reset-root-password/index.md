@@ -9,8 +9,8 @@ params:
 aliases:
   - "/posts/忘记vcsa的root密码和administrator-vsphere-local密码/"
 ---
-## 忘记root密码
-可以找到vCenter所在的主机打开vCenter的控制台，开启shell或者ssh
+## 忘记 root 密码
+可以找到 vCenter 所在的主机打开 vCenter 的控制台，开启 shell 或者 ssh
 ```c
 Command> shell #进入shell
 Shell access is granted to root
@@ -19,7 +19,7 @@ New password:
 Retype new password:
 passwd: password updated successfully
 ```
-## 忘记vCenter的administrator@vsphere.loca(SSO)密码
+## 忘记 vCenter 的 administrator@vsphere.loca(SSO)密码
 ```c
 root@photon-machine# cd /usr/lib/vmware-vmdir/bin
 root@photon-machine# ./vdcadmintool
@@ -53,6 +53,6 @@ Get vmdir state
 Get vmdir log level and mask
 0 #退出
 ```
-登陆vCenter，修改密码为自己的密码即可。
+登陆 vCenter，修改密码为自己的密码即可。
 ![](img_001.webp)
 ![](img_002.webp)

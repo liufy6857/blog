@@ -8,7 +8,7 @@ params:
 aliases:
   - "/posts/多个版本vcenter-服务启动状态/"
 ---
-在处理vCenter设备故障时，需要查看vcsa 那些服务未正常启动，下面列出VCSA 6.5、VCSA 6.7、VCSA 7.0三个版本的服务启动状态。
+在处理 vCenter 设备故障时，需要查看 vcsa 那些服务未正常启动，下面列出 VCSA 6.5、VCSA 6.7、VCSA 7.0 三个版本的服务启动状态。
 
 - VCSA 7.0 启动状态
 ![](img_001.png)

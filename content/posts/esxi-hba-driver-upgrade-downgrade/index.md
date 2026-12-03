@@ -9,7 +9,7 @@ params:
 aliases:
   - "/posts/esxi升级或降级hba驱动/"
 ---
-VMware兼容性查询网站
+VMware 兼容性查询网站
 https://www.vmware.com/resources/compatibility/search.php?deviceCategory=io
 ![](img_001.webp)
 ![](img_002.webp)
@@ -17,21 +17,21 @@ https://www.vmware.com/resources/compatibility/search.php?deviceCategory=io
 ![](img_004.webp)
 
 重新安装驱动
-查看HBA设备
-通过SSH登录到esxi
+查看 HBA 设备
+通过 SSH 登录到 esxi
 ```c
 [root@ESXI03:/tmp] esxcfg-scsidevs -a
 vmhba0 lpfc link-up fc.20000090faa496b7:10000090faa496b7 (0000:95:00.0) Emulex Corporation Emulex LPe12000 8Gb PCIe Fibre Channel Adapter
 vmhba1 lpfc link-up fc.20000090faa496bc:10000090faa496bc (0000:11:00.0) Emulex Corporation Emulex LPe12000 8Gb PCIe Fibre Channel Adapter
 vmhba2 lsi_mr3 link-n/a sas.500605b00ac00080 (0000:07:00.0) Broadcom MegaRAID SAS Invader Controller
 ```
-查看HBA驱动版本
+查看 HBA 驱动版本
 ```c
 [root@ESXI03:/tmp] vmkload_mod -s lpfc |grep Version
 Version: 12.8.351.29-1OEM.670.0.0.8169922
 ```
 重新安装驱动
-通过SCP或者TFTP工具上传下载好的驱动包到/tmp目录
+通过 SCP 或者 TFTP 工具上传下载好的驱动包到/tmp 目录
 ```c
 [root@ESXI03:/tmp] ls -l
 total 1224
@@ -62,4 +62,4 @@ VIBs Installed: EMU_bootbank_lpfc_11.4.341.0-1OEM.670.0.0.7535516
 VIBs Removed: EMU_bootbank_lpfc_12.8.351.29-1OEM.670.0.0.8169922
 VIBs Skipped:
 ```
-重启ESXI主机生效，重启后通过第2步骤查看驱动版本
+重启 ESXI 主机生效，重启后通过第 2 步骤查看驱动版本

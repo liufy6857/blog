@@ -9,9 +9,9 @@ params:
 aliases:
   - "/posts/华为交换机基础配置/"
 ---
-对于一个企业网络，通常需要根据部门划分不同的VLAN，用于隔离广播域和网络隔离。首先配置交换机全局的VLAN，根据端口所连接的终端，给端口分配不同的VLAN，端口类型配置成access模式；交换机和交换机之间的互联端口配置成trunk模式，并且允许所有的VLAN通过，实现局域网内部的互联。
+对于一个企业网络，通常需要根据部门划分不同的 VLAN，用于隔离广播域和网络隔离。首先配置交换机全局的 VLAN，根据端口所连接的终端，给端口分配不同的 VLAN，端口类型配置成 access 模式；交换机和交换机之间的互联端口配置成 trunk 模式，并且允许所有的 VLAN 通过，实现局域网内部的互联。
 
-## 1、创建vlan
+## 1、创建 vlan
 ```bash
 < Quidway > //用户视图，也就是在Quidway模式下运行命令。
 < Quidway >system-view //进入配置视图
@@ -21,7 +21,7 @@ aliases:
 [Quidway-vlan100] quit //回到配置视图
 ```
 
-2、将端口加入到vlan中：
+2、将端口加入到 vlan 中：
 ```bash
 [Quidway] interface GigabitEthernet2/0/1 (10G光口)
 [Quidway- GigabitEthernet2/0/1] port link-type access //定义端口传输模式
@@ -33,7 +33,7 @@ aliases:
 [Quidway- GigabitEthernet2/0/1] quit
 ```
 
-3、将多个端口加入到VLAN中
+3、将多个端口加入到 VLAN 中
 ```bash
 < Quidway >system-view
 [Quidway]vlan 10
@@ -41,7 +41,7 @@ aliases:
 [Quidway-vlan10]quit
 ```
 
-4、交换机配置IP地址
+4、交换机配置 IP 地址
 ```bash
 [Quidway] interface Vlanif100 // 进入vlan100接口视图与vlan 100命令进入的地方不同
 [Quidway-Vlanif100] ip address 119.167.200.90 255.255.255.252 // 定义vlan100管理IP三层 交换网关路由

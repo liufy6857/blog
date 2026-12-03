@@ -10,7 +10,7 @@ aliases:
 ---
 ## 官方下载地址
 
-火狐浏览器Firefox历史版本官方下载地址：
+火狐浏览器 Firefox 历史版本官方下载地址：
 
 https://ftp.mozilla.org/pub/firefox/releases/
 
@@ -20,14 +20,14 @@ https://download.mozilla.org/?product=firefox-17.0&os=linux&lang=zh-CN
 
 ## 参数说明
 
-product参数为火狐版本号：firefox-17.0为17.0版本，firefox-32.0为32.0版本。
+product 参数为火狐版本号：firefox-17.0 为 17.0 版本，firefox-32.0 为 32.0 版本。
 
-os 参数为操作系统标识：windows32位系统则填 win；windows64位系统则win64；linux32位系统则填linux；linux64位系统则填linux64；MacOS系统则填osx。
+os 参数为操作系统标识：windows32 位系统则填 win；windows64 位系统则 win64；linux32 位系统则填 linux；linux64 位系统则填 linux64；MacOS 系统则填 osx。
 
-lang参数为语言：zh-CN为简体中文；en-US为English (US)。
+lang 参数为语言：zh-CN 为简体中文；en-US 为 English (US)。
 
-例如下载windows平台下32位系统中文火狐32.0版本，则请求地址：https://download.mozilla.org/?product=firefox-32.0&os=win&lang=zh-CN
+例如下载 windows 平台下 32 位系统中文火狐 32.0 版本，则请求地址：https://download.mozilla.org/?product=firefox-32.0&os=win&lang=zh-CN
 
-例如下载windows平台下64位系统中文火狐43.0版本，则请求地址：https://download.mozilla.org/?product=firefox-43.0&os=win64&lang=zh-CN
+例如下载 windows 平台下 64 位系统中文火狐 43.0 版本，则请求地址：https://download.mozilla.org/?product=firefox-43.0&os=win64&lang=zh-CN
 
-例如下载linux平台下中文35.0版本，则请求地址：https://download.mozilla.org/?product=firefox-35.0&os=linux&lang=zh-CN
+例如下载 linux 平台下中文 35.0 版本，则请求地址：https://download.mozilla.org/?product=firefox-35.0&os=linux&lang=zh-CN

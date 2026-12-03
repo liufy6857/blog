@@ -11,10 +11,10 @@ aliases:
 ![](img_001.webp)
 
 
-vSphere与Tanzu的网络图
+vSphere 与 Tanzu 的网络图
 ![](img_002.webp)
-## 需要先获取到Supervisor Control Plane VMs的Root密码
-ssh到vCenter服务器
+## 需要先获取到 Supervisor Control Plane VMs 的 Root 密码
+ssh 到 vCenter 服务器
 ```c
 root@vcenter [ ~ ]# /usr/lib/vmware-wcp/decryptK8Pwd.py
 Read key from file
@@ -42,7 +42,7 @@ The tkgs-plugin-tls-secret should contain an expired TLS certificate:
 
 Check the expiry date of the TLS certificate for TKG plugin:
 
-通过上边在vCenter数据库中获取到的IP和密码SSH到Control Plane VMs
+通过上边在 vCenter 数据库中获取到的 IP 和密码 SSH 到 Control Plane VMs
 
 ## 检查证书的有效期间
 ```c

@@ -13,7 +13,7 @@ aliases:
 
 以下的许可证均不可在 Limited Export (le) 版中使用
 
-可以打开“关于”查看具体的版本 非le版的关于界面没有 Limited Export 的字样
+可以打开“关于”查看具体的版本 非 le 版的关于界面没有 Limited Export 的字样
 ![](img_001.webp)
 
 

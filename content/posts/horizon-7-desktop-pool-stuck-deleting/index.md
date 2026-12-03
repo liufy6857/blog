@@ -8,11 +8,11 @@ params:
 aliases:
   - "/posts/vmware-horizon-7-桌面池无法删除或者一直卡在删除界面问题解决方法/"
 ---
-1.打开connection server控制台
+1.打开 connection server 控制台
 ![](img_001.webp)
-2.点击powershell
+2.点击 powershell
 ![](img_002.webp)
-3.输入命令adsiedit.msc回车
+3.输入命令 adsiedit.msc 回车
 ![](img_003.webp)
 4.出现如下界面，点击连接到
 ![](img_004.webp)
@@ -22,7 +22,7 @@ aliases:
 ![](img_006.webp)
 ![](img_007.webp)
 ![](img_008.webp)
-7.在OU=Server Groups和OU＝Applications中找到你需要删除的桌面池名称删除即可
+7.在 OU=Server Groups 和 OU＝Applications 中找到你需要删除的桌面池名称删除即可
 ![](img_009.webp)
 ![](img_010.webp)
 8.回到管理界面刷新，一直提示删除的桌面池已经成功删除

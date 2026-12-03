@@ -24,4 +24,4 @@ PWD: WpDPx87AQpMerTZ0nUN9CUlc6GmroZglczLp4AGFKd+5bUJEc7XolVfMjt9IBhy7gXIMd9tI
 ```c
 ssh root@192.168.250.50
 ```
-PWD后边的内容就是SupervisorControlPlaneVM控制平面的密码，也是单独登陆其中一个节点
+PWD 后边的内容就是 SupervisorControlPlaneVM 控制平面的密码，也是单独登陆其中一个节点

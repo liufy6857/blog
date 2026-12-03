@@ -9,8 +9,8 @@ params:
 aliases:
   - "/posts/rhel-8配置光驱cd-yum源/"
 ---
-1. 挂载光盘镜像配置本地yum源
-先移走系统默认的repo文件
+1. 挂载光盘镜像配置本地 yum 源
+先移走系统默认的 repo 文件
 ```bash
 cd /etc/yum.repos.d/
 mkdir repobak
@@ -21,7 +21,7 @@ mv *.repo repobak/
 ```bash
 mkdir /mnt/cdrom
 ```
-3. 编辑本地yum源repo文件
+3. 编辑本地 yum 源 repo 文件
 ```bash
 vi CentOS-LocalMedia.repo
 ```

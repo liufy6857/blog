@@ -9,7 +9,7 @@ aliases:
   - "/posts/无法从-vsphere-with-tanzu-的订阅内容库中提取映像-并显示错误-发生常规系统错误-http-请求错误-无法对主机-wp-content-vmware-com-的-ssl-证书进行身份验证/"
 ---
 ![](img_001.webp)
-在vmop pod日志中看到
+在 vmop pod 日志中看到
 ```c
 2024-03-08T00:53:52.148847094Z stderr F E0308 00:53:52.148820 1 contentsource_controller.go:343] controllers/ContentSource "msg"="failed to difference images" "error"="Error exporting file ubuntu-ova.ovf. Reason: HTTP request error: cannot authenticate SSL certificate for host wp-content.vmware.com."
 ```
@@ -20,7 +20,7 @@ aliases:
 需要重新接受证书
 找到内容库
 ![](img_002.webp)
-找到 Tanzu订阅的内容库，右键单击该库，然后单击编辑。
+找到 Tanzu 订阅的内容库，右键单击该库，然后单击编辑。
 ![](img_003.webp)
 然后，在不进行任何更改的情况下，单击“确定”。在此之后，下面将出现一个红色横幅日志，单击“操作”以信任新证书。它将提示您信任新证书。击中 Ok 完成更改。
 ![](img_004.webp)

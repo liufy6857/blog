@@ -11,7 +11,7 @@ aliases:
 **注意:**本知识库文章不适用于增加根 ( / ) 分区的大小，因为根分区不是 LVM，我们无法修改根 ( / ) 分区的大小
 
 >
-确定分区对应的VMDK的磁盘方法
+确定分区对应的 VMDK 的磁盘方法
 [vCenter Server Appliance 6.0 的 VMDK 列表 - 大小、挂载点和用途](/blog/posts/vcsa-6-vmdk-partition-list/)
 
 - 使用 SSH 和 root 凭据登录到 vCenter Server Appliance。

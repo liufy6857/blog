@@ -21,7 +21,7 @@ NSX Intelligence 主要有以下几种应用场景：
 
 
 ## NSX Intelligence 功能一览
-下图展现的就是 NSX Intelligence 所收集到的网络安全姿态 (Security Posture)，可以看到大部分虚机都已经归在不同的安全组中，但是也有2个虚机还不属于任何一个安全组 (中间浅蓝色标注)，这2个虚机值得管理员进一步分析，然后把它们归到对应的安全组中去。
+下图展现的就是 NSX Intelligence 所收集到的网络安全姿态 (Security Posture)，可以看到大部分虚机都已经归在不同的安全组中，但是也有 2 个虚机还不属于任何一个安全组 (中间浅蓝色标注)，这 2 个虚机值得管理员进一步分析，然后把它们归到对应的安全组中去。
 ![Visualize-Groups-Flows-Between-Them](/blog/images/2021/11/04/Visualize-Groups-Flows-Between-Them.webp)
 并且可以进一步把所有未分类的虚机展示出来，我们可以看到下图中有些虚机之间是存在网络通信的，但是这些通信还没有受到 NSX 微分段的保护。
 ![Easily-Filter-Uncategorized-Hosts](/blog/images/2021/11/04/Easily-Filter-Uncategorized-Hosts.webp)

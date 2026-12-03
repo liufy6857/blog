@@ -9,11 +9,11 @@ params:
 aliases:
   - "/posts/vmware-vmfs数据存储恢复/"
 ---
-本次详细为大家介绍在vmware vsphere上如何恢复被删除的vmfs数据存储及vmfs数据存储分区丢失，如何恢复.
+本次详细为大家介绍在 vmware vsphere 上如何恢复被删除的 vmfs 数据存储及 vmfs 数据存储分区丢失，如何恢复.
 
 ## 环境介绍
 
-此次测试环境为7.0版本，数据存储为新添加的本地磁盘（所有传统存储一样）
+此次测试环境为 7.0 版本，数据存储为新添加的本地磁盘（所有传统存储一样）
 ![](img_001.webp)
 ![](img_002.webp)
 下面我们先删除存储
@@ -25,11 +25,11 @@ aliases:
 ![](img_006.webp)
 OK 到现在我们已经删除了数据存储，首先，不要惊慌。请勿再次从 vSphere 界面重新创建 VMFS 数据存储，或执行任何其他能够覆盖磁盘 (LUN) 上先前 VMFS 分区的数据的操作。
 
-打开 vCenter 客户端界面，转到存储 -> 设备，然后在列表中找到之前连接的 VMFS 数据存储的磁盘/LUN。获取磁盘的完整路径（带有naa标识符或mpx开头）。在我的屏幕截图中，它是：`mpx.vmhba0:C0:T1:L0`
+打开 vCenter 客户端界面，转到存储 -> 设备，然后在列表中找到之前连接的 VMFS 数据存储的磁盘/LUN。获取磁盘的完整路径（带有 naa 标识符或 mpx 开头）。在我的屏幕截图中，它是：`mpx.vmhba0:C0:T1:L0`
 ![](img_007.webp)
-## SSH进入主机
+## SSH 进入主机
 ![](img_008.webp)
-获取分区表，注意已经没有显示为vmfs文件系统
+获取分区表，注意已经没有显示为 vmfs 文件系统
 
 ![](img_009.webp)
 然后您必须获取磁盘上 VMFS 分区的第一个和最后一个块。
@@ -70,7 +70,7 @@ partedUtil setptbl /vmfs/devices/disks/ mpx.vmhba0:C0:T1:L0 gpt "1 2048 20971516
 
 `partedUtil getptbl /vmfs/devices/disks/ mpx.vmhba0:C0:T1:L0`
 
-可以看到vmfs信息已经出来了
+可以看到 vmfs 信息已经出来了
 ![](img_014.webp)
 现在您需要挂载 VMFS 数据存储：
 `vmkfstools -V`
@@ -86,9 +86,9 @@ partedUtil setptbl /vmfs/devices/disks/ mpx.vmhba0:C0:T1:L0 gpt "1 2048 20971516
 ![](img_019.webp)
 可以看到数据已经全部出来了
 
-## VMFS分区丢失也是一样的操作
+## VMFS 分区丢失也是一样的操作
 ![](img_020.webp)
-谁能正常显示存储，但是容量已经为0 且不能正常访问数据
+谁能正常显示存储，但是容量已经为 0 且不能正常访问数据
 ![](img_021.webp)
 ![](img_022.webp)
 重新设置一下分区

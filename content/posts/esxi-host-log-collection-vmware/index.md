@@ -12,8 +12,8 @@ aliases:
 ## 收集日志方式
 ### 通过命令行收集 ESXi 相关日志（推荐方式）
 1. 打开 ESXi 主机上的 SSH 服务
-2. 以root用户登录后进入 ESXi 命令行
-3. 进入tmp目录：
+2. 以 root 用户登录后进入 ESXi 命令行
+3. 进入 tmp 目录：
 `cd /tmp`
 4. 使用以下命令收集完整日志并保存到共享存储中：
  `vm-support -w /vmfs/volumes/共享_存储_名称/目标_文件_路径`
@@ -37,16 +37,16 @@ aliases:
 2. 输入用户名及密码：
     用户名：inbound
     密 码：inbound
-3. 选择 HTML 选项， 点击Login（登录）
+3. 选择 HTML 选项， 点击 Login（登录）
     注：出于安全考虑，目录列表为不可见
-4. 点击 New Directory（新建目录），在弹出窗口中输入您的 SR 号码，并点击OK；
-    注：目录名字必须为11位数字的SR号码。
-    注2：如出现 400 Bad Request — Cannot create directory. I/O error. 请跳过此步骤
-5. 点击 Change Directory（更改目录），在弹出窗口中输入您的 SR 号码，并点击OK；
+4. 点击 New Directory（新建目录），在弹出窗口中输入您的 SR 号码，并点击 OK；
+    注：目录名字必须为 11 位数字的 SR 号码。
+    注 2：如出现 400 Bad Request — Cannot create directory. I/O error. 请跳过此步骤
+5. 点击 Change Directory（更改目录），在弹出窗口中输入您的 SR 号码，并点击 OK；
 6. 点击 Upload（上传），注意不需要点击按钮旁的黑色小三角图表，选择您要上传给 VMware Support 的文件
 7. 点击 Open（打开）
-    注: 上传的文件大小必须小于2 GB
-    注2：当上传结束时，您将会收到上传成功的提示。
+    注: 上传的文件大小必须小于 2 GB
+    注 2：当上传结束时，您将会收到上传成功的提示。
 9. 请回复该邮件通知我们的工程师您的日志已经上传完毕:
 详细步骤请参考：
 Uploading diagnostic information for VMware through the Secure FTP portal

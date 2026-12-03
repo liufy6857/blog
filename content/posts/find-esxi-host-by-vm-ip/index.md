@@ -9,9 +9,9 @@ params:
 aliases:
   - "/posts/vmware环境中根据虚拟机ip找寻所在esxi主机/"
 ---
-在VMware vSphere虚拟环境中我们有时需要找寻某IP所在的虚拟机及ESXi宿主机。若VMware虚拟机安装了VMware tools, 则可以通过API直接查找该IP所在位置，但我们的环境中并不是所有的虚拟机都已安装，因而我们只能通过MAC地址来查找。
+在 VMware vSphere 虚拟环境中我们有时需要找寻某 IP 所在的虚拟机及 ESXi 宿主机。若 VMware 虚拟机安装了 VMware tools, 则可以通过 API 直接查找该 IP 所在位置，但我们的环境中并不是所有的虚拟机都已安装，因而我们只能通过 MAC 地址来查找。
 
-假设目标IP为10.95.48.11，首先我们从与目标IP位于相同二层网络内的虚拟机上获取10.95.48.11对应的MAC地址:
+假设目标 IP 为 10.95.48.11，首先我们从与目标 IP 位于相同二层网络内的虚拟机上获取 10.95.48.11 对应的 MAC 地址:
 ```powershell
 [root@localhost ~]# ping 10.95.48.11 -c 2
 PING 10.95.48.11 (10.95.48.11) 56(84) bytes of data.
@@ -24,9 +24,9 @@ rtt min/avg/max/mdev = 0.137/0.139/0.141/0.002 ms
 [root@localhost ~]# ip neighbor |grep 10.95.48.11
 10.95.48.11 dev eth0 lladdr 00:0c:29:26:18:c8 REACHABLE
 ```
-获取到MAC地址为```00:0c:29:26:18:c8```。
+获取到 MAC 地址为```00:0c:29:26:18:c8```。
 
-若是环境中ESXi主机较少，可以通过SSH直接登录ESXi主机挨个进行查找。
+若是环境中 ESXi 主机较少，可以通过 SSH 直接登录 ESXi 主机挨个进行查找。
 
 首先进入虚拟机的存储目录，不同环境中数据存储的名字可能不同:
 ```powershell
@@ -40,16 +40,16 @@ drwxr-xr-x    1 root     root           420 Sep 14 02:30 centos-68
 drwxr-xr-x    1 root     root          1820 Oct  9 09:55 dev01-10.95.48.11
 drwxr-xr-x    1 root     root          3080 Sep 14 03:37 dev02-10.95.48.12
 ```
-每台虚拟机目录中的vmx文件中存储了系统为虚拟网卡生成的MAC地址，如:
+每台虚拟机目录中的 vmx 文件中存储了系统为虚拟网卡生成的 MAC 地址，如:
 ```powershell
 ethernet0.generatedAddress = "00:0c:29:26:18:c8"
 ethernet0.generatedAddressOffset = "0"
 ```
-我们可以从vmx文件中搜索MAC地址，找到相应的虚拟机，如:
+我们可以从 vmx 文件中搜索 MAC 地址，找到相应的虚拟机，如:
 ```powershell
 [root@esxi-01:/vmfs/volumes/595b7497-d8849df8-8d7c-6c92bf585d10] find . -name '*.vmx' | xargs grep '00:0c:29:26:18:c8'./dev01-10.95.48.11/dev01-10.95.48.11.vmx:ethernet0.generatedAddress = "00:0c:29:26:18:c8”
 ```
-若是环境中ESXi主机非常多，一台一台搜索非常低效，我们可以基于VMware官方提供的SDK来编写程序来找到相应的MAC地址。
+若是环境中 ESXi 主机非常多，一台一台搜索非常低效，我们可以基于 VMware 官方提供的 SDK 来编写程序来找到相应的 MAC 地址。
 
 ```python
 #!/usr/bin/env python
@@ -103,7 +103,7 @@ def main():
 if __name__ == "__main__":
     main()
 ```
-虚拟机的设备key值位于4000-5000表示网络设备，我们在网络设备的属性中查找MAC信息。程序中的连接信息可以是ESXi主机信息，也可以是vCenter信息。直接连接vCenter则可以将环境中所有ESXi主机全部搜索完, 避免一台一台主机搜索。
+虚拟机的设备 key 值位于 4000-5000 表示网络设备，我们在网络设备的属性中查找 MAC 信息。程序中的连接信息可以是 ESXi 主机信息，也可以是 vCenter 信息。直接连接 vCenter 则可以将环境中所有 ESXi 主机全部搜索完, 避免一台一台主机搜索。
 
 程序的执行结果，如下:
 ```powershell

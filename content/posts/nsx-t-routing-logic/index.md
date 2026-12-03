@@ -8,43 +8,43 @@ params:
 aliases:
   - "/posts/nsx-t路由逻辑介绍/"
 ---
-NSX-T是针对异构虚拟化平台以及多Hypervisor环境来设计的，不仅支持vSphere平台，还支持KVM、Docker、Kubernetes等平台。当前来看，NSX-T更像是VMware未来的主要投入方向。这篇文章很透彻地介绍了NSX-V和NSX-T的差别，但文章中的内容是基于NSX-T的2.3版本，当前已经是3.0, 有些内容已经不太适用。
+NSX-T 是针对异构虚拟化平台以及多 Hypervisor 环境来设计的，不仅支持 vSphere 平台，还支持 KVM、Docker、Kubernetes 等平台。当前来看，NSX-T 更像是 VMware 未来的主要投入方向。这篇文章很透彻地介绍了 NSX-V 和 NSX-T 的差别，但文章中的内容是基于 NSX-T 的 2.3 版本，当前已经是 3.0, 有些内容已经不太适用。
 
-NSX-T的路由实现与NSX-V有较大不同，本文来简要介绍NSX-T平台下逻辑路由器的概念。
+NSX-T 的路由实现与 NSX-V 有较大不同，本文来简要介绍 NSX-T 平台下逻辑路由器的概念。
 
 ## Tier-0 与 Tier-1 网关
 
-在NSX-T中，逻辑路由器分为Tier-0网关和Tier-1网关。Tire-0网关用于连接NSX-T虚拟网络与外部网络，主要处理南北向路由。Tier-1网关用于处理不同分段: Segment(以前版本叫做逻辑交换机: Logical Switch, 虚拟二层网络)之间的东西向路由。从概念上来看，Tire-1网关对应NSX-V中的LDR: Logical Distributed Router, Tire-0对应NSX-V中的ESG: Edge Service Gateway。
-典型的部署结构如下图, 图片来自[VMware官方博客](https://blogs.vmware.com/networkvirtualization/2018/02/nsx-t-multi-tiered-routing-architecture.html/):
+在 NSX-T 中，逻辑路由器分为 Tier-0 网关和 Tier-1 网关。Tire-0 网关用于连接 NSX-T 虚拟网络与外部网络，主要处理南北向路由。Tier-1 网关用于处理不同分段: Segment(以前版本叫做逻辑交换机: Logical Switch, 虚拟二层网络)之间的东西向路由。从概念上来看，Tire-1 网关对应 NSX-V 中的 LDR: Logical Distributed Router, Tire-0 对应 NSX-V 中的 ESG: Edge Service Gateway。
+典型的部署结构如下图, 图片来自[VMware 官方博客](https://blogs.vmware.com/networkvirtualization/2018/02/nsx-t-multi-tiered-routing-architecture.html/):
 ![](img_001.webp)
 ## DR 与 SR 组件
 
-在NSX-V中LDR当需要运行动态路由协议时，需要创建Control VM来做为LDR的统一控制面。而在NSX-T的实现，无论是Tire-0网关还是Tire-1网关, 它们都是一个逻辑路由器(Logical Router)，都由SR: Service Router和DR: Distributed Router构成。DR分布在相应传输区域的传输节点上，SR则部署在Edge节点中。SR实例只有在该逻辑路由器上开启不能分布式部署的服务时才会被创建, 如，与外部网络连接、NAT、DHCP、负载均衡等。
+在 NSX-V 中 LDR 当需要运行动态路由协议时，需要创建 Control VM 来做为 LDR 的统一控制面。而在 NSX-T 的实现，无论是 Tire-0 网关还是 Tire-1 网关, 它们都是一个逻辑路由器(Logical Router)，都由 SR: Service Router 和 DR: Distributed Router 构成。DR 分布在相应传输区域的传输节点上，SR 则部署在 Edge 节点中。SR 实例只有在该逻辑路由器上开启不能分布式部署的服务时才会被创建, 如，与外部网络连接、NAT、DHCP、负载均衡等。
 
-对于Tire-1网关来说，当一个分段连接这个逻辑路由器时，它的DR组件就会在所有传输节点上创建。而当它被配置DNAT, 边界防火墙、负载均衡等功能时，SR组件在Edge节点上创建。
-DR和SR之间的连通是由NSX-T自动创建的传输分段来实现，可用地址段为169.254.0.0/24。而Tire-1与Tier-0之间传输子网也是NSX-T自动创建，子网地址使用为100.64.0.0/16。
+对于 Tire-1 网关来说，当一个分段连接这个逻辑路由器时，它的 DR 组件就会在所有传输节点上创建。而当它被配置 DNAT, 边界防火墙、负载均衡等功能时，SR 组件在 Edge 节点上创建。
+DR 和 SR 之间的连通是由 NSX-T 自动创建的传输分段来实现，可用地址段为 169.254.0.0/24。而 Tire-1 与 Tier-0 之间传输子网也是 NSX-T 自动创建，子网地址使用为 100.64.0.0/16。
 
-对于Tire-0网关来说，当Tire-1网关连接到它时，DR组件在所需的传输节点上创建。而当这个Tire-0网关连接到外部网络、配置DNAT、配置边界防火墙等服务时，SR组件在Edge节点上被创建。
+对于 Tire-0 网关来说，当 Tire-1 网关连接到它时，DR 组件在所需的传输节点上创建。而当这个 Tire-0 网关连接到外部网络、配置 DNAT、配置边界防火墙等服务时，SR 组件在 Edge 节点上被创建。
 
-Tire-1网关与Tire-0网关之间不运行动态路由协议，是由NSX-T自动构建静态路由实现路由转发。
+Tire-1 网关与 Tire-0 网关之间不运行动态路由协议，是由 NSX-T 自动构建静态路由实现路由转发。
 
 ## Edge 节点与 Edge 集群
 
-我们上边所说的SR组件并不是以虚拟机形式存在，而是在Edge节点中的独立服务，这些Edge节点构成Edge集群来提供Active-Active或Active-Standby形式的高可用能力。Edge节点同时做为Overlay传输区域和VLAN传输区域的传输节点实现Overlay网络到VLAN网络的转发。
+我们上边所说的 SR 组件并不是以虚拟机形式存在，而是在 Edge 节点中的独立服务，这些 Edge 节点构成 Edge 集群来提供 Active-Active 或 Active-Standby 形式的高可用能力。Edge 节点同时做为 Overlay 传输区域和 VLAN 传输区域的传输节点实现 Overlay 网络到 VLAN 网络的转发。
 
-在实验中发现，只要Tire-1网关关联上Edge集群，在没有配置NAT等服务时，相应SR组件也会创建，如下图操作:
+在实验中发现，只要 Tire-1 网关关联上 Edge 集群，在没有配置 NAT 等服务时，相应 SR 组件也会创建，如下图操作:
 ![](img_002.webp)
-这是因为网关防火墙功能默认是开启的，当关联上Edge集群后，SR组件即会自动创建, 可以参考这篇文章。
+这是因为网关防火墙功能默认是开启的，当关联上 Edge 集群后，SR 组件即会自动创建, 可以参考这篇文章。
 
 ## 实验环境与拓扑
 
 我的实验环境的网络拓扑如图所示:
 ![](img_003.webp)
-没有给Tire-1网关关联Edge集群时，简化的结构如图:
+没有给 Tire-1 网关关联 Edge 集群时，简化的结构如图:
 ![](img_004.webp)
 ## 未关联 Edge 集群的转发路径
 
-从虚拟机t1访问外部时，数据包首先到达T1-GW-01在t1所在ESXi主机上的DR。此时，DR-T1-GW-01的路由表如下:
+从虚拟机 t1 访问外部时，数据包首先到达 T1-GW-01 在 t1 所在 ESXi 主机上的 DR。此时，DR-T1-GW-01 的路由表如下:
 ```c
 localhost> get logical-router 9ddc145a-f076-4d2e-9280-bebdbeb250de forwarding
                                        Logical Routers Forwarding Table
@@ -69,9 +69,9 @@ ff02:820:100::1:ff56:4455/128                               ::                  
 ff02:c20:100::1:ff56:4452/128                               ::                  UCI     45fbe9fd-85aa-481f-adf0-372ce979198c
 ff02:c20:100::1:ff56:5300/128                               ::                  UCI     45fbe9fd-85aa-481f-adf0-372ce979198c
 ```
-因而通过默认路由，到达DR-T0-GW-01的接口100.64.80.0/31。
+因而通过默认路由，到达 DR-T0-GW-01 的接口 100.64.80.0/31。
 
-查看此时DR-T0-GW-1的路由表:
+查看此时 DR-T0-GW-1 的路由表:
 ```c
 localhost> get logical-router d70e64df-c577-473b-ac7a-89665d623a57 forwarding
                                        Logical Routers Forwarding Table
@@ -104,9 +104,9 @@ ff02:920:100::1:ff56:5300/128                               ::                  
 ff02:a20:100::1:ff00:1/128                                  ::                  UCI     837fe706-17b9-429f-8049-963609181d9b
 ff02:a20:100::1:ff56:4452/128                               ::                  UCI     837fe706-17b9-429f-8049-963609181d9b
 ```
-默认路由是169.254.0.2, 此时本地ESXi主机已经找不到该接口，通过传输节点隧道到达Edge节点上SR-T0-GW-01的接口169.254.0.2/24。
+默认路由是 169.254.0.2, 此时本地 ESXi 主机已经找不到该接口，通过传输节点隧道到达 Edge 节点上 SR-T0-GW-01 的接口 169.254.0.2/24。
 
-SR-T0-GW-01的路由表如下:
+SR-T0-GW-01 的路由表如下:
 ```c
 edge-01(tier0_sr)> get route
 
@@ -130,7 +130,7 @@ t0c> * fc15:7264:6244:2800::/64 is directly connected, linked-361, 00:12:13
 t0c> * fc15:7264:6244:2801::/64 is directly connected, linked-371, 00:12:13
 t0c> * fe80::/64 is directly connected, linked-361, 00:12:13
 ```
-因而数据包通过SR-T0-GW-01的上联VLAN接口流向外部网络。
+因而数据包通过 SR-T0-GW-01 的上联 VLAN 接口流向外部网络。
 
 整体过程如图:
 ![](img_005.webp)
@@ -138,9 +138,9 @@ t0c> * fe80::/64 is directly connected, linked-361, 00:12:13
 ![](img_006.webp)
 ## 关联 Edge 集群后的转发路径
 
-而给T1-GW-01和T1-GW-02两个Tire1网关关联Edge集群后，整体结构变化为:
+而给 T1-GW-01 和 T1-GW-02 两个 Tire1 网关关联 Edge 集群后，整体结构变化为:
 ![](img_007.webp)
-此时虚拟机t1访问外部网络的数据包同样到达DR-T1-GW-01, DR-T1-GW-01的路由表如下:
+此时虚拟机 t1 访问外部网络的数据包同样到达 DR-T1-GW-01, DR-T1-GW-01 的路由表如下:
 ```c
 localhost> get logical-router 9ddc145a-f076-4d2e-9280-bebdbeb250de forwarding
                                        Logical Routers Forwarding Table
@@ -160,7 +160,7 @@ fe80:c20:100:0:50:56ff:fe56:4452/128                        ::                  
 ff02:c20:100::1:ff56:4452/128                               ::                  UCI     45fbe9fd-85aa-481f-adf0-372ce979198c
 ff02:c20:100::1:ff56:5300/128                               ::                  UCI     45fbe9fd-85aa-481f-adf0-372ce979198c
 ```
-默认路由为169.254.0.2, 数据包通过传输节点隧道到达Edge节点上SR-T1-GW-01的169.254.0.2/24接口。SR-T1-GW-01的路由表为:
+默认路由为 169.254.0.2, 数据包通过传输节点隧道到达 Edge 节点上 SR-T1-GW-01 的 169.254.0.2/24 接口。SR-T1-GW-01 的路由表为:
 ```c
 edge-02(tier1_sr)> get forwarding
 Logical Router
@@ -186,7 +186,7 @@ IP Prefix                                     Gateway IP                        
 fc15:7264:6244:2800::/64                                                                route       85e139ef-0f86-434f-8862-63e421c3e738
 fc15:7264:6244:2800::2/128                                                              route       c09945ce-2748-5413-9fc7-e4a7280126b5
 ```
-数据包经过默认路由100.64.80.0到达DR-T0-GW-01的接口100.64.80.0/31接口。DR-T0-GW-01的路由表如下:
+数据包经过默认路由 100.64.80.0 到达 DR-T0-GW-01 的接口 100.64.80.0/31 接口。DR-T0-GW-01 的路由表如下:
 ```c
 edge-02(vrf)> get forwarding
 Logical Router
@@ -215,7 +215,7 @@ fc15:7264:6244:2800::1/128                                                      
 fc15:7264:6244:2801::/64                                                                route       837fe706-17b9-429f-8049-963609181d9b
 fc15:7264:6244:2801::1/128                                                              route       76e6ae82-1527-5af6-a14c-6ee80dd52125
 ```
-经由默认路由到达SR-T0-GW-01。我们再查看SR-T0-GW-01的路由表:
+经由默认路由到达 SR-T0-GW-01。我们再查看 SR-T0-GW-01 的路由表:
 ```c
 edge-01(tier0_sr)> get forwarding
 Logical Router
@@ -254,12 +254,12 @@ fc15:7264:6244:2801::1/128                                                      
 ![](img_009.webp)
 ## 总结
 
-整体上NSX-T的路由逻辑不太容易理解，还可能涉及到Edge集群内多个实例之间的通信，需要多实践多分析。NSX-T平台上有流跟踪功能，该功能对于分析数据包走向非常有价值。
+整体上 NSX-T 的路由逻辑不太容易理解，还可能涉及到 Edge 集群内多个实例之间的通信，需要多实践多分析。NSX-T 平台上有流跟踪功能，该功能对于分析数据包走向非常有价值。
 ![](img_010.webp)
 
 ## 参考资料
 
-NSX-T安装参考:
+NSX-T 安装参考:
 
 - https://vdives.com/2019/06/19/nsx-t-lab-install-series/
 - https://vdives.com/2020/06/01/nsx-t-3-0-lab-changes-to-3-0-build/
@@ -270,6 +270,6 @@ NSX-T安装参考:
 - https://blogs.vmware.com/networkvirtualization/2017/09/nsx-t-routing-where-you-need-it.html/
 - https://blogs.vmware.com/networkvirtualization/2018/01/nsx-t-routing-part-2.html/
 - https://blogs.vmware.com/networkvirtualization/2018/02/nsx-t-multi-tiered-routing-architecture.html/
-NSX-T Client文档:
+NSX-T Client 文档:
 
 - https://vdc-download.vmware.com/vmwb-repository/dcr-public/cc42e3c1-eb34-4567-a916-147e79798957/8fff776d-fabd-4157-9c79-fdec07a5599f/nsxt_30_cli.htm

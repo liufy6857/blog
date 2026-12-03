@@ -13,10 +13,10 @@ aliases:
 
   - BusLogic Parallel
   - LSI Logic Parallel
-  - LSI Logic SAS（默认的 SCSI 控制器，完全虚拟的，不是半虚拟化的，一个控制器可接16-1=15个磁盘）
-  - VMware Paravirutal SCSI （推荐这个，性能更好，能挂接的磁盘也更多，一个控制器可接 64-1=63个磁盘）
-- AHCI SATA controller（SATA盘用这个，只有完全虚拟化的接入模式）
-- Virutal NVMe（SSD用这个，6.7之后添加的控制器类型）
+  - LSI Logic SAS（默认的 SCSI 控制器，完全虚拟的，不是半虚拟化的，一个控制器可接 16-1=15 个磁盘）
+  - VMware Paravirutal SCSI （推荐这个，性能更好，能挂接的磁盘也更多，一个控制器可接 64-1=63 个磁盘）
+- AHCI SATA controller（SATA 盘用这个，只有完全虚拟化的接入模式）
+- Virutal NVMe（SSD 用这个，6.7 之后添加的控制器类型）
 ## 磁盘模式
 - 从属模式：支持快照，是磁盘模式的默认设置
 - 独立模式：不支持快照，可将不做快照的磁盘设置为独立模式
@@ -36,7 +36,7 @@ aliases:
 ## 精简置备磁盘空间回收
 上层虚拟机删除的文件，在磁盘上只是被标记为删除，实际上并没有释放空间，这对精简置备是一个比较严重的问题（对于厚置备问题不大）。VMFS 5.0 的时候，需要手动运行 unmap 命令来回收那些已经标记为删除但是没有清空的磁盘空间。VMFS 6.0 开始会自动回收。
 
-思考：unmap是否会回收那些已经分配但未使用的空间？
+思考：unmap 是否会回收那些已经分配但未使用的空间？
 unmap 是为精简置备而设计，对于精简置备，使用多少分配多少，所以，不存在分配但未使用的空间，不用考虑这个问题。
 
 ## 通过 unmap 手工回收空间的方法
@@ -48,7 +48,7 @@ unmap 是为精简置备而设计，对于精简置备，使用多少分配多�
 # esxcli storage vmfs unmap --volume-label=volume_label|--volume-uuid=volume_uuid --reclaim-unit=number
 ```
 
---reclaim-unit指定每次迭代 UNMAP 的 VMFS 块数。该参数为可选项。如果未指定此参数，则该命令使用默认值 200。
+--reclaim-unit 指定每次迭代 UNMAP 的 VMFS 块数。该参数为可选项。如果未指定此参数，则该命令使用默认值 200。
 
 如果 UNMAP 操作中断（例如由于按下 CTRL-C），可能会在 VMFS 数据存储的根位置留下临时文件（不会超出 --reclaim-unit 的大小）。但当针对数据存储再次运行该命令时，如果该命令成功完成，临时文件将被删除。
 

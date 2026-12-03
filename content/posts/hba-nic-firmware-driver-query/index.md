@@ -10,7 +10,7 @@ aliases:
   - "/posts/hba卡和万兆网卡驱动和固件查询方法/"
 ---
 
-## 查看esxi系统下网卡信息
+## 查看 esxi 系统下网卡信息
 
 
 ### 查看驱动信息
@@ -50,7 +50,7 @@ bus-info: 0000:02:04.00
 
 ```
 
-## 查看esxi系统下的HBA卡信息
+## 查看 esxi 系统下的 HBA 卡信息
 
 
 ### 查看驱动信息
@@ -71,7 +71,7 @@ vmhba8  lpfc              link-n/a  fc.200000109ba03094:100000109ba03094    (000
 lpfc                           12.0.257.5-1OEM.670.0.0.8169922       EMU     VMwareCertified   2020-08-25
 ```
 
-### HBA卡固件查看
+### HBA 卡固件查看
 
 ```bash
 [root@G14ESXI01:~] localcli storage san fc list

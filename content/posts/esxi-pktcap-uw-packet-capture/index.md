@@ -11,7 +11,7 @@ aliases:
 ## 使用 pktcap-uw 工具
 
 >pktcap 是单向的，且仅默认为入站方向。
-在 vSphere 6.5 及更早版本中，入站流量方向使用 --dir 0 指定，出站流量方向使用 --dir 1 指定。无法同时指定两个方向的流量。但是在  vSphere 6.7 及更高版本中，入站流量方向使用 --dir 0 指定，出站流量方向使用 --dir 1 指定，--dir 2为双向。
+在 vSphere 6.5 及更早版本中，入站流量方向使用 --dir 0 指定，出站流量方向使用 --dir 1 指定。无法同时指定两个方向的流量。但是在  vSphere 6.7 及更高版本中，入站流量方向使用 --dir 0 指定，出站流量方向使用 --dir 1 指定，--dir 2 为双向。
 
 可以并行运行两个（或更多个）单独跟踪，但稍后需要在 wireshark 中合并。
 要获得基本的帮助和语法信息，请使用 -h 选项：
@@ -44,19 +44,19 @@ pktcap-uw --uplink vmnicX
 pktcap-uw --uplink vmnic7
 ```
 
-要查看对虚拟机特定 vSwitch 端口的实时捕获，请使用--switchport选项：
+要查看对虚拟机特定 vSwitch 端口的实时捕获，请使用--switchport 选项：
 
 ```bash
 pktcap-uw --switchport switchportnumber
 ```
 
-例如，要捕获在连接到dvSwitchport 8的虚拟机之间往返的帧或数据包：
+例如，要捕获在连接到 dvSwitchport 8 的虚拟机之间往返的帧或数据包：
 
 ```bash
 pktcap-uw --switchport 8
 ```
 
-要捕获对文件的输出，请使用-o选项：
+要捕获对文件的输出，请使用-o 选项：
 
 ```bash
 pktcap-uw --vmk vmk# -ofile.pcap
@@ -103,13 +103,13 @@ pktcap-uw --switchport 50331665 -o /tmp/50331665.pcap & pktcap-uw --uplink vmnic
 
 > 注意：此处假定命令 shell 为 Bash shell。因此，如果在 vswitch 上有多个上行链路，则只需在结尾 & 后添加命令，并在结尾处添加一个 &。
 
-您可以使用 kill 命令停止pktcap-uw跟踪。
+您可以使用 kill 命令停止 pktcap-uw 跟踪。
 
 ```bash
 kill $(lsof |grep pktcap-uw |awk '{print $1}'| sort -u)
 ```
 
-运行此命令，检查是否所有的pktcap-uw跟踪都已停止：
+运行此命令，检查是否所有的 pktcap-uw 跟踪都已停止：
 
 ```bash
 lsof |grep pktcap-uw |awk '{print $1}'| sort -u
@@ -124,29 +124,29 @@ esxcli network nic list
 
 查询虚拟机网口对应的物理网卡：
 
-esxtop -> n  与 net-stats -l配合使用通过PORT-ID确认虚拟机eth口与物理网卡的vmnic的对应关系
+esxtop -> n  与 net-stats -l 配合使用通过 PORT-ID 确认虚拟机 eth 口与物理网卡的 vmnic 的对应关系
 
 ### 物理网卡抓包
 
-pktcap-uw --uplink [vmnic1] -o Snd2-1.pcap  (--dir 1:监控离开VDS的数据包；--dir 0:监控进入VDS的数据包 (不指定默认为进入VDS的包) ;--count 100:限制数据包数量)
+pktcap-uw --uplink [vmnic1] -o Snd2-1.pcap  (--dir 1:监控离开 VDS 的数据包；--dir 0:监控进入 VDS 的数据包 (不指定默认为进入 VDS 的包) ;--count 100:限制数据包数量)
 
-### VDS抓包
-查看虚拟机端口对应的VDS端口：
+### VDS 抓包
+查看虚拟机端口对应的 VDS 端口：
 
 esxtop –> n
 
-查看虚拟机VDS入口：
+查看虚拟机 VDS 入口：
 
 net-stats -l
 
-### VDS抓包
+### VDS 抓包
 
 ```bash
 pktcap-uw --switchport [PORT-ID] -o Rcv12.pcap
 ```
 
-## vmkernel抓包
-vmknic抓包：
+## vmkernel 抓包
+vmknic 抓包：
 
 ```bash
 pktcap-uw –vmk vmk0 –c 25 –o vmknic_capture.pcap

@@ -11,9 +11,9 @@ aliases:
 ---
 ## 问题现象
 
-在客户现场，我们在他们的VMware vSphere环境中安装了NetApp AFF A220。一个非常不错的全闪存阵列，具有大量的功能和性能。为了制作可靠的虚拟机快照，我们安装了虚拟存储控制台和NetApp Data Broker虚拟设备。但是在安装和配置之后，出现了一个奇怪的问题。
-在某些数据存储上创建虚拟机后，任务失败并显示错误"the operation is not allowed in the current state of the datastore"。在调查过程中，我注意到虽然几乎50％的可用空间仍然可用，但有关的数据存储已超量配置。显然，所有出色的NetApp存储效率功能（如重复数据删除，压缩和压缩）对于VMware来说都是至关重要的。
-当我在寻找解决方案时，我偶然发现了一篇[VMware KB文章](https://kb.vmware.com/s/article/2045801 "VMware KB文章")，该文章建议禁用vCenter中的NetApp组件。显然，禁用NetApp虚拟存储控制台和SnapCenter插件并不能解决问题。解决方案也不是完全删除它们。
+在客户现场，我们在他们的 VMware vSphere 环境中安装了 NetApp AFF A220。一个非常不错的全闪存阵列，具有大量的功能和性能。为了制作可靠的虚拟机快照，我们安装了虚拟存储控制台和 NetApp Data Broker 虚拟设备。但是在安装和配置之后，出现了一个奇怪的问题。
+在某些数据存储上创建虚拟机后，任务失败并显示错误"the operation is not allowed in the current state of the datastore"。在调查过程中，我注意到虽然几乎 50％的可用空间仍然可用，但有关的数据存储已超量配置。显然，所有出色的 NetApp 存储效率功能（如重复数据删除，压缩和压缩）对于 VMware 来说都是至关重要的。
+当我在寻找解决方案时，我偶然发现了一篇[VMware KB 文章](https://kb.vmware.com/s/article/2045801 "VMware KB 文章")，该文章建议禁用 vCenter 中的 NetApp 组件。显然，禁用 NetApp 虚拟存储控制台和 SnapCenter 插件并不能解决问题。解决方案也不是完全删除它们。
 
 ## 排查定位
 
@@ -21,10 +21,10 @@ aliases:
 
 ## 解决办法
 
-首先启用对您的vCenter Appliance的SSH访问（如果尚未启用）：
-浏览至https：\\ <您的vcenter ip或主机名>：5480，使用登录root并启用SSH
+首先启用对您的 vCenter Appliance 的 SSH 访问（如果尚未启用）：
+浏览至 https：\\ <您的vcenter ip或主机名>：5480，使用登录 root 并启用 SSH
 ![](/blog/images/2021/04/16/image.webp)
-接下来，使用SSH客户端（例如Putty）与设备建立SSH连接，然后再次使用登录root。运行shell命令以启用bash-shell。
+接下来，使用 SSH 客户端（例如 Putty）与设备建立 SSH 连接，然后再次使用登录 root。运行 shell 命令以启用 bash-shell。
 ```shell
 login as: root
 VMware vCenter Server Appliance 6.5.0.21000
@@ -79,7 +79,7 @@ VCDB=> select id,thin_prov_space_flag from vpx_datastore;
 
 VCDB=>
 ```
-`thin_prov_space_flag`问题数据存储区下带有“ 1”的数据存储区。“ 1”阻止创建虚拟机。现在输入`/q`以退出Postgress提示符并返回到bash shell。之后，停止Vmware服务`（service-control --stop vmware-vpxd）`
+`thin_prov_space_flag`问题数据存储区下带有“ 1”的数据存储区。“ 1”阻止创建虚拟机。现在输入`/q`以退出 Postgress 提示符并返回到 bash shell。之后，停止 Vmware 服务`（service-control --stop vmware-vpxd）`
 ```shell
 VCDB=> \q
 root@<vcenter server> [ ~ ]# service-control --stop vmware-vpxd
@@ -88,7 +88,7 @@ Perform stop operation. vmon_profile=None, svc_names=['vmware-vpxd'], include_co
 Successfully stopped service vpxd
 root@<vcenter server>[ ~ ]#
 ```
-再次输入PSQL提示。连接后，将tha数据存储区的值从1更改为0 ：（update vpx_datastore set thin_prov_space_flag=0 where id=<datastore id>;同样不要忘记分号），并在必要时重复。完成使用后 `/q` ，离开Postgress提示符并返回bash shell。之后，启动Vmware服务（service-control --start vmware-vpxd）
+再次输入 PSQL 提示。连接后，将 tha 数据存储区的值从 1 更改为 0 ：（update vpx_datastore set thin_prov_space_flag=0 where id=<datastore id>;同样不要忘记分号），并在必要时重复。完成使用后 `/q` ，离开 Postgress 提示符并返回 bash shell。之后，启动 Vmware 服务（service-control --start vmware-vpxd）
 ```shell
 root@<vcenter server>[ ~ ]# /opt/vmware/vpostgres/current/bin/psql -d VCDB -U vc
 Password for user vc:
@@ -105,7 +105,7 @@ root@<vcenter server> [ ~ ]#
 ```
 ## 验证结果
 
-（可选）您可以在离开Postgress提示符之前检查该标志是否正确设置为零。` select id,thin_prov_space_flag from vpx_datastore;`
+（可选）您可以在离开 Postgress 提示符之前检查该标志是否正确设置为零。` select id,thin_prov_space_flag from vpx_datastore;`
 ```shell
 VCDB=> select id,thin_prov_space_flag from vpx_datastore;
   id  | thin_prov_space_flag
@@ -127,4 +127,4 @@ root@<vcenter server> [ ~ ]#
 ```
 ## 总结
 
-现在可以再次创建虚拟机。因此，请回到您的vCenter Server并开始配置。
+现在可以再次创建虚拟机。因此，请回到您的 vCenter Server 并开始配置。

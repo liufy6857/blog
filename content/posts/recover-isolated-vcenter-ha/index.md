@@ -11,7 +11,7 @@ aliases:
 ---
 在为客户进行的一些 vCenter HA 测试期间，我最终遇到了 vCenter HA 集群中的所有节点无法相互通信的情况。这意味着所有三个节点：主动节点、被动节点和见证节点都无法相互通信。这不仅仅是一个单点故障，当发生这种情况时，vCenter HA 集群被假定为无法正常工作并且可用性受到影响，因为 vCenter HA 不是为多个故障而设计的。
 
-有关不同隔离 vCenter HA 方案的更多信息，[请参阅VMware vCenter Server 高可用性性能和最佳实践白皮书](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/techpaper/vcha65-perf.pdf?src=vmw_so_vex_mzdro_763 "请参阅VMware vCenter Server 高可用性性能和最佳实践白皮书") ，该白皮书非常好，我建议您无论如何都阅读它😉
+有关不同隔离 vCenter HA 方案的更多信息，[请参阅 VMware vCenter Server 高可用性性能和最佳实践白皮书](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/techpaper/vcha65-perf.pdf?src=vmw_so_vex_mzdro_763 "请参阅 VMware vCenter Server 高可用性性能和最佳实践白皮书") ，该白皮书非常好，我建议您无论如何都阅读它😉
 
 ## 从隔离的 vCenter HA 节点恢复
 因此，当节点变得孤立时，您的首要目标是解决连接问题。如果可以恢复连接，隔离的 vCenter HA 节点会自动重新加入集群，主动节点会再次开始为客户端请求提供服务。

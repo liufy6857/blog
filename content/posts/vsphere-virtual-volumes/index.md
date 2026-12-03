@@ -8,4 +8,4 @@ params:
 aliases:
   - "/posts/关于vsphere-virtual-volumes/"
 ---
-在 vVOL 的存储支持列表中，在存储设备上安装 Protocol Endpoint(PE)，然后就可以把多个安装有PE的存储整合为一个vSphere Virtual Volumes，vSphere再直接使用vSphere virtual volumes。这样做的好处是，例如快照、复制、加密、去重等由vSphere直接下发命令到存储设备，由存储设备来完成，效率更高。
+在 vVOL 的存储支持列表中，在存储设备上安装 Protocol Endpoint(PE)，然后就可以把多个安装有 PE 的存储整合为一个 vSphere Virtual Volumes，vSphere 再直接使用 vSphere virtual volumes。这样做的好处是，例如快照、复制、加密、去重等由 vSphere 直接下发命令到存储设备，由存储设备来完成，效率更高。

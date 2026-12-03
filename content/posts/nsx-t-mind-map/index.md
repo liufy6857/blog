@@ -8,5 +8,5 @@ params:
 aliases:
   - "/posts/nsx-t思维导图/"
 ---
-它基于NSX-T 3.1.x版本。
+它基于 NSX-T 3.1.x 版本。
 ![](img_001.png)

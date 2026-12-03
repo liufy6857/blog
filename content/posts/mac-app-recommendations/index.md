@@ -9,11 +9,11 @@ params:
 aliases:
   - "/posts/精品mac应用分享推荐/"
 ---
-## Awesome Mac 精品Mac应用分享推荐
+## Awesome Mac 精品 Mac 应用分享推荐
 
 [![jaywcjlove/sb](/blog/icons/awesome.svg)](https://github.com/sindresorhus/awesome) [![jaywcjlove/sb](/blog/icons/english.svg)](https://wangchujiang.com/sb/index.html) [![Gitter](/blog/icons/gitter.svg)](https://gitter.im/awesome-mac/en?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=body_badge) [![SegmentFault](/blog/icons/segmentfault.svg)](https://segmentfault.com/g/1570000010622746) [![](/blog/icons/weibo.svg)](http://weibo.com/pc175)
 
- 现在我们变得非常大，与最初的想法不同，如今我们需要收集各种类别非常好用的 Mac 应用程序、软件以及工具。通过 Pull Request 或者 [issues](https://github.com/jaywcjlove/awesome-mac/issues/new/choose) 给我推荐优秀好用的Mac应用，很显然我是一个资深 Mac 用户，我需要它们帮助我快乐、高效的工作，同时也分享给你。文档格式参照 [awesome](https://github.com/sindresorhus/awesome)。
+ 现在我们变得非常大，与最初的想法不同，如今我们需要收集各种类别非常好用的 Mac 应用程序、软件以及工具。通过 Pull Request 或者 [issues](https://github.com/jaywcjlove/awesome-mac/issues/new/choose) 给我推荐优秀好用的 Mac 应用，很显然我是一个资深 Mac 用户，我需要它们帮助我快乐、高效的工作，同时也分享给你。文档格式参照 [awesome](https://github.com/sindresorhus/awesome)。
 
 **说明**
 
@@ -30,7 +30,7 @@ aliases:
   - [编辑器](#%E7%BC%96%E8%BE%91%E5%99%A8)
   - [开发者实用工具](#%E5%BC%80%E5%8F%91%E8%80%85%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7)
   - [正则编辑器](#%E6%AD%A3%E5%88%99%E7%BC%96%E8%BE%91%E5%99%A8)
-  - [API开发和分析](#api%E5%BC%80%E5%8F%91%E5%92%8C%E5%88%86%E6%9E%90)
+  - [API 开发和分析](#api%E5%BC%80%E5%8F%91%E5%92%8C%E5%88%86%E6%9E%90)
   - [网络分析](#%E7%BD%91%E7%BB%9C%E5%88%86%E6%9E%90)
   - [命令行工具](#%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%B7%A5%E5%85%B7)
   - [版本控制](#%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6)
@@ -73,11 +73,11 @@ aliases:
   - [密码管理](#%E5%AF%86%E7%A0%81%E7%AE%A1%E7%90%86)
   - [Finder](#finder)
 - [远程协助](#%E8%BF%9C%E7%A8%8B%E5%8D%8F%E5%8A%A9)
-- [QuickLook插件](#quicklook%E6%8F%92%E4%BB%B6)
-- [第三方应用市场APP](#%E7%AC%AC%E4%B8%89%E6%96%B9%E5%BA%94%E7%94%A8%E5%B8%82%E5%9C%BAapp)
+- [QuickLook 插件](#quicklook%E6%8F%92%E4%BB%B6)
+- [第三方应用市场 APP](#%E7%AC%AC%E4%B8%89%E6%96%B9%E5%BA%94%E7%94%A8%E5%B8%82%E5%9C%BAapp)
   - [正版](#%E6%AD%A3%E7%89%88)
   - [应用商店黑名单](#%E5%BA%94%E7%94%A8%E5%95%86%E5%BA%97%E9%BB%91%E5%90%8D%E5%8D%95)
-- [Mac软件下载网站](#mac%E8%BD%AF%E4%BB%B6%E4%B8%8B%E8%BD%BD%E7%BD%91%E7%AB%99)
+- [Mac 软件下载网站](#mac%E8%BD%AF%E4%BB%B6%E4%B8%8B%E8%BD%BD%E7%BD%91%E7%AB%99)
   - [正版/介绍](#%E6%AD%A3%E7%89%88%E4%BB%8B%E7%BB%8D)
   - [盗版软件下载网站黑名单](#%E7%9B%97%E7%89%88%E8%BD%AF%E4%BB%B6%E4%B8%8B%E8%BD%BD%E7%BD%91%E7%AB%99%E9%BB%91%E5%90%8D%E5%8D%95)
 - [Contributors](#contributors)
@@ -91,7 +91,7 @@ aliases:
 
 *一种用于编辑纯文本文件的程序，建议使用免费开源的编辑器*
 
-- [Atom](https://atom.io) - GitHub 推出的开源编辑器，[Atom常用插件](https://wangchujiang.com/sb/editor-plugin-zh.html)。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/atom/atom) ![Freeware](/blog/icons/min-free.svg "免费软件")[![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/mehcode/awesome-atom#readme)
+- [Atom](https://atom.io) - GitHub 推出的开源编辑器，[Atom 常用插件](https://wangchujiang.com/sb/editor-plugin-zh.html)。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/atom/atom) ![Freeware](/blog/icons/min-free.svg "免费软件")[![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/mehcode/awesome-atom#readme)
 - [Android Studio](https://developer.android.com/studio/index.html) - Android 的官方 IDE，基于 Intellij IDEA。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](http://tools.android.com/) ![Freeware](/blog/icons/min-free.svg "免费软件")[![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/balsikandar/Android-Studio-Plugins#readme)
 - [Brackets](http://brackets.io) - Adobe 推出的 Brackets 免费/开源编辑器。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/adobe/brackets/) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [BBEdit](http://www.barebones.com/products/bbedit/) - 强大的文件编辑器，用于编辑文件，文本文件及程序源代码。
@@ -102,17 +102,17 @@ aliases:
 - [Espresso](http://espressoapp.com/) - Web 编程利器，具备了快速且强大的编辑功能、专业检查与分类、即时预览编辑成果、发布与同步功能等。
 - [Emacs](https://www.emacswiki.org/emacs/EmacsForMacOS) - Emacs 是基于控制台的编辑器和高度可定制的。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://git.savannah.gnu.org/cgit/) ![Freeware](/blog/icons/min-free.svg "免费软件")[![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/emacs-tw/awesome-emacs#readme)
 - [Eclipse](https://www.eclipse.org) - 流行的开源 IDE，主要用于 Java，也为多种语言提供插件支持。![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")
-- [Sublime Text](http://www.sublimetext.com/3) - 一个比较简洁大方带插件管理系统的流行编辑器，[Sublime常用插件](https://wangchujiang.com/sb/editor-plugin-zh.html)。 [![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/dreikanter/sublime-bookmarks#readme)
+- [Sublime Text](http://www.sublimetext.com/3) - 一个比较简洁大方带插件管理系统的流行编辑器，[Sublime 常用插件](https://wangchujiang.com/sb/editor-plugin-zh.html)。 [![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/dreikanter/sublime-bookmarks#readme)
 - [Haskell for Mac](http://haskellformac.com) - Haskell 的现代开发环境。 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/app/haskell-development-platform/id841285201)
 - [HBuilder](http://www.dcloud.io/) - HBuilder 是 DCloud（数字天堂）推出的一款支持 HTML5 的 Web 开发 IDE。![Freeware](/blog/icons/min-free.svg "免费软件")
-- [JetBrains Toolbox App](https://www.jetbrains.com/toolbox/) - 管理已安装的JetBrains工具，下载新工具并打开最近的项目。 ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [JetBrains Toolbox App](https://www.jetbrains.com/toolbox/) - 管理已安装的 JetBrains 工具，下载新工具并打开最近的项目。 ![Freeware](/blog/icons/min-free.svg "免费软件")
   - [CLion](https://www.jetbrains.com/clion/) - 强大的 C 和 C++ IDE。(**学生免费**)
-  - [DataGrip](http://www.jetbrains.com/datagrip/) - 用于数据库和SQL的跨平台IDE。 (**学生免费**), 查看[此处](https://www.jetbrains.com/student/)了解更多。
+  - [DataGrip](http://www.jetbrains.com/datagrip/) - 用于数据库和 SQL 的跨平台 IDE。 (**学生免费**), 查看[此处](https://www.jetbrains.com/student/)了解更多。
   - [Rider](https://www.jetbrains.com/rider/) - 跨平台 C# IDE。 它是 Microsoft 的 Visual Studio 的替代方案.
   - [AppCode](https://www.jetbrains.com/objc/) - 适用于 iOS / macOS 开发的智能 IDE
   - [PyCharm](https://www.jetbrains.com/pycharm/) - 一款 Python 开发集成环境，有专业版和社区版。
   - [IntelliJ IDEA](https://www.jetbrains.com/idea/) - 一款 Java 开发集成环境。(**学生**免费)
-  - [GoLand](https://www.jetbrains.com/go/) - JetBrains出品的Go开发IDE，智能，灵活
+  - [GoLand](https://www.jetbrains.com/go/) - JetBrains 出品的 Go 开发 IDE，智能，灵活
   - [Webstorm](http://www.jetbrains.com/webstorm/) - 是 JetBrains 公司旗下一款 JavaScript 开发工具。**学生**免费，[点击这里](https://www.jetbrains.com/student/) 查看更多。
       - [NodeJS](https://plugins.jetbrains.com/plugin/6098-nodejs) - 集成 `Node.js`，你肯定需要它，很多功能需要它。
       - [EditorConfig](https://plugins.jetbrains.com/plugin/7294-editorconfig) - 帮助开发者在不同的编辑器和 IDE 之间定义和维护一致的代码风格。
@@ -124,8 +124,8 @@ aliases:
 - [Qt](https://www1.qt.io/cn/) - 跨平台 C++ 图形用户界面应用程序开发框架。
 - [TextMate](https://macromates.com) - 文本编辑器软件，与 BBedit 一起并称苹果机上的 emacs 和 vim。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/textmate/textmate) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Tincta](https://codingfriends.github.io/Tincta/) - 一个免费的文本编辑器。![Freeware](/blog/icons/min-free.svg "免费软件")[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/CodingFriends/Tincta) [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/tincta/id448340648)
-- [Visual Studio Code](https://code.visualstudio.com/) - 微软推出的免费/开源编辑器，TypeScript 支持杠杠的，[VSCode常用插件](https://wangchujiang.com/sb/editor-plugin-zh.html)。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/Microsoft/vscode) ![Freeware](/blog/icons/min-free.svg "免费软件")[![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/viatsko/awesome-vscode#readme)
-- [Vim](http://www.vim.org/) - Vim 古老的终端中使用的编辑器，[Vim常用插件](https://wangchujiang.com/sb/editor-plugin-zh.html)。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/vim/vim) ![Freeware](/blog/icons/min-free.svg "免费软件")[![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/mhinz/vim-galore#readme)
+- [Visual Studio Code](https://code.visualstudio.com/) - 微软推出的免费/开源编辑器，TypeScript 支持杠杠的，[VSCode 常用插件](https://wangchujiang.com/sb/editor-plugin-zh.html)。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/Microsoft/vscode) ![Freeware](/blog/icons/min-free.svg "免费软件")[![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/viatsko/awesome-vscode#readme)
+- [Vim](http://www.vim.org/) - Vim 古老的终端中使用的编辑器，[Vim 常用插件](https://wangchujiang.com/sb/editor-plugin-zh.html)。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/vim/vim) ![Freeware](/blog/icons/min-free.svg "免费软件")[![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/mhinz/vim-galore#readme)
 - [Vimr](http://vimr.org/) - Vim 客户端，升级 Vim 体验。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/qvacua/vimr/)
 - [Visual Studio Community for Mac](https://www.visualstudio.com/vs/visual-studio-mac/) - 免费，开源，功能齐全的 IDE。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Xamarin Studio](https://www.visualstudio.com/vs/visual-studio-mac/) - 免费的跨平台的 C# IDE。支持 IOS、Android 和 .net 开发。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/mono/monodevelop) ![Freeware](/blog/icons/min-free.svg "免费软件")[![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/benoitjadinon/awesome-xamarin#readme)
@@ -135,8 +135,8 @@ aliases:
 
 - [BetterRename](http://www.publicspace.net/BetterRename/) - 一款强大的批量重命名工具，可以通过搜索功能改名。[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/better-rename-9/id414209656)
 - [Beyond Compare](http://www.scootersoftware.com/download.php) - 对比两个文件夹或者文件，并将差异以颜色标示。
-- [CodeKit](https://codekitapp.com/) - 自动编译 Less、Sass、Stylus、CoffeeScript、Jade & Haml等文件。
-- [Cacher](https://www.cacher.io/) - 基于云的团队代码片段管理器，具有Gist同步，VSCode/Atom/Sublime软件包和Mac/Windows/Linux/Web客户端。
+- [CodeKit](https://codekitapp.com/) - 自动编译 Less、Sass、Stylus、CoffeeScript、Jade & Haml 等文件。
+- [Cacher](https://www.cacher.io/) - 基于云的团队代码片段管理器，具有 Gist 同步，VSCode/Atom/Sublime 软件包和 Mac/Windows/Linux/Web 客户端。
 - [Dash](https://kapeli.com/dash) - 强大到你无法想象的 API 离线文档软件。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [DiffMerge](http://sourcegear.com/diffmerge/) - 可视化的文件比较（也可进行目录比较）与合并工具。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [EnvPane](https://github.com/hschmidt/EnvPane) - 图形终端查看环境变量的应用工具。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/hschmidt/EnvPane)
@@ -157,18 +157,18 @@ aliases:
 - [PushMate](https://pushmate.app) 可通过确保推送有效载荷正确来解决常见的推送通知问题。
 - [PPRows](https://github.com/jkpang/PPRows) - 计算你写了多少行代码。![Freeware](/blog/icons/min-free.svg "免费软件")[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/jkpang/PPRows)
 - [SwitchHosts](https://oldj.github.io/SwitchHosts/) - 一个管理、切换多个 hosts 方案的工具。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/oldj/SwitchHosts) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [SCM Breeze](https://github.com/scmbreeze/scm_breeze) - 用于增强与git交互的shell脚本集(用于bash和zsh)。![Freeware](/blog/icons/min-free.svg "免费软件")[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/scmbreeze/scm_breeze)
+- [SCM Breeze](https://github.com/scmbreeze/scm_breeze) - 用于增强与 git 交互的 shell 脚本集(用于 bash 和 zsh)。![Freeware](/blog/icons/min-free.svg "免费软件")[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/scmbreeze/scm_breeze)
 - [SnippetsLab](https://www.renfei.org/snippets-lab/) - 管理和组织你的代码片段。
 - [StarUML](http://staruml.io) - 强大的软件建模软件。
 - [SecureCRT](https://www.vandyke.com/products/securecrt/) - 一款支持 SSH、Telnet 等多种协议的终端仿真程序。
 - [Swiftify](https://objectivec2swift.com/#/xcode-extension/) - Xcode ＆ Finder 扩展 Objective-C 转 Swift 代码转换器
 - [SYM](https://github.com/zqqf16/SYM) - 一个图形化的崩溃日志解析工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/zqqf16/SYM)
 - [TeXstudio](http://www.texstudio.org) - 集成创建 LaTeX 文档的写作环境。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://sourceforge.net/projects/texstudio/) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [uTools](https://u.tools/) - 一款基于插件的程序员效率工具，包含非常多的实用插件，如图床、UUID、密码、翻译、JSON格式化等。[![Freeware](/blog/icons/min-free.svg "免费软件")](https://u.tools/)
+- [uTools](https://u.tools/) - 一款基于插件的程序员效率工具，包含非常多的实用插件，如图床、UUID、密码、翻译、JSON 格式化等。[![Freeware](/blog/icons/min-free.svg "免费软件")](https://u.tools/)
 - [Vagrant Manager](http://vagrantmanager.com) - 管理你本地服务。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/lanayotech/vagrant-manager/)
 - [Vagrant](https://www.vagrantup.com) - 用来构建虚拟开发环境的工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/mitchellh/vagrant) ![Freeware](/blog/icons/min-free.svg "免费软件")[![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/iJackUA/awesome-vagrant#readme)
 - [WeFlow](https://weflow.io/) - 一个基于 [tmt-workflow](https://github.com/Tencent/tmt-workflow) 前端工作流的开发工具。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/Tencent/WeFlow)
-- [Woodpecker](http://www.woodpeck.cn) - 在Mac上查看、编辑iOS App的沙盒文件, UserDefaults, Keychain项 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/woodpecker/id1333548463)
+- [Woodpecker](http://www.woodpeck.cn) - 在 Mac 上查看、编辑 iOS App 的沙盒文件, UserDefaults, Keychain 项 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/woodpecker/id1333548463)
 - [zeplin](https://www.zeplin.io/) - 前端与设计协同工作专用工具。![Freeware](/blog/icons/min-free.svg "免费软件")
 
 ### 正则编辑器
@@ -178,7 +178,7 @@ aliases:
 - [Reggy](http://reggyapp.com/) - 正则表达式编辑器。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/samsouder/reggy) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [RegExRX](http://www.mactechnologies.com/index.php?page=downloads#regexrx) - 正则表达式的开发工具。
 
-### API开发和分析
+### API 开发和分析
 
 - [Cocoa Rest Client](https://mmattozzi.github.io/cocoa-rest-client/) - 比 Postman 看起来漂亮的客户端，测试 HTTP/REST endpoints。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/mmattozzi/cocoa-rest-client)
 - [Insomnia](https://insomnia.rest/) - 最直观的跨平台 REST API 客户端。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/getinsomnia/insomnia) ![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -201,7 +201,7 @@ aliases:
 
 - [autojump](https://github.com/wting/autojump/wiki) - 告别又臭又长的路径名，一键直达任何目录。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/wting/autojump) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [bash-it](https://github.com/Bash-it/bash-it) - 一个社区的 bash 的框架。![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")
-- [bat](https://github.com/sharkdp/bat) - 带有语法高亮和Git集成的 `cat(1)` 克隆。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/sharkdp/bat) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [bat](https://github.com/sharkdp/bat) - 带有语法高亮和 Git 集成的 `cat(1)` 克隆。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/sharkdp/bat) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [color-retro-term](https://swordfishslabs.wordpress.com/2014/09/03/cool-old-term-is-dead-long-live-cool-retro-term/) - 一款复古风格的终端，非常酷炫。
 - [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - 怀旧的命令行终端。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/Swordfish90/cool-retro-term)
 - [Cakebrew](http://www.cakebrew.com) - [Homebrew](http://brew.sh) 的客户端软件。摆脱命令方便安装、查看、卸载软件。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/brunophilipe/Cakebrew/)
@@ -221,14 +221,14 @@ aliases:
 - [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - 自动化您的 OS X 系统的使用。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/guarinogabriel/Mac-CLI) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [mas](https://github.com/mas-cli/mas) - 一个简单的命令行界面的苹果应用商店。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/mas-cli/mas) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [ndm](https://720kb.github.io/ndm/) - 查看本地[NPM](http://npmjs.org/)安装的包客户端软件。摆脱命令方便安装、查看、卸载软件。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/720kb/ndm) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [pgcli](https://www.pgcli.com) - 为Postgres提供一个支持自动补全和语法高亮的命令行工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/dbcli/pgcli) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [silver searcher (ag)](https://github.com/ggreer/the_silver_searcher) - 类似于ack的代码搜索工具，专注于速度。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/ggreer/the_silver_searcher) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [pgcli](https://www.pgcli.com) - 为 Postgres 提供一个支持自动补全和语法高亮的命令行工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/dbcli/pgcli) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [silver searcher (ag)](https://github.com/ggreer/the_silver_searcher) - 类似于 ack 的代码搜索工具，专注于速度。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/ggreer/the_silver_searcher) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Serial](https://www.decisivetactics.com/products/serial/) - 为工程师和系统管理员嵌入式硬件更容易。
-- [spaceship](https://github.com/denysdovhan/spaceship-prompt) - 一个简约，功能强大且极易定制的Zsh提示。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/denysdovhan/spaceship-prompt) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [spaceship](https://github.com/denysdovhan/spaceship-prompt) - 一个简约，功能强大且极易定制的 Zsh 提示。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/denysdovhan/spaceship-prompt) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Terminus](https://github.com/Eugeny/terminus) - 免费的终端工具，基于 Web 技术的终端，用 TypeScript 写成的跨平台终端工具。深受 hyper 启发。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/Eugeny/terminus) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Termius](https://www.termius.com/) - 免费的终端工具，可以与 windows 平台的 xshell 媲美。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [tmux](https://github.com/tmux/tmux) - 一个优秀的终端复用器类自由软件。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/tmux/tmux)
-- [tmuxinator](https://github.com/tmuxinator/tmuxinator) - Tmux的配置管理工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/tmuxinator/tmuxinator)
+- [tmuxinator](https://github.com/tmuxinator/tmuxinator) - Tmux 的配置管理工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/tmuxinator/tmuxinator)
 - [ttygif](https://github.com/icholy/ttygif) - 将终端录制转换为 GIF 动画。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/icholy/ttygif) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [trash](https://github.com/sindresorhus/trash) - 将文件和目录移动到废纸篓。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/sindresorhus/trash)
 - [Upterm](https://github.com/railsware/upterm) - Upterm (之前是 Black Screen) 来自 21 世纪的强大终端。 ![Open-Source](/blog/icons/min-oss.svg "开源软件")
@@ -253,7 +253,7 @@ aliases:
 - [OhMyStar](https://ohmystarapp.com/) 最好的组织 Github Star 的软件。![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/ohmystar2/id1218642292)
 - [SourceTree](https://www.sourcetreeapp.com/) - 强大的 Git 跨平台客户端。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [SmartGit](http://www.syntevo.com/smartgit/) - 非商业用途免费，全平台支持，集成 Github 服务。
-- [Sublime Merge](https://www.sublimemerge.com/) - Git客户端，来自Sublime Text的制造商。
+- [Sublime Merge](https://www.sublimemerge.com/) - Git 客户端，来自 Sublime Text 的制造商。
 - [Tower2](https://www.git-tower.com/) - 最强大的 Git 客户端。
 - [Versions](http://www.versionsapp.com/) - Mac 上最好的 SVN 管理工具。
 
@@ -261,7 +261,7 @@ aliases:
 
 - [Coding.net](https://coding.net) - 代码托管，项目管理，WebIDE，演示部署，开启云端开发模式，让开发更简单。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [GitLab](http://gitlab.com/) - 一个用于仓库管理系统的开源项目。![Freeware](/blog/icons/min-free.svg "免费软件")
-- [GitHub](https://github.com) GitHub 托管代码，项目管理，演示部署，瞧，您现在就在访问GitHub。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [GitHub](https://github.com) GitHub 托管代码，项目管理，演示部署，瞧，您现在就在访问 GitHub。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Gogs](https://gogs.io) - 一款极易搭建的自助 Git 服务 Golang 版本。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/gogits/gogs) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Gerrit](https://www.gerritcodereview.com) Gerrit 是一个免费、开放源代码的代码审查软件，使用网页界面。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Gitblit](http://www.gitblit.com/) Java 版本 Git 代码托管，项目管理。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/gitblit/gitblit) ![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -270,7 +270,7 @@ aliases:
 
 ### 数据库
 
-- [Another Redis Desktop Manager](https://github.com/qishibo/AnotherRedisDesktopManager) - 一款稳定全新的Redis管理工具。![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")
+- [Another Redis Desktop Manager](https://github.com/qishibo/AnotherRedisDesktopManager) - 一款稳定全新的 Redis 管理工具。![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Bdash](https://github.com/bdash-app/bdash) - SQL 客户端应用程序，支持 MySQL、 PostgreSQL (Redshift)、 BigQuery。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/bdash-app/bdash) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Base 2](http://menial.co.uk/base/) - 一个用于管理 SQLite 数据库的软件。
 - [Chrome MySQL Admin](https://www.eisbahn.jp/chrome_mysql_admin) - 一个 Chrome 插件，是 MySQL 开发的跨平台、可视化数据库工具。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/yoichiro/chrome_mysql_admin)
@@ -284,7 +284,7 @@ aliases:
 - [medis](http://getmedis.com) - 漂亮的 Redis 管理软件。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/luin/medis)
 - [MongoDB](https://www.mongodb.com) - 一个基于分布式文件存储的数据库。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/gcollazo/mongodbapp) ![Freeware](/blog/icons/min-free.svg "免费软件")[![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/ramnes/awesome-mongodb#desktop)
 - [MongoBooster](http://www.mongobooster.com/) - MongoDB 图形化管理软件，内嵌 MongoShell，ES6 语法，流畅查询及智能感知。![Freeware](/blog/icons/min-free.svg "免费软件")
-- [mongoDB.app](https://gcollazo.github.io/mongodbapp/) - 在Mac 上最简单的使用 MongoDB。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/gcollazo/mongodbapp)
+- [mongoDB.app](https://gcollazo.github.io/mongodbapp/) - 在 Mac 上最简单的使用 MongoDB。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/gcollazo/mongodbapp)
 - [Mongo Management Studio](http://www.litixsoft.de/english/mms/) - MongoDB 图形化客户端管理软件。
 - [MDB Explorer](http://www.macexplorer.co/en/mdb-explorer.php) - Mac 上查看编辑 Access 数据库的工具。
 - [MySQL Workbench](http://dev.mysql.com/downloads/workbench/) - MySQL 数据库官方管理软件。
@@ -292,14 +292,14 @@ aliases:
 - [Postico](https://eggerapps.at/postico/) - 现代 PostgreSQL 客户端，漂亮功能多。
 - [Postgres.app](http://postgresapp.com/) - Mac 上最简单的方法的使用 PostgreSQL 关系型数据库管理系统。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/PostgresApp/PostgresApp)
 - [PSequel](http://www.psequel.com/) - PostgreSQL 数据库 GUI 软件。![Freeware](/blog/icons/min-free.svg "免费软件")
-- [pgModeler](https://pgmodeler.io) - 是一个专为PostgreSQL设计的开源数据建模工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/pgmodeler/pgmodeler) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [RedisClient](https://github.com/UUGU/redis-client-app) - 漂亮跨平台的Redis管理软件。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/UUGU/redis-client-app)
+- [pgModeler](https://pgmodeler.io) - 是一个专为 PostgreSQL 设计的开源数据建模工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/pgmodeler/pgmodeler) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [RedisClient](https://github.com/UUGU/redis-client-app) - 漂亮跨平台的 Redis 管理软件。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/UUGU/redis-client-app)
 - [RedisDesktopManager](https://redisdesktop.com/) - Redis 跨平台的 GUI 管理工具。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/uglide/RedisDesktopManager) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [SQLPro Studio](http://www.sqlprostudio.com/) - 支持 SQL Server, Postgres, Oracle 以及 MySQL 等主流的数据库可视化管理工具.
 - [SQLight](https://aurvan.com/sqlight/) - 一个 SQLite 数据库管理器工具，非常好用。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [TablePlus](https://tableplus.io) - 支持 PostgreSQL，MySQL，RedShift，MariaDB... 各种数据库的高颜值客户端。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/TablePlus/TablePlus) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Tableau Public](https://public.tableau.com/s/) - 数据可视化工具。 ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [Keylord](https://protonail.com) - Redis，Bolt，LevelDB 和 Memcached 键值数据库的桌面GUI客户端。
+- [Keylord](https://protonail.com) - Redis，Bolt，LevelDB 和 Memcached 键值数据库的桌面 GUI 客户端。
 
 ## 设计和产品
 
@@ -319,12 +319,12 @@ aliases:
 - [Inkscape](https://inkscape.org/zh/) - 一款开源矢量图形编辑软件，与 Illustrator、Freehand、CorelDraw、Xara X 等其他软件相似。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://launchpad.net/inkscape)
 - [Krita](https://krita.org/) - 一个开源的位图形编辑软件，包含一个绘画程式和照片编辑器。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/KDE/krita) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Monodraw](https://helftone.com/) - macOS 平台上强大的 ASCII 设计流程编辑器。 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/monodraw/id920404675)
-- [MagicaVoxel](https://ephtracy.github.io/) - 轻量级的8位像素编辑和交互路径追踪渲染器。![Freeware](/blog/icons/min-free.svg "免费软件")
-- [MakeHuman](http://www.makehumancommunity.org) - 功能强大且免费的3D人体建模器。 ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [MagicaVoxel](https://ephtracy.github.io/) - 轻量级的 8 位像素编辑和交互路径追踪渲染器。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [MakeHuman](http://www.makehumancommunity.org) - 功能强大且免费的 3D 人体建模器。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Nik Collection](https://nikcollection.dxo.com/) - 专业照片后期制作工具，Google 收购后免费![Freeware](/blog/icons/min-free.svg "免费软件")
-- [Pixelmator](http://www.pixelmator.com/mac/) - 强大的图像编辑器，可能PS图像处理软件的选择。
+- [Pixelmator](http://www.pixelmator.com/mac/) - 强大的图像编辑器，可能 PS 图像处理软件的选择。
 - [Paintbrush](http://paintbrush.sourceforge.net/) - 位图图像编辑器。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://sourceforge.net/projects/paintbrush/files/) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [Pencil2D](https://www.pencil2d.org) - 制作2D手绘动画的简单直观的工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/pencil2d/pencil) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [Pencil2D](https://www.pencil2d.org) - 制作 2D 手绘动画的简单直观的工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/pencil2d/pencil) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Principle](http://principleformac.com/) - 使用它很容易设计动画和交互式用户界面。
 - [Pixel Perfect](http://pixelperfect-app.com/) - 比较 UI 模型和开发结果非常容易。 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/pixel-perfect/id916097243) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Sculptris](http://pixologic.com/sculptris/#) - 所见所得的 3D 建模。![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -394,17 +394,17 @@ aliases:
 
 - [APNGb](https://github.com/mancunianetz/APNGb) - 编辑 png 图片格式的软件。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/mancunianetz/APNGb) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Assetizr](https://assetizr.com) - 图片编辑应用，轻松更改图片尺寸，压缩图片，重命名图片。 ![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/de/app/assetizr/id1449126727?l=en&mt=12)
-- [AppIconBuilder(图标构建)](https://itunes.apple.com/cn/app/shotbuilder/id1294179975?mt=12) - App图标多平台一键导出。[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/shotbuilder/id1294179975?mt=12)
+- [AppIconBuilder(图标构建)](https://itunes.apple.com/cn/app/shotbuilder/id1294179975?mt=12) - App 图标多平台一键导出。[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/shotbuilder/id1294179975?mt=12)
 - [Couleurs](http://couleursapp.com) - 简单的屏幕取色应用程序。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Frank DeLoupe](http://jumpzero.com/frank/) - 支持 Retina 的屏幕拾色器。
 - [Image2icon](http://www.img2icnsapp.com) - 将你的图片转换成图标。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [ImageAlpha](https://pngmini.com/) - 压缩 PNG 图片，去掉无效的透明。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/pornel/ImageAlpha) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [ImageOptim](https://imageoptim.com/mac) - 压缩图片，删除 EXIF 信息。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/ImageOptim/ImageOptim) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [iPic](http://toolinbox.net/iPic/) - 上传图片至七牛、阿里云等图床，支持 Markdown 链接。![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/id1101244278?ls=1&mt=12&at=1000lv4R&ct=iPic_me)
-- [IconKit](http://appersian.net/) - App图标自动生成器。[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/iconkit-icon-resizer-for-app/id507135296?mt=12)
+- [IconKit](http://appersian.net/) - App 图标自动生成器。[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/iconkit-icon-resizer-for-app/id507135296?mt=12)
 - [Iconjar](http://geticonjar.com/) - 图标管理软件，带组织和搜索功能。
 - [JPEGmini](http://www.jpegmini.com/) - 将图像尺寸降低高达 80％，而不会影响质量。 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/jpegmini-lite/id525742250) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [Preset Brewery](https://www.presetbrewery.com) - 将Lightroom预设转换为Adobe Camera Raw的工具。
+- [Preset Brewery](https://www.presetbrewery.com) - 将 Lightroom 预设转换为 Adobe Camera Raw 的工具。
 - [PicGo](https://github.com/Molunerfinn/PicGo) - 支持常用 cdn 的图床工具。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/Molunerfinn/PicGo)
 - [Resize Master](http://www.boltnev.com/resizemaster/) - 更快速和容易批量调整图像和加水印。 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/app/resize-master/id1025306797) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [RightFont](http://rightfontapp.com/) - 字体管理工具。
@@ -423,7 +423,7 @@ aliases:
 - [DockStation](https://dockstation.io/) - 管理 Docker 项目的程序。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/DockStation/dockstation) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Parallels Desktop](http://www.parallels.com/) - 虽然好用但是收费机制，更新花钱、花钱、花钱。
 - [Portainer](https://portainer.io/) - 基于网页管理 Docker 容器和 swarm 集群。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/portainer/portainer) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [Virtual Box](http://www.virtualbox.org) - 免费、免费、免费，带 NTFS 读写，不用买 ParagonNTFS，省100块。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [Virtual Box](http://www.virtualbox.org) - 免费、免费、免费，带 NTFS 读写，不用买 ParagonNTFS，省 100 块。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [VMware Fusion](http://www.vmware.com/) - 强大的虚拟机，商业软件。
 - [Veertu](https://veertu.com) - Mac 上轻量级的虚拟机。通过一种高响应，沙箱且本地化的方式在你在 Mac 上运行虚拟机。![Freeware](/blog/icons/min-free.svg "免费软件")
 
@@ -436,13 +436,13 @@ aliases:
 - [ChitChat](https://github.com/stonesam92/ChitChat) - WhatsApp 非官方。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/stonesam92/ChitChat)
 - [Electronic WeChat](https://github.com/geeeeeeeeek/electronic-wechat) - 调用微信接口，使用 [Electron](https://github.com/electron/electron) 开发的第三方漂亮开源微信应用。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/geeeeeeeeek/electronic-wechat)
 - [Franz](http://meetfranz.com/) - 一个使用 [Electron](https://electronjs.org/)开发的，可以同时登录 23 个平台的即时通讯软件。![Freeware](/blog/icons/min-free.svg "免费软件")
-- [Flume](https://flumeapp.com) - 简约大气高逼格的Instagram，如果只是浏览点赞评论，免费版已经足够用。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [Flume](https://flumeapp.com) - 简约大气高逼格的 Instagram，如果只是浏览点赞评论，免费版已经足够用。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Gitter](https://gitter.im) - 关于 GitHub 的项目交流，支持 Markdown，对开发者极为友好。
 - [Keybase](https://keybase.io/) - 一个安全的消息应用程序! [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/keybase) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [Maipo脉搏](http://weiboformac.sinaapp.com/) - 微博第三方 Mac 应用。![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/weibox/id789066512)
+- [Maipo 脉搏](http://weiboformac.sinaapp.com/) - 微博第三方 Mac 应用。![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/weibox/id789066512)
 - [Messenger](https://fbmacmessenger.rsms.me/) - Facebook 第三方聊天工具。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/rsms/fb-mac-messenger)
 - [QQ](http://im.qq.com/macqq/index.shtml) - QQ for Mac App。![Freeware](/blog/icons/min-free.svg "免费软件")
-- [Rambox](http://rambox.pro/) - 消息和电子邮件应用程序，将常见的Web应用程序组合成一个程序。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/saenzramiro/rambox) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [Rambox](http://rambox.pro/) - 消息和电子邮件应用程序，将常见的 Web 应用程序组合成一个程序。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/saenzramiro/rambox) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Skype](https://www.skype.com/) - Skype 共享、跨平台的短信和电话。
 - [Slack](https://slack.com/) - 团队协作，沟通工具。
 - [Telegram](https://desktop.telegram.org) - 通讯新时代。
@@ -451,13 +451,13 @@ aliases:
 - [WeChat](http://weixin.qq.com/cgi-bin/readtemplate?t=mac&platform=wx&lang=zh_CN) - 微信 for Mac App。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [WeeChat](https://weechat.org/) - 一个命令行聊天客户端。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Zoom](https://zoom.us/) - 视频会议 & 屏幕共享，提供录制功能。
-- [御飯](https://imach.me/gohanapp/) - 饭否第三方Mac应用。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [御飯](https://imach.me/gohanapp/) - 饭否第三方 Mac 应用。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [简聊](https://github.com/jianliaoim/talk-os) - 企业级即时沟通工具，已经下线了，可以自己搭建一套系统玩儿。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/jianliaoim/talk-os) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [钉钉](http://www.dingtalk.com/index-b.html#download_block) - 企业级办公通讯免费平台。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [零信](https://pubu.im/apps/osx) - 随时随地工作，跨平台。
 - [今目标](http://www.jingoal.com/client/mac/mac.htm) - 一款面向中小企业的互联网工作平台。
 - [日事清](https://www.rishiqing.com) - 工作计划软件，日志软件，项目管理，团队协作软件，个人日程管理，团队协作工具。日程安排，计划分配，笔记总结等。![Freeware](/blog/icons/min-free.svg "免费软件")
-- [RTX_腾讯通](https://www.rtxapp.com/mac) - 企业内部可以使用的聊天软件，企业内部可以使用此通讯工具，这个软件有Mac版本也有win版本，Mac版本专为 Retina 显示优化过![Freeware](/blog/icons/min-free.svg "免费软件")
+- [RTX_腾讯通](https://www.rtxapp.com/mac) - 企业内部可以使用的聊天软件，企业内部可以使用此通讯工具，这个软件有 Mac 版本也有 win 版本，Mac 版本专为 Retina 显示优化过![Freeware](/blog/icons/min-free.svg "免费软件")
 
 ### Email
 
@@ -467,7 +467,7 @@ aliases:
 - [MailTags](https://smallcubed.com/mt/) - 管理和组织邮件，日程和标签进行分类邮件。
 - [Nylas Mail](https://nylas.com/nylas-mail/) - 免费邮件客户端。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/nylas/nylas-mail) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [N1](https://www.nylas.com/) - 可以扩展的开源收费邮件客户端。
-- [Newton(原Cloudmagic)](https://newtonhq.com) - 界面非常简洁的一个邮件客户端。
+- [Newton(原 Cloudmagic)](https://newtonhq.com) - 界面非常简洁的一个邮件客户端。
 - [Postbox](https://www.postbox-inc.com) - 这个貌似也非常强大哦，关键是简洁漂亮的收费邮件客户端。
 - [Polymail](https://polymail.io/) - 简单，功能强大，长得好看的新晋邮件客户端。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Spark](https://sparkmailapp.com/) - 新推出的快速邮件客户端支持 Mac 和 iPhone。![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -503,10 +503,10 @@ aliases:
 - [iFFmpeg](http://www.iffmpeg.com/) - MacOS 上功能强大、易用的视频压制软件。
 - [IINA](https://lhc70000.github.io/iina/) - 基于[MPV](https://github.com/mpv-player/mpv)的，现代视频播放器，支持多点触摸控制。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/lhc70000/iina) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Kodi](https://kodi.tv/) - 一款一流的免费开源媒体中心软件，可用于播放视频、音乐，查看图片，玩游戏等。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/xbmc/xbmc) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [LosslessCut](https://github.com/mifi/lossless-cut) - 跨平台工具，使用ffmpeg进行快速无损的视频和音频修剪。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/mifi/lossless-cut)
+- [LosslessCut](https://github.com/mifi/lossless-cut) - 跨平台工具，使用 ffmpeg 进行快速无损的视频和音频修剪。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/mifi/lossless-cut)
 - [LyricsX](https://github.com/ddddxxx/LyricsX) - 一款功能完备的歌词工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/ddddxxx/LyricsX) [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/lyricsx/id1254743014?mt=12) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Metadatics](http://markvapps.com/metadatics) - 音频元数据编辑器，支持大多数常见的音频文件。[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/tincta/id448340648)
-- [Mixxx](http://mixxx.org/) - 免费的DJ软件，给你一切你需要的表演组合，名副其实的替代 Traktor。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/mixxxdj/mixxx) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [Mixxx](http://mixxx.org/) - 免费的 DJ 软件，给你一切你需要的表演组合，名副其实的替代 Traktor。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/mixxxdj/mixxx) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [MuseScore](https://musescore.org/) - 免费的作曲与乐谱软件。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/musescore/MuseScore) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [MPV](https://mpv.io/) - 一个免费、开源和跨平台的媒体播放器。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/mpv-player/mpv) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Movie Catcher](https://evilcult.github.io/moviecatcher/) - 电影美剧搜索及在线观看离线下载软件，借助百度云实现离线下载以及在线播放功能。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/EvilCult/moviecatcher)
@@ -514,7 +514,7 @@ aliases:
 - [Popcorn Time](https://www.popcorn-time.to/mac.html) - 电影播放器，观看 torrent 电影。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Playback](https://mafintosh.github.io/playback/) - 实验性质的视频播放器。 ![Freeware](/blog/icons/min-free.svg "免费软件")[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/mafintosh/playback)
 - [Perian](http://perian.org/#download) - 让 QuickTime 播放所有常见格式的免费插件。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/MaddTheSane/perian)
-- [Radiant Player](http://radiant-player.github.io/radiant-player-mac/) - Google Play音乐播放器。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/radiant-player/radiant-player-mac) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [Radiant Player](http://radiant-player.github.io/radiant-player-mac/) - Google Play 音乐播放器。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/radiant-player/radiant-player-mac) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Soda Player](https://www.sodaplayer.com/) - 一款能够直接播放种子、磁力链接、在线视频、自动获取字幕、链接和本地视频文件的播放器。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Sonora](https://github.com/sonoramac/Sonora) - 一个很小的音乐播放器。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/sonoramac/Sonora) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Stringed 2](http://stringed.buenosapps.com/) - 音频编辑处理工具。 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/stringed/id698710517)
@@ -529,7 +529,7 @@ aliases:
 ### 云音乐播放器
 
 - [ieaseMusic](https://github.com/trazyn/ieaseMusic) 基于网易云音乐 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/Binaryify/NeteaseCloudMusicApi) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [QQ音乐](https://y.qq.com/download/index.html) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [QQ 音乐](https://y.qq.com/download/index.html) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [网易云音乐](http://music.163.com/) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [虾米音乐](http://www.xiami.com/apps/mac) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [酷我音乐](http://kuwo.cn/down/index) ![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -560,7 +560,7 @@ aliases:
 - [KOffice](https://www.kde.org/applications/office/) - 集成化办公套件，包含文字处理器、电子 表格、幻灯片制作、项目管理等多种工具。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Keynote 讲演](https://apps.apple.com/cn/app/keynote/id409183694?mt=12) 构建炫目的演示文稿。 ![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://apps.apple.com/cn/app/keynote/id409183694?mt=12)
 - [LibreOffice](https://zh-cn.libreoffice.org/) - 一款功能强大的免费开源办公软件，默认使用开放文档格式，并支持其他多种文档格式。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](http://zh-cn.libreoffice.org/download/source-code/) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [Microsoft Office](https://products.office.com/zh-cn/mac) 微软Office办公套件 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://apps.apple.com/cn/app/numbers/id409203825?mt=12)
+- [Microsoft Office](https://products.office.com/zh-cn/mac) 微软 Office 办公套件 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://apps.apple.com/cn/app/numbers/id409203825?mt=12)
 - [Numbers 表格](https://apps.apple.com/cn/app/numbers/id409203825?mt=12) 创建令人印象深刻的电子表格。 ![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://apps.apple.com/cn/app/numbers/id409203825?mt=12)
 - [Pages 文稿](https://apps.apple.com/cn/app/pages/id409201541?mt=12) 引人注目的文稿。 ![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://apps.apple.com/cn/app/pages/id409201541?mt=12)
 - [WPS](https://www.wps.cn/product/wpsmac/) - 是一套跨平台的办公室软件套件。 ![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -603,7 +603,7 @@ aliases:
 - [Quiver](http://happenapps.com/#quiver) - 程序猿的笔记本。
 - [有道云笔记](http://note.youdao.com/) - 支持多目录，Markdown，iWork/Office 预览。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [为知笔记](http://www.wiz.cn/download.html) - 支持 Markdown，搜集整理图片链接导入文档。![Freeware](/blog/icons/min-free.svg "免费软件")
-- [阿里语雀](https://www.yuque.com/install/desktop) - 云笔记类知识管理、协作平台，基于Markdown写作，支持内嵌流程图、脑图、时序、代码渲染以及Sketch画板创作，个人知识分享等！相比有道云笔记、印象笔记同类产品，包含其全部的功能以外，支持知识分享以及更强大的创作、协作、编辑器，它来自阿里巴巴蚂蚁金服。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [阿里语雀](https://www.yuque.com/install/desktop) - 云笔记类知识管理、协作平台，基于 Markdown 写作，支持内嵌流程图、脑图、时序、代码渲染以及 Sketch 画板创作，个人知识分享等！相比有道云笔记、印象笔记同类产品，包含其全部的功能以外，支持知识分享以及更强大的创作、协作、编辑器，它来自阿里巴巴蚂蚁金服。![Freeware](/blog/icons/min-free.svg "免费软件")
 
   ## 制作电子书
 - [Calibre](http://calibre-ebook.com/) - 丑陋的软件，但强大的软件电子书管理和转换。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/kovidgoyal/calibre) ![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -612,7 +612,7 @@ aliases:
 
 ## 软件打包工具
 
-- [AppJS](http://appjs.com/) - 使用 JS、HTML 和CSS 构建跨平台的桌面应用程序。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/appjs/appjs) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [AppJS](http://appjs.com/) - 使用 JS、HTML 和 CSS 构建跨平台的桌面应用程序。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/appjs/appjs) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [AlloyDesktop](https://github.com/AlloyTeam/webtop) - 同上，腾讯出品，给个差评。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/AlloyTeam/webtop) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [create-dmg](https://github.com/sindresorhus/create-dmg) - 快速创建一个压缩镜像文件。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/sindresorhus/create-dmg) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Electron](https://electronjs.org/) - 前身是 AtomShell，使用 JS、HTML 和 CSS 构建跨平台的桌面应用程序。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/electron/electron) ![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -622,7 +622,7 @@ aliases:
 - [ionic](http://ionicframework.com/) - 一个用来开发混合手机应用的，开源的，免费的代码库。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/driftyco/ionic) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [nw.js](http://nwjs.io) - 使用 HTML 和 JavaScript 来制作桌面应用。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/nwjs/nw.js) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [MacGap](http://macgapproject.github.io/) - 桌面 WebKit 打包 HTML、CSS、JS 应用。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/MacGapProject) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [react-desktop](http://reactdesktop.js.org) - 为 macOS Sierra带来 React UI 组件。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/gabrielbull/react-desktop) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [react-desktop](http://reactdesktop.js.org) - 为 macOS Sierra 带来 React UI 组件。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/gabrielbull/react-desktop) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [ReactXP](https://microsoft.github.io/reactxp/) - 微软官方出品，支持平台 Web，iOS，Android 和 Windows UWP 仍然是一项正在进行的工作。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/microsoft/reactxp) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [React Native macOS](https://github.com/ptmt/react-native-desktop) - 用 React Native 技术构建 OS X 下的桌面应用程序。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/ptmt/react-native-desktop) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [React Native Desktop for Ubuntu](https://github.com/CanonicalLtd/react-native) - 用 React Native 技术构建 Ubuntu 下的桌面应用程序。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/CanonicalLtd/react-native) ![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -641,7 +641,7 @@ aliases:
 
 ## 网盘
 
-*推荐一些有Mac客户端的网盘。*
+*推荐一些有 Mac 客户端的网盘。*
 
 - [115](http://pc.115.com/) - 115 云客户端。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Dropbox](http://www.dropboxchina.com/Download/dropbox-for-mac.html) - 非常好用的免费网络文件同步工具，提供在线存储服务。![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -661,7 +661,7 @@ aliases:
 - [Rocket](http://matthewpalmer.net/rocket/) - 使用冒号快捷键可以更快捷地输入表情符号。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Type2Phone](http://matthewpalmer.net/rocket/) - 把 Macbook 键盘变为 iPhone 的蓝牙键盘。 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/type2phone-bluetooth-keyboard/id472717129?mt=12)
 - [WBIM](http://www.glamtime.com.cn/product/wbim) - 五笔输入法。[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/wbim-%E5%86%99%E5%AD%97%E6%9D%BF/id929844708?mt=12)
-- [QQ输入法](http://qq.pinyin.cn/) - 腾讯出品的输入法。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [QQ 输入法](http://qq.pinyin.cn/) - 腾讯出品的输入法。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [搜狗输入法](http://pinyin.sogou.com/mac/) - 搜狗输入法。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [百度输入法](https://srf.baidu.com/input/mac.html) - 支持拼音五笔输入。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [落格输入法](https://im.logcg.com/loginputmac) - 打破 Mac 双拼多年来的窘境。
@@ -672,18 +672,18 @@ aliases:
 
 ## 浏览器
 
-*这里放Mac的浏览器应用*
+*这里放 Mac 的浏览器应用*
 
 - [Brave](https://brave.com/) - 用 Brave 浏览更快更安全。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Chrome](http://www.google.cn/chrome/browser/) - Chrome 浏览器谷歌出品。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Firefox](http://www.firefox.com.cn/) - 迎接 Firefox Quantum。快，只为更好。火狐浏览器。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Safari](http://www.apple.com/cn/safari/) - Mac 预装自带浏览器。![Freeware](/blog/icons/min-free.svg "免费软件")[![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/learn-anything/safari-extensions#readme)
 - [Opera](http://www.opera.com/zh-cn) - Opera 浏览器。![Freeware](/blog/icons/min-free.svg "免费软件")
-- [QQ浏览器](http://browser.qq.com/mac/) - QQ 浏览器－腾讯出品。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [QQ 浏览器](http://browser.qq.com/mac/) - QQ 浏览器－腾讯出品。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Vivaldi](https://vivaldi.com/) - Opera 开发商出品新的浏览器。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Ōryōki](http://oryoki.io/) - 小的 web 浏览器。这是一个试验性的项目，目前正在开发中![Freeware](/blog/icons/min-free.svg "免费软件")
 - [傲游云浏览器](http://www.maxthon.cn/mac/) - 傲游云浏览器。![Freeware](/blog/icons/min-free.svg "免费软件")
-- [360极速浏览器](https://browser.360.cn/ee/mac/index.html) - 更好用，不将就。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [360 极速浏览器](https://browser.360.cn/ee/mac/index.html) - 更好用，不将就。![Freeware](/blog/icons/min-free.svg "免费软件")
 
 ## 翻译工具
 
@@ -703,9 +703,9 @@ aliases:
 - [Dylib Hijack Scanner](https://objective-see.com/products/dhs.html) - Dylib 劫机扫描仪或 DHS，是一个简单的实用程序，将扫描您的计算机的应用程序是易受 dylib 劫持或被劫持。
 - [Encrypto](https://macpaw.com/encrypto) - 免费加密工具，用于加密文件和文件夹
 - [KextViewer](https://objective-see.com/products/kextviewr.html) - 查看所有在 OS 内核中加载的模块。
-- [KnockKnock](https://objective-see.com/products/knockknock.html) - “谁在那？” 查看Mac上持久安装的内容。
+- [KnockKnock](https://objective-see.com/products/knockknock.html) - “谁在那？” 查看 Mac 上持久安装的内容。
 - [LinkLiar](https://github.com/halo/LinkLiar) - 可以帮助你哄骗 Wi-Fi 和以太网接口的 MAC 地址。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/halo/LinkLiar) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [LuLu](https://objective-see.com/products/lulu.html) - 免费的macOS防火墙，旨在阻止未经授权（传出）的网络流量。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://www.tinc-vpn.org/git/browse?p=tinc) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [LuLu](https://objective-see.com/products/lulu.html) - 免费的 macOS 防火墙，旨在阻止未经授权（传出）的网络流量。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://www.tinc-vpn.org/git/browse?p=tinc) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [OverSight](https://objective-see.com/products/oversight.html) - 监控 Mac 的麦克风和网络摄像头，当内部麦克风被激活，或者当进程访问摄像头时提醒用户。
 - [RansomWhere?](https://objective-see.com/products/ransomwhere.html) - 通用 Ransomware 检测。
 - [TaskExplorer](https://objective-see.com/products/taskexplorer.html) - 使用 TaskExplorer 探索在 Mac 上运行的所有任务（进程）。
@@ -717,12 +717,12 @@ aliases:
 
 - [Algo](https://github.com/trailofbits/algo) - 在云中设置个人 IPSEC VPN。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/trailofbits/algo)
 - [ClashX](https://github.com/yichengchen/clashX) - 基于 clash 的一款支持规则过滤的科学上网工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/yichengchen/clashX)![Freeware](/blog/icons/min-free.svg "免费软件")
-- [FreeVPN Plus](https://www.freevpn.pw/mac-vpn) - 永不过期 Mac 免费VPN。 ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [FreeVPN Plus](https://www.freevpn.pw/mac-vpn) - 永不过期 Mac 免费 VPN。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Firefly 萤火虫](https://github.com/yinghuocho/firefly-proxy) - 免费科学上网。
 - [GoAgentX](https://github.com/OldFrank/GoAgentX) - 科学上网。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/getlantern/lantern) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [GTX加速器](http://www.jsqgtx.cc/DownLoad) - 每天签到领取 500M 流量。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [GTX 加速器](http://www.jsqgtx.cc/DownLoad) - 每天签到领取 500M 流量。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Lantern](https://getlantern.org) - 科学上网。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/getlantern/lantern) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [LoCoVPN](https://www.locovpn.co/mannul/) - 每天签到可获得 2 小时免费VPN加速。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [LoCoVPN](https://www.locovpn.co/mannul/) - 每天签到可获得 2 小时免费 VPN 加速。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [SpechtLite](https://github.com/zhuhaow/SpechtLite) - 支持 Shadowsocks 及规则管理的高效率代理。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/shadowsocks) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [ShadowsocksX](http://shadowsocks.org/) - 一个快速的隧道代理，可以帮助你绕过防火墙。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/shadowsocks) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [ShadowsocksX-NG](https://github.com/qiuyuzhou/ShadowsocksX-NG) - 一款 ShadowsocksX 客户端软件。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/qiuyuzhou/ShadowsocksX-NG) ![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -733,8 +733,8 @@ aliases:
 - [tinc](https://www.tinc-vpn.org) - VPN 软件. [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://www.tinc-vpn.org/git/browse?p=tinc) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [V2Ray](https://www.v2ray.com/) - 原生支持 Socks、HTTP、Shadowsocks、VMess 等协议。
 - [V2rayU](https://github.com/yanue/V2rayU) - 一款 v2ray 客户端软件。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/yanue/V2rayU) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [二师兄VPN](http://www.2-vpn4.cc/home.action) - 提供无限流量、无限续期免费 VPN 账号。![Freeware](/blog/icons/min-free.svg "免费软件")
-- [风驰VPN](http://fengchinet2.com/) - 无限流量、无限续期的免费 VPN 加速服务。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [二师兄 VPN](http://www.2-vpn4.cc/home.action) - 提供无限流量、无限续期免费 VPN 账号。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [风驰 VPN](http://fengchinet2.com/) - 无限流量、无限续期的免费 VPN 加速服务。![Freeware](/blog/icons/min-free.svg "免费软件")
 
 ## 其它实用工具
 
@@ -742,7 +742,7 @@ aliases:
 - [1440 Minutes Left Today](https://1440app.com/) - 在菜单栏中，直接记录到一天结束还剩多少分钟。![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://apps.apple.com/cn/app/1440/id1483764819)
 - [AirServer](http://www.airserver.com/Download) - 将手机投影到电脑上。
 - [Alfred](https://www.alfredapp.com/) - 效率神器。 [![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/learn-anything/alfred-workflows#readme)
-- [BitBar](https://getbitbar.com/) - 支持使用各种语言将信息展示到Mac OS的菜单栏。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/matryer/bitbar) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [BitBar](https://getbitbar.com/) - 支持使用各种语言将信息展示到 Mac OS 的菜单栏。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/matryer/bitbar) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [BetterZip 3](https://macitbetter.com/) - 压缩解压缩工具支持格式 ZIP、TAR、TGZ、TBZ、TXZ (new)、7-ZIP、RAR。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [BetterTouchTool](https://boastr.net) - 代替默认的系统操作方式（组合键、修饰键、手势等）。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [CopyQ](https://hluk.github.io/CopyQ) - 高级功能剪贴板管理工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/hluk/CopyQ) ![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -752,12 +752,12 @@ aliases:
 - [CheatSheet](https://www.mediaatelier.com/CheatSheet/) - CheatSheet 是一款 Mac 上的非常实用的快捷键快速提醒工具。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [DaisyDisk](https://daisydiskapp.com/) - 磁盘空间使用扫描工具。
 - [DNS Heaven](https://github.com/greenboxal/dns-heaven) - 可以令基于 glibc 的 macOS 应用直接使用原生栈来解析 DNS，主要适用于 VPN。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/greenboxal/dns-heaven) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [eZip](http://ezip.awehunt.com) - 界面简洁，功能完善，支持主流的多种压缩格式。支持 Mojave 深色模式、QuickLook预览、拖拽解压。 ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [eZip](http://ezip.awehunt.com) - 界面简洁，功能完善，支持主流的多种压缩格式。支持 Mojave 深色模式、QuickLook 预览、拖拽解压。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [f.lux](https://justgetflux.com/) - 自动调整您的电脑屏幕，以匹配亮度。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Hammerspoon](http://www.hammerspoon.org/) - 功能强大的自动化工具，Lua 脚本驱动，支持窗口管理。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/Hammerspoon/hammerspoon) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [HTTrack](http://www.httrack.com) - 可以下载整个网站和离线浏览。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [HapticKey](https://github.com/niw/HapticKey/releases) - Touch Bar 触觉反馈。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/niw/HapticKey) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [HWSensors](https://sourceforge.net/projects/hwsensors) - 自带FakeSMC的黑苹果硬件状态监控插件。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://bitbucket.org/kozlek/hwsensors/overview) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [HWSensors](https://sourceforge.net/projects/hwsensors) - 自带 FakeSMC 的黑苹果硬件状态监控插件。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://bitbucket.org/kozlek/hwsensors/overview) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Hungrymark](https://zhengying.github.io/hungrymark) - 非常有用的收藏夹应用，收藏文件，文件夹，网址，快速的通过状态栏菜单访问这些书签。 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://apps.apple.com/cn/app/hungrymark/id1482778901?l=en&mt=12)
 - [iStat pro](https://bjango.com/mac/istatmenus/) - 免费的 Mac OS 电脑硬件信息检测软件。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Itsycal](https://www.mowglii.com/itsycal/) - 一款简洁实用的开源日历工具。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/sfsam/itsycal) ![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -765,7 +765,7 @@ aliases:
 - [Keyboard Maestro](http://www.keyboardmaestro.com) - 根据键盘，菜单，位置，添加的设备等触发器自动执行日常操作。
 - [Keytty](http://keytty.com) - 让你通过键盘使用鼠标。
 - [Keka](https://www.keka.io) - 一个免费的 macOS 文件解压缩程序。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/aonez/Keka) ![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/app/keka/id470158793)
-- [Lungo](https://sindresorhus.com/lungo) - 防止Mac进入睡眠状态。 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://apps.apple.com/cn/app/lungo/id1263070803)
+- [Lungo](https://sindresorhus.com/lungo) - 防止 Mac 进入睡眠状态。 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://apps.apple.com/cn/app/lungo/id1263070803)
 - [Memo](http://memo-app.net/) - 给你的便笺加个密。![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/app/id1212409035)
 - [Manta](https://manta.life/) - 灵活的发票桌面应用程序，漂亮和可定制模板。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/hql287/Manta) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Mos](https://mos.caldis.me/) - 让你的鼠标滚轮丝滑如触控板。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/Caldis/Mos) ![Freeware](/blog/icons/min-free.svg "免费软件")
@@ -781,7 +781,7 @@ aliases:
 - [Qbserve](https://qotoqot.com/qbserve/) - 观察你如何度过你的时间。
 - [RescueTime](https://www.rescuetime.com/) - 个人分析服务，向您展示如何花时间和提供工具来帮助您提高工作效率。
 - [Snap](http://indragie.com/snap) - 一款可以给 Dock 上的程序添加快捷键的小工具。 ![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/id418073146)
-- [Streaker](https://github.com/jamieweavis/streaker) - GitHub贡献和统计跟踪菜单栏应用程序。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/jamieweavis/streaker)
+- [Streaker](https://github.com/jamieweavis/streaker) - GitHub 贡献和统计跟踪菜单栏应用程序。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/jamieweavis/streaker)
 - [The Unarchiver](https://theunarchiver.com/) - 解压许多不同种类的归档压缩文件。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://bitbucket.org/kosovan/theunarchiver) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Timing](https://timingapp.com/) - Mac 的自动时间和生产力跟踪。
 - [Ukelele](http://scripts.sil.org/ukelele) - Unicode 键盘布局编辑器。
@@ -798,13 +798,13 @@ aliases:
 
 ### 菜单栏工具
 
-- [BeardedSpice](https://github.com/beardedspice/beardedspice) - 允许您使用 Mac 键盘上的媒体键控制基于Web的媒体播放器（SoundCloud，YouTube 等）和一些本机应用程序。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/beardedspice/beardedspice) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [Bartender](https://www.macbartender.com) - 组织或隐藏Mac上的菜单栏图标。
+- [BeardedSpice](https://github.com/beardedspice/beardedspice) - 允许您使用 Mac 键盘上的媒体键控制基于 Web 的媒体播放器（SoundCloud，YouTube 等）和一些本机应用程序。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/beardedspice/beardedspice) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [Bartender](https://www.macbartender.com) - 组织或隐藏 Mac 上的菜单栏图标。
 - [BitBar](https://getbitbar.com/) - 支持使用各种语言将信息展示到 Mac OS 的菜单栏。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/matryer/bitbar) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [iGlance](https://github.com/Moneypulation/iGlance) - 状态栏的系统监视器。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/Moneypulation/iGlance) [![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/Moneypulation/iGlance)
 - [Itsycal](https://www.mowglii.com/itsycal/) - 一款简洁实用的开源日历工具。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/sfsam/itsycal) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Vanilla](http://vanilla.matthewpalmer.net) - 隐藏系统菜单栏。 ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [HiddenBar](https://github.com/dwarvesf/hidden) - 一个超轻MacOS实用工具，帮助隐藏菜单栏图标。。 ![Freeware](/blog/icons/min-free.svg "免费软件")[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/dwarvesf/hidden) [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://apps.apple.com/cn/app/hidden-bar/id1452453066?mt=12)
+- [HiddenBar](https://github.com/dwarvesf/hidden) - 一个超轻 MacOS 实用工具，帮助隐藏菜单栏图标。。 ![Freeware](/blog/icons/min-free.svg "免费软件")[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/dwarvesf/hidden) [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://apps.apple.com/cn/app/hidden-bar/id1452453066?mt=12)
 
 ### 待办事项工具
 
@@ -813,7 +813,7 @@ aliases:
 - [Fantastical](https://flexibits.com/fantastical) - 日历应用程序，你将管理好生活。
 - [Focus](https://masterbuilders.io) - 一个漂亮的番茄工作法为基础的时间管理工具。 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/focus-productivity-timer/id777233759?mt=12)
 - [Microsoft To-Do](https://todo.microsoft.com/) - 任务管理工具微软出品。 ![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://apps.apple.com/cn/app/microsoft-to-do/id1274495053?mt=12)
-- [Nozbe](https://nozbe.com) - 适用于个人和团队的强大GTD应用程序，支持每个Apple设备。[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/nozbe-tasks-projects-team/id508957583?mt=12)
+- [Nozbe](https://nozbe.com) - 适用于个人和团队的强大 GTD 应用程序，支持每个 Apple 设备。[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/nozbe-tasks-projects-team/id508957583?mt=12)
 - [OmniFocus](https://www.omnigroup.com/omnifocus/) - 由 OmniGroups 制作的 Nice GTD 应用程序。
 - [Taskade](https://www.taskade.com) - 实时协作编辑器，协作简历任务管理器，大纲和笔记。
 - [TaskPaper](https://www.taskpaper.com/) - 漂亮的纯文本任务列表。
@@ -824,32 +824,32 @@ aliases:
 
 ### 系统相关工具
 
-- [Amphetamine](https://itunes.apple.com/cn/app/amphetamine/id937984704) - 覆盖您的节能设置并让您的Mac保持清醒状态。 ![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/amphetamine/id937984704)
+- [Amphetamine](https://itunes.apple.com/cn/app/amphetamine/id937984704) - 覆盖您的节能设置并让您的 Mac 保持清醒状态。 ![Freeware](/blog/icons/min-free.svg "免费软件")[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/amphetamine/id937984704)
 - [AppCleaner](http://freemacsoft.net/appcleaner/) - 一个小应用程序，让你彻底卸载不需要的应用程序。![Freeware](/blog/icons/min-free.svg "免费软件")
-- [AppTrap](http://onnati.net/apptrap/) - 删除APP的同时移除文件。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/kvijayan/AppTrap) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [Cleaner for Xcode](https://github.com/waylybaye/XcodeCleaner) - Xcode 的清理工具，清理几十G应该不是问题。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/waylybaye/XcodeCleaner) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [AppTrap](http://onnati.net/apptrap/) - 删除 APP 的同时移除文件。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/kvijayan/AppTrap) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [Cleaner for Xcode](https://github.com/waylybaye/XcodeCleaner) - Xcode 的清理工具，清理几十 G 应该不是问题。[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/waylybaye/XcodeCleaner) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Coolant](https://coolantformac.com) - 这是能让你知道什么应用程序造成你 CPU100% 让 Mac 电脑过热电池耗尽的菜单应用程序。
-- [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - 显示Mac中有关电池的实时信息。
+- [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - 显示 Mac 中有关电池的实时信息。
 - [DaisyDisk](https://daisydiskapp.com/) - 磁盘空间使用扫描工具。
 - [FruitJuice](http://fruitjuiceapp.com) - 会让你知道每天保持不插电的时间，以保持你的电池健康。[![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/fruitjuice/id671736912)
-- [gfxCardStatus](https://gfx.io/) - 控制Mac独立显卡与集成显卡之间的切换。![Freeware](/blog/icons/min-free.svg "免费软件")
+- [gfxCardStatus](https://gfx.io/) - 控制 Mac 独立显卡与集成显卡之间的切换。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [HandShaker](http://www.smartisan.com/apps/handshaker) - Mac 电脑上也可以方便自如地管理您在 Android 手机中的内容。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [HTML5 Player](http://zythum.sinaapp.com/youkuhtml5playerbookmark/) - Chrome 插件解决中国视频网站播放视频电脑发热的情况。
 - [iStat Menus](https://bjango.com/mac/istatmenus/) - 菜单栏上的高级 Mac 系统监视器。
 - [iStats](https://github.com/Chris911/iStats) - iStats 是一个可以让你快速查看电脑 CPU 温度，磁盘转速和电池等信息的命令行工具。[![Open-Source](/blog/icons/min-oss.svg "开源软件")![Freeware](/blog/icons/min-free.svg "免费软件")](https://github.com/Chris911/iStats)
 - [Juice](https://github.com/brianmichel/Juice) - 让电池显示更有趣 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/brianmichel/Juice) ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) - 替代咖啡因，更好地支持Mac中的暗模式。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/newmarcel/KeepingYouAwake)
+- [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) - 替代咖啡因，更好地支持 Mac 中的暗模式。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/newmarcel/KeepingYouAwake)
 - [Monity](http://www.monityapp.com/) - 帮助用户实时监控系统的一款非常漂亮的软件。
 - [Mounty](http://enjoygineering.com/mounty/) - NTFS 分区读写组件。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [NitroShare](https://nitroshare.net/) - 跨平台网络文件传输应用程序。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/nitroshare/nitroshare-desktop) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [OnyX](http://www.titanium.free.fr/) - 多功能实用工具来验证磁盘和文件，运行清洁和系统维护任务，配置隐藏选项等。![Freeware](/blog/icons/min-free.svg "免费软件")
 - [OmniDiskSweeper](https://www.omnigroup.com/more) - 磁盘空间使用扫描工具。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Paragon NTFS](https://www.paragon-software.com/home/ntfs-mac/) - 在 Mac OS X 中完全读写、修改、访问 Windows NTFS 硬盘、U 盘等外接设备的文件。
-- [Porting Kit](http://portingkit.com/) - 在Mac中安装Windows®游戏。 ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [Porting Kit](http://portingkit.com/) - 在 Mac 中安装 Windows®游戏。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [SSH Tunnel](https://codinn.com/products/ssh-tunnel/) - 管理你的 SSH。
-- [TG Pro](https://www.tunabellysoftware.com/tgpro/) - 温度监控，风扇控制和硬件诊断，帮助您保持 Mac的 凉爽和健康。
+- [TG Pro](https://www.tunabellysoftware.com/tgpro/) - 温度监控，风扇控制和硬件诊断，帮助您保持 Mac 的 凉爽和健康。
 - [Tuxera NTFS](http://www.tuxera.com/products/tuxera-ntfs-for-mac/) - Mac 上的 NTFS 文件系统驱动。
-- [腾讯柠檬清理](https://lemon.qq.com/) - 一款免费的Mac系统清理软件，替代原来的Mac电脑管家，腾讯出品。
+- [腾讯柠檬清理](https://lemon.qq.com/) - 一款免费的 Mac 系统清理软件，替代原来的 Mac 电脑管家，腾讯出品。
 
 ### 窗口管理
 
@@ -870,7 +870,7 @@ aliases:
 
 - [1password](https://1password.com/) - 跨平台帐号密码管理软件。
 - [Authy](https://authy.com) - 双因素身份验证令牌管理器，可在您的设备上进行备份和同步。 ![Freeware](/blog/icons/min-free.svg "免费软件")
-- [Bitwarden](https://bitwarden.com) - 适用于Mac OS，iOS和浏览器的开源密码管理工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/bitwarden) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- [Bitwarden](https://bitwarden.com) - 适用于 Mac OS，iOS 和浏览器的开源密码管理工具。 [![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/bitwarden) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [Buttercup](https://buttercup.pw/) - 跨平台密码管理器 ![Freeware](/blog/icons/min-free.svg "免费软件")[![Open-Source](/blog/icons/min-oss.svg "开源软件")](https://github.com/buttercup/buttercup-desktop)
 - [Dashlane](https://www.dashlane.com) - 基于云的密码管理器，拥有屡获殊荣的设计。 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/dashlane-password-manager/id552383089)
 - [Enpass](https://www.enpass.io/) - 具有云集成的跨平台密码管理工具。 [![App](/blog/icons/min-app-store.svg "苹果应用商店软件")](https://itunes.apple.com/cn/app/enpass-password-manager/id732710998?mt=12)
@@ -897,7 +897,7 @@ aliases:
 - [RealVNC](https://www.realvnc.com) 是一款免费的远程控制跨多平台的程序。 ![Freeware](/blog/icons/min-free.svg "免费软件")
 - [TeamViewer](https://www.teamviewer.com) - 远程协助及在线协作和会议功能的软件，商业软件个人使用免费。![Freeware](/blog/icons/min-free.svg "免费软件")
 
-## QuickLook插件
+## QuickLook 插件
 
 > List of useful [Quick Look](http://en.wikipedia.org/wiki/Quick_Look) plugins for developers. [![Awesome](/blog/icons/min-awesome.svg "Awesome")](https://github.com/sindresorhus/quick-look-plugins#readme)
 
@@ -905,7 +905,7 @@ aliases:
 
 - [QuicklookStephen](https://github.com/whomwah/qlstephen) - 可以让您查看没有文件扩展名的纯文本文件，如 README、INSTALL、Capfile、CHANGELOG...`brew cask install qlstephen`
 
-## 第三方应用市场APP
+## 第三方应用市场 APP
 
 *[这里讨论盗版问题或者提供黑名单？](https://github.com/jaywcjlove/awesome-mac/issues/17)，拒绝盗版从我做起，欢迎大家监督。*
 
@@ -921,22 +921,22 @@ aliases:
 
 ### 应用商店黑名单
 
-*第三方应用市场APP黑名单，存在盗版软件传播和下载，拒绝盗版从我做起，欢迎大家监督它们。*
+*第三方应用市场 APP 黑名单，存在盗版软件传播和下载，拒绝盗版从我做起，欢迎大家监督它们。*
 
-- [迅雷Thunder Store](http://mac.xunlei.com/app/) - 迅雷 Thunder for Mac 带应用市场。
-- [Mac软件宝箱](http://box.macx.cn/) - Macx 推出软件宝箱。
+- [迅雷 Thunder Store](http://mac.xunlei.com/app/) - 迅雷 Thunder for Mac 带应用市场。
+- [Mac 软件宝箱](http://box.macx.cn/) - Macx 推出软件宝箱。
 - [MacHunter](http://www.machunter.net/) - Mac 应用市场。
 
-## Mac软件下载网站
+## Mac 软件下载网站
 
-*这里主要是推荐一些软件下载的网站，还有一些Mac OSX软件分享网站*
+*这里主要是推荐一些软件下载的网站，还有一些 Mac OSX 软件分享网站*
 
 ### 正版/介绍
 
 - App Shopper：[http://appshopper.com/](http://appshopper.com/)
 - MacUpdate：[https://www.macupdate.com/](https://www.macupdate.com/)
 - 少数派：[http://sspai.com/tag/Mac](http://sspai.com/tag/Mac)
-- Mac玩儿法：[http://www.waerfa.com](http://www.waerfa.com) ![Freeware](/blog/icons/min-free.svg "免费软件")
+- Mac 玩儿法：[http://www.waerfa.com](http://www.waerfa.com) ![Freeware](/blog/icons/min-free.svg "免费软件")
 - 腾讯柠檬精选：[https://lemon.qq.com/lab/](https://lemon.qq.com/lab/)
 
 ### 盗版软件下载网站黑名单
@@ -946,17 +946,17 @@ aliases:
 - 玩转苹果：`http://www.ifunmac.com`
 - AppKed：`http://www.macbed.com`
 - appaddict：`https://www.appaddict.org/`
-- Mac精品软件：`http://xclient.info/`
+- Mac 精品软件：`http://xclient.info/`
 - MacPeers：`https://www.macpeers.com`
-- Mac毒：`https://www.macdo.cn`
+- Mac 毒：`https://www.macdo.cn`
 - Macx：`https://www.macx.cn/`
-- Mac软件下载站：`http://www.pshezi.com`
+- Mac 软件下载站：`http://www.pshezi.com`
 - MacPeers：`http://www.macpeers.com`
-- Mac志：`http://www.isofts.org`
-- Mac软件分享：`http://www.waitsun.com`
-- MacSky苹果软件园：`http://www.macsky.net/`
+- Mac 志：`http://www.isofts.org`
+- Mac 软件分享：`http://www.waitsun.com`
+- MacSky 苹果软件园：`http://www.macsky.net/`
 - Softasm：`https://softasm.com/`
-- Mac破解软件：`https://www.macappstore.net/`
+- Mac 破解软件：`https://www.macappstore.net/`
 - 卡卡源：`http://www.kkroot.com/`
 - 苹果软件园：`http://www.maczapp.com`
 - 马可菠萝：`http://www.macbl.com/`
@@ -966,4 +966,4 @@ aliases:
 - 腾牛网：`http://www.qqtn.com/mac/r_17_1.html`
 - 未来软件园：`http://www.orsoon.com/mac/`
 - 威锋网：`https://bbs.feng.com/forum.php?mod=forumdisplay&fid=19&page=`
-- MAC萌新网：`https://www.macxin.com`
+- MAC 萌新网：`https://www.macxin.com`

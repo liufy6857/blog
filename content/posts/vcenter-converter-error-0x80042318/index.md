@@ -10,7 +10,7 @@ aliases:
 ---
 ## 问题现象
 
-vmware vcenter converter 转换失败，一般一开始不到1%就能收到这个错误，错误提示如下：
+vmware vcenter converter 转换失败，一般一开始不到 1%就能收到这个错误，错误提示如下：
 
 ```text
 Status: FAILED: Unable to create a VSS snapshot of the source volume(s). Error code:
@@ -38,7 +38,7 @@ Status: FAILED: Unable to create a VSS snapshot of the source volume(s). Error c
 HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\EventSystem\{26c409cc-ae86-11d1-b616-00805fc79216}\Subscriptions
 ```
 
-3. 在Subscriptions上点击鼠标右键-删除（注，如果点开Subscriptions会发现下面其实有很多子项，这个不用管，全部删除就可以了，按后面的流程操作后还会新生成）
+3. 在 Subscriptions 上点击鼠标右键-删除（注，如果点开 Subscriptions 会发现下面其实有很多子项，这个不用管，全部删除就可以了，按后面的流程操作后还会新生成）
 
 4. 退出注册表编辑器。
 

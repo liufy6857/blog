@@ -13,14 +13,14 @@ aliases:
 4096 字节（4K）扇区硬盘为了通过优化数据布局来提高空间利用率，从而支持更高的硬盘容量。与硬盘驱动器一样，固态硬盘也可以格式化为不同的扇区大小。
 操作系统在 4096 字节的扇区大小下提供最佳性能，许多最新设备的默认设置。一些系统和应用程序未能够充分利用 4Kn（原生 4K）硬盘，并且需要重新格式化以实现兼容性，因此在使用前需要将其重新格式化为 512 字节。
 ## 确认设备信息
-登录服务器带外管理控制台，确认NVME磁盘硬件可以正常识别。
+登录服务器带外管理控制台，确认 NVME 磁盘硬件可以正常识别。
 ![](img_001.webp)
-登录vCenter控制台，在【存储适配器】选项中确认磁盘可以被ESXi获取到设备信息，【目标】【设备】列显示“0”这个是识别错误的磁盘记录vmhba号。
+登录 vCenter 控制台，在【存储适配器】选项中确认磁盘可以被 ESXi 获取到设备信息，【目标】【设备】列显示“0”这个是识别错误的磁盘记录 vmhba 号。
 ![](img_002.webp)
 ## 第一种解决方式（推荐）
-开启主机ssh服务
+开启主机 ssh 服务
 ![](img_003.webp)
-执行命令，确认获取到的vmhba数量和ESXi的web控制台获取到的数量一致。
+执行命令，确认获取到的 vmhba 数量和 ESXi 的 web 控制台获取到的数量一致。
 ```bash
 [root@localhost:~] esxcli nvme device  list
 HBA Name  Status  Signature
@@ -106,7 +106,7 @@ Format successfully!
 >参考命令
 https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_nvme.html
 
-重新回到vCenter的目标主机【存储适配器】选项中确认对应的vmhba号中【目标】列中出现磁盘信息
+重新回到 vCenter 的目标主机【存储适配器】选项中确认对应的 vmhba 号中【目标】列中出现磁盘信息
 ![](img_004.webp)
 ## 第二种解决方式（不推荐）
 ```bash
@@ -121,16 +121,16 @@ naa.500a07512ced9410                                                            
 t10.NVMe____INTEL_SSDPE2KX040T8_____________________00010BC433E4D25C                4096                512           7814037168  3815447 MiB  512e
 [root@localhost:~]
 ```
-在目标ESXi主机【高级系统设置】选择中【编辑】。
+在目标 ESXi 主机【高级系统设置】选择中【编辑】。
 ![](img_005.webp)
-使用筛选功能，找到Disk.Disable4knSSD值默认为1修改为0，不需要重启主机立即生效。
+使用筛选功能，找到 Disk.Disable4knSSD 值默认为 1 修改为 0，不需要重启主机立即生效。
 ```bash
 1  #禁用4kn SSD
 0  #启用4kn SSD
 ```
 ![](img_006.webp)
-执行命令，修改完成后重新获取磁盘信息，可以看到多了一个4Kn SWE 格式的磁盘，此时vCenter上可以看到原来识别错误的磁盘。
-关闭ESXi识别4Kn格式磁盘需要修改Disk.Disable4knSSD值为0，修改完成后需要重启主机生效。
+执行命令，修改完成后重新获取磁盘信息，可以看到多了一个 4Kn SWE 格式的磁盘，此时 vCenter 上可以看到原来识别错误的磁盘。
+关闭 ESXi 识别 4Kn 格式磁盘需要修改 Disk.Disable4knSSD 值为 0，修改完成后需要重启主机生效。
 
 ```bash
 [root@localhost:~] esxcli storage core device capacity list

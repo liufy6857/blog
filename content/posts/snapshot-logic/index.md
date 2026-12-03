@@ -13,7 +13,7 @@ aliases:
 
 注意：快照本质上是作用于磁盘的。一旦给虚拟机做了快照，其快照文件的大小是不受原磁盘大小限制的，要注意将存储耗尽的风险。
 
-当做快照时，原来的 -falt.vmkd 磁盘文件由 R/W 变成 R/O，会生成一个新的 -sesparse.vmkd 文件，如果再做一个快照，之前的文件再次变成 R/O，又会生成一个新的 -sesparse.vmkd 文件。(VMFS5 且磁盘 < 2TB时，是 -delta.vmdk，block size是512bytes，VMFS5 且磁盘 > 2TB或者 VMFS6时，是 -sesparse.vmdk，block size是4K)
+当做快照时，原来的 -falt.vmkd 磁盘文件由 R/W 变成 R/O，会生成一个新的 -sesparse.vmkd 文件，如果再做一个快照，之前的文件再次变成 R/O，又会生成一个新的 -sesparse.vmkd 文件。(VMFS5 且磁盘 < 2TB时，是 -delta.vmdk，block size是512bytes，VMFS5 且磁盘 > 2TB 或者 VMFS6 时，是 -sesparse.vmdk，block size 是 4K)
 
 ## 快照的内存与一致性选项
 

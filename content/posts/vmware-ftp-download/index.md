@@ -17,10 +17,10 @@ Pasword: SuperSecretPassword
 
 
 
-果用FTP软件，FZ或者winscp也行，这里截图winscp的
+果用 FTP 软件，FZ 或者 winscp 也行，这里截图 winscp 的
 FTP Access:
 Server: cios.dhitechnical.com
 User: anonymous
 Password: [youremail@address.com]
 Must be a valid email, we do not log this information.
-密码是一个邮箱，任何的邮箱地址就行。比如mahuateng@qq.com 也是行的，反正一定是个邮箱账号
+密码是一个邮箱，任何的邮箱地址就行。比如 mahuateng@qq.com 也是行的，反正一定是个邮箱账号

@@ -26,7 +26,7 @@ aliases:
 （可选）如果对配置参数进行了更改，请重新启动虚拟机。
 
 
-我想在所有后端虚拟机上启用它，但不在我的其他虚拟机（DMZ 等）上启用它。为此，我使用了以下PowerCLI脚本：
+我想在所有后端虚拟机上启用它，但不在我的其他虚拟机（DMZ 等）上启用它。为此，我使用了以下 PowerCLI 脚本：
 ```powershell
 $esxi = "lab01.mdb-lab.com"
 $credential = Get-Credential

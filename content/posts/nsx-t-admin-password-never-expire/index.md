@@ -13,7 +13,7 @@ aliases:
 使用 admin 账号登录 NST-T Web 管理界面提示：Your password has expired.
 
 ## 原因
-NSX 账号密码有效期默认90天。
+NSX 账号密码有效期默认 90 天。
 
 ## 解决方法
 此时登录到 nsxcli，提示密码过期需要重新修改密码。
@@ -22,14 +22,14 @@ NSX 账号密码有效期默认90天。
 
 使用 admin 账号密码登录即可。
 
-注意：至少12位长度的复杂密码，连续数字最多1-4位。
+注意：至少 12 位长度的复杂密码，连续数字最多 1-4 位。
 ```c
 nsxt> set user admin password Abcd@1234!@#$
 Current password:
 nsxt>
 ```
 
-设置密码有效期（默认值90天，最大值9999天）
+设置密码有效期（默认值 90 天，最大值 9999 天）
 ```c
 nsxtmgr> set user admin password-expiration
 <password-expiration> Number of days password valid after change (1 - 9999)
@@ -43,4 +43,4 @@ clear user root password-expiration
 clear user admin password-expiration
 clear user audit password-expiration
 ```
-> 默认三个用户，root为系统内置，admin和audit为默认名称可以自定义
+> 默认三个用户，root 为系统内置，admin 和 audit 为默认名称可以自定义

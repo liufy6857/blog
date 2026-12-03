@@ -45,8 +45,8 @@ cp /etc/vmware/vmware-vmon/svcCfgfiles/statsmonitor.json /root/backup/
 chmod 700 applmgmt.json
 chmod 700 statsmonitor.json
 ```
-将 applmgmt 文件中的超时值手动增加到600秒（使用 VI 编辑器）。
-默认情况下，此文件中的超时为60秒。
+将 applmgmt 文件中的超时值手动增加到 600 秒（使用 VI 编辑器）。
+默认情况下，此文件中的超时为 60 秒。
 `vi /etc/vmware/vmware-vmon/svcCfgfiles/applmgmt.json`
 ```c
 {
@@ -84,7 +84,7 @@ sed -i '/StartTimeout/d' /etc/vmware/vmware-vmon/svcCfgfiles/statsmonitor.json
 sed -i '/ApiHealthFile/a "StartTimeout": 600,' /etc/vmware/vmware-vmon/svcCfgfiles/statsmonitor.json
 ```
 
-这将添加 StartTimeout "：600到 statsmonitor。
+这将添加 StartTimeout "：600 到 statsmonitor。
 明确停止并启动 statsmonitor service：
 ```shell
 /usr/lib/vmware-vmon/vmon-cli -k statsmonitor
@@ -92,7 +92,7 @@ sed -i '/ApiHealthFile/a "StartTimeout": 600,' /etc/vmware/vmware-vmon/svcCfgfil
 ```
 重新引导 vCSA 虚拟机。
 
-注意：重新引导后，所有服务都应启动并在5-10 分钟之间运行。
+注意：重新引导后，所有服务都应启动并在 5-10 分钟之间运行。
 之后，使用 root 凭据登录到 VAMI 页面应成功。
 将现有 json 文件的权限更改为原始权限
 ```shell

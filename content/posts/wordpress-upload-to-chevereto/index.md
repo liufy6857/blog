@@ -12,12 +12,12 @@ aliases:
 ## 效果图
 [![Chevereto](/blog/images/2021/03/02/Chevereto.webp)](/blog/images/2021/03/02/Chevereto.png)
 `支持多张图片上传`
-## 获取API Key
-准备一个Chevereto搭建的图床，转到仪表盘-设置-API，将API v1 key记录下来，一会儿要用
-## API后端设置
-进入Chevereto的安装目录，将app/routes/route.api.php文件拷贝到app/routes/overrides/route.api.php文件
+## 获取 API Key
+准备一个 Chevereto 搭建的图床，转到仪表盘-设置-API，将 API v1 key 记录下来，一会儿要用
+## API 后端设置
+进入 Chevereto 的安装目录，将 app/routes/route.api.php 文件拷贝到 app/routes/overrides/route.api.php 文件
 ### 允许跨域
-打开`app/routes/overrides/route.api.php`，第二行（<?php后面）添加如下几行
+打开`app/routes/overrides/route.api.php`，第二行（<?php 后面）添加如下几行
 
 ``` php
 header('Access-Control-Allow-Origin: https://blog.virtualvmw.com:9043');
@@ -40,7 +40,7 @@ $uploaded_id = CHV\Image::uploadToWebsite($source,spirit);
 将`spirit`替换为图床中的用户
 
 ## 前端添加上传按钮(media button)
-将以下代码添加到WordPress正在使用的主题目录的`functions.php`中(不能直接在主题编辑器中添加，需要通过sftp方式或者其他直接修改文件才可以)
+将以下代码添加到 WordPress 正在使用的主题目录的`functions.php`中(不能直接在主题编辑器中添加，需要通过 sftp 方式或者其他直接修改文件才可以)
 
 ```php
 //添加图床上传按钮
@@ -103,7 +103,7 @@ jQuery('#up_to_chevereto').change(function() {
 }
 ```
 
-style里的样式可以根据自己偏好自定义
+style 里的样式可以根据自己偏好自定义
 
-这里我的编辑器用的是WP Editor.md，界面不同但不影响上传按钮的使用
+这里我的编辑器用的是 WP Editor.md，界面不同但不影响上传按钮的使用
 ![29cc590dd171182f21d9772b635f8f64](/blog/images/2021/03/02/29cc590dd171182f21d9772b635f8f64.gif)

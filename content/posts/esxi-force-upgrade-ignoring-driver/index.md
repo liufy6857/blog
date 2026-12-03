@@ -8,7 +8,7 @@ params:
 aliases:
   - "/posts/esxi忽略驱动强制升级方法/"
 ---
-ESXi通过zip方式升级，提示依赖其他驱动程序，不能完成升级。
+ESXi 通过 zip 方式升级，提示依赖其他驱动程序，不能完成升级。
 又因为其他原因即不能升级，又不能卸载，升级提示有依赖。
 ```c
 [root@localhost:~] esxcli software vib  install -d "/vmfs/volumes/192.168.0.7/ESXi670-202011001.zip"
@@ -20,7 +20,7 @@ ESXi通过zip方式升级，提示依赖其他驱动程序，不能完成升级�
 [root@localhost:~]
 ```
 
-通过`-f`参数强制升级ESXi
+通过`-f`参数强制升级 ESXi
 ```c
 [root@localhost:~] esxcli software vib  install -d "/vmfs/volumes/192.168.0.7/ESXi670-202011001.zip" -f
 Installation Result

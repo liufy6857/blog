@@ -9,7 +9,7 @@ params:
 aliases:
   - "/posts/查看nbu得air复制以及取消/"
 ---
-查看NBU当前的air复制，或者air复制失败后取消一直尝试air复制
+查看 NBU 当前的 air 复制，或者 air 复制失败后取消一直尝试 air 复制
 ```bash
 -bash-4.2# nbstlutil stlilist -image_incomplete  #查看命令
 

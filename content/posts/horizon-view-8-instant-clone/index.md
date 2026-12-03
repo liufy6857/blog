@@ -19,16 +19,16 @@ aliases:
 ![](/blog/images/2021/12/22/AgamS5.webp)
 ## 创建父虚拟机并安装 Agent
 
-在VCSA模板中，通过Win10和Win7克隆新的虚拟机
+在 VCSA 模板中，通过 Win10 和 Win7 克隆新的虚拟机
 ![](/blog/images/2021/12/22/92kktH.webp)
-打开克隆好的Win10虚拟机，安装horizon view angent X64位8.0版
+打开克隆好的 Win10 虚拟机，安装 horizon view angent X64 位 8.0 版
 ![](/blog/images/2021/12/22/QeDjUa.webp)
 接受协议
 ![](/blog/images/2021/12/22/iEYoEe.webp)
 IPV4
 ![](/blog/images/2021/12/22/iWP2FS.webp)
-安装USB重定向，客户端驱动器重定向根据自己实际情况选择是否安装（如果安装，在使用vmware horizon view client访问虚拟桌面时，物理主机上的硬盘分区会映射到虚拟桌面中，）
-instant clone 为即时克隆，composer agent为链接克隆时需要安装的， 两者不能同时安装，这个虚拟机作为即时克隆模板机，只需安装instant clone，其它选项根据实际需要选择，
+安装 USB 重定向，客户端驱动器重定向根据自己实际情况选择是否安装（如果安装，在使用 vmware horizon view client 访问虚拟桌面时，物理主机上的硬盘分区会映射到虚拟桌面中，）
+instant clone 为即时克隆，composer agent 为链接克隆时需要安装的， 两者不能同时安装，这个虚拟机作为即时克隆模板机，只需安装 instant clone，其它选项根据实际需要选择，
 ![](/blog/images/2021/12/22/oFfdcn.webp)
 保持默认
 ![](/blog/images/2021/12/22/TxMUbf.webp)
@@ -37,8 +37,8 @@ instant clone 为即时克隆，composer agent为链接克隆时需要安装的�
 ![](/blog/images/2021/12/22/FP0Oby.webp)
 ![](/blog/images/2021/12/22/mzzk7p.webp)
 ![](/blog/images/2021/12/22/KKfjDr.webp)
-重启服务器后，登陆Win10看一下，没有问题的话，运行ipconfig /relese释放掉IP地址后，直接关机
-即时克隆和链接克隆模板虚拟机是不需要加域和修改IP地址的，
+重启服务器后，登陆 Win10 看一下，没有问题的话，运行 ipconfig /relese 释放掉 IP 地址后，直接关机
+即时克隆和链接克隆模板虚拟机是不需要加域和修改 IP 地址的，
 即时克隆时虚拟机是不需要开机的
 ## 制作父虚拟机快照
 
@@ -53,7 +53,7 @@ instant clone 为即时克隆，composer agent为链接克隆时需要安装的�
 ![](/blog/images/2021/12/22/m6miHO.webp)
 选择自动桌面池
 ![](/blog/images/2021/12/22/XITtml.webp)
-因为链接克隆会在8.1版本中取消掉，所以会有提示，
+因为链接克隆会在 8.1 版本中取消掉，所以会有提示，
 ![](/blog/images/2021/12/22/MA66NE.webp)
 浮动和专用的区别，
 浮动指的是某个账号在登陆到虚拟桌面后，当前桌面会一直由他使用，但如果他从此桌面注销账号、或者重启关机后，则该桌面会自动在分配给下一个登陆的账号使用。
@@ -62,14 +62,14 @@ instant clone 为即时克隆，composer agent为链接克隆时需要安装的�
 但浮动和专用在即时克隆桌面池中是没有什么区别的，因为在即时克隆中，注销和重启或者关机后，虚拟机都会再重新生成一个全新的桌面，
 所以此处直接选择浮动
 ![](/blog/images/2021/12/22/rUaoNo.webp)
-因为本环境没有VSAN，所以直接点下一步
+因为本环境没有 VSAN，所以直接点下一步
 ![](/blog/images/2021/12/22/2zMYOP.webp)
-输入ID和显示名称
+输入 ID 和显示名称
 ![](/blog/images/2021/12/22/1bP5yE.webp)
 按命名模式输入命名规则
 ![](/blog/images/2021/12/22/wqtvdQ.webp)
 克隆时会自动在后面加上数字
-先克隆2台虚拟机，点下一步
+先克隆 2 台虚拟机，点下一步
 ![](/blog/images/2021/12/22/qPyvQv.webp)
 选定父虚拟机，快照、文件夹位置、群集、资源池、数据存储，点下一步
 ![](/blog/images/2021/12/22/PpaXcR.webp)
@@ -82,36 +82,36 @@ instant clone 为即时克隆，composer agent为链接克隆时需要安装的�
 ![](/blog/images/2021/12/22/Y0qkyw.webp)
 检查下设置选项，如果没有问题勾选添加池后授权用户（也可以后期单独授权），并提交
 ![](/blog/images/2021/12/22/xihdNl.webp)
-添加test group组，点确定
+添加 test group 组，点确定
 ![](/blog/images/2021/12/22/HrRygZ.webp)
 点确定
 ![](/blog/images/2021/12/22/dSAFq8.webp)
-查看VCSA和桌面池信息中，发现正在置备虚拟机
+查看 VCSA 和桌面池信息中，发现正在置备虚拟机
 ![](/blog/images/2021/12/22/qmb8A7.webp)
 ![](/blog/images/2021/12/22/IlJ6V8.webp)
 等待一段时间后，发现虚拟机克隆完成
 ![](/blog/images/2021/12/22/vvaiqD.webp)
 ## 访问登录桌面
 
-通过网页或者vmware horizon view client访问
+通过网页或者 vmware horizon view client 访问
 ![](/blog/images/2021/12/22/6vHKUP.webp)
 可以下载客户端，本次直接使用网页登陆
 ![](/blog/images/2021/12/22/gLsL2S.webp)
-可以看到Win10即时克隆桌面池，直接点击登陆
+可以看到 Win10 即时克隆桌面池，直接点击登陆
 ![](/blog/images/2021/12/22/ZLYdPN.webp)
 正在登陆
 ![](/blog/images/2021/12/22/5UVa88.webp)
-登录进去后，查看电脑名和IP地址
+登录进去后，查看电脑名和 IP 地址
 ![](/blog/images/2021/12/22/OyG1xY.webp)
-查看后台会话中，发现user1已经登录到第一台Win10即时克隆虚拟机中
+查看后台会话中，发现 user1 已经登录到第一台 Win10 即时克隆虚拟机中
 ## 部署 Win7 即时克隆桌面池
 
-Win10即时克隆已完成，再次部署Win7即时克隆桌面池
-打开刚才克隆好的Win7虚拟机，初始化虚拟机，并安装agent客户端
+Win10 即时克隆已完成，再次部署 Win7 即时克隆桌面池
+打开刚才克隆好的 Win7 虚拟机，初始化虚拟机，并安装 agent 客户端
 ![](/blog/images/2021/12/22/SCZSfB.webp)
-Win7系统只能使用老版本的horizon view agent，这里选择使用7.7的agent
+Win7 系统只能使用老版本的 horizon view agent，这里选择使用 7.7 的 agent
 ![](/blog/images/2021/12/22/amWf0z.webp)
-其它安装与部署都与win10一样
+其它安装与部署都与 win10 一样
 ![](/blog/images/2021/12/22/ClhnmX.webp)
 制作快照并新建桌面池
 ![](/blog/images/2021/12/22/6SgGep.webp)

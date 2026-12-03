@@ -33,5 +33,5 @@ Execution aborted.
 ```
 
 
-需要删除locations文件。`rm f /etc/vmware-tools/locations`
+需要删除 locations 文件。`rm f /etc/vmware-tools/locations`
 再次重新安装 VMware Tools。

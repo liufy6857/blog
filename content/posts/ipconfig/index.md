@@ -351,7 +351,7 @@ TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
     - 换算：CentOS 貌似常按 1024 换算成 `GiB`，Ubuntu 貌似常按 1000 换算成 `GB`，参考 [`man 7 units`](https://man7.org/linux/man-pages/man7/units.7.html)
   - `errors`：出错的包数量
     - 单位：[sk_buff](http://vger.kernel.org/~davem/skb.html)
-    - 注意：此数值不等于后面 `dropped`、`overruns`、`frame` 字段的总和，原因见后面 [RX 和 TX](#rx和tx) 小节
+    - 注意：此数值不等于后面 `dropped`、`overruns`、`frame` 字段的总和，原因见后面 [RX 和 TX](#rx 和 tx) 小节
   - `dropped`：Linux 内核对应的 sk_buff 满了导致的丢包
     - 单位：[sk_buff](http://vger.kernel.org/~davem/skb.html)
     - 可能原因之一：Linux 系统内存不足，[导致从网卡拷贝数据到系统内存时丢包](https://plantegg.github.io/2019/05/08/%E5%B0%B1%E6%98%AF%E8%A6%81%E4%BD%A0%E6%87%82%E7%BD%91%E7%BB%9C--%E7%BD%91%E7%BB%9C%E5%8C%85%E7%9A%84%E6%B5%81%E8%BD%AC/#ifconfig-%E7%9B%91%E6%8E%A7%E6%8C%87%E6%A0%87)
@@ -359,13 +359,13 @@ TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
     - 单位：[sk_buff](http://vger.kernel.org/~davem/skb.html)
     - 可能原因之一：CPU 很忙无法及时处理网卡申请的中断
     - 对应 Linux Kernel 的 [rx_fifo_errors](https://github.com/giftnuss/net-tools/blob/9446c4dd69fe5bc1c1de403039b9565fca9e4273/lib/interface.c#L915-L917)
-    - 注意：详细见后面 [dropped 与 overruns 的区别](#dropped与overruns的区别) 小节
+    - 注意：详细见后面 [dropped 与 overruns 的区别](#dropped 与 overruns 的区别) 小节
   - `frame`：指第 2 层链路层的 `frame` 的 bit 数不能 [被 8 整除](https://www.veritas.com/support/en_US/article.100004082)，不符合帧的定义，的错误
     - 单位：[sk_buff](http://vger.kernel.org/~davem/skb.html)
     - 可能原因之一：网卡、交换机等硬件故障导致
     - 参考：[`include/uapi/linux/if_link.h`](https://github.com/torvalds/linux/blob/v5.8/include/uapi/linux/if_link.h#L25)：`__u32 rx_frame_errors; /* recv'd frame alignment error */`
     - 参考：[What's the difference between “errors:” “dropped:” “overruns:” and “frame:” fields in ifconfig RX packets output?](https://unix.stackexchange.com/a/184675/207518)
-- 详细：见后面 [RX 和 TX](#rx和tx) 小节
+- 详细：见后面 [RX 和 TX](#rx 和 tx) 小节
 
 ### 字段：`TX`
 
@@ -577,7 +577,7 @@ Every packet sent or received is handled using this data structure.
   - 全称：[Virtual Ethernet Device](https://man7.org/linux/man-pages/man4/veth.4.html)
   - 含义：通常指虚拟 Ethernet 网卡，常用于 [将从一个 network namespace 发出的数据包转发到另一个 namespace](https://blog.csdn.net/sld880311/article/details/77650937)。`veth` 总是成对出现，类似于一根网线的两端，且两端各有一个网卡。常见于装有 Docker 的 host。
   - [其他虚拟网卡类型列表，如 Bridge、XLAN、MACVLAN 等](https://developers.redhat.com/blog/2018/10/22/introduction-to-linux-interfaces-for-virtual-networking/)
-  - 与 Docker 的关系，见后面 [`veth`开头网卡与 Docker 的关系](#veth开头网卡与docker的关系) 小节
+  - 与 Docker 的关系，见后面 [`veth`开头网卡与 Docker 的关系](#veth 开头网卡与 docker 的关系) 小节
 - `br-e06065d96cd9`
   - `br-` 开头的网卡通常是 Docker 创建的虚拟网卡（如 `docker network create abc` 默认会创建一个 `bridge` 类型的网卡）
     - 验证确实是 `bridge` 类型：`ip -details link`

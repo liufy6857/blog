@@ -9,7 +9,7 @@ params:
 aliases:
   - "/posts/vmware-vsan版本和esxi版本对应关系/"
 ---
-参考KB[VMware vSAN 的内部版本号和版本 (2150753)](https://kb.vmware.com/s/article/2150753?lang=zh_cn "VMware vSAN 的内部版本号和版本 (2150753)")
+参考 KB[VMware vSAN 的内部版本号和版本 (2150753)](https://kb.vmware.com/s/article/2150753?lang=zh_cn "VMware vSAN 的内部版本号和版本 (2150753)")
 ![](img_001.webp)
 ![](img_002.webp)
 ![](img_003.webp)
@@ -19,4 +19,4 @@ aliases:
 ![](img_007.webp)
 ![](img_008.webp)
 ![](img_009.webp)
-![vSAN版本功能区别](img_010.webp)
+![vSAN 版本功能区别](img_010.webp)

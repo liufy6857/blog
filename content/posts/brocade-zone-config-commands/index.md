@@ -8,15 +8,15 @@ params:
 aliases:
   - "/posts/博科光纤交换机zone配置及常用命令/"
 ---
-1.依端口号划zone
-  创建zone
+1.依端口号划 zone
+  创建 zone
 ```c
 	交换机的端口号由“Domain ID和Port ID”组成，Domain ID代表交换机自身的ID号，缺省都为1，在级联情况下，两台交换机的Domain ID要区别开。Port ID代表交换机上的端口号，缺省从0开始。
 	zonecreate zone1,"1,0;1,1;1,4" 将交换机的0、1、4三个端口划到一个zone里面，并取名为“zone1”，端口号之间用分号隔开。
 	zonecreate zone2,"1,0;1,2;1,4"
 	zonecreate zone3,"1,0;1,3;1,4"
 ```
-  创建cfg
+  创建 cfg
 ```c
 	划好的zone必须加入cfg并激活才可生效。
 	cfgcreate cfg1,"zone1;zone2;zone3" 创建一个名为“cfg1”的cfg，并将zone1、zone2、zone3加入其中，zone名之间用分号隔开。
@@ -26,13 +26,13 @@ aliases:
 
 
 
-2.  依wwn号划zone
+2.  依 wwn 号划 zone
   创建别名
 ![](img_001.webp)
-  创建zone
+  创建 zone
  ![](img_002.webp)
 
- 创建cfg
+ 创建 cfg
 ```c
 cfgcreate cfg1,”DJ6000_RAC1;DJ6000_RAC2”
 cfgsave 保存

@@ -8,13 +8,13 @@ params:
 aliases:
   - "/posts/如何完全-root-访问nsx-v设备-manager和edge-和nsx-intelligence/"
 ---
-如果您曾经尝试对NSX-v管理设备或Edge进行故障排除，则可能会注意到控制的执行受到很大限制。这是因为在NSX-v中，即使在以admin身份登录的情况下，大多数情况下您通常只能使用esxcli进行限制。
+如果您曾经尝试对 NSX-v 管理设备或 Edge 进行故障排除，则可能会注意到控制的执行受到很大限制。这是因为在 NSX-v 中，即使在以 admin 身份登录的情况下，大多数情况下您通常只能使用 esxcli 进行限制。
 
     要超越此限制，您需要进入工程模式。
 
-但是，这对于Manager很简单，但是对于Edge则更加困难。
+但是，这对于 Manager 很简单，但是对于 Edge 则更加困难。
 
-    让我们看看如何进入两个系统的“root模式”。
+    让我们看看如何进入两个系统的“root 模式”。
 
 ## 预防
 
@@ -32,13 +32,13 @@ aliases:
 
 ```
 
-## 进入NSX-v Manager的工程模式
+## 进入 NSX-v Manager 的工程模式
 
-    **首次身份验证：从vSphere控制台或SSH客户端，使用您在安装时提供的管理员用户名和密码，或使用最新的凭据（如果自安装以来已更改）登录到NSX Manager。
+    **首次身份验证：从 vSphere 控制台或 SSH 客户端，使用您在安装时提供的管理员用户名和密码，或使用最新的凭据（如果自安装以来已更改）登录到 NSX Manager。
 
 然后，我们需要进行第二次身份验证。
 
-在NSX Manager CLI中，键入en或**
+在 NSX Manager CLI 中，键入 en 或**
 
 ```
 **enable**
@@ -50,15 +50,15 @@ aliases:
 
 将启用模式视为“根访问”的版本。
 
-    在经过双重身份验证的启用模式提示下，通过键入st eng 进入工程模式。
+    在经过双重身份验证的启用模式提示下，通过键入 st eng 进入工程模式。
 
-    注意**：从适用于vSphere 6.3.2的NSX开始，您现在必须确认以下警告：
+    注意**：从适用于 vSphere 6.3.2 的 NSX 开始，您现在必须确认以下警告：
 
-    *root模式：NSX Manager授权系统管理员正在请求一个Shell，该Shell能够执行较低级别的Unix命令/诊断并更改设备。VMware要求您仅与支持电话一起这样做，以防止破坏您的虚拟基础架构。在继续操作之前，请输入Shell诊断字符串。键入Exit返回到NSX Shell。输入y继续：y*
+    *root 模式：NSX Manager 授权系统管理员正在请求一个 Shell，该 Shell 能够执行较低级别的 Unix 命令/诊断并更改设备。VMware 要求您仅与支持电话一起这样做，以防止破坏您的虚拟基础架构。在继续操作之前，请输入 Shell 诊断字符串。键入 Exit 返回到 NSX Shell。输入 y 继续：y*
 
 *密码：*
 
-    要继续，请输入Y
+    要继续，请输入 Y
 
     然后输入密码：
 
@@ -78,15 +78,15 @@ debug engineeringmode enable
 
     边缘通常需要哪个。
 
-    输入密码后，您应进入工程模式并显示bash提示。
+    输入密码后，您应进入工程模式并显示 bash 提示。
 
-## 为NSX-v Edge进入工程模式
+## 为 NSX-v Edge 进入工程模式
 
-**因此，除了一件事情外，Edge中的工程模式的过程几乎完全相同。需要为“启用”模式输入的密码是不同的。
+**因此，除了一件事情外，Edge 中的工程模式的过程几乎完全相同。需要为“启用”模式输入的密码是不同的。
 
-    您的环境中的Edge很可能没有标准密码或您在部署期间输入的密码。要获取Edge的密码，我们首先需要做一件事。我们将通过在管理边缘的NSX Manager中执行命令来查找密码。为此，您需要在NSX Manager处于工程模式下
+    您的环境中的 Edge 很可能没有标准密码或您在部署期间输入的密码。要获取 Edge 的密码，我们首先需要做一件事。我们将通过在管理边缘的 NSX Manager 中执行命令来查找密码。为此，您需要在 NSX Manager 处于工程模式下
 
-    在此示例中，我想获取ID为“ edge-5”的Edge的密码。您可以在vSphere Client中的“ NSX Edge”选项卡/视图中找到它。
+    在此示例中，我想获取 ID 为“ edge-5”的 Edge 的密码。您可以在 vSphere Client 中的“ NSX Edge”选项卡/视图中找到它。
 
     获取命令类型
 
@@ -135,9 +135,9 @@ debug engineeringmode enable
 
 ```
 
-## 进入NSX Intelligence的工程模式
+## 进入 NSX Intelligence 的工程模式
 
-    进入NSX Intelligence的工程模式非常简单。
+    进入 NSX Intelligence 的工程模式非常简单。
 
 您只需以管理员身份登录并输入
 
@@ -145,7 +145,7 @@ debug engineeringmode enable
 st eng
 ```
 
-    然后，您将在部署期间放弃根密码，该密码很可能与admin相同，因为如果您选择了该密码（在部署期间），则可以保持相同。
+    然后，您将在部署期间放弃根密码，该密码很可能与 admin 相同，因为如果您选择了该密码（在部署期间），则可以保持相同。
 
     之后，您将登录。
 

@@ -12,13 +12,13 @@ aliases:
 重置 vCSA root 密码非常简单。请注意，您需要事先使用 vCSA 为您的 VM 制作快照或备份。请不要忽略这一步！如果出现问题，您将始终拥有 VM 的副本。
 1. 备份后重启 vCSA VM。
 ![](img_001.webp)
-2. 操作系统启动后按E以打开 GNU GRUB 菜单。
-3. 在以“ linux”/”$photon_linux”开头的行中键入以下命令（它跟在setparams 'Photon' one 之后）
+2. 操作系统启动后按 E 以打开 GNU GRUB 菜单。
+3. 在以“ linux”/”$photon_linux”开头的行中键入以下命令（它跟在 setparams 'Photon' one 之后）
 `rw init=/bin/bash`
 ![](img_002.webp)
 4. 按 F10 继续加载 Photon OS。
 ![](img_003.webp)
-5. 然后，键入passwd设置新密码。
+5. 然后，键入 passwd 设置新密码。
 6. 输入两次新的 root 密码。
 7. 使用以下命令卸载操作系统：
 `umount /`

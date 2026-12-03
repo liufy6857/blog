@@ -8,21 +8,21 @@ params:
 aliases:
   - "/posts/nsx-t东西向路由/"
 ---
-本文来简要介绍一下两个逻辑交换机之间通过Tire1逻辑路由器通信的东西向路径.
+本文来简要介绍一下两个逻辑交换机之间通过 Tire1 逻辑路由器通信的东西向路径.
 
 ## 实验拓扑
 
 实验拓扑如图:
 ![](img_001.webp)
-虚拟机t1的IP为:6.6.100.11, t2的IP为:6.6.200.12.
+虚拟机 t1 的 IP 为:6.6.100.11, t2 的 IP 为:6.6.200.12.
 
 ## 查看逻辑交换机与 VNI
 
-N-VDS或者DVS上的端口以Geneve的VNI互相隔离, 因而一个Geneve VNI就决定了一个逻辑交换机/分段. 我的环境的两个逻辑交换机的Geneve VNI如图:
+N-VDS 或者 DVS 上的端口以 Geneve 的 VNI 互相隔离, 因而一个 Geneve VNI 就决定了一个逻辑交换机/分段. 我的环境的两个逻辑交换机的 Geneve VNI 如图:
 ![](img_002.webp)
-可以看到ls-geneve-100的VNI为65537, ls-geneve-200的VNI为65536.
+可以看到 ls-geneve-100 的 VNI 为 65537, ls-geneve-200 的 VNI 为 65536.
 
-使用命令net-vdl2 -l查看VNI:
+使用命令 net-vdl2 -l 查看 VNI:
 ```c
 [root@esxi-01:~] net-vdl2 -l
 Global States:
@@ -86,7 +86,7 @@ NSX VDS:	DSwitch
 ```
 ## 查看 DVS 端口与逻辑路由器
 
-在ESXi01上查看DVS的端口信息:
+在 ESXi01 上查看 DVS 的端口信息:
 ```c
 [root@esxi-01:~] nsxdp-cli vswitch instance list
 DvsPortset-1 (DSwitch)           50 02 70 16 c2 cd 74 37-fb a6 ff 0b 1b cd 0e ee
@@ -105,11 +105,11 @@ Total Ports:2560 Available:2540
   t1.eth0                        67108910        e25a8fa7-0c21-4dae-b252-6d22ef33c1c5 00:50:56:82:70:f0    vmnic1
   t3.eth0                        67108917        c932ef38-c49f-4e28-8672-6ca34db2b38c 00:50:56:82:a0:05    vmnic1
 ```
-可以看到, 所有的逻辑交换机端口都接在同一个虚拟交换机上. 逻辑路由器(Logical Router)由SR: Service Router和DR: Distributed Router构成。DR分布在相应传输区域的传输节点上，SR则部署在Edge节点中。上边交换机端口vdrPort是ESXi主机上DR实例接到虚拟交换机的端口, 它可以理解为是trunk端口. 所有逻辑交换机的广播域流量都可以从它通过.
+可以看到, 所有的逻辑交换机端口都接在同一个虚拟交换机上. 逻辑路由器(Logical Router)由 SR: Service Router 和 DR: Distributed Router 构成。DR 分布在相应传输区域的传输节点上，SR 则部署在 Edge 节点中。上边交换机端口 vdrPort 是 ESXi 主机上 DR 实例接到虚拟交换机的端口, 它可以理解为是 trunk 端口. 所有逻辑交换机的广播域流量都可以从它通过.
 
-需要注意的vdrPort的MAC地址在所有传输节点上都是相同的, 默认为02:50:56:56:44:52.
+需要注意的 vdrPort 的 MAC 地址在所有传输节点上都是相同的, 默认为 02:50:56:56:44:52.
 
-在ESXi-01主机上查看DR:
+在 ESXi-01 主机上查看 DR:
 ```c
 [root@esxi-01:~] nsxcli -c get logical-routers
 Tue Nov 22 2022 UTC 03:53:42.083
@@ -121,7 +121,7 @@ Tue Nov 22 2022 UTC 03:53:42.083
 ```
 ## 查看 DR 接口
 
-接着查看DR的接口信息:
+接着查看 DR 的接口信息:
 ```c
 [root@esxi-01:~] nsxcli -c get logical-router 98334210-1ec6-4176-a718-581908b718c5 interfaces
 Tue Nov 22 2022 UTC 03:57:19.784
@@ -160,17 +160,17 @@ DAD-mode                 : ['LOOSE']
 RA-mode                  : ['UNKNOWN']
 
 ```
-可以看到6.6.100.1和6.6.200.1两个接口的MAC地址都为:02:50:56:56:44:52.
+可以看到 6.6.100.1 和 6.6.200.1 两个接口的 MAC 地址都为:02:50:56:56:44:52.
 
 ## 东西向数据包路径分析
 
-现在我们来看6.6.100.11到6.6.200.12的网络路径.
+现在我们来看 6.6.100.11 到 6.6.200.12 的网络路径.
 
-在t1上清空ARP信息, 然后ping虚拟机t2. 因为目标IP6.6.200.12不在相同子网内, 会先发送ARP请求来确认网关6.6.100.1的MAC地址.
+在 t1 上清空 ARP 信息, 然后 ping 虚拟机 t2. 因为目标 IP6.6.200.12 不在相同子网内, 会先发送 ARP 请求来确认网关 6.6.100.1 的 MAC 地址.
 
-我们在t1.eth0, vdrPort和uplink上进行抓包.
+我们在 t1.eth0, vdrPort 和 uplink 上进行抓包.
 
-只有在t1.eth0端口上抓到ARP请求:
+只有在 t1.eth0 端口上抓到 ARP 请求:
 ```c
 [root@esxi-01:~] pktcap-uw --switchport 67108910 --dir 2 -o - | tcpdump-uw -ner -
 The switch port id is 0x0400002e.
@@ -184,31 +184,31 @@ pktcap: Vsock connection from port 1096 cid 2.
 11:45:24.879494 00:50:56:82:70:f0 > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 60: Request who-has 6.6.100.1 tell 6.6.100.11, length 46
 11:45:24.879541 02:50:56:56:44:52 > 00:50:56:82:70:f0, ethertype ARP (0x0806), length 60: Reply 6.6.100.1 is-at 02:50:56:56:44:52, length 46
 ```
-猜测虚拟交换机层面对虚拟子网网关实现了ARP代答, 这样发送向网关的流量导向本机的vdrPort, 尽管各个ESXi主机上的vdrPort的MAC地址都相同也不会冲突, 因为这样的ARP请求不会送到其他ESXi主机上.
+猜测虚拟交换机层面对虚拟子网网关实现了 ARP 代答, 这样发送向网关的流量导向本机的 vdrPort, 尽管各个 ESXi 主机上的 vdrPort 的 MAC 地址都相同也不会冲突, 因为这样的 ARP 请求不会送到其他 ESXi 主机上.
 
-接下来, 在虚拟机t1上长ping t2, 我们分别在ESXi-01和ESXi-02的vdrPort上抓包.
+接下来, 在虚拟机 t1 上长 ping t2, 我们分别在 ESXi-01 和 ESXi-02 的 vdrPort 上抓包.
 
-在发送方t1所在ESXi-01上的vdrPort, 可以看到两个request包, 但没有reply包:
+在发送方 t1 所在 ESXi-01 上的 vdrPort, 可以看到两个 request 包, 但没有 reply 包:
 ```c
 12:17:25.381567 00:50:56:82:70:f0 > 02:50:56:56:44:52, ethertype IPv4 (0x0800), length 98: 6.6.100.11 > 6.6.200.12: ICMP echo request, id 9652, seq 11, length 64
 12:17:25.381593 02:50:56:56:44:52 > 00:50:56:82:a6:ae, ethertype IPv4 (0x0800), length 98: 6.6.100.11 > 6.6.200.12: ICMP echo request, id 9652, seq 11, length 64
 12:17:26.382613 00:50:56:82:70:f0 > 02:50:56:56:44:52, ethertype IPv4 (0x0800), length 98: 6.6.100.11 > 6.6.200.12: ICMP echo request, id 9652, seq 12, length 64
 12:17:26.382645 02:50:56:56:44:52 > 00:50:56:82:a6:ae, ethertype IPv4 (0x0800), length 98: 6.6.100.11 > 6.6.200.12: ICMP echo request, id 9652, seq 12, length 64
 ```
-而在虚拟机t2所在的ESXi-02上的vdrPort, 只有reply包:
+而在虚拟机 t2 所在的 ESXi-02 上的 vdrPort, 只有 reply 包:
 ```c
 12:17:25.588603 00:50:56:82:a6:ae > 02:50:56:56:44:52, ethertype IPv4 (0x0800), length 98: 6.6.200.12 > 6.6.100.11: ICMP echo reply, id 9652, seq 11, length 64
 12:17:25.588627 02:50:56:56:44:52 > 00:50:56:82:70:f0, ethertype IPv4 (0x0800), length 98: 6.6.200.12 > 6.6.100.11: ICMP echo reply, id 9652, seq 11, length 64
 12:17:26.590845 00:50:56:82:a6:ae > 02:50:56:56:44:52, ethertype IPv4 (0x0800), length 98: 6.6.200.12 > 6.6.100.11: ICMP echo reply, id 9652, seq 12, length 64
 12:17:26.590873 02:50:56:56:44:52 > 00:50:56:82:70:f0, ethertype IPv4 (0x0800), length 98: 6.6.200.12 > 6.6.100.11: ICMP echo reply, id 9652, seq 12, length 64
 ```
-因而数据包的路由是在数据包发送方主机上的DR实例来实现, 数据包到达目标主机后, 直接解封装送到目标虚拟机.
+因而数据包的路由是在数据包发送方主机上的 DR 实例来实现, 数据包到达目标主机后, 直接解封装送到目标虚拟机.
 
 整体路径如图:
 ![](img_003.webp)
 ## vdrPort MAC 与物理网络
 
-所有ESXi主机上的vdrPort的MAC地址都一致, 且vdrport上可以接收到uplink所连接物理网络的数据包. 一般情况下该MAC地址并不会暴露到物理网络中, 但当虚拟交换机上的某uplink接口down掉, 启用standby uplink时, ESXi会广播发送Reverse ARP向物理交换机宣告这些MAC在该端口下, 这种情况下会导致vdrPort的MAC地址暴露到物理网络, 如:
+所有 ESXi 主机上的 vdrPort 的 MAC 地址都一致, 且 vdrport 上可以接收到 uplink 所连接物理网络的数据包. 一般情况下该 MAC 地址并不会暴露到物理网络中, 但当虚拟交换机上的某 uplink 接口 down 掉, 启用 standby uplink 时, ESXi 会广播发送 Reverse ARP 向物理交换机宣告这些 MAC 在该端口下, 这种情况下会导致 vdrPort 的 MAC 地址暴露到物理网络, 如:
 ```c
 14:53:52.919368 00:50:56:6c:e2:6a > ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 00:50:56:6c:e2:6a tell 00:50:56:6c:e2:6a, length 46
 14:53:52.919379 02:50:56:56:44:52 > ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 02:50:56:56:44:52 tell 02:50:56:56:44:52, length 46
@@ -217,7 +217,7 @@ pktcap: Vsock connection from port 1096 cid 2.
 14:53:52.919406 00:50:56:53:71:23 > ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 00:50:56:53:71:23 tell 00:50:56:53:71:23, length 46
 14:53:52.919409 2c:f0:5d:1d:b0:41 > ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 2c:f0:5d:1d:b0:41 tell 2c:f0:5d:1d:b0:41, length 46
 ```
-当不同的uplink异常, 多台ESXi启用不同的uplink后, 该MAC会暴露在不同的物理交换机端口, 因而交换机可能会告警存在mac-address flapping.
+当不同的 uplink 异常, 多台 ESXi 启用不同的 uplink 后, 该 MAC 会暴露在不同的物理交换机端口, 因而交换机可能会告警存在 mac-address flapping.
 
 ## 参考
 

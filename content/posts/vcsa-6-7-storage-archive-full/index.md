@@ -9,10 +9,10 @@ params:
 aliases:
   - "/posts/vcsa-6-7-storage-archive空间使用100/"
 ---
-## VCSA 6.7 /storage/archive空间使用100%
+## VCSA 6.7 /storage/archive 空间使用 100%
 
 ## 清理
-偶然返现VCSA 6.7的 /storage/archive空间使用100%，想着给清理一下。
+偶然返现 VCSA 6.7 的 /storage/archive 空间使用 100%，想着给清理一下。
 ![](/blog/images/2021/11/23/RjD7if.webp)
 ```C
 root@vcenter [ ~ ]# df -h
@@ -37,7 +37,7 @@ tmpfs                                      16G  1.9M   16G   1% /tmp
 ```
 清理命令：
 
-`find * -mtime +30 -exec rm {} \;`    // 查找创建时间大于30天的所有文件，并删除。
+`find * -mtime +30 -exec rm {} \;`    // 查找创建时间大于 30 天的所有文件，并删除。
 ```c
 root@vcenter [ /storage/archive/vpostgres ]# find * -mtime +30 -exec rm {} \;
 root@vcenter [ /storage/archive/vpostgres ]# df -h
@@ -60,9 +60,9 @@ tmpfs                                      16G  1.9M   16G   1% /tmp
 /dev/mapper/archive_vg-archive             99G   60G   34G  64% /storage/archive
 /dev/mapper/seat_vg-seat                  1.4T  5.5G  1.3T   1% /storage/seat
 ```
-适用于VCSA6.7和7.0版本，其他版本没有测试
+适用于 VCSA6.7 和 7.0 版本，其他版本没有测试
 ## 扩容
-SSH登录VC，使用lsblk命令确定磁盘分区信息
+SSH 登录 VC，使用 lsblk 命令确定磁盘分区信息
 ```C
 root@vcenter [ ~ ]# lsblk
 NAME                           MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
@@ -101,5 +101,5 @@ sdo                              8:224  0   25G  0 disk
 sdp                              8:240  0  100G  0 disk
 └─lifecycle_vg-lifecycle       254:12   0  100G  0 lvm  /storage/lifecycle
 ```
-在vSphere Client中为VC虚拟机调大已有磁盘空间[VCSA磁盘作用参考](/blog/posts/vcsa-6-vmdk-partition-list/)，然后SSH执行命令：
+在 vSphere Client 中为 VC 虚拟机调大已有磁盘空间[VCSA 磁盘作用参考](/blog/posts/vcsa-6-vmdk-partition-list/)，然后 SSH 执行命令：
 `/usr/lib/applmgmt/support/scripts/autogrow.sh`

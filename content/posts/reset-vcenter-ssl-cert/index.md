@@ -10,7 +10,7 @@ aliases:
   - "/posts/重置vcenter的ssl证书/"
 ---
 在 vCenter Appliance 中运行以下命令：
-验证vCenter证书
+验证 vCenter 证书
 在 vCenter Appliance 中运行以下命令：
 ```c
 for store in $(/usr/lib/vmware-vmafd/bin/vecs-cli store list | grep -v TRUSTED_ROOT_CRLS); do echo "[*] Store :" $store; /usr/lib/vmware-vmafd/bin/vecs-cli entry list --store $store --text | grep -ie "Alias" -ie "Not After";done;
@@ -26,7 +26,7 @@ $VCInstallHome = [System.Environment]::ExpandEnvironmentVariables("%VMWARE_CIS_H
 
 
 启动 vSphere 6.x Certificate Manager。
-对于vCenter Server 6.x Appliance:
+对于 vCenter Server 6.x Appliance:
 
 /usr/lib/vmware-vmca/bin/certificate-manager
 对于 Windows vCenter Server 6.x:
@@ -34,7 +34,7 @@ $VCInstallHome = [System.Environment]::ExpandEnvironmentVariables("%VMWARE_CIS_H
 C:\Program Files\VMware\vCenter Server\vmcad\certificate-manager
 选择选项 4（Regenerate a new VMCA Root Certificate and replace all certificates）
 
-> 也可以选择选项 8（Reset all Certificates）。 这两个选项执行相同的功能。(我一般会使用选项8)
+> 也可以选择选项 8（Reset all Certificates）。 这两个选项执行相同的功能。(我一般会使用选项 8)
 ![](img_002.webp)
 
 在系统提示时，提键入 administrator@vsphere.local 密码。

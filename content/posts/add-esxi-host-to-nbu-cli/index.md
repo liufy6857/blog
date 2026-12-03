@@ -8,7 +8,7 @@ params:
 aliases:
   - "/posts/命令行添加esxi主机到nbu控制台/"
 ---
-控制台添加ESXI主机提示凭据不正确
+控制台添加 ESXI 主机提示凭据不正确
 注意：
 
 如果媒体管理器设备守护进程正在运行，请使用 stopltid 命令停止它。

@@ -8,7 +8,7 @@ params:
 aliases:
   - "/posts/windows-dhcp备份还原命令/"
 ---
-DHCP服务器如果要更换，最简单的方法就是命令导入导出
+DHCP 服务器如果要更换，最简单的方法就是命令导入导出
 
 导出
 `netsh dhcp server export e:\dhcp.txt all`

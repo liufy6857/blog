@@ -10,7 +10,7 @@ aliases:
 ---
 ## 在 Windows Server 2019/2022 中配置 NTP 服务器
 
-在Windows Server 2019/2022上配置NTP服务器。Windows 时间服务使用网络时间协议 （NTP） 来帮助跨网络同步时间。NTP 是一种互联网时间协议，包括同步时钟所需的规则算法[Microsoft Docs](https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/how-the-windows-time-service-works)
+在 Windows Server 2019/2022 上配置 NTP 服务器。Windows 时间服务使用网络时间协议 （NTP） 来帮助跨网络同步时间。NTP 是一种互联网时间协议，包括同步时钟所需的规则算法[Microsoft Docs](https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/how-the-windows-time-service-works)
 ## 步骤 1：打开注册表编辑器
 单击服务器中的开始图标，然后搜索“运行”应用程序。从“运行”应用程序中，输入“注册表编辑器”并点击“输入”。这将启动我们的注册表编辑器，如下所示。
 ![](img_001.webp)
@@ -32,7 +32,7 @@ aliases:
 ![](img_005.webp)
 在那里，您将在右侧窗格中看到一个名为“AnnounceFlags”的文件，如上所示。您可以猜到，双击它。这将打开一个类似于步骤 3 中的小窗口。在“数值数据”下，将值从 a 更改为 5。
 ![](img_006.webp)
-从Microsoft开始，以下是所有可用公告标志的说明：
+从 Microsoft 开始，以下是所有可用公告标志的说明：
 
 条目控制是否将此计算机标记为可靠的时间服务器。除非计算机也被标记为时间服务器，否则不会将其标记为可靠计算机。
 
@@ -42,13 +42,13 @@ aliases:
 - 0x04 始终可靠的时间服务器
 - 0x08 自动可靠时间服务器
 域成员的默认值为 10。独立客户端和服务器的默认值为 10。
-## 步骤5：重新启动NtpServer
-通过点击Windows键并搜索服务来打开“服务”。打开后，查找“窗口时间”。右键单击它，然后单击“重新启动”
+## 步骤 5：重新启动 NtpServer
+通过点击 Windows 键并搜索服务来打开“服务”。打开后，查找“窗口时间”。右键单击它，然后单击“重新启动”
 ![](img_007.webp)
 ## 步骤 6：在防火墙中打开 UDP 端口 123
-为此，请按照如何在Windows服务器防火墙指南中打开端口进行操作。请记住，此端口是 UDP 而不是 TCP。
+为此，请按照如何在 Windows 服务器防火墙指南中打开端口进行操作。请记住，此端口是 UDP 而不是 TCP。
 ## 使用 PowerShell 在 Windows Server 上配置 NTP Server
-如果您是PowerShell人员，请以管理员身份打开Powershell并运行以下命令，您将很好。
+如果您是 PowerShell 人员，请以管理员身份打开 Powershell 并运行以下命令，您将很好。
 ### 启用 NtpServer
 ```powershell
 Set-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\w32time\TimeProviders\NtpServer" -Name "Enabled" -Value 1
