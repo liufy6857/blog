@@ -12,7 +12,7 @@ aliases:
 
  
 
-vSphere 套件
+## vSphere 套件
 vCenter Server（之前称为 VirtualCenter Server）：
 vCenter Server 日志文件的位置 (2075135)
 vCenter Inventory Service 日志文件的位置 (2097223)
@@ -45,7 +45,7 @@ vSphere Storage Appliance 日志文件的位置 (2096955)
 Site Recovery Manager:
 Site Recovery Manager 日志文件的位置 (2096778)
 
-vCloud Suite
+## vCloud Suite
 vCloud Director:
 vCloud Director 日志文件的位置 (2097060)
 Lab Manager 日志文件概述 (2096772)
@@ -61,7 +61,7 @@ vRealize Orchestrator:
 vRealize Orchestrator 日志文件的位置 (2096771)
  
 
-桌面计算
+## 桌面计算
 View 和 Horizon View：
 VMware View 日志文件的位置 (2088093)
  
@@ -69,14 +69,14 @@ Horizon Mirage（之前称为 Mirage）：
 VMware Horizon Mirage 日志文件的位置 (2097200)
  
 
-VMware Fusion:
+## VMware Fusion
 
 Collecting diagnostic information for VMware Fusion (1003894)
  
-VMware Player:
+## VMware Player
 
 Collecting diagnostic information for VMware Player and VMware Player Pro (2104004)
  
 
-VMware Workstation:
+## VMware Workstation
 为 VMware Workstation 收集诊断信息 (2096678)

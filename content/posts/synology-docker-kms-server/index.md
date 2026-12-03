@@ -9,14 +9,14 @@ params:
 aliases:
   - "/posts/群晖docker应用-搭建kms服务器/"
 ---
-Docker中下载kms-server镜像
+## Docker中下载kms-server镜像
 1. 打开Docker， 点击右侧的“注册表”，在右侧出现的搜索框中输入kms。
 ![](/blog/images/2021/11/15/jzbWmU.webp)
 2. 在搜索的结果中，选择一个评分比较多的镜像下载，双击或者点击左上方的“下载”按钮都会开始执行下载。
 ![](/blog/images/2021/11/15/J8uBCj.webp)
 3. 下载完成后，点击左侧的“映像”，就会看到刚下载好的镜像。我们的docker容器，便是通过镜像来创建的。
 ![](/blog/images/2021/11/15/VHMlb7.webp)
-创建kms-server容器
+## 创建kms-server容器
 下载好Docker镜像后，可以根据该镜像，创建不同的容器，实现“多开”功能。
 由于KMS服务器只需要一个就行，我们也就没必要创建多个容器，只需要一个就行。
 1. 双击下载好的kms-server镜像，或者单击后，点击上方的”启动“按钮。

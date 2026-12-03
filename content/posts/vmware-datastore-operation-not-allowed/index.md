@@ -9,11 +9,17 @@ params:
 aliases:
   - "/posts/解决vmware-在数据存储区的当前状态下不允许执行该操作/"
 ---
+## 问题现象
+
 在客户现场，我们在他们的VMware vSphere环境中安装了NetApp AFF A220。一个非常不错的全闪存阵列，具有大量的功能和性能。为了制作可靠的虚拟机快照，我们安装了虚拟存储控制台和NetApp Data Broker虚拟设备。但是在安装和配置之后，出现了一个奇怪的问题。
 在某些数据存储上创建虚拟机后，任务失败并显示错误"the operation is not allowed in the current state of the datastore"。在调查过程中，我注意到虽然几乎50％的可用空间仍然可用，但有关的数据存储已超量配置。显然，所有出色的NetApp存储效率功能（如重复数据删除，压缩和压缩）对于VMware来说都是至关重要的。
 当我在寻找解决方案时，我偶然发现了一篇[VMware KB文章](https://kb.vmware.com/s/article/2045801 "VMware KB文章")，该文章建议禁用vCenter中的NetApp组件。显然，禁用NetApp虚拟存储控制台和SnapCenter插件并不能解决问题。解决方案也不是完全删除它们。
 
+## 排查定位
+
 经过进一步调查，我发现数据存储区获得了一个额外的标志，称为`thin_prov_space_flag`。以下是进行自我检查的说明。
+
+## 解决办法
 
 首先启用对您的vCenter Appliance的SSH访问（如果尚未启用）：
 浏览至https：\\ <您的vcenter ip或主机名>：5480，使用登录root并启用SSH
@@ -97,6 +103,8 @@ xxxx-xx-xxTxx:16:50.306Z   Service vpxd state STOPPED
 Successfully started service vpxd
 root@&lt;vcenter server&gt; [ ~ ]#
 ```
+## 验证结果
+
 （可选）您可以在离开Postgress提示符之前检查该标志是否正确设置为零。` select id,thin_prov_space_flag from vpx_datastore;`
 ```shell
 VCDB=&gt; select id,thin_prov_space_flag from vpx_datastore;
@@ -117,4 +125,6 @@ VCDB=&gt; select id,thin_prov_space_flag from vpx_datastore;
 VCDB=&gt; \q
 root@&lt;vcenter server&gt; [ ~ ]#
 ```
+## 总结
+
 现在可以再次创建虚拟机。因此，请回到您的vCenter Server并开始配置。

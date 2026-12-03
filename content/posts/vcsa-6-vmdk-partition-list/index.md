@@ -8,6 +8,8 @@ params:
 aliases:
   - "/posts/vcenter-server-appliance-6-0-的-vmdk-列表-大小-挂载点和用途/"
 ---
+## VMDK 列表
+
 此表列出了 vCenter Server Appliance 6.0 中的 VMDK 及其相应组件。 
 
 **注意**：提供的大小从使用微型规格部署的 vCenter Server Appliance 生成。您的环境可能有所不同，具体取决于使用的大小。 

@@ -8,6 +8,8 @@ params:
 aliases:
   - "/posts/vmware-vcenter-converter-转换失败-error-code-2147754776-0x80042318/"
 ---
+## 问题现象
+
 vmware vcenter converter 转换失败，一般一开始不到1%就能收到这个错误，错误提示如下：
 
 ```Status: FAILED: Unable to create a VSS snapshot of the source volume(s). Error code:```
@@ -17,6 +19,8 @@ vmware vcenter converter 转换失败，一般一开始不到1%就能收到这�
 如果用的中文版，提示如下：
 
 ```失败: 无法为源卷创建 VSS 快照。错误代码: 2147754776 (0x80042318)```
+
+## 解决办法
 
 要解决此问题，请按以下步骤操作：
 

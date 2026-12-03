@@ -15,15 +15,15 @@ Telnet协议存在安全风险，推荐使用STelnet登录设备。登录设备�
 
 使用system-view命令从用户视图进入系统视图
 
-1、开户stelnet权限
+## 开户stelnet权限
 
 [HUAWEI]stelnet server enable
 
-2、创建本地密钥对
+## 创建本地密钥对
 
 [HUAWEI]rsa local-key-pair create
 
-3、创建ssh用户名为user
+## 创建ssh用户名为user
 
 [HUAWEI]ssh user user //创建用户
 
@@ -31,7 +31,7 @@ Telnet协议存在安全风险，推荐使用STelnet登录设备。登录设备�
 
 [HUAWEI]ssh user user service-type stelnet //服务类型为ssh
 
-4、进入aaa模式下配置用户
+## 进入aaa模式下配置用户
 
 [HUAWEI]aaa //进入aaa模式
 
@@ -41,7 +41,7 @@ Telnet协议存在安全风险，推荐使用STelnet登录设备。登录设备�
 
 [HUAWEI-aaa]local-user user service-type ssh //允许用户ssh访问权限
 
-5、配置vty界面支持的登录协议
+## 配置vty界面支持的登录协议
 
 [HUAWEI]user-interface vty 0 4
 
@@ -49,4 +49,4 @@ Telnet协议存在安全风险，推荐使用STelnet登录设备。登录设备�
 
 [HUAWEI-ui-vty0-4]protocol inbound ssh //登录协议为ssh登入
 
-6、quit命令退至用户视图，save命令保存。
+## quit命令退至用户视图，save命令保存

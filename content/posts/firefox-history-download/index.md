@@ -8,6 +8,8 @@ params:
 aliases:
   - "/posts/火狐浏览器firefox历史版本官方下载地址/"
 ---
+## 官方下载地址
+
 火狐浏览器Firefox历史版本官方下载地址：
 
 https://ftp.mozilla.org/pub/firefox/releases/
@@ -15,6 +17,8 @@ https://ftp.mozilla.org/pub/firefox/releases/
 或者通过如下链接下载：
 
 https://download.mozilla.org/?product=firefox-17.0&os=linux&lang=zh-CN
+
+## 参数说明
 
 product参数为火狐版本号：firefox-17.0为17.0版本，firefox-32.0为32.0版本。
 

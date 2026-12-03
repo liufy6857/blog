@@ -10,12 +10,16 @@ aliases:
   - "/posts/超级好用的装机神器-ventoy/"
 ---
 ![Ventoy](/blog/images/2021/08/31/screen_uefi.webp)
+## 简介
+
 简单来说，Ventoy是一个制作可启动U盘的开源工具。
 有了Ventoy你就无需反复地格式化U盘，你只需要把 ISO/WIM/IMG/VHD(x)/EFI 等类型的文件拷贝到U盘里面就可以启动了，无需其他操作。
 你可以一次性拷贝很多个不同类型的镜像文件，Ventoy 会在启动时显示一个菜单来供你进行选择 (参见 截图)。
 Ventoy 安装之后，同一个U盘可以同时支持 x86 Legacy BIOS、IA32 UEFI、x86_64 UEFI、ARM64 UEFI 和 MIPS64EL UEFI 模式。
 Ventoy 支持大部分常见类型的操作系统 （Windows/WinPE/Linux/Unix/VMware/Xen ...）
 目前已经测试了各类超过 730+ 个镜像文件。 支持 distrowatch.com 网站上收录的 90%+ 的操作系统。
+
+## 功能特性
 
 - 100% 开源 (许可证)
 - 使用简单 (使用说明)

@@ -13,7 +13,7 @@ aliases:
 
 vSphere与Tanzu的网络图
 ![](img_002.webp)
-需要先获取到Supervisor Control Plane VMs的Root密码
+## 需要先获取到Supervisor Control Plane VMs的Root密码
 ssh到vCenter服务器
 ```c
 root@vcenter [ ~ ]# /usr/lib/vmware-wcp/decryptK8Pwd.py
@@ -44,13 +44,13 @@ Check the expiry date of the TLS certificate for TKG plugin:
 
 通过上边在vCenter数据库中获取到的IP和密码SSH到Control Plane VMs
 
-检查证书的有效期间：
+## 检查证书的有效期间
 ```c
 # kubectl get secret -n vmware-system-tkg tkgs-plugin-tls-secret -o jsonpath=&#039;{.data.tls\.crt}&#039; |base64 -d |openssl x509 -noout -text |grep After
             Not After : Dec 20 11:12:12 2022 GMT &lt;---- expired
 ```
 
-重新生成证书
+## 重新生成证书
 1- Access the supervisor cluster as instructed above.
 2- Go to the directory in which TKGs plugin deployment is stored:
 ```c

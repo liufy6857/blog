@@ -8,7 +8,11 @@ params:
 aliases:
   - "/posts/vmware-vsphere平台端口镜像/"
 ---
+## 端口镜像概述
+
 端口镜像是物理交换机上的一种特性，用于将交换机上某一端口的流量发送至其他目的地。镜像的流量通常可以用于网络调试、性能监测、安全防护等方面。
+
+## 端口镜像的三种形式
 
 Cisco将端口镜像分为三种形式:
 
@@ -16,9 +20,13 @@ Cisco将端口镜像分为三种形式:
 - RSPAN(Remote SPAN): 这种形式扩展了SPAN方式，允许镜像流量经过多个二层网络设备。RSPAN将流量镜像至特定VLAN，流经的交换机需要允许该VLAN通过，流量到达目标交换机时镜像至目的端口。
 - ERSPAN(Encapsulated RSPAN): ERSPAN允许将流量镜像至三层网络设备。ERSPAN将原始流量封装到GRE(Generic Routing Encapsulation)中经由3层网络发送至目标设备。
 
+## VDS 分布式端口镜像
+
 VMware vSphere的VDS(Virtual Distributed Switch)也能够支持这些特性。VMware VDS有5种可用的端口镜像选项, 如图:
 ![](img_001.webp)
 分布式端口镜像对应SPAN, 它将流量从一个端口镜像到同一分布式交换机的另一端口，两个端口还必须位于同一个宿主机上。
+
+## 分布式端口镜像实验
 
 下面我们具体实验来说明，实验环境如图:
 ![](img_002.webp)
@@ -32,6 +40,8 @@ VMware vSphere的VDS(Virtual Distributed Switch)也能够支持这些特性。VM
 ![](img_005.webp)
 此时结果如图, 点击完成:
 ![](img_006.webp)
+## 验证镜像结果
+
 我们在t2上使用tcpdump抓包, 在t1上执行PING操作。
 
 在t1上执行PING操作:
@@ -57,7 +67,11 @@ listening on ens160, link-type EN10MB (Ethernet), capture size 262144 bytes
 ```
 可以看到t2上完整拿到了t1的流量。
 
+## 远程镜像 RSPAN
+
 远程镜像源和远程镜像目的两个选项对应RSPAN。当源端口和目的端口位于不同的分布式交换机或者ESXi宿主机上时，可以使用这两个选项。远程镜像源选项将源端口的流量以特定VLAN封装发送到指定的上行链路上，远程镜像目的选项再将特定VLAN的数据镜像到目的端口。这两个选项本身还涉及物理交换机配置VLAN，不再具体说明。
+
+## 已封装远程镜像 ERSPAN
 
 已封装远程镜像(L3)源对应ERSPAN, 可以将源端口流量通过三层网络发送到指定的目的设备。
 

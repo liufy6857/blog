@@ -10,9 +10,13 @@ aliases:
 ---
 本文来简要介绍一下两个逻辑交换机之间通过Tire1逻辑路由器通信的东西向路径.
 
+## 实验拓扑
+
 实验拓扑如图:
 ![](img_001.webp)
 虚拟机t1的IP为:6.6.100.11, t2的IP为:6.6.200.12.
+
+## 查看逻辑交换机与 VNI
 
 N-VDS或者DVS上的端口以Geneve的VNI互相隔离, 因而一个Geneve VNI就决定了一个逻辑交换机/分段. 我的环境的两个逻辑交换机的Geneve VNI如图:
 ![](img_002.webp)
@@ -80,6 +84,8 @@ NSX VDS:	DSwitch
 		Routing DomainID:	00000000-0000-0000-0000-000000000000
 		Routing DomainID:	98334210-1ec6-4176-a718-581908b718c5
 ```
+## 查看 DVS 端口与逻辑路由器
+
 在ESXi01上查看DVS的端口信息:
 ```c
 [root@esxi-01:~] nsxdp-cli vswitch instance list
@@ -113,6 +119,8 @@ Tue Nov 22 2022 UTC 03:53:42.083
  98334210-1ec6-4176-a718-581908b718c5     2         2          50000              3
 
 ```
+## 查看 DR 接口
+
 接着查看DR的接口信息:
 ```c
 [root@esxi-01:~] nsxcli -c get logical-router 98334210-1ec6-4176-a718-581908b718c5 interfaces
@@ -153,6 +161,8 @@ RA-mode                  : [&#039;UNKNOWN&#039;]
 
 ```
 可以看到6.6.100.1和6.6.200.1两个接口的MAC地址都为:02:50:56:56:44:52.
+
+## 东西向数据包路径分析
 
 现在我们来看6.6.100.11到6.6.200.12的网络路径.
 
@@ -196,6 +206,8 @@ pktcap: Vsock connection from port 1096 cid 2.
 
 整体路径如图:
 ![](img_003.webp)
+## vdrPort MAC 与物理网络
+
 所有ESXi主机上的vdrPort的MAC地址都一致, 且vdrport上可以接收到uplink所连接物理网络的数据包. 一般情况下该MAC地址并不会暴露到物理网络中, 但当虚拟交换机上的某uplink接口down掉, 启用standby uplink时, ESXi会广播发送Reverse ARP向物理交换机宣告这些MAC在该端口下, 这种情况下会导致vdrPort的MAC地址暴露到物理网络, 如:
 ```c
 14:53:52.919368 00:50:56:6c:e2:6a &gt; ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 00:50:56:6c:e2:6a tell 00:50:56:6c:e2:6a, length 46
@@ -207,7 +219,7 @@ pktcap: Vsock connection from port 1096 cid 2.
 ```
 当不同的uplink异常, 多台ESXi启用不同的uplink后, 该MAC会暴露在不同的物理交换机端口, 因而交换机可能会告警存在mac-address flapping.
 
-参考:
+## 参考
 
 - https://www.dclessons.com/virtual-physical-network-connectivity
 - https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.2/migration/GUID-538774C2-DE66-4F24-B9B7-537CA2FA87E9.html

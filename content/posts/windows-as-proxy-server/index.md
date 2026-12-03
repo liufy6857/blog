@@ -11,7 +11,7 @@ aliases:
 ---
 在现实情景中，我们仅有一台windows 主机可以上网（在公司的生产环境、测试环境、各种其他场景下，由于各种安全策略或者上网限制，其他服务器均无法上网。但是我们在测试、生产中，可能需要其他服务器联网获取更新包、插件包、安装包、策略文件等。这就要求我们通过一台可以上网的机器作为代理进行中转。
 ![](img_001.webp)
-CCproxy 代理软件
+## CCproxy 代理软件
 CCproxy 可以很简答地把一台windows server 变成代理服务器，并且提供多样的功能。
 [官方下载地址](https://www.youngzsoft.net/ccproxy/)
 [内部下载地址，含开心版](https://omom.cc:8245/%E6%9C%AC%E5%9C%B0%E7%BD%91%E7%9B%98/%E9%80%9A%E7%94%A8%E8%BD%AF%E4%BB%B6/Windows%E8%BD%AF%E4%BB%B6/ccproxy)

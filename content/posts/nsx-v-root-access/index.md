@@ -16,7 +16,7 @@ aliases:
 
     让我们看看如何进入两个系统的“root模式”。 
 
-    ***预防*。
+## 预防
 
 ** 
 
@@ -32,7 +32,7 @@ aliases:
 
 ```
 
-    **进入NSX-v Manager的工程模式** 
+## 进入NSX-v Manager的工程模式
 
     **首次身份验证：从vSphere控制台或SSH客户端，使用您在安装时提供的管理员用户名和密码，或使用最新的凭据（如果自安装以来已更改）登录到NSX Manager。
 
@@ -80,7 +80,7 @@ debug engineeringmode enable
 
     输入密码后，您应进入工程模式并显示bash提示。 
 
-    **为NSX-v Edge进入工程模式
+## 为NSX-v Edge进入工程模式
 
 **因此，除了一件事情外，Edge中的工程模式的过程几乎完全相同。需要为“启用”模式输入的密码是不同的。 
 
@@ -135,7 +135,7 @@ debug engineeringmode enable
 
 ```
 
-    **进入NSX Intelligence的工程模式**
+## 进入NSX Intelligence的工程模式
 
     进入NSX Intelligence的工程模式非常简单。
 

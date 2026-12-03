@@ -7,6 +7,8 @@ tags: ["虚拟化"]
 
 ---
 Spesso è necessario identificare su che apparato di rete e su quale porta sono attestai i nostri host ESXi senza accedere direttamente alla sala server dove sono posizionati.
+## CDP e LLDP
+
 Per poter recuperare queste informazioni abbiamo la possibilità di sfruttare due protocolli:
 CDP (Cisco Discovery Protocol)  Protocollo proprietario di CISCO
 LLDP (Link Layes Discovery Protocol) Protocollo neutrale
@@ -16,12 +18,12 @@ HPE à CDP abilitato su tutte le porte ma solo in modalità di ricezione e LLDP 
 Per tornare alla nostra infrastruttua VMWare vSphere con ESXi abbiamo due scenari:
 –          Distributed Switch
 –          Standard Switch
-vDistributed Switch
+## vDistributed Switch
 –          CDP abilitato di default
 o   Vengono ricevute le informazioni inviare dallo switch fisico
 –          LLDP da abilitare da webclient
 o   Necessario abilitarlo per inviare le informazioni allo switch fisico
-vStandard Switch
+## vStandard Switch
 –          CDP abilitato di default
 o   Vengono ricevute le informazioni inviarte dallo switch fisico
 –          LLDP da abilitare da riga di comando sul singolo host ESXi

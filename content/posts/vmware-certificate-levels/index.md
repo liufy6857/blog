@@ -10,31 +10,31 @@ aliases:
 ---
 教材只能通过 BookShelf 软件来查看。
 
-- 证书级别：
+## 证书级别
 
-  - VCA：VMware Certified Associate
+## VCA：VMware Certified Associate
 
 Positioning and Understanding
 有，但是基本没有人考，都是VCP起步。
 
-  - VCP: VMware Certified Professional
+## VCP: VMware Certified Professional
 
 Administration
 
-  - VCAP: VMware Certified Advanced Professional
+## VCAP: VMware Certified Advanced Professional
 
 Design/Deploy（两个方向，Design只有选择题，Deploy是上机实验）
 
-  - VCIX: VMware Certified implementation Expert
+## VCIX: VMware Certified implementation Expert
 
 Implementation（只要同一方向的 Design 和 Deploy 都过了，就自动颁发 VCIX徽标）
 目前已经没有VCIX证书了，仅有 VCIX 徽标用作纪念
 
-  - VCDX: VMware Certified Design Expert
+## VCDX: VMware Certified Design Expert
 
 Architect（做设计、写论文、做答辩）
 
-- 方向：
+## 方向
   - Digital Business Transformation（跟技术关系不大）
   - Data Center Virtualization
   - Network Virtualization

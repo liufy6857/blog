@@ -18,17 +18,17 @@ VMware发出的严重问题邮件，也请各位已经安装vSphere 7.0 Update 3
 
 vSphere 7.0 u3做出了比较大的改进，也带来了相关严重bug，
 
-主要问题为：
+## 主要问题
 
 [在VMFS6 进行thin磁盘空间回收UNMAP/TRIM时导致主机宕机PSOD（VMFS6默认开启了该功能）](https://kb.vmware.com/s/article/86100)
 
-对策：
+## 对策
 
 如果您将要使用vSphere 7.0 u3，请计划使用vSphere 7.0 u2版本，等待新版本更新后，再考虑升级。
 
 如果您正在使用vSphere 7.0 u3，请考虑一下方案
 
-临时解决方案：
+## 临时解决方案
 
 1.esxi降级到7.0U2之前版本。
 

@@ -9,6 +9,8 @@ params:
 aliases:
   - "/posts/vmtools将淡出江湖/"
 ---
+## 简介
+
 使用VMware产品的同学，或将告别熟悉的VMtools了，因为VMware已经在较新的Linux版本中，推出了open-vm-tools，以Linux的标准服务和模块的形式，对Linux系统进行驱动、图像、操作等方面的增强，并将替代VMtools。
 
 官方说法是：
@@ -21,6 +23,8 @@ VMware会继续在商业版本中，提供VMtools tools 及相关的支持，但
 
 建议用户转向Open-vm-tools... ...
 
+## 支持的 Guest OS
+
 目前支持Open-vm-tools的Guest OS有：
 
 Fedora 19 and later releases
@@ -31,6 +35,8 @@ Red Hat Enterprise Linux 7.0 and later releases
 SUSE Linux Enterprise 12 and later releases
 CentOS 7 and later releases
 Oracle Linux 7 and later 
+## 开源模块
+
 为了实现这个集成，VMware开源了VMtools的下列模块：
 
 Linux，Solaris，FreeBSD下多种设备和文件系统驱动
@@ -47,6 +53,8 @@ Guest OS SDK库，给Guest OS提供虚机的信息
 客户端文件夹共享支持
 多显示器支持
 GTK 图形界面工具箱
+## 功能特性
+
 Open-vm-tools的功能包括：
 
 电源管理

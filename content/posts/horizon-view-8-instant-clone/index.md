@@ -10,12 +10,15 @@ aliases:
 ---
 即时克隆桌面池，即时克隆共享了父虚拟机的内存和虚拟硬盘，创建桌面时速度特别快，桌面池创建后会一直处理电源打开状态，方便用户随时连接，但即时克隆没有永久磁盘，如果注销或者关机后，桌面虚拟机会被删除，所以不保存文件，如果需要保存文件，需要创建完整虚拟机或者链接克隆
 
+## 添加域管理员账户
+
 创建即时克隆桌面池之前，需要在连接服务器管理平台中先添加即时克隆时的域管理员账户
 ![](/blog/images/2021/12/22/q84Vjm.webp)
 点添加，输入域管理员账号和密码，确定
 ![](/blog/images/2021/12/22/8deBzG.webp)
 ![](/blog/images/2021/12/22/AgamS5.webp)
-创建即时克隆父虚拟机
+## 创建父虚拟机并安装 Agent
+
 在VCSA模板中，通过Win10和Win7克隆新的虚拟机
 ![](/blog/images/2021/12/22/92kktH.webp)
 打开克隆好的Win10虚拟机，安装horizon view angent X64位8.0版
@@ -37,11 +40,15 @@ instant clone 为即时克隆，composer agent为链接克隆时需要安装的�
 重启服务器后，登陆Win10看一下，没有问题的话，运行ipconfig /relese释放掉IP地址后，直接关机
 即时克隆和链接克隆模板虚拟机是不需要加域和修改IP地址的，
 即时克隆时虚拟机是不需要开机的
+## 制作父虚拟机快照
+
 关机后，对虚拟机创建快照
 ![](/blog/images/2021/12/22/1W7Hsk.webp)
 ![](/blog/images/2021/12/22/N0zseS.webp)
 ![](/blog/images/2021/12/22/O2BWKm.webp)
 ![](/blog/images/2021/12/22/plLiac.webp)
+## 创建即时克隆桌面池
+
 创建好快照后，访问连接服务器管理平台，在桌面中，点添加，创建即时克隆桌面池
 ![](/blog/images/2021/12/22/m6miHO.webp)
 选择自动桌面池
@@ -84,6 +91,8 @@ instant clone 为即时克隆，composer agent为链接克隆时需要安装的�
 ![](/blog/images/2021/12/22/IlJ6V8.webp)
 等待一段时间后，发现虚拟机克隆完成
 ![](/blog/images/2021/12/22/vvaiqD.webp)
+## 访问登录桌面
+
 通过网页或者vmware horizon view client访问
 ![](/blog/images/2021/12/22/6vHKUP.webp)
 可以下载客户端，本次直接使用网页登陆
@@ -95,6 +104,8 @@ instant clone 为即时克隆，composer agent为链接克隆时需要安装的�
 登录进去后，查看电脑名和IP地址
 ![](/blog/images/2021/12/22/OyG1xY.webp)
 查看后台会话中，发现user1已经登录到第一台Win10即时克隆虚拟机中
+## 部署 Win7 即时克隆桌面池
+
 Win10即时克隆已完成，再次部署Win7即时克隆桌面池
 打开刚才克隆好的Win7虚拟机，初始化虚拟机，并安装agent客户端
 ![](/blog/images/2021/12/22/SCZSfB.webp)

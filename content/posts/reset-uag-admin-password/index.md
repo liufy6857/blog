@@ -8,11 +8,13 @@ params:
 aliases:
   - "/posts/重置vmware-uag的admin密码/"
 ---
-问题
+## 问题
+
 1）登录uag的admin界面无法登录，密码忘记。
 2）密码过期，提示重置密码
 
-处理
+## 处理
+
 1）用root登录uag虚拟机，执行adminpwd，按提示输入密码；注，修改完成后再次登录uag的api admin页面，会提示密码过期，只需要再次重新输入新的密码就可以
 ![](/blog/images/2021/05/21/20201222170402231.webp)
 2）如果uag的斑斑过低，没有adminpwd这个命令，会提示 “-bash: adminpwd: command not found”

@@ -8,13 +8,19 @@ params:
 aliases:
   - "/posts/取消-删除快照-任务/"
 ---
+## 问题现象
+
 我正面临快照取消的经历。我们有一个 VM，它有近 3-4 个月的快照。并且该 VM 有活动升级该服务器上运行的 mysql 数据库。所以我想我会先删除这个旧快照，然后在升级活动之前拍摄新快照。因此，在我删除快照之前，数据库团队活动刚刚开始，我认为这将花费更少的时间。但是这需要更多时间，数据库团队不断问我是否可以开始升级活动。所以最后我用以下方法成功取消了快照删除任务，但在取消它后，我收到了需要 VM 磁盘合并的消息，我也可以稍后进行合并。以下命令我用于使用命令行取消快照删除任务。
+
+## 取消删除快照任务
 
 通过运行以下命令，打开与正在执行合并和快照删除任务的主机的 SSH shell 会话：
 ```vim-cmd vimsvc/task_list```
 
 您会看到类似以下内容的任务：
 ```（ManagedObjectReference） 'vim.Task：haTask-9-vim.VirtualMachine.removeAllSnapshots-304060994```
+
+## 判断任务是否可取消
 
 根据下面的命令输出，您可以知道是否可以使用可取消的参数取消它，该参数在下面的输出中为True。
 ```vim-cmd vimsvc/task_info haTask-9-vim.VirtualMachine.removeAllSnapshots-304060994```
@@ -37,7 +43,11 @@ cancelled = false，cancelable = True，error
 ```vim-cmd vimsvc/task_cancel haTask-9-vim.VirtualMachine.removeAllSnapshots-304060994```
 
 
+## 后续磁盘整合
+
 现在，当您进入 vCenter 仪表板时，您将看到有 VM consolidatoin 消息。因此，您需要整合 VM 磁盘，您也可以在夜间或任何时间进行整合。
+
+## 总结
 
 因此，就我而言，我没有合并磁盘，因为它再次需要很长时间，我只是拍摄快照并要求数据库团队进行升级活动。我们也重新启动了VM，没有遇到任何问题。
 

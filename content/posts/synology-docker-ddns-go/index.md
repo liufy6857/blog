@@ -8,7 +8,7 @@ params:
 aliases:
   - "/posts/群晖docker应用-公网动态域名解析神器ddns-go/"
 ---
-ddns-go
+## ddns-go
 - 自动获得你的公网IPV4或IPV6并解析到域名中
 - 支持Mac、Windows、Linux系统，支持ARM、x86架构
 - 支持的域名服务商 Alidns(阿里云) Dnspod(腾讯云) Cloudflare
@@ -18,7 +18,7 @@ ddns-go
 - 网页中配置，简单又方便，可设置登录用户名和密码
 - 网页中方便快速查看最近50条日志，不需要跑docker中查看
 `使用前提是你有自己的域名，和公网IP地址`
-一、安装步骤
+## 安装步骤
 
 1、打开群晖File Station，在群晖的共享文件夹下建立一个子文件夹，取名ddns-go（本文在docker共享文件夹下建立子文件夹）
 ![File Station](/blog/images/2021/11/15/5gCUXL.webp)

@@ -7,6 +7,8 @@ tags: ["虚拟化", "converter", "P2V", "vCenter", "迁移"]
 
 ---
 
+## 概述
+
 We have removed vCenter Converter from the list of VMware product downloads. This is a precautionary measure to protect our customers from using legacy technology that does not comply with VMware’s high standards for security and stability. We apologize for any inconvenience this may have caused.
 
 Offering unsupported products based on legacy technology presents potential security and reliability risks to our customers. The last release of vCenter Converter occurred in May 2018, and its support officially ended in December 2019. While we understand some customers may want to use this tool, the risks reached a level where we had no choice but to remove it from the download site.

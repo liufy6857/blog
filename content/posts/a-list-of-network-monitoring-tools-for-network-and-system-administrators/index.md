@@ -19,6 +19,8 @@ Below, I have compiled a list of tools below that may be possible solutions.  Th
 
 If you are looking for a Networking Tools list – check out our article here. 
 
+## Network Monitoring Tools
+
 LibreNMS
 Web Page:  https://www.librenms.org/
 
@@ -280,6 +282,8 @@ Cost: Free
 ![](img_034.webp)
 Icinga is a scalable and extensible monitoring system which checks the availability of your resources, notifies users of outages and provides extensive BI data.
 
+## Wi-Fi Tools
+
 NetSpot
 Website: https://www.netspotapp.com/
 
@@ -336,6 +340,8 @@ Website: http://www.nirsoft.net/utils/wireless_network_view.html
 Cost: Free
 ![](img_041.png)
 WirelessNetView is a small Windows only utility that runs in the background, and monitor the activity of wireless networks around you. For each detected network, it displays the following information: SSID, Last Signal Quality, Average Signal Quality, Detection Counter, Authentication Algorithm, Cipher Algorithm, MAC Address, RSSI, Channel Frequency, Channel Number, and more.
+
+## Sniffers & Application-Specific Tools
 
 Wireshark
 Website: https://www.wireshark.org/

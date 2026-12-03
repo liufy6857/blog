@@ -9,9 +9,13 @@ params:
 aliases:
   - "/posts/快照的逻辑/"
 ---
+## 快照的基本原理
+
 注意：快照本质上是作用于磁盘的。一旦给虚拟机做了快照，其快照文件的大小是不受原磁盘大小限制的，要注意将存储耗尽的风险。
 
 当做快照时，原来的 -falt.vmkd 磁盘文件由 R/W 变成 R/O，会生成一个新的 -sesparse.vmkd 文件，如果再做一个快照，之前的文件再次变成 R/O，又会生成一个新的 -sesparse.vmkd 文件。(VMFS5 且磁盘 < 2TB时，是 -delta.vmdk，block size是512bytes，VMFS5 且磁盘 > 2TB或者 VMFS6时，是 -sesparse.vmdk，block size是4K)
+
+## 快照的内存与一致性选项
 
 - Snapshot the virtual machines's memory
 - Quiesce guest file system (Needs VMware Tools installed)
@@ -20,7 +24,8 @@ aliases:
   - 如果只勾了第二个，则会先将内存数据写入磁盘，然后只对磁盘做快照。恢复后虚拟机是关机的。
   - 两个不能同时勾
   
-  做完快照后生成的文件：
+## 快照生成的文件
+
 ```c
 Snapshot#.vmsn: Configuration state
 Snapshot#.vmem: Memory state(optional)
@@ -31,11 +36,13 @@ vmsd: Stores names, descriptions, and relationships for all the VM&#039;s snapsh
 ```
 
 
+## 删除快照与磁盘整合
+
 删除某个快照，会向上一级磁盘做整合。
 
 如果删除虚拟机快照后，快照文件没有正常整合，在虚拟机上会有警告，右击虚拟机 > 快照 > 整合(Consolidate)，即可将失败的进行整合。
 
-删除快照的过程：
+## 删除快照的过程
 
 When a snapshot removal (consolidation) is in progress, you cannot perform other VM tasks, such as power operations, or vMotion migration, in the virtual machine. You must remove the snapshot without any interruption to ensure data integrity. Based on the amount of snapshot delta to be committed, the amount of time varies.
 
