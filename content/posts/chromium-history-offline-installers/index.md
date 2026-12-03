@@ -8,11 +8,11 @@ params:
 aliases:
   - "/posts/chromium-历史版本离线安装包-下载方法/"
 ---
-# Chromium 历史版本离线安装包 - 下载方法
+## Chromium 历史版本离线安装包 - 下载方法
 
 下载地址（非官网，但文件地址是官方的）：https://vikyd.github.io/download-chromium-history-version/
 
-# 目录
+## 目录
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -28,19 +28,19 @@ aliases:
 
 ↓ 下面内容已过时，最新下载方式请见上面内容 ↑
 
-# 概述
+## 概述
 
 Chrome(Chromium) 历史旧版本离线安装包，官方下载地址。
 
 - 页面打不开、打开异常，可能与 Chrome 的版本有关。
 - 此时你可能需要启动旧版本 Chrome 测试兼容性。
 
-# Chrome 离线包 - 最新版（官方）
+## Chrome 离线包 - 最新版（官方）
 
 - 页面：https://www.google.com/intl/en/chrome/browser/desktop/index.html?standalone=1
 - 点击`Accept and Download`会下载离线包（界面与`在线安装`类似，但确实是`离线包`）
 
-# Chrome 离线包 - 历史版本（官方）
+## Chrome 离线包 - 历史版本（官方）
 
 下载：https://commondatastorage.googleapis.com/chromium-browser-snapshots/index.html
 
@@ -49,7 +49,7 @@ Chrome(Chromium) 历史旧版本离线安装包，官方下载地址。
 
 - 参考这里 https://chromium.googlesource.com/chromiumos/manifest-versions/+/master/paladin/buildspecs/ 来下载对应的离线版本包
 
-# Chrome 离线包 - 历史版本（非官方）
+## Chrome 离线包 - 历史版本（非官方）
 
 主页：http://crportable.sourceforge.net/
 

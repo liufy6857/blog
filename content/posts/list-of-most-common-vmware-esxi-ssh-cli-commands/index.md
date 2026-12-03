@@ -6,7 +6,7 @@ categories:
 tags: ["虚拟化", "esxcfg", "esxcli", "esxi", "vim-cmd", "虚拟机"]
 
 ---
-# List of most common VMware ESXi SSH/CLI commands
+## List of most common VMware ESXi SSH/CLI commands
 
 Below is a list of most common CLI commands for VMWare ESXi. Type these in directly in an ESXi or SSH shell.
 ![](img_001.webp)

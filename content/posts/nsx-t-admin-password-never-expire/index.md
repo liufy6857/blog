@@ -9,13 +9,13 @@ params:
 aliases:
   - "/posts/nsx-t-3-0-0-admin-账号密码过期-设置密码不过期/"
 ---
-## 现象：
+## 现象
 使用 admin 账号登录 NST-T Web 管理界面提示：Your password has expired.
 
-## 原因：
+## 原因
 NSX 账号密码有效期默认90天。
 
-## 解决方法：
+## 解决方法
 此时登录到 nsxcli，提示密码过期需要重新修改密码。
 
 登录到 nsxcli 的方法：直接 SSH 登录，或者使用 NSX-T Appliance vm 控制台直接登录。

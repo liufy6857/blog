@@ -16,7 +16,7 @@ aliases:
 
 默认情况下，此登录 URL 在 Workspace ONE Access 服务中处于停用状态。尝试使用 https://{yourFQDN}/SAAS/login/0 时，您会看到一条错误消息，而不是登录页面。访问 /SAAS/login/0 的所有尝试都将记录到 /opt/vmware/horizon/workspace/logs，并显示以下消息。
 `com.vmware.horizon.service.controller.auth.LoginController - 已调用“Break-glass”登录端点，访问被禁用 (com.vmware.horizon.service.controller.auth.LoginController - "Break-glass" login end-point called, access is disabled)`。
-# 启用 /SAAS/login/0
+## 启用 /SAAS/login/0
 启用 /SAAS/login/0，以便系统域管理员用户可以登录到 Workspace ONE Access 控制台。
 
 1. 以 root 用户身份通过 SSH 登录到 Workspace ONE Access 设备。
@@ -27,7 +27,7 @@ aliases:
 现在，Workspace ONE Access 系统域管理员用户可以使用以下登录 URL 进行登录。
 
 https://{yourFQDN}/SAAS/login/0
-# 停用 /SAAS/login/0
+## 停用 /SAAS/login/0
 解决默认访问策略配置问题后，请停用 /SAAS/login/0 作为登录选项。
 
 1. 以 root 用户身份通过 SSH 登录到 Workspace ONE Access 设备。

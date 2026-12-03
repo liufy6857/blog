@@ -8,7 +8,7 @@ params:
 aliases:
   - "/posts/esxi主机上使用pktcap-uw进行抓包/"
 ---
-# 使用 pktcap-uw 工具
+## 使用 pktcap-uw 工具
 
 >pktcap 是单向的，且仅默认为入站方向。
 在 vSphere 6.5 及更早版本中，入站流量方向使用 --dir 0 指定，出站流量方向使用 --dir 1 指定。无法同时指定两个方向的流量。但是在  vSphere 6.7 及更高版本中，入站流量方向使用 --dir 0 指定，出站流量方向使用 --dir 1 指定，--dir 2为双向。
@@ -98,11 +98,11 @@ pcap 输出文件的位置 —/tmp/vmnic2.pcap
 
 esxtop -> n  与 net-stats -l配合使用通过PORT-ID确认虚拟机eth口与物理网卡的vmnic的对应关系
 
-## 物理网卡抓包：
+### 物理网卡抓包
 
 pktcap-uw --uplink [vmnic1] -o Snd2-1.pcap  (--dir 1:监控离开VDS的数据包；--dir 0:监控进入VDS的数据包 (不指定默认为进入VDS的包) ;--count 100:限制数据包数量)
 
-## VDS抓包
+### VDS抓包
 查看虚拟机端口对应的VDS端口：
 
 esxtop –> n
@@ -111,7 +111,7 @@ esxtop –> n
 
 net-stats -l
 
-## VDS抓包：
+### VDS抓包
 
 ```pktcap-uw --switchport [PORT-ID] -o Rcv12.pcap```
 
@@ -120,7 +120,7 @@ vmknic抓包：
 
 ```pktcap-uw –vmk vmk0 –c 25 –o vmknic_capture.pcap```
 
-## 常用可选参数
+### 常用可选参数
 --stage {0|1}
 
 捕获更靠近其源或目标的数据包。使用此信息可检查数据包在遍历堆栈中各个点时的变化情况，0 表示更靠近源的流量，1 表示更靠近目标的流量。

@@ -11,8 +11,8 @@ aliases:
 ---
 以下是一份华为交换机初始化配置的基本步骤指南，适用于常见的园区网络环境。请根据实际需求调整参数（如IP地址、VLAN号等）：
 
-# 华为交换机初始化配置步骤
-## 一、连接设备
+## 华为交换机初始化配置步骤
+### 一、连接设备
 使用Console线连接交换机Console口
 使用终端软件（如PuTTY/Xshell）连接：
 
@@ -20,7 +20,7 @@ aliases:
 数据位：8
 停止位：1
 无校验
-## 二、基础配置
+### 二、基础配置
 ```bash
 # 进入系统视图
 system-view
@@ -48,7 +48,7 @@ interface Vlanif 1
 ip route-static 0.0.0.0 0.0.0.0 192.168.1.254
 ```
 
-## 三、安全加固
+### 三、安全加固
 ```bash
 # 启用SSH服务
 stelnet server enable
@@ -75,7 +75,7 @@ user-interface console 0
  quit
 ```
 
-## 四、远程管理配置
+### 四、远程管理配置
 ```bash
 # 配置SSH访问
 rsa local-key-pair create  # 生成RSA密钥
@@ -86,7 +86,7 @@ ssh client first-time enable
 stelnet server enable
 ```
 
-## 五、端口基础配置
+### 五、端口基础配置
 ```bash
 # 批量配置端口描述（示例：1-24口）
 interface range GigabitEthernet 0/0/1 to 0/0/24
@@ -99,7 +99,7 @@ interface range GigabitEthernet 0/0/1 to 0/0/24
  &#x60;&#x60;&#x60;
 ## 六、端口安全（可选）
 ```bash
-# 启用端口安全（限制MAC数量）
+## 启用端口安全（限制MAC数量）
 interface GigabitEthernet 0/0/1
  port-security enable
  port-security max-mac-num 5
@@ -108,10 +108,10 @@ interface GigabitEthernet 0/0/1
  ```
 ## 七、保存配置
 ```bash
-# 返回用户视图
+## 返回用户视图
 quit
 
-# 保存配置
+## 保存配置
 save
 y  # 确认保存
 ```

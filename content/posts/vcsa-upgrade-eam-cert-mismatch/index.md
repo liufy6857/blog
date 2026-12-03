@@ -64,7 +64,7 @@ YYYY-MM-DDTHH:MM:SS.MSZ | INFO | eam-0 | VcListener.java | 121 | Retrying in 10
 - Unable to deploy VIBs to your ESXi hosts from NSX for vSphere or vCloud Networking and Security.
 - vCenter Server experiences high CPU usage.
 
-# On vCenter Server for Windows
+## On vCenter Server for Windows
 1. Connect to vCenter Server through a Console or Remote desktop session.
 2. Open an elevated command prompt.
 3. Create a temporary directory named c:\certificate.

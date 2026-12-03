@@ -9,8 +9,8 @@ params:
 aliases:
   - "/posts/esxi主机日志收集及上传给vmwarecase/"
 ---
-# 收集日志方式：
-## 通过命令行收集 ESXi 相关日志（推荐方式）：
+## 收集日志方式
+### 通过命令行收集 ESXi 相关日志（推荐方式）
 1. 打开 ESXi 主机上的 SSH 服务
 2. 以root用户登录后进入 ESXi 命令行
 3. 进入tmp目录：
@@ -21,7 +21,7 @@ aliases:
 5. 通过 Web Client 登录到 VC 或 ESXi 上
 6. 使用“浏览数据存储”功能，在共享存储中将生成的日志文件下载到本地
 
-## 通过 Web Client 收集 ESXi 相关日志：
+### 通过 Web Client 收集 ESXi 相关日志
 1. 通过 Web Client 登录到 VC 或 ESXi
 2. 清单中右键选中需要收集日志的 ESXi
 3. 点击“导出系统日志”选项
@@ -32,7 +32,7 @@ aliases:
 
 
 
-# 日志上传方法：
+## 日志上传方法
 1. 打开浏览器，在浏览器地址栏输入：https://ftpsite.vmware.com 或 https://sftpsite.vmware.com
 2. 输入用户名及密码：
     用户名：inbound

@@ -9,7 +9,7 @@ params:
 aliases:
   - "/posts/vmware-兼容性查询使用说明/"
 ---
-# # **网卡（Network）**
+## # **网卡（Network）**
 ---
 先使用`esxcli network nic list`获取到全部网卡列表
 ![](img_001.png)
@@ -57,7 +57,7 @@ SSID=0008
 ![](img_008.webp)
 至此对于网卡的兼容性差和讯完成，可以看到我目前服务器使用的驱动版本和固件版本与ESXi系统版本并不兼容。
 
-# **Raid卡**
+## **Raid卡**
 ---
 通过使用`esxcli storage san sas list`获取到服务器Raid卡的hba号
 ![](img_009.webp)
@@ -74,7 +74,7 @@ SSID=1f49
 ![](img_012.webp)
 ![](img_013.webp)
 
-## **HBA卡**
+### **HBA卡**
 ---
 使用`esxcfq-scsidevs -a`获取到主机当前使用的是vmhba2和vmhb3，或者在vCenter、主机标签、存储适配器中却确认。
 ![](img_014.webp)

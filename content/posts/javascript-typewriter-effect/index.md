@@ -9,9 +9,9 @@ params:
 aliases:
   - "/posts/用javascript实现动态打字机效果/"
 ---
-# 效果图
+## 效果图
 [![20200626173048](img_001.gif)
-# 代码
+## 代码
 ```css
    &lt;div id=&quot;chakhsu&quot;&gt;
    &lt;/div&gt;

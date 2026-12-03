@@ -7,13 +7,13 @@ categories:
 tags: ["虚拟化", "K8S", "Tanzu"]
 
 ---
-# Lab 8 - Create a Tanzu Kubernetes Cluster
+## Lab 8 - Create a Tanzu Kubernetes Cluster
 
-## Introduction
+### Introduction
 
 In this lab, you will use the TKG Managed Service to deploy a Tanzu Kubernetes Cluster from a YAML manifest and apply it with the `kubectl` command line utility.
 
-### Step 1 - Authenticate to the TKG Service
+#### Step 1 - Authenticate to the TKG Service
 
 The Authentication token stored in your local KUBECONFIG file expires every 10 hours. You will want to re-authenticate to the TKG Service before starting the lab to ensure you have access to the Supervisor cluster.
 
@@ -31,7 +31,7 @@ kubectl config use-context poc
 
 >Note: See the [Authenticate](../Authenticate%20to%20TKG/Instructions.md) lab for a more detailed refresher on the procedures.
 
-### Step 2 - Build a TKC Manifest
+#### Step 2 - Build a TKC Manifest
 
 Start with the [alpha-cluster](alpha-cluster.yaml) YAML template provided in this GIT repository. Save the YAML file to your local workstation and prepare to edit the contents for your environment.
 
@@ -85,7 +85,7 @@ The default template deploys a Single Control Plane node (not Highly Available) 
 
 5. After modifying the YAML template, save the file.
 
-### Step 3 - Apply the Tanzu Kubernetes Cluster Manifest
+#### Step 3 - Apply the Tanzu Kubernetes Cluster Manifest
 
 From your terminal run the following command to send the cluster build request to the Supervisor Service:
 
@@ -106,7 +106,7 @@ When the status shows `Ready` you can move on to the next step.
 
 ![](img_002.webp)
 
-### Step 4 - Login to the Alphacluster
+#### Step 4 - Login to the Alphacluster
 
 Once the cluster has been provisioned, re-authenticate to the TKG Supervisor Service to get a new cluster context in your KUBECONFIG file.
 
@@ -125,7 +125,7 @@ kubectl config use-context alphacluster
 ```
 ![](img_003.webp)
 
-### Step 5 - Run a Kubernetes Command
+#### Step 5 - Run a Kubernetes Command
 
 To test your connection to the new Tanzu Kubernetes cluster, run a kubectl command to test access to the API server for that TKC.
 

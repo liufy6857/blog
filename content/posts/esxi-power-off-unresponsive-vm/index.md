@@ -14,7 +14,7 @@ aliases:
 - 确定虚拟机的位置
 - 确定虚拟机运行所在的主机。在 vCenter Web Client 中查看时，此信息在虚拟机的摘要选项卡中。
 
-# 使用 ESXi 命令行
+## 使用 ESXi 命令行
 1. 使用 SSH 以 root 身份登录到 ESXi。
 2. 通过运行以下命令获取所有已注册虚拟机的列表，由其 VMID 和显示名称标识：
 ```C
@@ -91,7 +91,7 @@ vim-cmd vmsvc/power.shutdown VMID
 
 `vim-cmd vmsvc/power.off VMID`
 ![](/blog/images/2021/11/11/rtaImageeidka0f4000000qAMNfeoid00Nf400000Tyi5Crefid0EMf4000001l0CX.webp)
-# 使用 ESXi esxcli 命令
+## 使用 ESXi esxcli 命令
 
 1. 使用 SSH 以 root 身份登录到 ESXi。
 2. 通过运行以下命令获取正在运行的虚拟机列表，由其 World ID 和显示名称标识：

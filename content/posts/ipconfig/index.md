@@ -7,9 +7,9 @@ categories:
 tags: ["网络", "IP", "数据包", "端口"]
 
 ---
-# 原来 ifconfig 的字段是这样的含义
+## 原来 ifconfig 的字段是这样的含义
 
-# 目录
+## 目录
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -91,7 +91,7 @@ tags: ["网络", "IP", "数据包", "端口"]
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# ifconfig 里的疑问
+## ifconfig 里的疑问
 
 每次看 `ifconfig` 输出信息都似懂非懂。
 
@@ -109,11 +109,11 @@ tags: ["网络", "IP", "数据包", "端口"]
 
 > 若有错漏，请指正，本文会持续更新。
 
-# ifconfig 输出示例
+## ifconfig 输出示例
 
 服务员，先上示例。
 
-## Linux 示例
+### Linux 示例
 
 > 后面字段说明均以此输出作为示例
 
@@ -131,7 +131,7 @@ eth1: flags=4163&lt;UP,BROADCAST,RUNNING,MULTICAST&gt;  mtu 1500
 ... 其他网卡
 ```
 
-## Mac 示例
+### Mac 示例
 
 > 后面 Mac 字段说明均以此输出作为示例
 
@@ -149,13 +149,13 @@ en0: flags=8863&lt;UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST&gt; mtu 1500
 ... 其他网卡
 ```
 
-## 区别
+### 区别
 
 Linux 与 Mac 的 `ifconfig` 输出很不一样，如 Mac 通常不会输出 `RX`、`TX` 的值，且会输出些其他字段值；`flags` 值的计算貌似也不一样。
 
 这与 Mac 系统内核来源于 [BSD 系统](https://en.wikipedia.org/wiki/Berkeley_Software_Distribution) 有关。
 
-# 过时的 ifconfig
+## 过时的 ifconfig
 
 `ifconfig` 已是相对过时的工具，参考其文档 [`man ifconfig`](https://linux.die.net/man/8/ifconfig)：
 
@@ -168,7 +168,7 @@ For replacement check ip addr and ip link.
 
 虽然过时，但估计依然不少人在使用这个旧工具。
 
-# ifconfig 用途
+## ifconfig 用途
 
 `ifconfig` 命令用于 `查看` 或 `设置` 网络设备（常见为 `网卡`）。
 
@@ -176,17 +176,17 @@ For replacement check ip addr and ip link.
 
 本文主要讨论 `ifconfig`（即不带任何参数） 输出信息，不讨论如何修改网络配置。
 
-# ifconfig 源码
+## ifconfig 源码
 
 Linux 的 `ifconfig` 属于 [net-tools](https://github.com/giftnuss/net-tools) 的一部分。
 
-# `man ifconfig` 不香吗？
+## `man ifconfig` 不香吗？
 
 `man ifconfig` 文档主要介绍如何修改网络配置，并未介绍 `ifconfig` 输出各字段的信息。
 
 所以，`man ifconfig` 还不够香。
 
-# ifconfig 全称
+## ifconfig 全称
 
 可通过 `man ifconfig` 命令查看全称：
 
@@ -195,7 +195,7 @@ Linux 的 `ifconfig` 属于 [net-tools](https://github.com/giftnuss/net-tools) �
 
 所以 `if` 应是 `InterFace` 的缩写。
 
-# ifconfig 与 ipconfig 区别
+## ifconfig 与 ipconfig 区别
 
 - `ifconfig`：是 Linux、Mac 等类 Unix 家族的命令
 - `ipconfig`：是 Windows 的命令
@@ -203,9 +203,9 @@ Linux 的 `ifconfig` 属于 [net-tools](https://github.com/giftnuss/net-tools) �
 
 参考：[Difference between ifconfig and ipconfig? ](https://unix.stackexchange.com/a/39502/207518)
 
-# 网络分层模型
+## 网络分层模型
 
-## 表格、图示
+### 表格、图示
 
 在理解 `ifconfig` 输出的每个字段前，建议回顾下网络分层模型。
 
@@ -229,7 +229,7 @@ Linux 的 `ifconfig` 属于 [net-tools](https://github.com/giftnuss/net-tools) �
 - 标准 I 描述的分层模型 - [RFC 1122 - Internet Protocol Suite](https://tools.ietf.org/html/rfc1122)
 - [你学习的 TCP/IP 协议栈到底是几层？教科书上的标准答案都在变](https://network.51cto.com/art/201910/604277.htm)
 
-## 每层的单位（unit）
+### 每层的单位（unit）
 
 > 下面单位可能会因具体实现而有差别
 
@@ -242,7 +242,7 @@ Linux 的 `ifconfig` 属于 [net-tools](https://github.com/giftnuss/net-tools) �
 
 > [图片来源](https://networkengineering.stackexchange.com/a/50098)
 
-# ifconfig 各字段：简述
+## ifconfig 各字段：简述
 
 先简述，后详述。
 
@@ -250,19 +250,19 @@ Linux 的 `ifconfig` 属于 [net-tools](https://github.com/giftnuss/net-tools) �
 
 > 不同 Linux 的 ifconfig 字段可能有差别，本文以 CentOS 为例
 
-## 字段：`eth1`
+### 字段：`eth1`
 
 含义：网卡名，常见的网卡名：`eth1`、`lo`、`docker0`、`en0`、`veth20782fd`、`br-e06065d96cd9` 等，这里 `eth1` 通常是一个物理网卡
 
 详细：见后面 [常见网卡命名](#常见网卡名) 小节
 
-## 字段：`flags`
+### 字段：`flags`
 
 - 示例：`flags=4163<UP,BROADCAST,RUNNING,MULTICAST>`
 - 含义：表示当前网卡的状态（此列表并非可操作的命令）
 - 详细：`4163` 从何而来？`UP,BROADCAST` 等还可能有哪些值？见后面 [flags](#flags) 小节
 
-## 字段：`mtu`
+### 字段：`mtu`
 
 - 示例：`mtu 1500`
 - 全称：
@@ -272,7 +272,7 @@ Linux 的 `ifconfig` 属于 [net-tools](https://github.com/giftnuss/net-tools) �
 - 单位：Byte
 - 详细：为什么 mtu 通常是 1500？见后面 [mtu](#mtu) 小节
 
-## 字段：`inet`
+### 字段：`inet`
 
 - 示例：`inet 10.10.10.11 netmask 255.255.240.0 broadcast 10.10.10.255` 中的 `10.10.10.11`
 - 全称：[Internet](https://unix.stackexchange.com/questions/545462/what-does-inet-stand-for-in-the-ip-utility/545467#545467)
@@ -288,7 +288,7 @@ Linux 的 `ifconfig` 属于 [net-tools](https://github.com/giftnuss/net-tools) �
   - 全称：`IP broadcast address`
   - 中文：广播地址
 
-## 字段：`inet6`
+### 字段：`inet6`
 
 - 示例：`inet6 fe80::4001:aff:feaa:3 prefixlen 64 scopeid 0x20<link>` 中的 `fe80::4001:aff:feaa:3`
 - 全称：类似前面 `inet`
@@ -303,7 +303,7 @@ Linux 的 `ifconfig` 属于 [net-tools](https://github.com/giftnuss/net-tools) �
   - 含义：`0x20<link>` 表示 [IPv6 的 Link-Local 类型地址](https://packetlife.net/blog/2011/apr/28/ipv6-link-local-addresses/)
   - 详细：见后面 [inet6](#inet6) 小节
 
-## 字段：`ether`
+### 字段：`ether`
 
 - 示例：`ether 42:01:0a:aa:00:03`
 - 全称：[Ethernet](https://github.com/giftnuss/net-tools/blob/9446c4dd69fe5bc1c1de403039b9565fca9e4273/lib/ether.c#L2)
@@ -311,7 +311,7 @@ Linux 的 `ifconfig` 属于 [net-tools](https://github.com/giftnuss/net-tools) �
 - 含义：表示网卡的 [MAC 地址](https://zh.wikipedia.org/wiki/MAC%E5%9C%B0%E5%9D%80)
 - 理解：[对应第 2 层链路层的 Ethernet 协议](https://superuser.com/a/623558/724539)
 
-## 字段：`txqueuelen`
+### 字段：`txqueuelen`
 
 - 示例：`txqueuelen 1000`
 - 全称：[transmit queue length](https://github.com/giftnuss/net-tools/blob/9446c4dd69fe5bc1c1de403039b9565fca9e4273/include/interface.h#L37)
@@ -319,7 +319,7 @@ Linux 的 `ifconfig` 属于 [net-tools](https://github.com/giftnuss/net-tools) �
 - 单位：[sk_buff（socket buffer）](http://vger.kernel.org/~davem/skb.html)
 - 详细：`txqueuelen` 是一个比较长的话题，见后面 [txqueuelen](#txqueuelen) 小节
 
-## 字段：`RX` 与 `TX`
+### 字段：`RX` 与 `TX`
 
 示例：
 
@@ -334,7 +334,7 @@ TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 参考：Linux 输出 `/proc/net/dev` 的 [源码](https://github.com/torvalds/linux/blob/v5.8/net/core/net-procfs.c#L102-L117)
 
-## 字段：`RX`
+### 字段：`RX`
 
 - 示例：
   ```
@@ -367,7 +367,7 @@ TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
     - 参考：[What's the difference between “errors:” “dropped:” “overruns:” and “frame:” fields in ifconfig RX packets output?](https://unix.stackexchange.com/a/184675/207518)
 - 详细：见后面 [RX 和 TX](#rx和tx) 小节
 
-## 字段：`TX`
+### 字段：`TX`
 
 - 示例：
 
@@ -385,11 +385,11 @@ TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
     - 参考：[CSMA/CD](https://zhuanlan.zhihu.com/p/20731045)
   - `collisions`：冲突的包数量
 
-# Linux 收发网络数据大致流程
+## Linux 收发网络数据大致流程
 
 更详细介绍 `ifconfig` 各字段前，建议先了解 Linux 收发网络数据的大致流程。
 
-## 名词解释
+### 名词解释
 
 > 以下名词解释均指 Linux 环境下的含义
 
@@ -406,7 +406,7 @@ TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
   - 含义：直接内存访问。譬如网卡硬件的内存可以复制到主机的内存，而无需经过主机 CPU 处理
 - 阮一峰：[Linux Kernel Space 与 User Space](http://www.ruanyifeng.com/blog/2016/12/user_space_vs_kernel_space.html)
 
-## 接收数据流程
+### 接收数据流程
 
 硬件角度：
 
@@ -433,7 +433,7 @@ TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 > [↑ 接收数据时：Linux 网络 Ring Buffer、Socket Buffer 与网卡（NIC）的关系](https://stackoverflow.com/a/59491902/2752670)
 
-## 发送数据流程
+### 发送数据流程
 
 硬件角度：
 
@@ -463,7 +463,7 @@ User Space
 
 > [↑ 发送数据时：Queueing Disciplines（Qdisc） 与 Driver Queue（Ring Buffer）与 SKB（Socket Buffer 或 sk_buff）与 NIC（网卡）的关系](https://www.linuxjournal.com/content/queueing-linux-network-stack)
 
-## sk_buff
+### sk_buff
 
 - 又称：SKB、Socket Buffer
 - 全称：[Socket Buffer](http://vger.kernel.org/~davem/skb.html)
@@ -493,11 +493,11 @@ Every packet sent or received is handled using this data structure.
  *	@mac_header: Link layer header
 ```
 
-## Ring Buffer
+### Ring Buffer
 
 见前 [接收数据流程](#接收数据流程) 小节的图中的 `Descriptor Ring`。
 
-## qdisc
+### qdisc
 
 - 全称：[Queueing Discipline](https://tldp.org/HOWTO/Traffic-Control-HOWTO/classless-qdiscs.html)
 - 含义：Linux 中的用于 [控制发送数据的流量]() 的队列（可能这种队列不止一个），见 [tc](https://man7.org/linux/man-pages/man8/tc.8.html) 命令 （[Traffic Control](https://tldp.org/HOWTO/html_single/Traffic-Control-HOWTO/#c-qdisc)）
@@ -505,13 +505,13 @@ Every packet sent or received is handled using this data structure.
 - qdisc 队列的内容与 Ring Buffer 类似，也是类似指向 sk_buff 数据的指针（猜）
 - 图，见前面 [发送数据流程](#发送数据流程) 小节图中的 `Queueing Discipline`
 
-# ifconfig 各字段：详述
+## ifconfig 各字段：详述
 
-## 常见网卡命名
+### 常见网卡命名
 
 除了前面示例的 `eth1`，`ifconfig` 的输出经常不止一个网卡的信息，这些网卡有些是物理网卡，有些是虚拟网卡。通过分析网卡名字，可以帮助大致了解该网卡的类型、来源等含义。
 
-### 网卡命名类型
+#### 网卡命名类型
 
 大致可分为几个命名类型（非标准）：
 
@@ -552,7 +552,7 @@ Every packet sent or received is handled using this data structure.
   ](https://linuxgeeks.github.io/2015/11/03/105011-CentOS7%E7%BD%91%E5%8D%A1%E4%B8%80%E8%87%B4%E6%80%A7%E5%91%BD%E5%90%8D%E8%A7%84%E5%88%99/)
 - Mac 命令行查看所有物理网络设备：`networksetup -listallhardwareports`
 
-### 常见网卡名
+#### 常见网卡名
 
 > 下面内容，部分来自经验所见，不代表必然性
 
@@ -585,7 +585,7 @@ Every packet sent or received is handled using this data structure.
 - `docker0`
   - 含义：安装 Docker 后 [默认创建](https://docs.docker.com/engine/reference/commandline/network_create/#extended-description) 的一个 [bridge](https://developers.redhat.com/blog/2018/10/22/introduction-to-linux-interfaces-for-virtual-networking/#bridge) 类型的虚拟网卡
 
-### veth 开头网卡与 Docker 的关系
+#### veth 开头网卡与 Docker 的关系
 
 Docker 每启动一个 container，host 的网卡列表就会多一个名称以 `veth` 开头的虚拟网卡，与 container 内的 `eth0` 形成一对，用于将 container 连接到 Docker 的 `docker0` 网桥中。
 
@@ -617,9 +617,9 @@ Docker 每启动一个 container，host 的网卡列表就会多一个名称以 
 
 参考：[veth 与 bridge 实验：Step-by-Step Guide: Establishing Container Networking](https://dzone.com/articles/step-by-step-guide-establishing-container-networki)
 
-## `flags`
+### `flags`
 
-### `flags` 状态列表 - Linux
+#### `flags` 状态列表 - Linux
 
 示例：`flags=4163<UP,BROADCAST,RUNNING,MULTICAST>`
 
@@ -700,7 +700,7 @@ ECHO             1&lt;&lt;18      262144     0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
 
 > 文件内已包含执行命令
 
-### `flags=4163` 计算方式 - Linux
+#### `flags=4163` 计算方式 - Linux
 
 以 Linux `ifconfig` 的这段输出为例：
 
@@ -735,7 +735,7 @@ MULTICAST：0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
 - 疑惑：Mac 的 flags 值貌似不是这样计算的？
   > 后面小节有解答
 
-### `flags=8863` 计算方式 - Mac
+#### `flags=8863` 计算方式 - Mac
 
 Mac `ifconfig` 中 `flags` 值的计算方式与 Linux 不同。
 
@@ -747,7 +747,7 @@ en0: flags=8863&lt;UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST&gt; mtu 1500
 
 先上结论：Mac 的 flags 数字是十六进制数字（Linux 的是十进制数字）。
 
-#### 不正确的摸索
+##### 不正确的摸索
 
 首先，查看 Mac 本地自带文件 `/Library/Developer/CommandLineTools/SDKs/MacOSX10.15.sdk/usr/include/net/if.h`（为方便查看，可参考 GitHub 版非官方 MacOSX-SDK 源码镜像，约[第 88-104 行](https://github.com/phracker/MacOSX-SDKs/blob/master/MacOSX10.15.sdk/usr/include/net/if.h#L86-L105)），里面状态值列表与 Linux 有相同也有不同：
 
@@ -802,7 +802,7 @@ Mac `ifconfig` 输出的 `flags=8863` 明显小于上表的 `32768`，所以 Mac
 - `SMART` 到底定义在何处？
 - `8863` 如何计算得到？
 
-#### 貌似正确的摸索
+##### 貌似正确的摸索
 
 经搜索，在 [苹果官网](https://opensource.apple.com/source/network_cmds/network_cmds-543/ifconfig.tproj/ifconfig.c.auto.html) 找到以下定义（此定义终于包含 `SMART` 的定义了）：
 
@@ -856,7 +856,7 @@ flags as hex     : 8863
 
 观察输出的 `34915`，也就是前面 [不正确的摸索](#不正确的摸索) 小节里表格十进制值之和：`1 + 2 + 32 + 64 + 2048 + 32768 = 34915`（因为之前漏了 `SMART=0x40` 的定义）。
 
-#### 结论
+##### 结论
 
 - Mac `ifconfig` 输出的 `flags=8863` 实际是十六进制表示方式（`0x8863` 可能更适当）
 - Linux `ifconfig` 输出的 `flags=4163` 是十进制表示方式
@@ -869,13 +869,13 @@ flags as hex     : 8863
 - [Mac 获取网卡 `flags` 数值（C 程序）](https://github.com/vikyd/ifconfig-experiment/blob/main/mac_get_int_flags.c)
 - [Mac 根据 `flags` 数值还原出状态列表程序（C 程序）](https://github.com/vikyd/ifconfig-experiment/blob/main/mac_parse_int_flags.c)
 
-## `mtu`
+### `mtu`
 
 通常，mtu：指第 2 层链路层的 payload 的大小。链路层通常是 Ethernet 协议，所以通常指 `frame（帧）` 的 payload。
 
 > 当然 mtu 有时也会指其他网络传输含义，但常见的说法就是指链路层的 payload 大小
 
-### mtu 指 `发送`？还是 `发送`和`接收`？
+#### mtu 指 `发送`？还是 `发送`和`接收`？
 
 首先，再次看看 mtu 的全称是什么？
 
@@ -931,7 +931,7 @@ ip link set dev eth1 mtu 1400
 
 > 相对的也有 MRU（Maximum Receive Unit） 的说法，但 Linux 中貌似不常见，[参考 01](https://www.networkers-online.com/blog/2016/03/understand-mtu-and-mru-the-full-story/)，[参考 02](https://hamy.io/post/000c/how-to-find-the-correct-mtu-and-mru-of-your-link/#gsc.tab=0)
 
-### 为什么 `1500`？
+#### 为什么 `1500`？
 
 `1500` 是链路层 Ethernet 协议常见的 mtu 大小，单位 Byte。
 
@@ -947,7 +947,7 @@ ip link set dev eth1 mtu 1400
 - [通俗易懂解释 mtu 1500 来源 - 车小胖谈网络：Ethernet Frame](https://zhuanlan.zhihu.com/p/21318925)
 - [Ethernet Ⅱ 以太帧的结构](http://www.023wg.com/message/message/cd_feature_eth_II.html)
 
-### 为什么 `lo` 的 mtu 是 65536
+#### 为什么 `lo` 的 mtu 是 65536
 
 `ifconfig` 通常还会输出本地回环网卡（[Loopback](https://en.wikipedia.org/wiki/Loopback)）的信息：
 
@@ -978,7 +978,7 @@ lo: flags=73&lt;UP,LOOPBACK,RUNNING&gt;  mtu 65536
 
 - [Linux Kernel 将默认 mtu 从 16436 byte 修改为 65536 byte 的 commit 信息](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0cf833aefaa85bbfce3ff70485e5534e09254773)
 
-### jumbo frames
+#### jumbo frames
 
 [jumbo frame](https://en.wikipedia.org/wiki/Jumbo_frame)，中文译作巨型帧或巨帧。
 
@@ -988,7 +988,7 @@ jumbo frame 对应 mtu 最大可到 9000 Byte。
 
 背景：[在 1998 年，Alteon Networks 公司提出把 Data Link Layer 最大能传输的数据从 1500 bytes 增加到 9000 bytes，这个提议虽然没有得到 IEEE 802.3 Working Group 的同意，但是大多数设备厂商都已经支持。](https://www.cnblogs.com/h2zZhou/p/10715095.html)
 
-### 修改 mtu 会重启网卡？
+#### 修改 mtu 会重启网卡？
 
 参考 [修改 MTU 会发生什么？](http://km.oa.com/articles/show/256023)，修改 mtu 时，大部分网卡会重启，可能会引起业务系统丢包。
 
@@ -1016,7 +1016,7 @@ static int cp_change_mtu(struct net_device *dev, int new_mtu)
 
 可见，流程是：先关闭网卡 `cp_close(dev)`，再修改 mtu `dev->mtu = new_mtu`，最后再启动网卡 `cp_open(dev)`。
 
-## `inet6`
+### `inet6`
 
 `ifconfig` 中的 `inet6` 字段表示 IPv6 的相关信息。
 
@@ -1028,7 +1028,7 @@ inet6 fe80::4001:aff:feaa:3  prefixlen 64  scopeid 0x20&lt;link&gt;
 
 > 这是一个 [链路本地地址（Link-local address）](https://en.wikipedia.org/wiki/Link-local_address#IPv6)，注意不是 [本地回环地址（Loopback address）](https://en.wikipedia.org/wiki/Localhost#Loopback)，具体后面小节详说。
 
-### IPv6 格式
+#### IPv6 格式
 
 IPv6 地址 `fe80::4001:aff:feaa:3` 实际代表：`fe8000000000000040010afffeaa0003`。
 
@@ -1040,7 +1040,7 @@ IPv6 地址 `fe80::4001:aff:feaa:3` 实际代表：`fe8000000000000040010afffeaa
 - 32 个十六进制 = 128 bit
 - 一个 IPv6 地址为 128bit
 
-### Link Local 地址
+#### Link Local 地址
 
 名称：[`Link Local`](https://en.wikipedia.org/wiki/Link-local_address) 中文又称为 `链路本地地址`，后面描述统一表述为 `Link Local`。
 
@@ -1068,7 +1068,7 @@ IPv6 地址 `fe80::4001:aff:feaa:3` 实际代表：`fe8000000000000040010afffeaa
 
 > ↑ 48bit Mac 转换到 64bit EUI-64 - [来源](https://mrncciew.com/2013/04/05/ipv6-basics/)
 
-### `scopeid`
+#### `scopeid`
 
 用途（或说 scope）：用于区分不同的 IPv6 网址类型。
 
@@ -1102,7 +1102,7 @@ IPv6 地址 `fe80::4001:aff:feaa:3` 实际代表：`fe8000000000000040010afffeaa
 - [【IP，滴水穿石，基石】IPv6 简单走两步 · 第二回 认识认识 IPv6 地址](https://forum.huawei.com/enterprise/zh/forum.php?mod=viewthread&tid=412485)
 - [IPv6 cheat-sheet, part 2: the IPv6 address space](https://www.menandmice.com/blog/ipv6-reference-address-space/)
 
-## `txqueuelen`
+### `txqueuelen`
 
 全称：[transmit queue length](https://github.com/giftnuss/net-tools/blob/9446c4dd69fe5bc1c1de403039b9565fca9e4273/include/interface.h#L37)。
 
@@ -1114,7 +1114,7 @@ IPv6 地址 `fe80::4001:aff:feaa:3` 实际代表：`fe8000000000000040010afffeaa
 
 > 更多细节见接下来的小节
 
-### `txqueuelen` vs `接收`、`发送`
+#### `txqueuelen` vs `接收`、`发送`
 
 `txqueuelen` 的全称 [transmit queue length](https://github.com/giftnuss/net-tools/blob/master/include/interface.h#L37) 的 `transmit` 是 `发送` 的意思，相对的，`接收` 是 `receive`。
 
@@ -1124,13 +1124,13 @@ IPv6 地址 `fe80::4001:aff:feaa:3` 实际代表：`fe8000000000000040010afffeaa
 
 求：更客观证据说明 `txqueuelen`、`qdisc` 只用在 `发送` 而没用在 `接收`？
 
-### `txqueuelen` vs `qdisc`
+#### `txqueuelen` vs `qdisc`
 
 `qdisc`（全称：Queueing Discipline）：是 Linux [控制](https://tldp.org/HOWTO/Traffic-Control-HOWTO/components.html)网络发送流量（[tc 命令](https://man7.org/linux/man-pages/man8/tc.8.html)）的机制。
 
 `txqueuelen`：是 qdisc 的 [允许队列大小](https://www.coverfire.com/articles/queueing-in-the-linux-network-stack/)。
 
-### `txqueuelen` 的单位
+#### `txqueuelen` 的单位
 
 `txqueuelen` 的单位是 [sk_buff（socket buffer）](http://vger.kernel.org/~davem/skb.html)。
 
@@ -1140,7 +1140,7 @@ sk_buff 是贯穿整个 Linux Network 栈的 [最基础的数据结构](http://v
 
 > 此处暂未找到直接源码证据，有错求指正
 
-### `txqueuelen` vs `TX` 的 `errors`、`dropped`
+#### `txqueuelen` vs `TX` 的 `errors`、`dropped`
 
 `errors`、`dropped` 主要与 Ring Buffer、Socket Buffer（有时两者统称为 Ring Buffer）的错误相关。但 Ring Buffer 与 qdisc 是互相独立的概念，qdisc 存在于 Ring Buffer 之前。
 
@@ -1150,7 +1150,7 @@ sk_buff 是贯穿整个 Linux Network 栈的 [最基础的数据结构](http://v
 
 > 还可参考 [大话 txqueuelen](http://km.oa.com/articles/show/219737)
 
-### `Queueing Discipline` vs `Driver Queue`
+#### `Queueing Discipline` vs `Driver Queue`
 
 `Queueing Discipline`：简称为 [qdisc](#qdisc)，前面已有介绍。
 
@@ -1182,7 +1182,7 @@ TX:             4096
 
 而查看 qdisc 队列大小，其实就是 `txqueuelen`。
 
-### `txqueuelen` vs `mtu`
+#### `txqueuelen` vs `mtu`
 
 这是互相独立的概念。
 
@@ -1190,7 +1190,7 @@ TX:             4096
 
 `mtu`：是第 2 层链路层 Ethernet 协议的 payload 最大允许大小。
 
-### `txqueuelen` 数据来源
+#### `txqueuelen` 数据来源
 
 从 ifconfig 源码看 `txqueuelen` 值的来源：
 
@@ -1216,7 +1216,7 @@ printf(_(&quot;  txqueuelen %d&quot;), ptr-&gt;tx_queue_len);
 
 此 [简单 C 程序](https://github.com/vikyd/ifconfig-experiment/blob/main/get_txqueuelen_ioctl.c) 可通过 Linux 的 [ioctl](https://www.cnblogs.com/Lxk0825/p/10216662.html) 获取指定网卡的 `txqueuelen` 值。
 
-### `tc` qdisc 延时实验
+#### `tc` qdisc 延时实验
 
 此实验命令不多，相对简单易操作，详见这篇文章 [Adding simulated network latency to your Linux server](https://bencane.com/2012/07/16/tc-adding-simulated-network-latency-to-your-linux-server/) 。
 
@@ -1224,9 +1224,9 @@ printf(_(&quot;  txqueuelen %d&quot;), ptr-&gt;tx_queue_len);
 
 > Because you are adding this rule to a specific interface all traffic `out of that interface` will have the 97ms delay
 
-## `RX`和`TX`
+### `RX`和`TX`
 
-### 全称来源
+#### 全称来源
 
 - `RX`：全称是 `Received`
 - `TX`：全称是 `Transmitted`
@@ -1261,7 +1261,7 @@ unsigned long long tx_packets;	/* total packets transmitted    */
 
 > X is occasionally used as an abbreviation for "trans" because it visually looks like a cross. Perhaps Tx/Rx just combine that concept into convenient abbreviations.
 
-### `GiB` vs `GB`？`1024` vs `1000`
+#### `GiB` vs `GB`？`1024` vs `1000`
 
 再次回顾前面 Linux `ifconfig` 输出的其中一行（来自 CentOS）：
 
@@ -1317,7 +1317,7 @@ RX packets 4466144  bytes 2817476788 (2.8 GB)
 
 明显，这里 `GB` 对应的是 `1000` 的换算。
 
-### 重启网卡、系统是否清零 `packets`
+#### 重启网卡、系统是否清零 `packets`
 
 在 Ubuntu 18.04 上试验了一下。
 
@@ -1328,7 +1328,7 @@ RX packets 4466144  bytes 2817476788 (2.8 GB)
   - 启用网卡：`ifconfig 网卡名 up`
 - 重启系统，会清零 `RX packets` 数据
 
-### `RX`、`TX` 的 `packets` 对应哪一层？
+#### `RX`、`TX` 的 `packets` 对应哪一层？
 
 `packets` 对应第 2 层链路层的 frame，而非对应第 3 层网络层的 IP packet。
 
@@ -1361,7 +1361,7 @@ static inline void cp_rx_skb (struct cp_private *cp, struct sk_buff *skb,
 
 > 有错请指正
 
-### `packets`、`sk_buff`、`frame` 一一对应吗？
+#### `packets`、`sk_buff`、`frame` 一一对应吗？
 
 `RX` 的 `packets`、第 2 层链路层的 `frame`、Linux 内核的 [sk_buff](#sk_buff) 是一一对应的。
 
@@ -1380,7 +1380,7 @@ static inline void cp_rx_skb (struct cp_private *cp, struct sk_buff *skb,
   > Packet sockets are used to receive or send raw packets at the device driver (OSI Layer 2) level.
 - 里面搜索 `frame` 说明 frame 对应 sk_buff - [The Journey of a Packet Through the Linux Network Stack](https://www.cs.dartmouth.edu/~sergey/me/netreads/path-of-packet/Lab9_modified.pdf)
 
-### `RX` 的 `errors` 指哪些错误？
+#### `RX` 的 `errors` 指哪些错误？
 
 以此网卡驱动为例 [`drivers/net/ethernet/realtek/8139cp.c`](https://github.com/torvalds/linux/blob/v5.8/drivers/net/ethernet/realtek/8139cp.c#L434-L450)：
 
@@ -1422,7 +1422,7 @@ static void cp_rx_err_acct (struct cp_private *cp, unsigned rx_tail,
 - rx_dropped（对应 `ifconfig` 的 [dropped](https://github.com/giftnuss/net-tools/blob/9446c4dd69fe5bc1c1de403039b9565fca9e4273/lib/interface.c#L915-L917)）
 - 因为 `dropped` 有 3 出来源：[01](https://github.com/torvalds/linux/blob/v5.8/drivers/net/ethernet/realtek/8139cp.c#L496-L497) + [02](https://github.com/torvalds/linux/blob/v5.8/drivers/net/ethernet/realtek/8139cp.c#L512) + [03](https://github.com/torvalds/linux/blob/v5.8/drivers/net/ethernet/realtek/8139cp.c#L519)
 
-### `TX` 的 `errors` 指哪些错误？
+#### `TX` 的 `errors` 指哪些错误？
 
 同样，以此网卡驱动为例 [`drivers/net/ethernet/realtek/8139cp.c`](https://github.com/torvalds/linux/blob/v5.8/drivers/net/ethernet/realtek/8139cp.c#L672-L684)：
 
@@ -1461,7 +1461,7 @@ if (status &amp; (TxError | TxFIFOUnder)) {
 
 > TODO：[为什么](https://github.com/torvalds/linux/blob/v5.8/drivers/net/ethernet/realtek/8139cp.c#L685-L687) collisions++ 时，也同时 tx_packets++？按理说 collisions 不是代表错误了吗？
 
-### `dropped`与`overruns`的区别
+#### `dropped`与`overruns`的区别
 
 `dropped` 与 `overruns` 是指两种不同的丢包情况。
 
@@ -1502,7 +1502,7 @@ ring buffer 满了不代表 buffer 满了，可能是因为每个指针指向的
 - 单位都是 [sk_buff](http://vger.kernel.org/~davem/skb.html)
 - 接收数据、发送数据都可能出现这两种错误
 
-### `bytes 20960261647 (19.5 GiB)` 是否包含各层协议 Header？
+#### `bytes 20960261647 (19.5 GiB)` 是否包含各层协议 Header？
 
 答：包含。
 
@@ -1537,7 +1537,7 @@ static inline unsigned int skb_headlen(const struct sk_buff *skb)
 - [skb->truesize，len，datalen，size，等的区别？](http://blog.chinaunix.net/uid-26029760-id-1746557.html)
 - [How SKBs work - Kernel.org](http://vger.kernel.org/~davem/skb_data.html)
 
-# 综合参考
+## 综合参考
 
 - [《Understanding Linux Network Internals》2006](https://doc.lagout.org/operating%20system%20/linux/Understanding%20Linux%20Network%20Internals.pdf)
 - [可互动操作的各层协议地图](http://www.023wg.com/message/message/cd_feature_cover.html)

@@ -9,7 +9,7 @@ params:
 aliases:
   - "/posts/nbu10-5-0-1master-media安装-liunx/"
 ---
-# NBU10.5.0.1Master/Media安装（Liunx）
+## NBU10.5.0.1Master/Media安装（Liunx）
 
 ```bash
 [root@mastersite-b ~]# 

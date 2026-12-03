@@ -11,7 +11,7 @@ aliases:
 ---
 > 服务名称在 vCenter Server 版本 6.x 和 7.x 之间可能有所不同
 
-# vCenter Server Appliance：
+## vCenter Server Appliance
 
 1. 使用 SSH 连接到 VCSA 并进入 Bash shell
 2. 运行以下命令以输出分配给每个服务的内存：
@@ -31,7 +31,7 @@ XXXX 应替换为所需的内存量（以 MB 为单位）。
 `cloudvm-ram-size -l`
 
 
-# Windows vCenter Server：
+## Windows vCenter Server
 
 1. 打开命令提示符到以下位置：
 `C：\ProgramFiles\VMware\vCenter Server\visl-integration\usr\sbin\`

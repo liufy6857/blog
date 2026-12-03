@@ -9,12 +9,12 @@ params:
 aliases:
   - "/posts/将-vcsa-更新到-6-7-u2-或更高版本后-无法登录到-vami-页面-无效凭证-或-无法登录-68149/"
 ---
-# 将 vCSA 更新到 6.7 U2 或更高版本后，无法登录到 VAMI 页面-"无效凭证" 或 "无法登录" (68149)
+## 将 vCSA 更新到 6.7 U2 或更高版本后，无法登录到 VAMI 页面-"无效凭证" 或 "无法登录" (68149)
 
 - 使用 VAMI 选项将具有嵌入式 PSC 的 vCSA 6.7 更新到 vCSA 6.7 U2 或更高版本后，无法使用 root 凭据登录。
 - 使用 root 凭据登录到 VAMI 页面时，会提示 "无效的凭据" 或 "无法登录" 消息。
 - 使用虚拟机控制台登录到 vCSA 使用相同的 root 凭据。
-# 服务的状态：
+## 服务的状态
 ```shell
 root@nsi-vsphere55 [ ~ ]# service-control --status
 Stopped:

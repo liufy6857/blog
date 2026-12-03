@@ -13,7 +13,7 @@ aliases:
 
 有关不同隔离 vCenter HA 方案的更多信息，[请参阅VMware vCenter Server 高可用性性能和最佳实践白皮书](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/techpaper/vcha65-perf.pdf?src=vmw_so_vex_mzdro_763 "请参阅VMware vCenter Server 高可用性性能和最佳实践白皮书") ，该白皮书非常好，我建议您无论如何都阅读它😉
 
-# 从隔离的 vCenter HA 节点恢复
+## 从隔离的 vCenter HA 节点恢复
 因此，当节点变得孤立时，您的首要目标是解决连接问题。如果可以恢复连接，隔离的 vCenter HA 节点会自动重新加入集群，主动节点会再次开始为客户端请求提供服务。
 
 如果无法解决连接问题，请按照以下步骤从隔离的 vCenter HA 节点恢复。
@@ -26,7 +26,7 @@ aliases:
 等待主动节点重新联机。
 主动节点将成为独立的 vCenter Server Appliance。您现在可以再次启动 vCenter HA 集群配置。
 
-# 常见问题解答：vCenter High Availability
+## 常见问题解答：vCenter High Availability
 
 是否可以跨数据中心部署 vCenter HA 节点？
  

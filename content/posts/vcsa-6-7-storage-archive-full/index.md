@@ -9,9 +9,9 @@ params:
 aliases:
   - "/posts/vcsa-6-7-storage-archive空间使用100/"
 ---
-# VCSA 6.7 /storage/archive空间使用100%
+## VCSA 6.7 /storage/archive空间使用100%
 
-# 清理
+## 清理
 偶然返现VCSA 6.7的 /storage/archive空间使用100%，想着给清理一下。
 ![](/blog/images/2021/11/23/RjD7if.webp)
 ```C
@@ -61,7 +61,7 @@ tmpfs                                      16G  1.9M   16G   1% /tmp
 /dev/mapper/seat_vg-seat                  1.4T  5.5G  1.3T   1% /storage/seat
 ```
 适用于VCSA6.7和7.0版本，其他版本没有测试
-# 扩容
+## 扩容
 SSH登录VC，使用lsblk命令确定磁盘分区信息
 ```C
 root@vcenter [ ~ ]# lsblk

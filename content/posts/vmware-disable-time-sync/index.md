@@ -14,7 +14,7 @@ aliases:
 
 请注意，您需要先关闭计算机电源，然后才能执行这些更改。
 
-# 编辑 .vmx 文件并直接添加参数
+## 编辑 .vmx 文件并直接添加参数
 使用文本编辑器直接编辑 .vmx 文件，并添加所需的参数：
 ```c
 tools.syncTime = &quot;0&quot;
@@ -29,7 +29,7 @@ time.synchronize.resume.host = &quot;0&quot;
 请注意，0 表示“禁用”，1 表示“已启用;”。
 > 对于 GSX、VMware Fusion 和 VMware Workstation 用户，您需要将 0 和 1 替换为 FALSE 和 TRUE！
 
-# 使用 vSphere Client
+## 使用 vSphere Client
 对于 ESX 和 ESXi，可以使用 vSphere 客户端添加参数。
 
 关闭计算机电源，然后编辑 VM 的设置。在“选项”选项卡上，查找“常规”（在“高级”下）。单击“配置参数”按钮，然后开始添加行：

@@ -8,7 +8,7 @@ params:
 aliases:
   - "/posts/vsphere的网络/"
 ---
-# ESXi 网卡点灯(亮灯)定位
+## ESXi 网卡点灯(亮灯)定位
 有的时候，我们需要根据报错信息去定位物理网卡位置，此时可以使用 ethtool 的亮灯功能。
 
 首先找到网卡名。网卡名可以在 VC > ESXi 主机 > 配置 > 网络 > 物理适配器 里找到。也可以通过命令行找到：
@@ -17,7 +17,7 @@ aliases:
 找到网卡名后，就可以 ssh 到 ESXi，使用 ethtool 命令来亮灯了：
 `ethtool -p vmnic3 [20]`
 
-# 虚拟交换机的概念
+## 虚拟交换机的概念
 虚拟交换机是vSphere中的一个功能组件，其功能与物理交换机相似。
 物理机通过网线或光纤连接到物理交换机的端口，而虚拟机通过虚拟网卡连接到虚拟交换机的虚拟端口。
 
@@ -46,7 +46,7 @@ VMKernel网络层提供到ESXi主机的连接，并处理 IP 存储, vSphere vMo
 
 在物理网卡充足的情况下，我们甚至可以将 VMkernel 网络、端口组网络各自进一步细分，使用不同的上行链路（对应到不同的物理网卡上）。
 
-# Port groups 与 VLANs
+## Port groups 与 VLANs
 虚拟交换机通过VLAN实现逻辑隔离。
 
 ESXi provides VLAN support by assigning a VLAN ID to a port group.
@@ -65,7 +65,7 @@ VGT是指在虚拟机发送数据包时打上 tag。
 这两种方式，都要注意在虚拟交换机上不要设置 VLAN ID，即None(0)。
 这两种方式知道这些就行了，不用深究。
 
-# 虚拟交换机类型
+## 虚拟交换机类型
 VMWare 虚拟化中有两种类型的虚拟机：
 
 - 标准交换机
@@ -87,7 +87,7 @@ Layer 2 switch、VLAN segmentation (802.1Q tagging)、IPv6 support、NIC teaming
   - 分布式交换机有但标准交换机没有的特性（VCP超纲）：
 Inbound traffic shaping, VM network port block, Private VLANs, Load-based teaming, Data center level management, vSphere vMotion migration of virtual networking state, Per-port policy settings, Port state monitoring of network statistics, NetFlow, Port mirroring, Access to NSX-T port groups, Link Layer Discovery Protocol(LLDP)
 
-# 安全(security)
+## 安全(security)
 - 混杂模式（Promiscuous mode）：You can allow a virtual switch or port group to forward all traffic regardless of the destination. 接收所有数据流量，故障诊断和监控（即抓包处理），默认是拒绝。
 - MAC地址更改（MAC address changes）：You can accept or reject inbound traffic when the MAC address is altered by the guest.
 - 伪传输（Forged transmits）：You can accept or reject outbound traffic when the MAC address is altered by the guest.
@@ -96,7 +96,7 @@ Inbound traffic shaping, VM network port block, Private VLANs, Load-based teamin
 7.0 之前的版本，后两种关于MAC的安全策略默认都是 Accept。
 从7.0开始，默认变为了 Reject。
 
-# 流量调整（流量整形）(Traffic shaping)
+## 流量调整（流量整形）(Traffic shaping)
 Network traffic shaping is a mechanism for limiting a virtual machine's consumption of available network bandwidth.
 
 Average rate, peak rate, and burst size are configurable.
@@ -105,7 +105,7 @@ Average rate, peak rate, and burst size are configurable.
 
 流量整形，标准交换机只能支持外发流量（Outbound）。
 
-# 绑定和故障切换（Teaming and failover）
+## 绑定和故障切换（Teaming and failover）
 
 对于标准交换机：
 点击ESXi主机 --> 配置 --> 网络 --> 虚拟交换机
@@ -128,7 +128,7 @@ Average rate, peak rate, and burst size are configurable.
 
 
 
-# vSphere 网络规划原则
+## vSphere 网络规划原则
 下面介绍的是一些被认可的原则。
 
 - 管理与生产分离：即用于管理ESXi主机的网络，以及用于生产环境中、负责虚拟机对外流量的网络要分离。最低要求是逻辑分离，管理网络使用一个VLAN，生产网络使用其它的一个或多个VLAN。如果ESXi主机网口数量充足，管理网络与业务网络建议使用不同的上行链路口。

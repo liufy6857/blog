@@ -15,7 +15,7 @@ Ansible是一款运维自动化的工具，通过它可以实现NSX-T的自动�
 
 在 [ansible模块](https://github.com/vmware/ansible-for-nsxt)，本文主要介绍通过ansible以代码的方式安装NSX-T基础架构。
 
-# 安装要求和环境准备
+## 安装要求和环境准备
 
 1. 安装好3台ESX主机（当然更多台也可以）
 
@@ -49,7 +49,7 @@ sudo ./VMware-ovftool-4.3.0-7948156-lin.x86_64.bundle
 ```
 查看ovftool版本，ovftool –version
 
-# NSX-T ansible脚本下载
+## NSX-T ansible脚本下载
 
 https://github.com/vmware/ansible-for-nsxt
 
@@ -58,7 +58,7 @@ https://github.com/vmware/ansible-for-nsxt
 cp /root/ansible-for-nsxt-master/examples/deploy_nsx_cluster/* /root/ansible-for-nsxt-master/
 cp /root/ansible-for-nsxt-master/examples/setup_infra/* /root/ansible-for-nsxt-master/
 ```
-##  自动化安装NSX-Manager，并加入VC
+### 自动化安装NSX-Manager，并加入VC
 
 1. 编辑deploy_nsx_cluster_vars.yml
 
@@ -175,7 +175,7 @@ root@AnsibleVM:~/ansible-for-nsxt-master#ansible-planbook create_nsxmgr.yml -v
 ```
 4. 到vc中查看，已经创建了nsxmgr-01b.corp.local，然后登录到nsxmgr，vc已经注册到nsxmgr.
 
-## ansible自动化安装NSX其它组件
+### ansible自动化安装NSX其它组件
 
 1. 编辑 setup_infra_vars.yml
 
@@ -795,6 +795,6 @@ root@AnsibleVM:~/ansible-for-nsxt-master# ansible-playbook create_everything.yml
 
 ESX主机变成了传输节点
 
-# 总结
+## 总结
 
 我们通过ansible自动化安装nsxmgr，只需将相应的参数填入到yml文件中即可。我们可以执行ansible-playbook自动化安装nsxmgr、vc加入到nsxmgr、加esx主机加入到传输节点，edge-node自动化安装，并加入到edge-cluster中。

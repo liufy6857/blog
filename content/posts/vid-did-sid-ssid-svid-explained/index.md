@@ -8,7 +8,7 @@ params:
 aliases:
   - "/posts/vid-did-sid-ssid-svid都是些什么东西/"
 ---
-# VID、DID、SID/SSID、SVID都是些什么东西
+## VID、DID、SID/SSID、SVID都是些什么东西
 
 VID：全称Vendor Identification，又称Vendor ID，是代表发明设备的专利所有者(技术厂商)的识别码，即常说的厂商ID，这个ID是PCI-SGI组织统一编制命名的，是唯一的厂商标识，不允许重名。例如：ATI的VID是0x1002，而NVIDIA的VID则是0x10DE。
 

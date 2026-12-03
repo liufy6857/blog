@@ -11,7 +11,7 @@ aliases:
 ---
 对于一个企业网络，通常需要根据部门划分不同的VLAN，用于隔离广播域和网络隔离。首先配置交换机全局的VLAN，根据端口所连接的终端，给端口分配不同的VLAN，端口类型配置成access模式；交换机和交换机之间的互联端口配置成trunk模式，并且允许所有的VLAN通过，实现局域网内部的互联。
 
-# 1、创建vlan
+## 1、创建vlan
 ```bash
 &lt; Quidway &gt; //用户视图，也就是在Quidway模式下运行命令。
 &lt; Quidway &gt;system-view //进入配置视图

@@ -20,7 +20,7 @@ aliases:
 很难在2020年寻找精心挑选的发行版，原因是，老实说，它们在所有方面都非常出色，其中一些适用于所有人，而另一些则提供针对特定用户的功能-这就是为什么我们会根据需要不断更新本文。
 
 与往常一样，我们在TecMint始终将您的最大利益放在心上。事不宜迟，让我们快速研究2020年的选择。
-# 一、antiX
+## 一、antiX
 
 ------------
 
@@ -28,7 +28,7 @@ antiX是一种快速，易于安装的基于Debian的Live CD，旨在实现稳�
 
 antiX还为用户提供了以下选项：使用“ dd”命令创建实时USB，实时重新制作和快照，实时持久性以及占用空间小（使其内存友好，快速启动）以及用于台式机的Fluxbox，IceWM或JWM选项。
 ![antiX Linux操作系统](/blog/images/2021/03/10/antiX-Linux-OS.webp)
-# 二、EndeavourOS
+## 二、EndeavourOS
 
 ------------
 
@@ -36,7 +36,7 @@ EndeavourOS是一个以终端为中心的发行版，旨在实现轻巧，可靠
 
 就像Antergos一样，EndeavourOS是基于Arch Linux的滚动版本，可以完全自定义。Xfce是它的默认DE，但它与其他一些收藏夹（包括Gnome，i3，Budgie，Deepin和KDE Plasma）运行一样平稳。最重要的是，它同时具有在线和离线安装程序。
 ![EndeavourOS](/blog/images/2021/03/10/EndeavourOS.webp)
-# 三、PCLinuxOS
+## 三、PCLinuxOS
 
 ------------
 
@@ -45,7 +45,7 @@ PCLinuxOS是针对x86_64系统独立开发的免费，用户友好的Linux发行
 
 本地安装的版本使用APT，对于桌面环境选项，其转到选项是KDE Plasma，Xfce和Mate。根据开发人员的说法，PCLinuxOS是“所以很酷的冰块嫉妒”。您可以验证开发人员吗？试一下PCLinux。
 ![PCLinuxOS](/blog/images/2021/03/10/PCLinuxOS.webp)
-# 四、ArcoLinux
+## 四、ArcoLinux
 
 ------------
 
@@ -54,7 +54,7 @@ ArcoLinux是功能齐全的基于Arch Linux的发行版，它针对大多数Linu
 
 ArcoLinux在比利时正在积极开发中，来自全球各地的社区做出了贡献，这在几个桌面环境（例如Openbox，Awesome，Budgie，Gnome，Deepin和bspwm）中的稳定性起了重要作用。它还提供了各种视频教程，以帮助那些对学习新技能感兴趣的人，使他们在Linux的道路上不会迷路。
 ![ ArcoLinux](/blog/images/2021/03/10/ArcoLinux45044bd193a351e8.webp)
-# 五、Ubuntu麒麟
+## 五、Ubuntu麒麟
 
 ------------
 
@@ -63,7 +63,7 @@ Ubuntu Kylin是使用简体中文书写系统为中国用户创建的官方Ubunt
 
 Ubuntu Kylin具有任何默认Linux设置中最漂亮的用户界面之一。它随Ubuntu的Unity桌面一起提供，直到迁移到基于Mate的自定义替代品UKUI。显然，这是一个不错的决定。它还附带了针对中国用户偏好的默认应用程序列表，并且开发人员声明Kylin是“简体，繁体，简易，热情和精神”。
 ![Ubuntu麒麟](/blog/images/2021/03/10/Ubuntu-Kylin.webp)
-# 六、Voyage Live
+## 六、Voyage Live
 
 ------------
 
@@ -71,7 +71,7 @@ Voyage Live是一个以美学为中心的Live DVD，具有Xfce桌面环境，Ava
 
 它基于Xubuntu以及其他几个正在开发的版本，包括使用GNOME shell的GE版本，面向游戏玩家的GE版本以及基于Debian稳定分支维护的版本。Voyager Live的总部位于法国，美丽的UI旁边就是它对数据隐私，无广告计算和没有病毒的热情。
 ![Voyage Live](/blog/images/2021/03/10/Voyage-Live-Linux.webp)
-# 七、Elive
+## 七、Elive
 
 ------------
 
@@ -80,7 +80,7 @@ Elive（又名Enlightenment实时CD）是在比利时开发的基于Debian的发
 
 Elive添加了2500多个软件包，使其成为其他基于Debian的发行版所独有的，具有自己的持久性功能的实时模式，独特的安装程序以及几个自定义选项使操作变得更加容易。它的最低安装要求是256 MB RAM / 500 Mhz CPU –对于128 MB / 300 Mhz。
 ![Elive](/blog/images/2021/03/10/Elive-Linux.webp)
-# 八、dahlia OS
+## 八、dahlia OS
 
 ------------
 
@@ -89,7 +89,7 @@ dahlia OS是一种安全，轻便的Linux操作系统，旨在使用户友好并
 
 该项目的目的是将容器化和微内核带到桌面计算的便利中。它具有类似于Fuchsia的漂亮用户界面，这是通过使用pangolin Desktop实现的，pangolin Desktop是使用Flutter从头开始为大丽花OS设计的DE。
 ![dahlia OS](/blog/images/2021/03/10/dahliaos.jpg)
-# 九、BackBox Linux
+## 九、BackBox Linux
 
 ------------
 
@@ -98,7 +98,7 @@ BackBox Linux是基于Ubuntu的发行版，旨在促进IT环境中的安全文�
 
 BackBox Linux的总部位于意大利，该公司甚至提供各种渗透测试服务，以模拟对您的应用程序或网络的攻击。如果您对更多信息感兴趣或需要初步咨询，请与他们联系。
 ![BackBox Linux](/blog/images/2021/03/10/BackBox-Linux.webp)
-# 十Void
+## 十Void
 
 ------------
 

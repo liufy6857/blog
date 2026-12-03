@@ -22,7 +22,7 @@ aliases:
 - 跳过登陆页面
 - 不同的背景
 ![](/blog/images/2021/12/02/PpDZHA.webp)
-# 自定义图像
+## 自定义图像
 要插入自定义徽标和不同的背景，您需要将以下图像替换为正确的大小：
 
 标志- logo.png 240 x 113
@@ -30,13 +30,13 @@ aliases:
 创建映像后，必须将它们复制到`C:\Program Files\VMware\VMware View\Server\broker\webapps\portal\webclient\icons-18199005 folder (Horizon 2106).`
 在此示例中，博客徽标将用于 Horizon 登录页面。
 ![](/blog/images/2021/12/02/UosYHH.webp)
-# 修改文字
+## 修改文字
 要修改文本显示，编辑bundle.properties文件位于下`C:\Program Files\VMware\VMware View\Server\broker\webapps\portal\WEB-INF\classes\com\vmware\vdi\installer\i18 folder.`
 ![](/blog/images/2021/12/02/q5PeWr.webp)
 例如，可以更改要显示的文本。![](/blog/images/2021/12/02/q5PeWr.webp)
 应用更改的结果（您需要先重新启动服务）。如您所见，登录页面现在显示了自定义徽标、不同的背景和不同的文本。
 ![](/blog/images/2021/12/02/a2NAvB.webp)
-# 跳过着陆页
+## 跳过着陆页
 要跳过默认登录页并直接转到HTML登录页，请打开位于C:\ProgramData\VMware\VDM\portal目录下的portal-links-HTML-access.properties文件。
 ![](/blog/images/2021/12/02/Iz6BjL.webp)
 将enable.download参数设置为false。

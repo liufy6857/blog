@@ -7,7 +7,7 @@ categories:
 tags: ["虚拟化", "esxi", "VMware"]
 
 ---
-# ESXi 8.0a Build 20842819 Kernel Settings
+## ESXi 8.0a Build 20842819 Kernel Settings
 
 Total: 295
 

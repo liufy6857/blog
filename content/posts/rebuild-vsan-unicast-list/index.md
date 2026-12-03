@@ -14,7 +14,7 @@ vSAN集群出现和分区，可以看到01主机的集群UUID和02及03主机的
 此时查看主机的单播表发现3台主机的表中全部缺失。
 同时如果在自己表中发现了自己的IP地址会有出现PSOD的风险。
 可以按照一下步骤手动重建单播代理表
-# 第一步 确认群集中每台主机用于 vSAN 的 VMkernel 端口、IP 地址、节点的 UUID。
+## 第一步 确认群集中每台主机用于 vSAN 的 VMkernel 端口、IP 地址、节点的 UUID。
 以 root 用户身份通过 SSH 登录到群集中的每个 ESXi 主机。
 运行以下命确认用于 vSAN 的 VMkernel 端口，并复制输出供之后使用：
 `esxcli vsan network list`
@@ -36,7 +36,7 @@ rs-esxi1 | UUID: 60ad8769-41d0-e464-c951-0050562a1fb0 | vSAN IP: 172.16.15.11
 rs-esxi2 | UUID: 601c6560-a4b0-4ff3-845f-0050562a1db7 | vSAN IP: 172.16.15.12
 rs-esxi3 | UUID: 60b124b4-9d9e-4ea4-ffaf-0050562a35d4 | vSAN IP: 172.16.15.13
 ```
-# 第二步，创建单播代理列表
+## 第二步，创建单播代理列表
 对单播代理列表进行更改之前，在群集中的所有节点上运行以下命令，以暂时将每个主机配置为忽略来自 vCenter 的“群集成员列表更新“”。
 `esxcfg-advcfg -s 1 /VSAN/IgnoreClusterMemberListupdates`
 ![](img_006.webp)
@@ -66,7 +66,7 @@ rs-esxi3 | UUID: 60b124b4-9d9e-4ea4-ffaf-0050562a35d4 | vSAN IP: 172.16.15.13
 见证节点条目：
 `esxcli vsan cluster unicastagent add -t witness -u <Host_UUID> -U true -a <Host_VSAN_IP> -p 12321`
 对其余主机重复以上步骤，并确保不包含正在配置表的主机的 IP。
-# 第三步，最后步骤
+## 第三步，最后步骤
 假定物理网络没有任何问题，则 vSAN 群集应会立即构建。如果每台主机都进行了正确的重建，则运行如下命令会显示群集成员的准确数量：
  `esxcli vsan cluster get`
  ![](img_010.webp)

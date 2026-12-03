@@ -9,7 +9,7 @@ aliases:
   - "/posts/vcsa-7-0更新证书/"
 ---
 以前vcenter老版本证书时间很久，后来应该是6.5的时候证书只有2年了，所以要记得更新证书，没过期的时候可以在vcsa图形界面里点，如果过期了只能通过命令行来更新证书。
-## 参考文档：
+## 参考文档
 VCSA 6.5.x，6.7.x 或 vCenter Server 7.0.x 中的”签名证书无效”错误 （76719）
 https://kb.vmware.com/s/article/76719
 如何使用自签名 VMCA 来重新生成 vSphere 6.x 证书 (2112283)

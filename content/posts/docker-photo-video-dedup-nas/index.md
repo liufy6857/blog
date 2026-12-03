@@ -11,7 +11,7 @@ aliases:
 >Video Duplicate Finder 是一款跨平台软件，可根据相似性在硬盘上查找重复的视频（和图像）文件。这意味着与其他重复查找器不同，这个查找器还可以找到具有不同分辨率、帧速率甚至带水印的重复项。
 
 ![](img_001.webp)
-# 系统部署
+## 系统部署
 1、docker-compose代码
 以下是全平台通用的compose代码，唯一需要修改的就是volumes处，左侧的NAS路径。
 ```yaml
@@ -30,7 +30,7 @@ services:
       - TZ=Aisa/Shanghai
     restart: always
 ```
-# 各NAS部署方法
+## 各NAS部署方法
 群晖：打开Container Manager，选择项目，点击新建，选择路径，点击下一步。
 ![](img_002.webp)
 威联通：打开Container Station，选择【应用程序】，点击【创建】，将代码复制进去，点击验证后部署即可。威联通记得把代码里的version版本改成3。
@@ -39,7 +39,7 @@ services:
 ![](img_004.webp)
 绿联：打开docker应用，选择【项目】，取一个名字，然后复制代码进去。
 ![](img_005.webp)
-# 系统体验
+## 系统体验
 打开项目地址【NAS ip:5800】 首先选择Setting进行对比设置。
 ![](img_006.webp)
 左侧的勾选选项，分别是：

@@ -8,7 +8,7 @@ params:
 aliases:
   - "/posts/有用的-esxcli-vsan-和对象运行状况命令/"
 ---
-# VSAN 群集信息：
+## VSAN 群集信息
 ```bash
 [mgmtlocal@esxi-vxrail-dell:~] esxcli vsan cluster get
 Cluster Information
@@ -30,7 +30,7 @@ Cluster Information
    Config Generation: 96416225-c248-4fac-bfd9-d7de9565b225 8 2018-07-02T07:25:52.446
 ```
 
-# 群集正在进行的对象重新同步：
+## 群集正在进行的对象重新同步
 ```bash
 [mgmtlocal@esxi-vxrail-dell:~] esxcli vsan debug resync list
    Object            Component              Bytes Left To Resync  GB Left To Resync
@@ -44,7 +44,7 @@ Cluster Information
    Total Bytes Left To Resync: 0
    Total GB Left To Resync: 0.00
 ```
-# 群集运行状况检查：
+## 群集运行状况检查
 ```bash
 [mgmtlocal@esxi-vxrail-dell:~] esxcli vsan health cluster list
 Health Test Name                                    Status
@@ -92,7 +92,7 @@ Performance service                                 green
   Stats DB object conflicts                         green
 ```
 
-# 单个更详细的检查：
+## 单个更详细的检查
 ```bash
 [mgmtlocal@esxi-vxrail-dell:~] esxcli vsan health cluster get -t &quot;vSAN Disk Balance&quot;
 vSAN Disk Balance        green
@@ -171,7 +171,7 @@ reduced-availability-with-active-rebuild             0
 reduced-availability-with-no-rebuild-delay-timer     0 
 ```
 
-# 详细的调试级别信息：
+## 详细的调试级别信息
 ```bash
 Information about your disks and congestion:
 [mgmtlocal@esxi-vxrail-dell:~] esxcli vsan debug disk list |more
@@ -206,7 +206,7 @@ UUID: 528c3b27-2957-2eef-b376-7a89a8a9c4db
    Disk Tier: Capacity
 ...
 ```
-# 返回所有对象，包括组件状态：
+## 返回所有对象，包括组件状态
 ```bash
 [mgmtlocal@esxi-vxrail-dell:~] esxcli vsan debug object list |more
 Object UUID: c8f1145b-a27f-aa0f-769f-2c600cc0a269
@@ -251,7 +251,7 @@ Object UUID: c8f1145b-f240-0222-91db-2c600cc0a269
 ...
 ```
 
-# 有关磁盘控制器的信息，包括硬件兼容性列表 （HCL） 信息和队列深度：
+## 有关磁盘控制器的信息，包括硬件兼容性列表 （HCL） 信息和队列深度
 ```bash
 [mgmtlocal@esxi-vxrail-dell:~] esxcli vsan debug controller list
 Device Name: vmhba2
@@ -271,7 +271,7 @@ Device Name: vmhba0
 ...
 ```
 
-# VSAN 调试限制信息：
+## VSAN 调试限制信息
 ```bash
 [mgmtlocal@esxi-vxrail-dell:~] esxcli vsan debug limit get
    Component Limit Health: green

@@ -9,15 +9,15 @@ params:
 aliases:
   - "/posts/esxi无法识别nvme磁盘的原因及解决方式/"
 ---
-# 4Kn 硬盘
+## 4Kn 硬盘
 4096 字节（4K）扇区硬盘为了通过优化数据布局来提高空间利用率，从而支持更高的硬盘容量。与硬盘驱动器一样，固态硬盘也可以格式化为不同的扇区大小。
 操作系统在 4096 字节的扇区大小下提供最佳性能，许多最新设备的默认设置。一些系统和应用程序未能够充分利用 4Kn（原生 4K）硬盘，并且需要重新格式化以实现兼容性，因此在使用前需要将其重新格式化为 512 字节。
-# 确认设备信息
+## 确认设备信息
 登录服务器带外管理控制台，确认NVME磁盘硬件可以正常识别。
 ![](img_001.webp)
 登录vCenter控制台，在【存储适配器】选项中确认磁盘可以被ESXi获取到设备信息，【目标】【设备】列显示“0”这个是识别错误的磁盘记录vmhba号。
 ![](img_002.webp)
-# 第一种解决方式（推荐）
+## 第一种解决方式（推荐）
 开启主机ssh服务
 ![](img_003.webp)
 执行命令，确认获取到的vmhba数量和ESXi的web控制台获取到的数量一致。
@@ -108,7 +108,7 @@ https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/e
 
 重新回到vCenter的目标主机【存储适配器】选项中确认对应的vmhba号中【目标】列中出现磁盘信息
 ![](img_004.webp)
-# 第二种解决方式（不推荐）
+## 第二种解决方式（不推荐）
 ```bash
 执行命令，可以看到Format Type字段都是512字节。
 [root@localhost:~] esxcli storage core device capacity list
@@ -145,7 +145,7 @@ t10.NVMe____INTEL_SSDPE2KX040T8_____________________00010BC433E4D25C            
 [root@localhost:~]
 ```
 
-# 不推荐原因
+## 不推荐原因
 
 >https://techdocs.broadcom.com/cn/zh-cn/vmware-cis/vsphere/vsphere/8-0/vsphere-storage-8-0/managing-esxi-storage-devices/device-sector-formats.html
 使用 4Kn 设备时，需要考虑以下注意事项：

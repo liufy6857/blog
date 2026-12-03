@@ -13,12 +13,12 @@ aliases:
 ![](img_001.webp)
 按下面的教程，只需要 5 分钟就能搭建一个免费翻墙服务：
 
-# 注册 Cloudflare
+## 注册 Cloudflare
 Cloudflare 地址为: https://dash.cloudflare.com/login，输入自己的邮箱，然后填写自己设定的密码，就能注册了。
 ![](img_002.webp)
 注册完登录进去就行，进入界面如下，如果有提示要验证邮箱，就验证一下就行。在 Cloudflare 后台主页里，我们主要关注【Workers 和 Pages】这个菜单，如下图红框所示。
 ![](img_003.webp)
-# 部署翻墙代理
+## 部署翻墙代理
 点击【Workers 和 Pages】菜单，我们可以看到如下界面，右侧是我之前创建的一个免费代理服务，右侧有一些免费额度，每天免费 10 万请求，妥妥的 OK 。我们也可以看到【创建】按钮。
 ![](img_004.webp)
 点击【创建】按钮就行，出现如下界面，我们选择 【Pages】菜单。
@@ -59,8 +59,8 @@ Cloudflare 地址为: https://dash.cloudflare.com/login，输入自己的邮箱�
 我们可以看到页面上显示的订阅地址, 支持 Base64、clash-meta、sing-box 等订阅格式。实际上上面的服务最终使用的是 Vless 协议来利用 Cloudflare 全球服务器来作为翻墙服务器使用的。从而我们要使用这些订阅地址，就需要下载支持 Vless 协议的代理软件才行。这里小编分享两个:
 Windows 系统: [V2rayN](https://github.com/2dust/v2rayN)
 Mac 系统: [V2rayU](https://github.com/yanue/V2rayU)
-# 代理工具使用
-## 下载
+## 代理工具使用
+### 下载
 Windows 系统的代理软件为 V2rayN :
 
 - 软件项目代码页(想看源码的看看): https://github.com/2dust/v2rayN
@@ -76,7 +76,7 @@ Windows 系统的代理软件为 V2rayN :
 M1/M2/M3/M4 处理器软件 [V2rayU-64.dmg](https://github.com/yanue/V2rayU/releases/download/v4.1.0/V2rayU-64.dmg)
 Intl 处理器系统软件: [V2rayU-arm64.dmg](https://github.com/yanue/V2rayU/releases/download/v4.1.0/V2rayU-arm64.dmg)
 
-# 配置
+## 配置
 小编的是 Mac 电脑，我这里以 V2rayU 使用说明下。电脑安装完代理软件后，打开后，点击图标显示如下:
 
 ![](img_021.webp)
@@ -99,7 +99,7 @@ Intl 处理器系统软件: [V2rayU-arm64.dmg](https://github.com/yanue/V2rayU/r
 开启软件默认是手动模式，如果自己会配置，则忽略，如果不会，那么你就选择全局模式就行。
 ![](img_026.webp)
 访问测试
-# 打开 Youtube 网站:
+## 打开 Youtube 网站
 
 ![](img_027.webp)
 打开 ChatGPT 网站:
