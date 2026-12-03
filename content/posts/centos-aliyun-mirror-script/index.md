@@ -13,7 +13,7 @@ aliases:
 
 # 备份原有yum源
 mkdir -p /etc/yum.repos.d/backup
-mv /etc/yum.repos.d/*.repo /etc/yum.repos.d/backup/ 2&gt;/dev/null
+mv /etc/yum.repos.d/*.repo /etc/yum.repos.d/backup/ 2>/dev/null
 
 # 下载阿里云源配置
 curl -o /etc/yum.repos.d/CentOS-Base.repo https://mirrors.aliyun.com/repo/Centos-7.repo
@@ -25,7 +25,7 @@ curl -o /etc/yum.repos.d/epel.repo https://mirrors.aliyun.com/repo/epel-7.repo
 yum clean all
 yum makecache
 
-echo &quot;阿里云源配置完成！&quot;
+echo "阿里云源配置完成！"
 
 
 

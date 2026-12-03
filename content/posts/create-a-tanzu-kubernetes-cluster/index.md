@@ -45,16 +45,16 @@ spec:
   topology:
     controlPlane:
       replicas: 1 #optional change to 3 for HA control plane
-      storageClass: [choose from &#x60;kubectl get sc&#x60; command]
+      storageClass: [choose from `kubectl get sc` command]
       tkr:
         reference:
-          name: [choose from &#x60;kubectl get tkr&#x60; command]
-      vmClass: [choose from &#x60;kubectl get vmclass&#x60; command]
+          name: [choose from `kubectl get tkr` command]
+      vmClass: [choose from `kubectl get vmclass` command]
     nodePools:
     - name: workers
       replicas: 3 #choose at least 1 node
-      storageClass: [choose from &#x60;kubectl get sc&#x60; command]
-      vmClass: [choose from &#x60;kubectl get vmclass&#x60; command]
+      storageClass: [choose from `kubectl get sc` command]
+      vmClass: [choose from `kubectl get vmclass` command]
 ```
 
 Update the YAML manifest with the options applicable to your VMware Cloud on AWS environment.

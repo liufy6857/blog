@@ -51,11 +51,11 @@ aliases:
 如果您是PowerShell人员，请以管理员身份打开Powershell并运行以下命令，您将很好。
 ### 启用 NtpServer
 ```powershell
-Set-ItemProperty -Path &quot;HKLM:\SYSTEM\CurrentControlSet\Services\w32time\TimeProviders\NtpServer&quot; -Name &quot;Enabled&quot; -Value 1
+Set-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\w32time\TimeProviders\NtpServer" -Name "Enabled" -Value 1
 ```
 ### 修改注册表 5
 ```powershell
-Set-ItemProperty -Path &quot;HKLM:\SYSTEM\CurrentControlSet\services\W32Time\Config&quot; -Name &quot;AnnounceFlags&quot; -Value 5 
+Set-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\services\W32Time\Config" -Name "AnnounceFlags" -Value 5
 ```
 ### 重新启动 NtpServer
 ```powershell
@@ -64,17 +64,17 @@ Restart-Service w32Time
 ### 如果防火墙正在运行，则允许 NTP 端口
 
 ```powershell
- New-NetFirewallRule &#x60;
--Name &quot;NTP Server Port&quot; &#x60;
--DisplayName &quot;NTP Server Port&quot; &#x60;
--Description &#039;Allow NTP Server Port&#039; &#x60;
--Profile Any &#x60;
--Direction Inbound &#x60;
--Action Allow &#x60;
--Protocol UDP &#x60;
--Program Any &#x60;
--LocalAddress Any &#x60;
--LocalPort 123 
+ New-NetFirewallRule `
+-Name "NTP Server Port" `
+-DisplayName "NTP Server Port" `
+-Description 'Allow NTP Server Port' `
+-Profile Any `
+-Direction Inbound `
+-Action Allow `
+-Protocol UDP `
+-Program Any `
+-LocalAddress Any `
+-LocalPort 123
 ```
 ## 结论
 现在，我们的 NTP 服务器已准备好在您的网络中同步时间。接下来，我们将添加客户端，然后享受更好的时间同步。感谢您花时间在网站上并通读。博客上还有一堆指南供您参考，只需在下面查看示例即可。

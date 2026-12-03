@@ -50,38 +50,38 @@ chmod 700 statsmonitor.json
 `vi /etc/vmware/vmware-vmon/svcCfgfiles/applmgmt.json`
 ```c
 {
-    &quot;Name&quot; : &quot;applmgmt&quot;,
-    &quot;PreStartCommand&quot; : &quot;/usr/lib/applmgmt/support/scripts/prestart-applmgmt.sh&quot;,
-    &quot;StartCommand&quot; : &quot;/usr/lib/applmgmt/applmgmt.launcher&quot;,
-    &quot;ApiHealthCommand&quot;: &quot;/usr/bin/python&quot;,
-    &quot;ApiHealthCommandArgs&quot;: [
-        &quot;/usr/lib/applmgmt/applmgmt_vmonhealth.py&quot;
+    "Name" : "applmgmt",
+    "PreStartCommand" : "/usr/lib/applmgmt/support/scripts/prestart-applmgmt.sh",
+    "StartCommand" : "/usr/lib/applmgmt/applmgmt.launcher",
+    "ApiHealthCommand": "/usr/bin/python",
+    "ApiHealthCommandArgs": [
+        "/usr/lib/applmgmt/applmgmt_vmonhealth.py"
     ],
-    &quot;DependsOn&quot; : [&quot;statsmonitor&quot;],
-    &quot;StartTimeout&quot; : 600,
-    &quot;StopTimeout&quot; : 20,
-    &quot;StartupType&quot; : &quot;AUTOMATIC&quot;,
-    &quot;DumpLiveCoreOnApiHealthFail&quot; : false,
-    &quot;StreamRedirectFile&quot;: &quot;%VMWARE_LOG_DIR%/vmware/applmgmt/applmgmt_vmonsvc&quot;,
-    &quot;RecoveryActionProfiles&quot; :
+    "DependsOn" : ["statsmonitor"],
+    "StartTimeout" : 600,
+    "StopTimeout" : 20,
+    "StartupType" : "AUTOMATIC",
+    "DumpLiveCoreOnApiHealthFail" : false,
+    "StreamRedirectFile": "%VMWARE_LOG_DIR%/vmware/applmgmt/applmgmt_vmonsvc",
+    "RecoveryActionProfiles" :
     {
-        &quot;DEFAULT&quot; :
+        "DEFAULT" :
         {
-            &quot;CRASH&quot; : [&quot;RESTART_SERVICE&quot;, &quot;RESTART_SERVICE&quot;, &quot;NO_ACTION&quot;],
-            &quot;HEALTHFAIL&quot; : [&quot;RESTART_SERVICE&quot;, &quot;RESTART_SERVICE&quot;, &quot;NO_ACTION&quot;]
+            "CRASH" : ["RESTART_SERVICE", "RESTART_SERVICE", "NO_ACTION"],
+            "HEALTHFAIL" : ["RESTART_SERVICE", "RESTART_SERVICE", "NO_ACTION"]
         },
-        &quot;FAILOVER&quot; :
+        "FAILOVER" :
         {
-            &quot;CRASH&quot; : [&quot;RESTART_SERVICE&quot;, &quot;RESTART_SERVICE&quot;, &quot;NO_ACTION&quot;],
-            &quot;HEALTHFAIL&quot; : [&quot;RESTART_SERVICE&quot;, &quot;RESTART_SERVICE&quot;, &quot;NO_ACTION&quot;]
+            "CRASH" : ["RESTART_SERVICE", "RESTART_SERVICE", "NO_ACTION"],
+            "HEALTHFAIL" : ["RESTART_SERVICE", "RESTART_SERVICE", "NO_ACTION"]
         }
     }
 }
 ```
 修改 vMon 的 statsmonitor service 配置以设置更高的启动超时：
 ```shell
-sed -i &#039;/StartTimeout/d&#039; /etc/vmware/vmware-vmon/svcCfgfiles/statsmonitor.json
-sed -i &#039;/ApiHealthFile/a &quot;StartTimeout&quot;: 600,&#039; /etc/vmware/vmware-vmon/svcCfgfiles/statsmonitor.json
+sed -i '/StartTimeout/d' /etc/vmware/vmware-vmon/svcCfgfiles/statsmonitor.json
+sed -i '/ApiHealthFile/a "StartTimeout": 600,' /etc/vmware/vmware-vmon/svcCfgfiles/statsmonitor.json
 ```
 
 这将添加 StartTimeout "：600到 statsmonitor。
@@ -91,7 +91,7 @@ sed -i &#039;/ApiHealthFile/a &quot;StartTimeout&quot;: 600,&#039; /etc/vmware/v
 /usr/lib/vmware-vmon/vmon-cli -i statsmonitor
 ```
 重新引导 vCSA 虚拟机。
- 
+
 注意：重新引导后，所有服务都应启动并在5-10 分钟之间运行。
 之后，使用 root 凭据登录到 VAMI 页面应成功。
 将现有 json 文件的权限更改为原始权限

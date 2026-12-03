@@ -20,9 +20,9 @@ aliases:
 打开`app/routes/overrides/route.api.php`，第二行（<?php后面）添加如下几行
 
 ``` php
-header(&#039;Access-Control-Allow-Origin: https://blog.virtualvmw.com:9043&#039;);
-header(&#039;Access-Control-Allow-Methods: POST&#039;);
-header(&#039;Access-Control-Allow-Headers: Content-Type, Accept, Authorization, X-Requested-With, Origin, Accept&#039;);
+header('Access-Control-Allow-Origin: https://blog.virtualvmw.com:9043');
+header('Access-Control-Allow-Methods: POST');
+header('Access-Control-Allow-Headers: Content-Type, Accept, Authorization, X-Requested-With, Origin, Accept');
 ```
 
 
@@ -44,21 +44,21 @@ $uploaded_id = CHV\Image::uploadToWebsite($source,spirit);
 
 ```php
 //添加图床上传按钮
-add_action(&#039;media_buttons&#039;, &#039;add_my_media_button&#039;);
+add_action('media_buttons', 'add_my_media_button');
 function add_my_media_button() {
     $currentUser = wp_get_current_user();
-        if(!empty($currentUser-&gt;roles) &amp;&amp; in_array(&#039;administrator&#039;, $currentUser-&gt;roles)){
-            $DOMAIN=&quot;图床的域名&quot;;
-            $APIkey=&quot;图床的API v1 key&quot;;// 是管理员
+        if(!empty($currentUser->roles) && in_array('administrator', $currentUser->roles)){
+            $DOMAIN="图床的域名";
+            $APIkey="图床的API v1 key";// 是管理员
         }
         else
             return 0;  // 非管理员
-    echo &#039;
-            &lt;input id=&quot;up_to_chevereto&quot; type=&quot;file&quot; accept=&quot;image/*&quot; multiple=&quot;multiple&quot;/&gt;
-            &lt;label for=&quot;up_to_chevereto&quot; id=&quot;up_img_label&quot;&gt;&lt;i class=&quot;fa fa-picture-o&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt; 上传图片到Chevereto&lt;/label&gt;
-          &#039;;
-?&gt;
-&lt;style type=&quot;text/css&quot;&gt;
+    echo '
+            <input id="up_to_chevereto" type="file" accept="image/*" multiple="multiple"/>
+            <label for="up_to_chevereto" id="up_img_label"><i class="fa fa-picture-o" aria-hidden="true"></i> 上传图片到Chevereto</label>
+          ';
+?>
+<style type="text/css">
 #up_to_chevereto {
   display: none;
 }
@@ -69,37 +69,37 @@ function add_my_media_button() {
   display: inline-block;
   padding: 5.2px;
 }
-&lt;/style&gt;
-&lt;script type=&quot;text/javascript&quot;&gt;
-jQuery(&#039;#up_to_chevereto&#039;).change(function() {
+</style>
+<script type="text/javascript">
+jQuery('#up_to_chevereto').change(function() {
   window.wpActiveEditor = null;
-  for (var i = 0; i &lt; this.files.length; i++) {
+  for (var i = 0; i < this.files.length; i++) {
     var f=this.files[i];
     var formData=new FormData();
-    formData.append(&#039;source&#039;,f);
+    formData.append('source',f);
     jQuery.ajax({
         async:true,
         crossDomain:true,
-        url:&#039;https://&lt;?php echo $DOMAIN; ?&gt;/api/1/upload/?key=&lt;?php echo $APIkey; ?&gt;&amp;format=json&#039;,
-        type : &#039;POST&#039;,
+        url:'https://<?php echo $DOMAIN; ?>/api/1/upload/?key=<?php echo $APIkey; ?>&format=json',
+        type : 'POST',
         processData : false,
         contentType : false,
         data:formData,
         beforeSend: function (xhr) {
-            jQuery(&#039;#up_img_label&#039;).html(&#039;&lt;i class=&quot;fa fa-spinner rotating&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt; Uploading...&#039;);
+            jQuery('#up_img_label').html('<i class="fa fa-spinner rotating" aria-hidden="true"></i> Uploading...');
         },
         success:function(res){
-            wp.media.editor.insert(&#039;&lt;a href=&quot;&#039;+res.image.url+&#039;&quot;&gt;&lt;img src=&quot;&#039;+res.image.url+&#039;&quot; alt=&quot;&#039;+res.image.title+&#039;&quot;&gt;&lt;/img&gt;&lt;/a&gt;&#039;);
-            jQuery(&quot;#up_img_label&quot;).html(&#039;&lt;i class=&quot;fa fa-check&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt; 上传成功,继续上传&#039;);
+            wp.media.editor.insert('<a href="'+res.image.url+'"><img src="'+res.image.url+'" alt="'+res.image.title+'"></img></a>');
+            jQuery("#up_img_label").html('<i class="fa fa-check" aria-hidden="true"></i> 上传成功,继续上传');
         },
         error: function (){
-            jQuery(&quot;#up_img_label&quot;).html(&#039;&lt;i class=&quot;fa fa-times&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt; 上传失败，重新上传&#039;);
+            jQuery("#up_img_label").html('<i class="fa fa-times" aria-hidden="true"></i> 上传失败，重新上传');
         }
     });
   }
 });
-&lt;/script&gt;
-&lt;?php
+</script>
+<?php
 }
 ```
 

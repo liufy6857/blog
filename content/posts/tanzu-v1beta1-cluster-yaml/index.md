@@ -17,10 +17,10 @@ metadata:
 spec:
   clusterNetwork:
     services:
-      cidrBlocks: [&quot;198.52.100.0/12&quot;]
+      cidrBlocks: ["198.52.100.0/12"]
     pods:
-      cidrBlocks: [&quot;192.101.2.0/16&quot;]
-    serviceDomain: &quot;cluster.local&quot;
+      cidrBlocks: ["192.101.2.0/16"]
+    serviceDomain: "cluster.local"
   topology:
     class: tanzukubernetescluster
     version: v1.23.8+vmware.2-tkg.2-zshippable

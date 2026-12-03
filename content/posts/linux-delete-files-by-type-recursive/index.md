@@ -10,9 +10,9 @@ aliases:
 ---
 删除当前目录及其子目录下的所有xml文件:
 ```c
-find . -type f -name &#039;*.xml&#039; -exec rm -rf {} \;
+find . -type f -name '*.xml' -exec rm -rf {} \;
 ```
 删除某个目录下及其子目录下的所有的.svn 文件夹:
 ```c
-find /test/subtest -type d -name &#039;.svn&#039; -exec rm -rf {} \;
+find /test/subtest -type d -name '.svn' -exec rm -rf {} \;
 ```

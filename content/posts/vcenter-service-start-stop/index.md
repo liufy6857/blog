@@ -12,7 +12,7 @@ aliases:
 ```bash
 List vCenter Server Appliance services:
 Using the vCenter Server Appliance Management Interface (VAMI):
-Log into the vCenter Appliance Management Interface (VAMI) as root: https://&lt;vCenter_FQDN_or_IP_ADDRESS&gt;:5480
+Log into the vCenter Appliance Management Interface (VAMI) as root: https://<vCenter_FQDN_or_IP_ADDRESS>:5480
 Go to Services
 Using the command-line:
 SSH as root or access console session to the vCenter server
@@ -20,7 +20,7 @@ SSH as root or access console session to the vCenter server
 Via service-control command:
 List the vCenter Server Appliance services:
 
-# service-control --list 
+# service-control --list
 
 View the current status of the vCenter Server Appliance services:
 
@@ -29,7 +29,7 @@ View the current status of the vCenter Server Appliance services:
 Via vmon-cli command:
 List the vCenter Server Appliance services:
 
-# service-control --list 
+# service-control --list
 
 View the current status of the vCenter Server Appliance services:
 
@@ -38,7 +38,7 @@ View the current status of the vCenter Server Appliance services:
 Stop, Start and Restart vCenter Appliance services:
 
 Using the vCenter Server Appliance Management Interface (VAMI):
-Log into the vCenter Appliance Management Interface (VAMI) as root: https://&lt;vCenter_FQDN_or_IP_ADDRESS&gt;:5480
+Log into the vCenter Appliance Management Interface (VAMI) as root: https://<vCenter_FQDN_or_IP_ADDRESS>:5480
 
 Go to Services
 Select the service and click Start, Stop or Restart
@@ -48,15 +48,15 @@ SSH as root or access console session to the vCenter server
 Via service-control command:
 Start, stop, or a specific service:
 
-# service-control --start &lt;servicename&gt;
-# service-control --stop &lt;servicename&gt;
+# service-control --start <servicename>
+# service-control --stop <servicename>
 
 Start or stop all services using the following commands:
 
-service-control --start --all 
+service-control --start --all
 service-control --stop --all
 
-Note: To restart all services, first stop then start all the services: 
+Note: To restart all services, first stop then start all the services:
 
-# service-control --stop --all &amp;&amp; service-control --start --all
+# service-control --stop --all && service-control --start --all
 ```

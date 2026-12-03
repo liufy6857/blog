@@ -58,23 +58,23 @@ Zone划分基本有两种方式，一个是基于WWPN/Alias，一个是基于物
 配置流程（以SW-A为例）：
 - 创建Alias：
 ```c
-swd77:admin&gt; alicreate &quot;ESXi01_1&quot;,&quot;11:00:00:00:00:00:00:1a&quot;
-swd77:admin&gt; alicreate &quot;ESXi02_1&quot;,&quot;11:00:00:00:00:00:00:2a&quot;
-swd77:admin&gt; alicreate &quot;ESXi03_1&quot;,&quot;11:00:00:00:00:00:00:3a&quot;
-swd77:admin&gt; alicreate &quot;Storage01_1&quot;,&quot;22:00:00:00:00:00:00:1a&quot;
-swd77:admin&gt; alicreate &quot;Storage02_1&quot;,&quot;22:00:00:00:00:00:00:2a&quot;
+swd77:admin> alicreate "ESXi01_1","11:00:00:00:00:00:00:1a"
+swd77:admin> alicreate "ESXi02_1","11:00:00:00:00:00:00:2a"
+swd77:admin> alicreate "ESXi03_1","11:00:00:00:00:00:00:3a"
+swd77:admin> alicreate "Storage01_1","22:00:00:00:00:00:00:1a"
+swd77:admin> alicreate "Storage02_1","22:00:00:00:00:00:00:2a"
 ```
 - 创建Zone：
 ```c
-swd77:admin&gt; zonecreate &quot;zone_A1&quot;,&quot;ESXi01_1,Storage01_1,Storage01_2,Storage02_1,Storage02_2&quot;
-swd77:admin&gt; zonecreate &quot;zone_A2&quot;,&quot;ESXi02_1,Storage01_1,Storage01_2,Storage02_1,Storage02_2&quot;
-swd77:admin&gt; zonecreate &quot;zone_A3&quot;,&quot;ESXi03_1,Storage01_1,Storage01_2,Storage02_1,Storage02_2&quot;
+swd77:admin> zonecreate "zone_A1","ESXi01_1,Storage01_1,Storage01_2,Storage02_1,Storage02_2"
+swd77:admin> zonecreate "zone_A2","ESXi02_1,Storage01_1,Storage01_2,Storage02_1,Storage02_2"
+swd77:admin> zonecreate "zone_A3","ESXi03_1,Storage01_1,Storage01_2,Storage02_1,Storage02_2"
 ```
 - 创建CFG：
 ```c
-swd77:admin&gt; cfgcreate &quot;cfg_wwpn&quot;,&quot;zone_A1;zone_A2;zone_A3&quot;
-swd77:admin&gt; cfgenable &quot;cfg_wwpn&quot;
-swd77:admin&gt; cfgsave
+swd77:admin> cfgcreate "cfg_wwpn","zone_A1;zone_A2;zone_A3"
+swd77:admin> cfgenable "cfg_wwpn"
+swd77:admin> cfgsave
 ```
 ### 2.基于端口的配置
 #### 配置规划
@@ -82,13 +82,13 @@ swd77:admin&gt; cfgsave
 #### 配置流程（以SW-A为例）
 - 创建ZONE（端口也可以创建Alias，但端口本身并不复杂，一般不需要Alias）：
 ```c
-swd77:admin&gt; zongcreate &quot;zong_A1&quot;,&quot;1,2;1,0;1,1&quot;
-swd77:admin&gt; zongcreate &quot;zong_A2&quot;,&quot;1,3;1,0;1,1&quot;
-swd77:admin&gt; zongcreate &quot;zong_A3&quot;,&quot;1,4;1,0;1,1&quot;
+swd77:admin> zongcreate "zong_A1","1,2;1,0;1,1"
+swd77:admin> zongcreate "zong_A2","1,3;1,0;1,1"
+swd77:admin> zongcreate "zong_A3","1,4;1,0;1,1"
 ```
 - 创建CFG：
 ```c
-swd77:admin&gt; cfgcreate &quot;cfg_port&quot;,&quot;zone_A1;zone_A2;zone_A3&quot;
-swd77:admin&gt; cfgenable &quot;cfg_port&quot;
-swd77:admin&gt; cfgsave
+swd77:admin> cfgcreate "cfg_port","zone_A1;zone_A2;zone_A3"
+swd77:admin> cfgenable "cfg_port"
+swd77:admin> cfgsave
 ```

@@ -36,7 +36,7 @@ OK 到现在我们已经删除了数据存储，首先，不要惊慌。请勿�
 
 要显示 ESXi 主机中所有可用分区的摘要并找到已删除 VMFS 分区的第一个块，请在 ESXi cli 中运行以下脚本：
 ```c
-offset=&quot;128 2048&quot;; for dev in &#x60;esxcfg-scsidevs -l | grep &quot;Console Device:&quot; | awk {&#039;print $3&#039;}&#x60;; do disk=$dev; echo $disk; partedUtil getptbl $disk; { for i in &#x60;echo $offset&#x60;; do echo &quot;Checking offset found at $i:&quot;; hexdump -n4 -s $((0x100000+(512*$i))) $disk; hexdump -n4 -s $((0x1300000+(512*$i))) $disk; hexdump -C -n 128 -s $((0x130001d + (512*$i))) $disk; done; } | grep -B 1 -A 5 d00d; echo &quot;---------------------&quot;; done
+offset="128 2048"; for dev in `esxcfg-scsidevs -l | grep "Console Device:" | awk {'print $3'}`; do disk=$dev; echo $disk; partedUtil getptbl $disk; { for i in `echo $offset`; do echo "Checking offset found at $i:"; hexdump -n4 -s $((0x100000+(512*$i))) $disk; hexdump -n4 -s $((0x1300000+(512*$i))) $disk; hexdump -C -n 128 -s $((0x130001d + (512*$i))) $disk; done; } | grep -B 1 -A 5 d00d; echo "---------------------"; done
 ```
 
 可以看到我的起始分区为`2048`
@@ -61,7 +61,7 @@ offset=&quot;128 2048&quot;; for dev in &#x60;esxcfg-scsidevs -l | grep &quot;Co
 
 然后使用您获得的信息在磁盘上创建一个分区表：
 ```c
-partedUtil setptbl /vmfs/devices/disks/ mpx.vmhba0:C0:T1:L0 gpt &quot;1 2048 209715166 AA31E02A400F11DB9590000C2911D1B8 0&quot;
+partedUtil setptbl /vmfs/devices/disks/ mpx.vmhba0:C0:T1:L0 gpt "1 2048 209715166 AA31E02A400F11DB9590000C2911D1B8 0"
 ```
 
 创建一个新的分区

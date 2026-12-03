@@ -22,22 +22,22 @@ SSH方式登录NSX Manager或者Edge节点执行一下命令
 
 ## 查询默认锁定时间
 ```c
-nsx&gt; get auth-policy cli lockout-period
+nsx> get auth-policy cli lockout-period
 Fri Apr 02 2021 UTC 14:43:41.259
 900 seconds
 ```
 
 ## 更改锁定时间为120秒
 ```c
-nsx&gt; set auth-policy cli lockout-period 120
-nsx&gt;
-nsx&gt;
-nsx&gt; get auth-policy cli lockout-period
+nsx> set auth-policy cli lockout-period 120
+nsx>
+nsx>
+nsx> get auth-policy cli lockout-period
 Fri Apr 02 2021 UTC 14:46:39.858
 120 seconds
 ```
 
 ## 设置尝试几次锁定（设置尝试2次失败后锁定）
 ```c
-nsx&gt; set auth-policy cli max-auth-failures 2
+nsx> set auth-policy cli max-auth-failures 2
 ```

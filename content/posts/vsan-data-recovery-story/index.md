@@ -96,7 +96,7 @@ vSAN—维护—主机同时重启/集群完全关闭—数据不可用风险(60
 使用 vsan 的 rvc命令， 可以查询到：
 
 ```c
-/172.31.24.24/xx数据中心/computers/VSAN集群&gt; vsan.disks_stats ~/computers/VSAN集群
+/172.31.24.24/xx数据中心/computers/VSAN集群> vsan.disks_stats ~/computers/VSAN集群
 +----------------------+-------------+----------+------+------------+---------+----------+----------+----------+----------+----------+---------+----------+----------+
 |                      |             |          | Num  | Capacity   |         |          | Physical | Physical | Physical | Logical  | Logical | Logical  | Status   |
 | DisplayName          | Host        | DiskTier | Comp | Total      | Used    | Reserved | Capacity | Used     | Reserved | Capacity | Used    | Reserved | Health   |
@@ -136,7 +136,7 @@ vSAN—维护—主机同时重启/集群完全关闭—数据不可用风险(60
 
 
 ```c
-/172.31.24.24/xx数据中心/computers/VSAN集群&gt; vsan.check_state ~/computers/VSAN集群
+/172.31.24.24/xx数据中心/computers/VSAN集群> vsan.check_state ~/computers/VSAN集群
 2023-08-27 13:45:04 +0000: Step 1: Check for inaccessible vSAN objects
 Detected 26 objects to be inaccessible
 Detected d2928164-b62c-650b-0cbc-5853c0642b44 on 172.31.1.31 to be inaccessible
@@ -167,20 +167,20 @@ Detected 4bf4b564-1063-09e6-bb85-5853c0642b44 on 172.31.1.31 to be inaccessible
 Detected d27fa264-6ac8-03f9-27f1-5853c06429fc on 172.31.1.31 to be inaccessible
 
 2023-08-27 13:45:04 +0000: Step 2: Check for invalid/inaccessible VMs
-Detected VM &#039;Windows10_x64_test&#039; as being &#039;inaccessible&#039;
-Detected VM &#039;CentOS7_x64_test&#039; as being &#039;inaccessible&#039;
-Detected VM &#039;Windows_2019_NET_OnlineServer&#039; as being &#039;inaccessible&#039;
-Detected VM &#039;Windows_2019_x64_SVN&#039; as being &#039;inaccessible&#039;
-Detected VM &#039;W2022_X64_Core_Partner_XY_ADTRee&#039; as being &#039;orphaned&#039;
-Detected VM &#039;W2022_X64_Template3&#039; as being &#039;inaccessible&#039;
-Detected VM &#039;W2022_X64_XY_DHCP&#039; as being &#039;inaccessible&#039;
-Detected VM &#039;CentOS7_x64_EDisk&#039; as being &#039;inaccessible&#039;
-Detected VM &#039;W2022_X64_Core_DC_XY_ADTRee&#039; as being &#039;inaccessible&#039;
-Detected VM &#039;W2022_X64_Core_OA_XY_ADTRee&#039; as being &#039;inaccessible&#039;
-Detected VM &#039;W2022_X64_ADS2022_DB&#039; as being &#039;inaccessible&#039;
-Detected VM &#039;CentoS7 X64 For_VPN&#039; as being &#039;inaccessible&#039;
-Detected VM &#039;CentOS7_X86_For_Freeradius&#039; as being &#039;inaccessible&#039;
-Detected VM &#039;CentOS7_x64_EDisk (1)&#039; as being &#039;inaccessible&#039;
+Detected VM 'Windows10_x64_test' as being 'inaccessible'
+Detected VM 'CentOS7_x64_test' as being 'inaccessible'
+Detected VM 'Windows_2019_NET_OnlineServer' as being 'inaccessible'
+Detected VM 'Windows_2019_x64_SVN' as being 'inaccessible'
+Detected VM 'W2022_X64_Core_Partner_XY_ADTRee' as being 'orphaned'
+Detected VM 'W2022_X64_Template3' as being 'inaccessible'
+Detected VM 'W2022_X64_XY_DHCP' as being 'inaccessible'
+Detected VM 'CentOS7_x64_EDisk' as being 'inaccessible'
+Detected VM 'W2022_X64_Core_DC_XY_ADTRee' as being 'inaccessible'
+Detected VM 'W2022_X64_Core_OA_XY_ADTRee' as being 'inaccessible'
+Detected VM 'W2022_X64_ADS2022_DB' as being 'inaccessible'
+Detected VM 'CentoS7 X64 For_VPN' as being 'inaccessible'
+Detected VM 'CentOS7_X86_For_Freeradius' as being 'inaccessible'
+Detected VM 'CentOS7_x64_EDisk (1)' as being 'inaccessible'
 
 ```
 重点是这个：

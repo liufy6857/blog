@@ -18,7 +18,7 @@ checkOrigin=false
 enableCORS=false
 ```
 >注意：确保在保存 locked.properties 文件后，文件扩展名不是.txt。
- 
+
 3. 保存并关闭该文件。
 4. 重新启动 VMware Horizon View Connection Server 服务。
 ![](/blog/images/2022/03/28/MWa8rU.webp)

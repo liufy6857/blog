@@ -20,8 +20,8 @@ aliases:
 当您运行以下命令以测试传输控制协议 （TCP） 端口 1235 时，某些 NSX 管理器无法访问。
 `nc -z 192.168.1.1 1235`
 ```shell
-2023-12-13T05:59:04.213Z nsx-proxy[2103782]: NSX 2103782 - [nsx@6876 comp=&quot;nsx-esx&quot; subcomp=&quot;nsx-proxy&quot; s2comp=&quot;nsx-rpc&quot; tid=&quot;2103786&quot; level=&quot;WARNING&quot;] RpcConnection[1210 Connecting to ssl://NSX manager IP :1234 0] Couldn&#039;t connect to ssl://NSX manager IP :1234 (error: 110-Connection timed out)
-2023-12-13T05:59:05.768Z nsx-proxy[2103782]: NSX 2103782 - [nsx@6876 comp=&quot;nsx-esx&quot; subcomp=&quot;nsx-proxy&quot; s2comp=&quot;nsx-net&quot; tid=&quot;2103786&quot; level=&quot;WARNING&quot;] StreamConnection[1209 Connecting to ssl://NSX manager IP :1235 sid:1209] Couldn&#039;t connect to &#039;ssl://NSX manager IP :1235&#039; (error: 110-Connection timed out)
+2023-12-13T05:59:04.213Z nsx-proxy[2103782]: NSX 2103782 - [nsx@6876 comp="nsx-esx" subcomp="nsx-proxy" s2comp="nsx-rpc" tid="2103786" level="WARNING"] RpcConnection[1210 Connecting to ssl://NSX manager IP :1234 0] Couldn't connect to ssl://NSX manager IP :1234 (error: 110-Connection timed out)
+2023-12-13T05:59:05.768Z nsx-proxy[2103782]: NSX 2103782 - [nsx@6876 comp="nsx-esx" subcomp="nsx-proxy" s2comp="nsx-net" tid="2103786" level="WARNING"] StreamConnection[1209 Connecting to ssl://NSX manager IP :1235 sid:1209] Couldn't connect to 'ssl://NSX manager IP :1235' (error: 110-Connection timed out)
 ```
 ## 原因
 NSX Manager 与 NSX 代理
@@ -31,6 +31,6 @@ NSX Manager 之间的通信问题通过端口 1234 与 NSX-Proxy 通信。
 
 在 NSX-T 环境中，NSX-T Manager 还包含 NSX-T 控制器组件。NSX-T 控制器控制虚拟网络和覆盖传输隧道。控制器负责在整个 NSX-T 体系结构中编程部署虚拟网络。
 ## 解决方案
-故障处理步骤： 
-查看 ESXi 节点的 nsx-syslog.log。检查节点和 NSX-T 管理器之间是否存在任何错误。 
+故障处理步骤：
+查看 ESXi 节点的 nsx-syslog.log。检查节点和 NSX-T 管理器之间是否存在任何错误。
 用于测试从 ESXi 节点到所有 NSX-T Manager TCP 端口 1234 和 1235 的通信。

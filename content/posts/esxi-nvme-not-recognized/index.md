@@ -31,9 +31,9 @@ vmhba5    Online  nvmeMgmt-nvmhba2
 vmhba6    Online  nvmeMgmt-nvmhba3
 [root@localhost:~]
 执行命令，获取识别错误磁盘的SN号、型号。
-[root@localhost:~] esxcli nvme device get -A vmhba3 | egrep &quot;Model|Serial&quot;
-   Serial Number: PHLJ924100WP4P0DGN  
-   Model Number: INTEL SSDPE2KX040T8                     
+[root@localhost:~] esxcli nvme device get -A vmhba3 | egrep "Model|Serial"
+   Serial Number: PHLJ924100WP4P0DGN
+   Model Number: INTEL SSDPE2KX040T8
 [root@localhost:~]
 执行命令，获取NVME磁盘的namespace编号
 [root@localhost:~] esxcli nvme device namespace  list -A vmhba3
@@ -82,12 +82,12 @@ Namespace Identify Info:
    NVM Capacity: 0x3a3817d6000
    Namespace Globally Unique Identifier: 01000000010000005cd2e45d1ceb5051
    IEEE Extended Unique Identifier: 5cd2e45d1ceb0100
-   LBA Format Support: 
+   LBA Format Support:
          Format ID: 0
          LBAData Size: 512
          Metadata Size: 0
          Relative Performance: Good performance
-      
+
          Format ID: 1
          LBAData Size: 4096
          Metadata Size: 0
@@ -99,7 +99,7 @@ Format successfully!
 [root@localhost:~]
 命令参数解释：
    vmhba3         #对应的无法正常识别的nvme磁盘vmhba编号
-   -f             #对应的&#x60;Format ID&#x60;编号
+   -f             #对应的`Format ID`编号
    -n             #对应的获取到的nvme磁盘的namespace编号
    -m、-p、-l、-s  #命令参数必选
 ```
@@ -157,7 +157,7 @@ t10.NVMe____INTEL_SSDPE2KX040T8_____________________00010BC433E4D25C            
 •	只能从具有 UEFI 的 4Kn 设备引导。
 •	您可以使用 4Kn 设备来配置 coredump 分区和 coredump 文件。
 •	只有 NMP 插件可声明 4Kn 设备。您不能使用 HPP 来声明这些设备。
-•	通过 vSAN，您只能对 vSAN 混合阵列使用 4Kn 容量 HDD。有关信息，请参见 
+•	通过 vSAN，您只能对 vSAN 混合阵列使用 4Kn 容量 HDD。有关信息，请参见
 •	《管理 VMware vSAN》
 •	文档。
 •	由于软件模拟层，4Kn 设备的性能取决于 I/O 对齐。为获得最佳性能，请运行主要发出 4K 对齐 I/O 的工作负载。

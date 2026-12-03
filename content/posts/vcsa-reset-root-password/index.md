@@ -12,7 +12,7 @@ aliases:
 ## 忘记root密码
 可以找到vCenter所在的主机打开vCenter的控制台，开启shell或者ssh
 ```c
-Command&gt; shell #进入shell
+Command> shell #进入shell
 Shell access is granted to root
 root@photon-machine [ ~ ]# passwd #修改root密码
 New password:
@@ -37,7 +37,7 @@ Get vmdir log level and mask
 3 #选择3重置密码
 Please enter account UPN : administrator@vsphere.local #administrator域名
 New password is -
-i&#039;dH/yDt+ZU\6RNT~; #系统生成的密码
+i'dH/yDt+ZU\6RNT~; #系统生成的密码
 
 ==================
 ==================

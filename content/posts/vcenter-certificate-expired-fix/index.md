@@ -18,7 +18,7 @@ vCenter证书过期解决方法
 2.3 续订除STS和data-encipherment以外的证书
 2.4 续订data-encipherment证书
 2.5 删除BACKUP_STORES certificat
-3 FAQ 
+3 FAQ
 3.1 VMCA为关键步骤，且不可逆，执行之前注意先生成快照。
 
 ## 1.概述

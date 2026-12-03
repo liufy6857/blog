@@ -119,9 +119,9 @@ tags: ["网络", "IP", "数据包", "端口"]
 
 ```
 ➜  ~ ifconfig
-eth1: flags=4163&lt;UP,BROADCAST,RUNNING,MULTICAST&gt;  mtu 1500
+eth1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         inet 10.10.10.11  netmask 255.255.240.0  broadcast 10.10.10.255
-        inet6 fe80::4001:aff:feaa:3  prefixlen 64  scopeid 0x20&lt;link&gt;
+        inet6 fe80::4001:aff:feaa:3  prefixlen 64  scopeid 0x20<link>
         ether 42:01:0a:aa:00:03  txqueuelen 1000  (Ethernet)
         RX packets 69426519  bytes 20960261647 (19.5 GiB)
         RX errors 0  dropped 0  overruns 0  frame 0
@@ -137,12 +137,12 @@ eth1: flags=4163&lt;UP,BROADCAST,RUNNING,MULTICAST&gt;  mtu 1500
 
 ```
 ➜  ~ ifconfig
-en0: flags=8863&lt;UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST&gt; mtu 1500
-	options=400&lt;CHANNEL_IO&gt;
+en0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=400<CHANNEL_IO>
 	ether ac:bc:32:8f:f0:e1
 	inet6 fe80::db:1ff8:6292:fb96%en0 prefixlen 64 secured scopeid 0x4
 	inet 192.168.0.101 netmask 0xffffff00 broadcast 192.168.0.255
-	nd6 options=201&lt;PERFORMNUD,DAD&gt;
+	nd6 options=201<PERFORMNUD,DAD>
 	media: autoselect
 	status: active
 
@@ -411,16 +411,16 @@ TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 硬件角度：
 
 ```
-外部网络 -&gt; 网卡硬件 -&gt; Linux 主机（CPU、内存）
+外部网络 -> 网卡硬件 -> Linux 主机（CPU、内存）
 ```
 
 软件角度：
 
 ```
 外部网络
--&gt; 网卡
--&gt; Linux 内存的 [Ring Buffer 队列] 和 [Socket Buffer 区域]
--&gt; 上层协议栈 -&gt; User Space
+-> 网卡
+-> Linux 内存的 [Ring Buffer 队列] 和 [Socket Buffer 区域]
+-> 上层协议栈 -> User Space
 ```
 
 软件角度的解疑：
@@ -438,18 +438,18 @@ TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 硬件角度：
 
 ```
-Linux 主机（CPU、内存）-&gt; 网卡硬件 -&gt; 外部网络
+Linux 主机（CPU、内存）-> 网卡硬件 -> 外部网络
 ```
 
 软件角度：
 
 ```
 User Space
--&gt; 上层协议栈
--&gt; qdisc 队列规则
--&gt; Linux 内存的 [Ring Buffer 队列] 和 [Socket Buffer 区域]
--&gt; 网卡
--&gt; 外部网络
+-> 上层协议栈
+-> qdisc 队列规则
+-> Linux 内存的 [Ring Buffer 队列] 和 [Socket Buffer 区域]
+-> 网卡
+-> 外部网络
 ```
 
 软件角度的解疑：
@@ -476,7 +476,7 @@ User Space
 - sk_buff 既用在发送，也用在接收中
 
 ```
-The socket buffer, or &quot;SKB&quot;,
+The socket buffer, or "SKB",
 is the most fundamental data structure in the Linux networking code.
 Every packet sent or received is handled using this data structure.
 ```
@@ -524,7 +524,7 @@ Every packet sent or received is handled using this data structure.
 ```
 1. 如果固件或者 BIOS 提供的板载设备的索引号可用，就用此命名. 例如 eno1
 2. 如果固件或者 BIOS 提供的 PCI-E 扩展插槽索引号可用，就用此命名. 例如 ens1
-   &gt; 可用 &#x60;lspci&#x60; 查看 PCI 设备列表和序号
+   > 可用 `lspci` 查看 PCI 设备列表和序号
 3. 如果硬件接口的物理或者位置信息可用，就用此命名. 例如 enp2s0
 4. 如果网络接口的 MAC 地址可用就用此命名. 例如 enx78e7d1ea46da
 5. 传统的内核原生命名方式. 例如 eth0
@@ -640,27 +640,27 @@ Docker 每启动一个 container，host 的网卡列表就会多一个名称以 
 enum net_device_flags {
 /* for compatibility with glibc net/if.h */
 #if __UAPI_DEF_IF_NET_DEVICE_FLAGS
-	IFF_UP				    = 1&lt;&lt;0,  /* sysfs */
-	IFF_BROADCAST			= 1&lt;&lt;1,  /* volatile */
-	IFF_DEBUG		    	= 1&lt;&lt;2,  /* sysfs */
-	IFF_LOOPBACK			= 1&lt;&lt;3,  /* volatile */
-	IFF_POINTOPOINT			= 1&lt;&lt;4,  /* volatile */
-	IFF_NOTRAILERS			= 1&lt;&lt;5,  /* sysfs */
-	IFF_RUNNING		    	= 1&lt;&lt;6,  /* volatile */
-	IFF_NOARP		    	= 1&lt;&lt;7,  /* sysfs */
-	IFF_PROMISC		    	= 1&lt;&lt;8,  /* sysfs */
-	IFF_ALLMULTI			= 1&lt;&lt;9,  /* sysfs */
-	IFF_MASTER		    	= 1&lt;&lt;10, /* volatile */
-	IFF_SLAVE		    	= 1&lt;&lt;11, /* volatile */
-	IFF_MULTICAST			= 1&lt;&lt;12, /* sysfs */
-	IFF_PORTSEL		    	= 1&lt;&lt;13, /* sysfs */
-	IFF_AUTOMEDIA			= 1&lt;&lt;14, /* sysfs */
-	IFF_DYNAMIC		    	= 1&lt;&lt;15, /* sysfs */
+	IFF_UP				    = 1<<0,  /* sysfs */
+	IFF_BROADCAST			= 1<<1,  /* volatile */
+	IFF_DEBUG		    	= 1<<2,  /* sysfs */
+	IFF_LOOPBACK			= 1<<3,  /* volatile */
+	IFF_POINTOPOINT			= 1<<4,  /* volatile */
+	IFF_NOTRAILERS			= 1<<5,  /* sysfs */
+	IFF_RUNNING		    	= 1<<6,  /* volatile */
+	IFF_NOARP		    	= 1<<7,  /* sysfs */
+	IFF_PROMISC		    	= 1<<8,  /* sysfs */
+	IFF_ALLMULTI			= 1<<9,  /* sysfs */
+	IFF_MASTER		    	= 1<<10, /* volatile */
+	IFF_SLAVE		    	= 1<<11, /* volatile */
+	IFF_MULTICAST			= 1<<12, /* sysfs */
+	IFF_PORTSEL		    	= 1<<13, /* sysfs */
+	IFF_AUTOMEDIA			= 1<<14, /* sysfs */
+	IFF_DYNAMIC		    	= 1<<15, /* sysfs */
 #endif /* __UAPI_DEF_IF_NET_DEVICE_FLAGS */
 #if __UAPI_DEF_IF_NET_DEVICE_FLAGS_LOWER_UP_DORMANT_ECHO
-	IFF_LOWER_UP			= 1&lt;&lt;16, /* volatile */
-	IFF_DORMANT		    	= 1&lt;&lt;17, /* volatile */
-	IFF_ECHO		    	= 1&lt;&lt;18, /* volatile */
+	IFF_LOWER_UP			= 1<<16, /* volatile */
+	IFF_DORMANT		    	= 1<<17, /* volatile */
+	IFF_ECHO		    	= 1<<18, /* volatile */
 #endif /* __UAPI_DEF_IF_NET_DEVICE_FLAGS_LOWER_UP_DORMANT_ECHO */
 };
 ```
@@ -670,25 +670,25 @@ enum net_device_flags {
 ```
 flag             位运算     十进制       二进制
 ------------------------------------------------------------------------------------------------------
-UP               1&lt;&lt;0       1          0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
-BROADCAST        1&lt;&lt;1       2          0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
-DEBUG            1&lt;&lt;2       4          0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
-LOOPBACK         1&lt;&lt;3       8          0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
-POINTOPOINT      1&lt;&lt;4       16         0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
-NOTRAILERS       1&lt;&lt;5       32         0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
-RUNNING          1&lt;&lt;6       64         0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
-NOARP            1&lt;&lt;7       128        0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
-PROMISC          1&lt;&lt;8       256        0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
-ALLMULTI         1&lt;&lt;9       512        0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
-MASTER           1&lt;&lt;10      1024       0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0
-SLAVE            1&lt;&lt;11      2048       0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
-MULTICAST        1&lt;&lt;12      4096       0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
-PORTSEL          1&lt;&lt;13      8192       0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
-AUTOMEDIA        1&lt;&lt;14      16384      0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-DYNAMIC          1&lt;&lt;15      32768      0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-LOWER_UP         1&lt;&lt;16      65536      0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-DORMANT          1&lt;&lt;17      131072     0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-ECHO             1&lt;&lt;18      262144     0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+UP               1<<0       1          0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+BROADCAST        1<<1       2          0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+DEBUG            1<<2       4          0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+LOOPBACK         1<<3       8          0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+POINTOPOINT      1<<4       16         0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
+NOTRAILERS       1<<5       32         0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
+RUNNING          1<<6       64         0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
+NOARP            1<<7       128        0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
+PROMISC          1<<8       256        0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+ALLMULTI         1<<9       512        0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
+MASTER           1<<10      1024       0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0
+SLAVE            1<<11      2048       0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
+MULTICAST        1<<12      4096       0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
+PORTSEL          1<<13      8192       0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+AUTOMEDIA        1<<14      16384      0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DYNAMIC          1<<15      32768      0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+LOWER_UP         1<<16      65536      0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DORMANT          1<<17      131072     0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ECHO             1<<18      262144     0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 ```
 
 辅助理解：
@@ -705,7 +705,7 @@ ECHO             1&lt;&lt;18      262144     0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
 以 Linux `ifconfig` 的这段输出为例：
 
 ```
-eth1: flags=4163&lt;UP,BROADCAST,RUNNING,MULTICAST&gt;  mtu 1500
+eth1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
 ```
 
 简述：
@@ -742,7 +742,7 @@ Mac `ifconfig` 中 `flags` 值的计算方式与 Linux 不同。
 以 Mac `ifconfig` 的这段输出为例：
 
 ```
-en0: flags=8863&lt;UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST&gt; mtu 1500
+en0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
 ```
 
 先上结论：Mac 的 flags 数字是十六进制数字（Linux 的是十进制数字）。
@@ -765,7 +765,7 @@ en0: flags=8863&lt;UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST&gt; mtu 1500
 #define	IFF_PROMISC 	0x100		/* (n) receive all packets */
 #define	IFF_ALLMULTI	0x200		/* (n) receive all multicast packets */
 #define	IFF_DRV_OACTIVE	0x400		/* (d) tx hardware queue is full */
-#define	IFF_SIMPLEX 	0x800		/* (i) can&#039;t hear own transmissions */
+#define	IFF_SIMPLEX 	0x800		/* (i) can't hear own transmissions */
 #define	IFF_LINK0   	0x1000		/* per link layer defined bit */
 #define	IFF_LINK1   	0x2000		/* per link layer defined bit */
 #define	IFF_LINK2   	0x4000		/* per link layer defined bit */
@@ -808,9 +808,9 @@ Mac `ifconfig` 输出的 `flags=8863` 明显小于上表的 `32768`，所以 Mac
 
 ```c
 #define	IFFBITS \
-&quot;\020\1UP\2BROADCAST\3DEBUG\4LOOPBACK\5POINTOPOINT\6SMART\7RUNNING&quot; \
-&quot;\10NOARP\11PROMISC\12ALLMULTI\13OACTIVE\14SIMPLEX\15LINK0\16LINK1\17LINK2&quot; \
-&quot;\20MULTICAST&quot;
+"\020\1UP\2BROADCAST\3DEBUG\4LOOPBACK\5POINTOPOINT\6SMART\7RUNNING" \
+"\10NOARP\11PROMISC\12ALLMULTI\13OACTIVE\14SIMPLEX\15LINK0\16LINK1\17LINK2" \
+"\20MULTICAST"
 ```
 
 > 这本质是一个字符串，只是里面有些转义值而已
@@ -895,7 +895,7 @@ flags as hex     : 8863
 CentOS 设置 mtu：
 
 ```sh
-# 填写：MTU=&quot;1400&quot;
+# 填写：MTU="1400"
 ➜  vim /etc/sysconfig/network-scripts/ifcfg-eth1
 
 # 重启服务生效
@@ -952,7 +952,7 @@ ip link set dev eth1 mtu 1400
 `ifconfig` 通常还会输出本地回环网卡（[Loopback](https://en.wikipedia.org/wiki/Loopback)）的信息：
 
 ```
-lo: flags=73&lt;UP,LOOPBACK,RUNNING&gt;  mtu 65536
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
         inet 127.0.0.1  netmask 255.0.0.0
         loop  txqueuelen 0  (Local Loopback)
         RX packets 16709647  bytes 7809029174 (7.2 GiB)
@@ -1001,14 +1001,14 @@ static int cp_change_mtu(struct net_device *dev, int new_mtu)
 
 	/* if network interface not up, no need for complexity */
 	if (!netif_running(dev)) {
-		dev-&gt;mtu = new_mtu;
+		dev->mtu = new_mtu;
 		cp_set_rxbufsize(cp);	/* set new rx buf size */
 		return 0;
 	}
 
 	/* network IS up, close it, reset MTU, and come up again. */
 	cp_close(dev);
-	dev-&gt;mtu = new_mtu;
+	dev->mtu = new_mtu;
 	cp_set_rxbufsize(cp);
 	return cp_open(dev);
 }
@@ -1023,7 +1023,7 @@ static int cp_change_mtu(struct net_device *dev, int new_mtu)
 回顾前面的这行输出：
 
 ```
-inet6 fe80::4001:aff:feaa:3  prefixlen 64  scopeid 0x20&lt;link&gt;
+inet6 fe80::4001:aff:feaa:3  prefixlen 64  scopeid 0x20<link>
 ```
 
 > 这是一个 [链路本地地址（Link-local address）](https://en.wikipedia.org/wiki/Link-local_address#IPv6)，注意不是 [本地回环地址（Loopback address）](https://en.wikipedia.org/wiki/Localhost#Loopback)，具体后面小节详说。
@@ -1197,7 +1197,7 @@ TX:             4096
 - `ifconfig` ->`lib/interface.c` [L848](https://github.com/giftnuss/net-tools/blob/9446c4dd69fe5bc1c1de403039b9565fca9e4273/lib/interface.c#L848)：
 
 ```c
-printf(_(&quot;  txqueuelen %d&quot;), ptr-&gt;tx_queue_len);
+printf(_("  txqueuelen %d"), ptr->tx_queue_len);
 ```
 
 - `ifconfig` ->`lib/interface.c` [L473-L481](https://github.com/giftnuss/net-tools/blob/9446c4dd69fe5bc1c1de403039b9565fca9e4273/lib/interface.c#L473-L481)：
@@ -1205,12 +1205,12 @@ printf(_(&quot;  txqueuelen %d&quot;), ptr-&gt;tx_queue_len);
 ```c
 #ifdef HAVE_TXQUEUELEN
     strcpy(ifr.ifr_name, ifname);
-    if (ioctl(skfd, SIOCGIFTXQLEN, &amp;ifr) &lt; 0)
-	    ife-&gt;tx_queue_len = -1;	/* unknown value */
+    if (ioctl(skfd, SIOCGIFTXQLEN, &ifr) < 0)
+	    ife->tx_queue_len = -1;	/* unknown value */
     else
-	    ife-&gt;tx_queue_len = ifr.ifr_qlen;
+	    ife->tx_queue_len = ifr.ifr_qlen;
 #else
-    ife-&gt;tx_queue_len = -1;	/* unknown value */
+    ife->tx_queue_len = -1;	/* unknown value */
 #endif
 ```
 
@@ -1236,8 +1236,8 @@ printf(_(&quot;  txqueuelen %d&quot;), ptr-&gt;tx_queue_len);
 - `ifconfig` ->`lib/interface.c` [L906-L909](https://github.com/giftnuss/net-tools/blob/9446c4dd69fe5bc1c1de403039b9565fca9e4273/lib/interface.c#L906-L909)：
 
 ```c
-printf(_(&quot;RX packets %llu  bytes %llu (%lu.%lu %s)\n&quot;),
-	ptr-&gt;stats.rx_packets,
+printf(_("RX packets %llu  bytes %llu (%lu.%lu %s)\n"),
+	ptr->stats.rx_packets,
        rx, (unsigned long)(short_rx / 10),
        (unsigned long)(short_rx % 10), Rext);
 ```
@@ -1343,17 +1343,17 @@ RX packets 4466144  bytes 2817476788 (2.8 GB)
 static inline void cp_rx_skb (struct cp_private *cp, struct sk_buff *skb,
 			      struct cp_desc *desc)
 {
-	u32 opts2 = le32_to_cpu(desc-&gt;opts2);
+	u32 opts2 = le32_to_cpu(desc->opts2);
 
-	skb-&gt;protocol = eth_type_trans (skb, cp-&gt;dev);
+	skb->protocol = eth_type_trans (skb, cp->dev);
 
-	cp-&gt;dev-&gt;stats.rx_packets++;
-	cp-&gt;dev-&gt;stats.rx_bytes += skb-&gt;len;
+	cp->dev->stats.rx_packets++;
+	cp->dev->stats.rx_bytes += skb->len;
 
-	if (opts2 &amp; RxVlanTagged)
-		__vlan_hwaccel_put_tag(skb, htons(ETH_P_8021Q), swab16(opts2 &amp; 0xffff));
+	if (opts2 & RxVlanTagged)
+		__vlan_hwaccel_put_tag(skb, htons(ETH_P_8021Q), swab16(opts2 & 0xffff));
 
-	napi_gro_receive(&amp;cp-&gt;napi, skb);
+	napi_gro_receive(&cp->napi, skb);
 }
 ```
 
@@ -1388,19 +1388,19 @@ static inline void cp_rx_skb (struct cp_private *cp, struct sk_buff *skb,
 static void cp_rx_err_acct (struct cp_private *cp, unsigned rx_tail,
 			    u32 status, u32 len)
 {
-	netif_dbg(cp, rx_err, cp-&gt;dev, &quot;rx err, slot %d status 0x%x len %d\n&quot;,
+	netif_dbg(cp, rx_err, cp->dev, "rx err, slot %d status 0x%x len %d\n",
 		  rx_tail, status, len);
-	cp-&gt;dev-&gt;stats.rx_errors++;
-	if (status &amp; RxErrFrame)
-		cp-&gt;dev-&gt;stats.rx_frame_errors++;
-	if (status &amp; RxErrCRC)
-		cp-&gt;dev-&gt;stats.rx_crc_errors++;
-	if ((status &amp; RxErrRunt) || (status &amp; RxErrLong))
-		cp-&gt;dev-&gt;stats.rx_length_errors++;
-	if ((status &amp; (FirstFrag | LastFrag)) != (FirstFrag | LastFrag))
-		cp-&gt;dev-&gt;stats.rx_length_errors++;
-	if (status &amp; RxErrFIFO)
-		cp-&gt;dev-&gt;stats.rx_fifo_errors++;
+	cp->dev->stats.rx_errors++;
+	if (status & RxErrFrame)
+		cp->dev->stats.rx_frame_errors++;
+	if (status & RxErrCRC)
+		cp->dev->stats.rx_crc_errors++;
+	if ((status & RxErrRunt) || (status & RxErrLong))
+		cp->dev->stats.rx_length_errors++;
+	if ((status & (FirstFrag | LastFrag)) != (FirstFrag | LastFrag))
+		cp->dev->stats.rx_length_errors++;
+	if (status & RxErrFIFO)
+		cp->dev->stats.rx_fifo_errors++;
 }
 ```
 
@@ -1428,18 +1428,18 @@ static void cp_rx_err_acct (struct cp_private *cp, unsigned rx_tail,
 
 ```c
 ...
-if (status &amp; (TxError | TxFIFOUnder)) {
-	netif_dbg(cp, tx_err, cp-&gt;dev,
-		  &quot;tx err, status 0x%x\n&quot;, status);
-	cp-&gt;dev-&gt;stats.tx_errors++;
-	if (status &amp; TxOWC)
-		cp-&gt;dev-&gt;stats.tx_window_errors++;
-	if (status &amp; TxMaxCol)
-		cp-&gt;dev-&gt;stats.tx_aborted_errors++;
-	if (status &amp; TxLinkFail)
-		cp-&gt;dev-&gt;stats.tx_carrier_errors++;
-	if (status &amp; TxFIFOUnder)
-		cp-&gt;dev-&gt;stats.tx_fifo_errors++;
+if (status & (TxError | TxFIFOUnder)) {
+	netif_dbg(cp, tx_err, cp->dev,
+		  "tx err, status 0x%x\n", status);
+	cp->dev->stats.tx_errors++;
+	if (status & TxOWC)
+		cp->dev->stats.tx_window_errors++;
+	if (status & TxMaxCol)
+		cp->dev->stats.tx_aborted_errors++;
+	if (status & TxLinkFail)
+		cp->dev->stats.tx_carrier_errors++;
+	if (status & TxFIFOUnder)
+		cp->dev->stats.tx_fifo_errors++;
 } else {
 ...
 ```
@@ -1513,8 +1513,8 @@ ring buffer 满了不代表 buffer 满了，可能是因为每个指针指向的
 > 这是统计 `bytes` 值的代码，用的是 sk_buff 的 `len`
 
 ```c
-cp-&gt;dev-&gt;stats.rx_packets++;
-cp-&gt;dev-&gt;stats.rx_bytes += skb-&gt;len;
+cp->dev->stats.rx_packets++;
+cp->dev->stats.rx_bytes += skb->len;
 ```
 
 ↓
@@ -1526,7 +1526,7 @@ cp-&gt;dev-&gt;stats.rx_bytes += skb-&gt;len;
 ```c
 static inline unsigned int skb_headlen(const struct sk_buff *skb)
 {
-	return skb-&gt;len - skb-&gt;data_len;
+	return skb->len - skb->data_len;
 }
 ```
 

@@ -13,7 +13,7 @@ aliases:
 步骤2：在高级选项中输入以下文本：
 ![](img_001.webp)
 ```c
-/s /v &quot;/qn REBOOT=ReallySuppress&quot;
+/s /v "/qn REBOOT=ReallySuppress"
 ```
 第 3 步：单击“升级”按钮，高级选项自动升级 VMware Tools。
 第 4 步：VMware Tools 升级完成后，VMware Tools 将停止并重新启动，而无需重新启动服务器。您可以从任务管理器中检查 VMware Tools 版本。

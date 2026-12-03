@@ -28,7 +28,7 @@ aliases:
 
 ```（vim.TaskInfo） {dynamicType = ，key = “haTask-9-vim.VirtualMachine.removeAllSnapshots-304060994”，task = 'vim.Task：haTask-9-vim.VirtualMachine.removeAllSnapshots-304060994
 
-description = （vmodl.LocalizableMessage） null，name = “vim.VirtualMachine.removeAllSnapshots”，descriptionId = “VirtualMachine.removeAllSnapshots”,--running process&gt;entity = &#039;vim.VirtualMachine：9&#039;， entityName = “SvC5sql01”,---虚拟机名称&gt;state = “running”,---确保状态为正在运行且未处于错误状态&gt;
+description = （vmodl.LocalizableMessage） null，name = “vim.VirtualMachine.removeAllSnapshots”，descriptionId = “VirtualMachine.removeAllSnapshots”,--running process>entity = 'vim.VirtualMachine：9'， entityName = “SvC5sql01”,---虚拟机名称>state = “running”,---确保状态为正在运行且未处于错误状态>
 
 
 cancelled = false，cancelable = True，error

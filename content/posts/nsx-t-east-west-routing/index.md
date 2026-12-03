@@ -130,34 +130,34 @@ Tue Nov 22 2022 UTC 03:57:19.784
 IPv6 DAD Status Legend:  [A: DAD_Sucess], [F: DAD_Duplicate], [T: DAD_Tentative], [U: DAD_Unavailable]
 
 LIF UUID                 : 39c68523-a185-49a7-9f86-4792e6696a8f
-Mode                     : [b&#039;Routing&#039;]
+Mode                     : [b'Routing']
 Overlay VNI              : 65536
 IP/Mask                  : 6.6.200.1/24
 Mac                      : 02:50:56:56:44:52
 Connected DVS            : DSwitch
 Control plane enable     : True
 Replication Mode         : 0.0.0.1
-Multicast Routing        : [b&#039;Enabled&#039;, b&#039;Oper Down&#039;]
-State                    : [b&#039;Enabled&#039;]
+Multicast Routing        : [b'Enabled', b'Oper Down']
+State                    : [b'Enabled']
 Flags                    : 0x80388
 DHCP relay               : Not enable
-DAD-mode                 : [&#039;LOOSE&#039;]
-RA-mode                  : [&#039;UNKNOWN&#039;]
+DAD-mode                 : ['LOOSE']
+RA-mode                  : ['UNKNOWN']
 
 LIF UUID                 : 4adea6ee-5dbf-4ff8-8fa4-6670bb70982f
-Mode                     : [b&#039;Routing&#039;]
+Mode                     : [b'Routing']
 Overlay VNI              : 65537
 IP/Mask                  : 6.6.100.1/24
 Mac                      : 02:50:56:56:44:52
 Connected DVS            : DSwitch
 Control plane enable     : True
 Replication Mode         : 0.0.0.1
-Multicast Routing        : [b&#039;Enabled&#039;, b&#039;Oper Down&#039;]
-State                    : [b&#039;Enabled&#039;]
+Multicast Routing        : [b'Enabled', b'Oper Down']
+State                    : [b'Enabled']
 Flags                    : 0x80388
 DHCP relay               : Not enable
-DAD-mode                 : [&#039;LOOSE&#039;]
-RA-mode                  : [&#039;UNKNOWN&#039;]
+DAD-mode                 : ['LOOSE']
+RA-mode                  : ['UNKNOWN']
 
 ```
 可以看到6.6.100.1和6.6.200.1两个接口的MAC地址都为:02:50:56:56:44:52.
@@ -181,8 +181,8 @@ pktcap: Listen on port 7799.
 reading from file -, link-type EN10MB (Ethernet)
 pktcap: Accept...
 pktcap: Vsock connection from port 1096 cid 2.
-11:45:24.879494 00:50:56:82:70:f0 &gt; ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 60: Request who-has 6.6.100.1 tell 6.6.100.11, length 46
-11:45:24.879541 02:50:56:56:44:52 &gt; 00:50:56:82:70:f0, ethertype ARP (0x0806), length 60: Reply 6.6.100.1 is-at 02:50:56:56:44:52, length 46
+11:45:24.879494 00:50:56:82:70:f0 > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 60: Request who-has 6.6.100.1 tell 6.6.100.11, length 46
+11:45:24.879541 02:50:56:56:44:52 > 00:50:56:82:70:f0, ethertype ARP (0x0806), length 60: Reply 6.6.100.1 is-at 02:50:56:56:44:52, length 46
 ```
 猜测虚拟交换机层面对虚拟子网网关实现了ARP代答, 这样发送向网关的流量导向本机的vdrPort, 尽管各个ESXi主机上的vdrPort的MAC地址都相同也不会冲突, 因为这样的ARP请求不会送到其他ESXi主机上.
 
@@ -190,17 +190,17 @@ pktcap: Vsock connection from port 1096 cid 2.
 
 在发送方t1所在ESXi-01上的vdrPort, 可以看到两个request包, 但没有reply包:
 ```c
-12:17:25.381567 00:50:56:82:70:f0 &gt; 02:50:56:56:44:52, ethertype IPv4 (0x0800), length 98: 6.6.100.11 &gt; 6.6.200.12: ICMP echo request, id 9652, seq 11, length 64
-12:17:25.381593 02:50:56:56:44:52 &gt; 00:50:56:82:a6:ae, ethertype IPv4 (0x0800), length 98: 6.6.100.11 &gt; 6.6.200.12: ICMP echo request, id 9652, seq 11, length 64
-12:17:26.382613 00:50:56:82:70:f0 &gt; 02:50:56:56:44:52, ethertype IPv4 (0x0800), length 98: 6.6.100.11 &gt; 6.6.200.12: ICMP echo request, id 9652, seq 12, length 64
-12:17:26.382645 02:50:56:56:44:52 &gt; 00:50:56:82:a6:ae, ethertype IPv4 (0x0800), length 98: 6.6.100.11 &gt; 6.6.200.12: ICMP echo request, id 9652, seq 12, length 64
+12:17:25.381567 00:50:56:82:70:f0 > 02:50:56:56:44:52, ethertype IPv4 (0x0800), length 98: 6.6.100.11 > 6.6.200.12: ICMP echo request, id 9652, seq 11, length 64
+12:17:25.381593 02:50:56:56:44:52 > 00:50:56:82:a6:ae, ethertype IPv4 (0x0800), length 98: 6.6.100.11 > 6.6.200.12: ICMP echo request, id 9652, seq 11, length 64
+12:17:26.382613 00:50:56:82:70:f0 > 02:50:56:56:44:52, ethertype IPv4 (0x0800), length 98: 6.6.100.11 > 6.6.200.12: ICMP echo request, id 9652, seq 12, length 64
+12:17:26.382645 02:50:56:56:44:52 > 00:50:56:82:a6:ae, ethertype IPv4 (0x0800), length 98: 6.6.100.11 > 6.6.200.12: ICMP echo request, id 9652, seq 12, length 64
 ```
 而在虚拟机t2所在的ESXi-02上的vdrPort, 只有reply包:
 ```c
-12:17:25.588603 00:50:56:82:a6:ae &gt; 02:50:56:56:44:52, ethertype IPv4 (0x0800), length 98: 6.6.200.12 &gt; 6.6.100.11: ICMP echo reply, id 9652, seq 11, length 64
-12:17:25.588627 02:50:56:56:44:52 &gt; 00:50:56:82:70:f0, ethertype IPv4 (0x0800), length 98: 6.6.200.12 &gt; 6.6.100.11: ICMP echo reply, id 9652, seq 11, length 64
-12:17:26.590845 00:50:56:82:a6:ae &gt; 02:50:56:56:44:52, ethertype IPv4 (0x0800), length 98: 6.6.200.12 &gt; 6.6.100.11: ICMP echo reply, id 9652, seq 12, length 64
-12:17:26.590873 02:50:56:56:44:52 &gt; 00:50:56:82:70:f0, ethertype IPv4 (0x0800), length 98: 6.6.200.12 &gt; 6.6.100.11: ICMP echo reply, id 9652, seq 12, length 64
+12:17:25.588603 00:50:56:82:a6:ae > 02:50:56:56:44:52, ethertype IPv4 (0x0800), length 98: 6.6.200.12 > 6.6.100.11: ICMP echo reply, id 9652, seq 11, length 64
+12:17:25.588627 02:50:56:56:44:52 > 00:50:56:82:70:f0, ethertype IPv4 (0x0800), length 98: 6.6.200.12 > 6.6.100.11: ICMP echo reply, id 9652, seq 11, length 64
+12:17:26.590845 00:50:56:82:a6:ae > 02:50:56:56:44:52, ethertype IPv4 (0x0800), length 98: 6.6.200.12 > 6.6.100.11: ICMP echo reply, id 9652, seq 12, length 64
+12:17:26.590873 02:50:56:56:44:52 > 00:50:56:82:70:f0, ethertype IPv4 (0x0800), length 98: 6.6.200.12 > 6.6.100.11: ICMP echo reply, id 9652, seq 12, length 64
 ```
 因而数据包的路由是在数据包发送方主机上的DR实例来实现, 数据包到达目标主机后, 直接解封装送到目标虚拟机.
 
@@ -210,12 +210,12 @@ pktcap: Vsock connection from port 1096 cid 2.
 
 所有ESXi主机上的vdrPort的MAC地址都一致, 且vdrport上可以接收到uplink所连接物理网络的数据包. 一般情况下该MAC地址并不会暴露到物理网络中, 但当虚拟交换机上的某uplink接口down掉, 启用standby uplink时, ESXi会广播发送Reverse ARP向物理交换机宣告这些MAC在该端口下, 这种情况下会导致vdrPort的MAC地址暴露到物理网络, 如:
 ```c
-14:53:52.919368 00:50:56:6c:e2:6a &gt; ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 00:50:56:6c:e2:6a tell 00:50:56:6c:e2:6a, length 46
-14:53:52.919379 02:50:56:56:44:52 &gt; ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 02:50:56:56:44:52 tell 02:50:56:56:44:52, length 46
-14:53:52.919397 00:50:56:6c:e2:6a &gt; ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 00:50:56:6c:e2:6a tell 00:50:56:6c:e2:6a, length 46
-14:53:52.919397 00:50:56:6c:e2:6a &gt; ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 00:50:56:6c:e2:6a tell 00:50:56:6c:e2:6a, length 46
-14:53:52.919406 00:50:56:53:71:23 &gt; ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 00:50:56:53:71:23 tell 00:50:56:53:71:23, length 46
-14:53:52.919409 2c:f0:5d:1d:b0:41 &gt; ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 2c:f0:5d:1d:b0:41 tell 2c:f0:5d:1d:b0:41, length 46
+14:53:52.919368 00:50:56:6c:e2:6a > ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 00:50:56:6c:e2:6a tell 00:50:56:6c:e2:6a, length 46
+14:53:52.919379 02:50:56:56:44:52 > ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 02:50:56:56:44:52 tell 02:50:56:56:44:52, length 46
+14:53:52.919397 00:50:56:6c:e2:6a > ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 00:50:56:6c:e2:6a tell 00:50:56:6c:e2:6a, length 46
+14:53:52.919397 00:50:56:6c:e2:6a > ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 00:50:56:6c:e2:6a tell 00:50:56:6c:e2:6a, length 46
+14:53:52.919406 00:50:56:53:71:23 > ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 00:50:56:53:71:23 tell 00:50:56:53:71:23, length 46
+14:53:52.919409 2c:f0:5d:1d:b0:41 > ff:ff:ff:ff:ff:ff, ethertype Reverse ARP (0x8035), length 60: Reverse Request who-is 2c:f0:5d:1d:b0:41 tell 2c:f0:5d:1d:b0:41, length 46
 ```
 当不同的uplink异常, 多台ESXi启用不同的uplink后, 该MAC会暴露在不同的物理交换机端口, 因而交换机可能会告警存在mac-address flapping.
 

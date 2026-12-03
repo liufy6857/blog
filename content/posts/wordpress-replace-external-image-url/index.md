@@ -23,5 +23,5 @@ aliases:
 
 如果使用PHPMyAdmin，点选WordPress数据库和wp_posts这张表，然后点SQL，输入代码以下点执行：
 ```sql
-UPDATE wp_posts SET post_content = REPLACE( post_content, &#039;http://img.domain.com/&#039;, &#039;https://images.domain.com/&#039; )
+UPDATE wp_posts SET post_content = REPLACE( post_content, 'http://img.domain.com/', 'https://images.domain.com/' )
 ```

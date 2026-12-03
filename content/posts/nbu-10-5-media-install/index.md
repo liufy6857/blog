@@ -10,14 +10,14 @@ aliases:
   - "/posts/nbu10-5-0-1media安装-liunx/"
 ---
 ```bash
-[root@siteb-medir01 ~]# 
-[root@siteb-medir01 ~]# 
-[root@siteb-medir01 ~]# 
+[root@siteb-medir01 ~]#
+[root@siteb-medir01 ~]#
+[root@siteb-medir01 ~]#
 [root@siteb-medir01 ~]# cd /
 [root@siteb-medir01 /]# ls
 bin   dev  home  lib64  mnt      NetBackup_10.5.0.1_LinuxR_x86_64.tar.gz  proc  run   srv  tmp  var
 boot  etc  lib   media  nbudata  opt                                      root  sbin  sys  usr
-[root@siteb-medir01 /]# tar -zxvf NetBackup_10.5.0.1_LinuxR_x86_64.tar.gz 
+[root@siteb-medir01 /]# tar -zxvf NetBackup_10.5.0.1_LinuxR_x86_64.tar.gz
 NetBackup_10.5.0.1_LinuxR_x86_64/
 NetBackup_10.5.0.1_LinuxR_x86_64/linuxR_x86/
 NetBackup_10.5.0.1_LinuxR_x86_64/linuxR_x86/catalog/
@@ -58,24 +58,24 @@ NetBackup_10.5.0.1_LinuxR_x86_64/LICENSE
 NetBackup_10.5.0.1_LinuxR_x86_64/NBInstallAnswer-client.template
 NetBackup_10.5.0.1_LinuxR_x86_64/NBInstallAnswer-media.template
 NetBackup_10.5.0.1_LinuxR_x86_64/NBInstallAnswer-primary.template
-[root@siteb-medir01 /]# 
-[root@siteb-medir01 /]# 
-[root@siteb-medir01 /]# 
+[root@siteb-medir01 /]#
+[root@siteb-medir01 /]#
+[root@siteb-medir01 /]#
 [root@siteb-medir01 /]# systemctl stop firewalld
-[root@siteb-medir01 /]# 
-[root@siteb-medir01 /]# 
+[root@siteb-medir01 /]#
+[root@siteb-medir01 /]#
 [root@siteb-medir01 /]# systemctl stop firewalld
 [root@siteb-medir01 /]# systemctl disable firewalld
 Removed /etc/systemd/system/multi-user.target.wants/firewalld.service.
 Removed /etc/systemd/system/dbus-org.fedoraproject.FirewallD1.service.
-[root@siteb-medir01 /]# 
-[root@siteb-medir01 /]# 
-[root@siteb-medir01 /]# sed -i &#039;s/SELINUX=enforcing/SELINUX=disabled/g&#039; /etc/selinux/config
+[root@siteb-medir01 /]#
+[root@siteb-medir01 /]#
+[root@siteb-medir01 /]# sed -i 's/SELINUX=enforcing/SELINUX=disabled/g' /etc/selinux/config
 [root@siteb-medir01 /]# cd NetBackup_10.5.0.1_LinuxR_x86_64/
-[root@siteb-medir01 NetBackup_10.5.0.1_LinuxR_x86_64]# 
-[root@siteb-medir01 NetBackup_10.5.0.1_LinuxR_x86_64]# 
-[root@siteb-medir01 NetBackup_10.5.0.1_LinuxR_x86_64]# 
-[root@siteb-medir01 NetBackup_10.5.0.1_LinuxR_x86_64]# ./install 
+[root@siteb-medir01 NetBackup_10.5.0.1_LinuxR_x86_64]#
+[root@siteb-medir01 NetBackup_10.5.0.1_LinuxR_x86_64]#
+[root@siteb-medir01 NetBackup_10.5.0.1_LinuxR_x86_64]#
+[root@siteb-medir01 NetBackup_10.5.0.1_LinuxR_x86_64]# ./install
 
 
 Veritas Installation Script
@@ -96,9 +96,9 @@ and the Hot Fix and EEB Release Auditor, both available on the Veritas
 Services and Operations Readiness Tools (SORT) page:
 https://sort.veritas.com/netbackup.
 
-ATTENTION! NetBackup IT Analytics replaces OpsCenter as the 
+ATTENTION! NetBackup IT Analytics replaces OpsCenter as the
 reporting tool for NetBackup. Any OpsCenter configuration
-settings will be removed after a successful upgrade. 
+settings will be removed after a successful upgrade.
 For more information, please see:
 https://www.veritas.com/support/en_US/article.100052742
 
@@ -199,12 +199,12 @@ default (siteb-medir01), the name of the preferred interface should be used
 as the configured server name.  If this machine will be part of a
 cluster, the virtual name should be used as the configured server name.
 
-The domainname of this machine appears to be &quot;scloud.com&quot;.
+The domainname of this machine appears to be "scloud.com".
 You may choose to use this domainname as part of your configured NetBackup server
-name, or simply use &quot;siteb-medir01&quot; as the configured NetBackup server name.
+name, or simply use "siteb-medir01" as the configured NetBackup server name.
 
 
-Would you like to use &quot;siteb-medir01.scloud.com&quot; as the configured
+Would you like to use "siteb-medir01.scloud.com" as the configured
 NetBackup server name of this machine? [y,n] (y) y
 
 What is the fully qualified name of the primary server? mastersite-b
@@ -262,7 +262,7 @@ An authorization token is required in order to get the host certificate for this
 host.  At the prompt, enter the authorization token or q to skip the question.
 NOTE: The answer entered will not be displayed to the terminal.
 
-Enter the authorization token for mastersite-b or q to skip: 
+Enter the authorization token for mastersite-b or q to skip:
 
 Getting host certificate with token for hostname siteb-medir01.scloud.com.
 NOTE: Depending on the network, this action may take a few minutes.
@@ -277,7 +277,7 @@ and the Backup, Archive, and Restore (BAR) GUI.
 Choose an option from the list below.
     1) Include the Java GUI and JRE.
     2) Exclude the Java GUI and JRE.
-    
+
 
 Java GUI and JRE option: [1,2] (2) :2
 Excluding the installation of Java GUI and JRE packages.
@@ -325,7 +325,7 @@ More details regarding VRTSnbslibs can be found in file
 /tmp/install_nbslibspkg_trace.4075 on siteb-medir01.
 Done executing NB.inst.
 
-If you ran NB.inst instead of &lt;media kit&gt;/install, you must
+If you ran NB.inst instead of <media kit>/install, you must
 run /usr/openv/netbackup/bin/install_bp to initiate NetBackup.
 Running /usr/openv/netbackup/bin/install_bp
 Value of TMPDIR set to : [/tmp]
@@ -364,7 +364,7 @@ Running install analysis tool.
 
 File /usr/openv/tmp/install_trace.3715 contains a trace of this install.
 That file can be deleted after you are sure the install was successful.
-[root@siteb-medir01 NetBackup_10.5.0.1_LinuxR_x86_64]# 
-[root@siteb-medir01 NetBackup_10.5.0.1_LinuxR_x86_64]# 
+[root@siteb-medir01 NetBackup_10.5.0.1_LinuxR_x86_64]#
+[root@siteb-medir01 NetBackup_10.5.0.1_LinuxR_x86_64]#
 
 ```

@@ -18,27 +18,27 @@ aliases:
 delete_empty_dirs_once(){
   local dirPath=$1
 
-  if [ ! -d &quot;${dirPath}&quot; ]; then
-      echo  &quot;文件夹不存在：${dirPath}&quot;
+  if [ ! -d "${dirPath}" ]; then
+      echo  "文件夹不存在：${dirPath}"
       return 0
   fi
 
-  local lsStrInDEDO=$(ls -a &quot;${dirPath}&quot;)
+  local lsStrInDEDO=$(ls -a "${dirPath}")
   local arrayInDEDO=(${lsStrInDEDO})
 
   if [  ${#arrayInDEDO[@]} -le 2 ]; then
-      rm -rf &quot;${dirPath}&quot;
-      echo &quot;删除空文件夹：${dirPath}&quot;
-      echo &quot;${dirPath}&quot; &gt;&gt;empty_dirs.txt
+      rm -rf "${dirPath}"
+      echo "删除空文件夹：${dirPath}"
+      echo "${dirPath}" >>empty_dirs.txt
       emptyDirNumForOnce=$(($emptyDirNumForOnce+1))
       emptyDirNumForAll=$(($emptyDirNumForAll+1))
       return 1
   else
       local flag=0
-      for item in &quot;${arrayInDEDO[@]}&quot;;do
-        local itemPath=&quot;${dirPath}/${item}&quot;
-        if [ &quot;$item&quot; != &quot;.&quot;  ] &amp;&amp; [ &quot;$item&quot; != &quot;..&quot; ] &amp;&amp; [ -d &quot;${itemPath}&quot;  ]; then
-            delete_empty_dirs_once &quot;${dirPath}/${item}&quot;
+      for item in "${arrayInDEDO[@]}";do
+        local itemPath="${dirPath}/${item}"
+        if [ "$item" != "."  ] && [ "$item" != ".." ] && [ -d "${itemPath}"  ]; then
+            delete_empty_dirs_once "${dirPath}/${item}"
             if [ $? -eq 1  ]; then
                 flag=1
             fi
@@ -50,7 +50,7 @@ delete_empty_dirs_once(){
 
 delete_empty_dirs(){
   local topDirPath=$1
-  if [ ! -d &quot;${topDirPath}&quot; ]; then
+  if [ ! -d "${topDirPath}" ]; then
       return 1
   fi
   emptyDirNumForAll=0
@@ -59,15 +59,15 @@ delete_empty_dirs(){
   while [ $flag -eq  1 ]; do
     emptyDirNumForOnce=0
     deleteTime=$(($deleteTime+1))
-    delete_empty_dirs_once &quot;${topDirPath}&quot;
+    delete_empty_dirs_once "${topDirPath}"
     flag=$?
-    echo &quot;第${deleteTime}轮清理，删除了${emptyDirNumForOnce}个空文件夹。&quot;
+    echo "第${deleteTime}轮清理，删除了${emptyDirNumForOnce}个空文件夹。"
   done
-  echo &quot;进行了${deleteTime}轮清理，总共删除了${emptyDirNumForAll}个空文件夹。&quot;
+  echo "进行了${deleteTime}轮清理，总共删除了${emptyDirNumForAll}个空文件夹。"
 
 }
 
-delete_empty_dirs &quot;$1&quot;
+delete_empty_dirs "$1"
 ```
 在需要Linux中，将代码通过vim或者cat写入到一个shell脚本文件，如clean.sh，并通过chmod +x赋予该文件可执行权限，然后通过./<脚本文件名> <待清理的路径>执行清理任务 。例如./clean.sh /root/geoscene/geoscene ，注意路径的最后不要带/。
 我是在Mac测试的Liunx相同效果
@@ -91,32 +91,32 @@ delete_empty_dirs &quot;$1&quot;
 以下是完成的shell方法,，经过测试，能正常使用。
 ```c
 delete_empty_dir(){
-  fromDirInDED=&quot;$1&quot;
+  fromDirInDED="$1"
   toDirInDED=$2
-  if [ &quot;$fromDirInDED&quot; = &quot;&quot; ] || [ &quot;$toDirInDED&quot; = &quot;&quot; ] || [ ${#fromDirInDED} -lt ${#toDirInDED} ] ; then
-      echo &quot;delete_empty_dir方法参数错误。&quot;
+  if [ "$fromDirInDED" = "" ] || [ "$toDirInDED" = "" ] || [ ${#fromDirInDED} -lt ${#toDirInDED} ] ; then
+      echo "delete_empty_dir方法参数错误。"
       return 1
   fi
 
-  if [ ! -d &quot;$fromDirInDED&quot; ]; then
-      echo &quot;文件夹不存在：${fromDirInDED} 。&quot;
+  if [ ! -d "$fromDirInDED" ]; then
+      echo "文件夹不存在：${fromDirInDED} 。"
       return 1
   fi
 
-  if [ &quot;$fromDirInDED&quot; = &quot;$toDirInDED&quot; ]; then
-      echo &quot;抵达最终文件层级。&quot;
+  if [ "$fromDirInDED" = "$toDirInDED" ]; then
+      echo "抵达最终文件层级。"
       return 0
   fi
 
-  lsStrInDED=&#x60;ls -a ${fromDirInDED}&#x60;
+  lsStrInDED=`ls -a ${fromDirInDED}`
   arrayInDED=(${lsStrInDED})
   if [  ${#arrayInDED[@]} -le 2 ]; then
-      rm -rf &quot;${fromDirInDED}&quot;
-      echo &quot;删除空文件夹：${fromDirInDED}&quot;
-      delete_empty_dir &#x60;dirname ${fromDirInDED}&#x60; &quot;${toDirInDED}&quot;
+      rm -rf "${fromDirInDED}"
+      echo "删除空文件夹：${fromDirInDED}"
+      delete_empty_dir `dirname ${fromDirInDED}` "${toDirInDED}"
   else
-     echo &quot;此文件夹非空：${fromDirInDED} 。&quot;
-     echo &quot;完成空文件夹清理。&quot;
+     echo "此文件夹非空：${fromDirInDED} 。"
+     echo "完成空文件夹清理。"
   fi
 }
 ```

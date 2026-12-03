@@ -22,7 +22,7 @@ nvme0n1       259:0    0  100G  0 disk
   └─rhel-home 253:2    0 41.1G  0 lvm  /home
 nvme0n2       259:3    0  300G  0 disk
 nvme0n3       259:4    0  200G  0 disk
-[root@NBU01 ~]# 
+[root@NBU01 ~]#
 
 查看物理磁盘
 [root@NBU01 ~]# fdisk -l
@@ -71,15 +71,15 @@ I/O 大小(最小/最佳)：512 字节 / 512 字节
 
 创建pv
 [root@NBU01 ~]# pvcreate /dev/nvme0n2 /dev/nvme0n3
-  Physical volume &quot;/dev/nvme0n2&quot; successfully created.
-  Physical volume &quot;/dev/nvme0n3&quot; successfully created.
+  Physical volume "/dev/nvme0n2" successfully created.
+  Physical volume "/dev/nvme0n3" successfully created.
 
 查看创建后的pv
 [root@NBU01 ~]# pvdisplay
   --- Physical volume ---
   PV Name               /dev/nvme0n1p2
   VG Name               rhel
-  PV Size               &lt;99.00 GiB / not usable 3.00 MiB
+  PV Size               <99.00 GiB / not usable 3.00 MiB
   Allocatable           yes (but full)
   PE Size               4.00 MiB
   Total PE              25343
@@ -87,7 +87,7 @@ I/O 大小(最小/最佳)：512 字节 / 512 字节
   Allocated PE          25343
   PV UUID               uLBJlf-b0vO-b1JT-Yfjd-VlWz-OEKQ-ny9D00
 
-  &quot;/dev/nvme0n2&quot; is a new physical volume of &quot;300.00 GiB&quot;
+  "/dev/nvme0n2" is a new physical volume of "300.00 GiB"
   --- NEW Physical volume ---
   PV Name               /dev/nvme0n2
   VG Name
@@ -99,7 +99,7 @@ I/O 大小(最小/最佳)：512 字节 / 512 字节
   Allocated PE          0
   PV UUID               cPlPUQ-oZ2e-1IUD-1tCl-IkQe-0rp9-3Sh4lX
 
-  &quot;/dev/nvme0n3&quot; is a new physical volume of &quot;200.00 GiB&quot;
+  "/dev/nvme0n3" is a new physical volume of "200.00 GiB"
   --- NEW Physical volume ---
   PV Name               /dev/nvme0n3
   VG Name
@@ -114,7 +114,7 @@ I/O 大小(最小/最佳)：512 字节 / 512 字节
 
 创建vg
 [root@NBU01 ~]# vgcreate vg_data /dev/nvme0n2 /dev/nvme0n3
-  Volume group &quot;vg_data&quot; successfully created
+  Volume group "vg_data" successfully created
 
 
 查看创建vg
@@ -143,7 +143,7 @@ I/O 大小(最小/最佳)：512 字节 / 512 字节
 
 创建lv
 [root@NBU01 ~]# lvcreate -l 100%FREE -n lv_data vg_data
-  Logical volume &quot;lv_data&quot; created.
+  Logical volume "lv_data" created.
 
 
 查看创建的lv
@@ -201,7 +201,7 @@ mke2fs 1.45.4 (23-Sep-2019)
 [root@NBU01 ~]# cd /
 [root@NBU01 /]# mkdir nbudata
 [root@NBU01 /]# mount /dev/vg_data/lv_data /nbudata
-[root@NBU01 /]# echo &quot;/dev/vg_data/lv_data /nbudata ext4 defaults 0 0&quot; &gt;&gt; /etc/fstab
+[root@NBU01 /]# echo "/dev/vg_data/lv_data /nbudata ext4 defaults 0 0" >> /etc/fstab
 [root@NBU01 /]# cat /etc/fstab
 
 确认挂载情况
@@ -225,10 +225,10 @@ tmpfs                        1.6G     0  1.6G    0% /run/user/0
 # /etc/fstab
 # Created by anaconda on Sat May 17 04:58:46 2025
 #
-# Accessible filesystems, by reference, are maintained under &#039;/dev/disk/&#039;.
+# Accessible filesystems, by reference, are maintained under '/dev/disk/'.
 # See man pages fstab(5), findfs(8), mount(8) and/or blkid(8) for more info.
 #
-# After editing this file, run &#039;systemctl daemon-reload&#039; to update systemd
+# After editing this file, run 'systemctl daemon-reload' to update systemd
 # units generated from this file.
 #
 /dev/mapper/rhel-root   /                       xfs     defaults        0 0
@@ -258,15 +258,15 @@ nvme0n4           259:5    0  400G  0 disk
 
 把新增磁盘创建为pv
 [root@NBU01 ~]# pvcreate /dev/nvme0n4
-  Physical volume &quot;/dev/nvme0n4&quot; successfully created.
-  
+  Physical volume "/dev/nvme0n4" successfully created.
+
 把新增的磁盘扩容到vg中
 [root@NBU01 ~]# vgextend vg_data /dev/nvme0n4
-  Volume group &quot;vg_data&quot; successfully extended
+  Volume group "vg_data" successfully extended
 
-把新增的容量全部扩容到lv中  
+把新增的容量全部扩容到lv中
 [root@NBU01 ~]# lvextend -l +100%FREE /dev/vg_data/lv_data
-  Size of logical volume vg_data/lv_data changed from 499.99 GiB (127998 extents) to &lt;899.99 GiB (230397 extents).
+  Size of logical volume vg_data/lv_data changed from 499.99 GiB (127998 extents) to <899.99 GiB (230397 extents).
   Logical volume vg_data/lv_data successfully resized.
 
 

@@ -80,11 +80,11 @@ pcap 输出文件的位置 —/tmp/vmnic2.pcap
 ```pktcap-uw --switchport 50331665 -o /tmp/50331665.pcap & pktcap-uw --uplink vmnic2 -o /tmp/vmnic2.pcap &```
 
 > 注意：此处假定命令 shell 为 Bash shell。因此，如果在 vswitch 上有多个上行链路，则只需在结尾 & 后添加命令，并在结尾处添加一个 &。
- 
+
 您可以使用 kill 命令停止pktcap-uw跟踪。
 
 ```kill $(lsof |grep pktcap-uw |awk '{print $1}'| sort -u)```
- 
+
 运行此命令，检查是否所有的pktcap-uw跟踪都已停止：
 
 ```lsof |grep pktcap-uw |awk '{print $1}'| sort -u```

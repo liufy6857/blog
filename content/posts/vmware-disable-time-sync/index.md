@@ -17,14 +17,14 @@ aliases:
 ## 编辑 .vmx 文件并直接添加参数
 使用文本编辑器直接编辑 .vmx 文件，并添加所需的参数：
 ```c
-tools.syncTime = &quot;0&quot;
-time.synchronize.continue = &quot;0&quot;
-time.synchronize.restore = &quot;0&quot;
-time.synchronize.resume.disk = &quot;0&quot;
-time.synchronize.shrink = &quot;0&quot;
-time.synchronize.tools.startup = &quot;0&quot;
-time.synchronize.tools.enable = &quot;0&quot;
-time.synchronize.resume.host = &quot;0&quot;
+tools.syncTime = "0"
+time.synchronize.continue = "0"
+time.synchronize.restore = "0"
+time.synchronize.resume.disk = "0"
+time.synchronize.shrink = "0"
+time.synchronize.tools.startup = "0"
+time.synchronize.tools.enable = "0"
+time.synchronize.resume.host = "0"
 ```
 请注意，0 表示“禁用”，1 表示“已启用;”。
 > 对于 GSX、VMware Fusion 和 VMware Workstation 用户，您需要将 0 和 1 替换为 FALSE 和 TRUE！

@@ -25,13 +25,13 @@ aliases:
 
 使用文本编辑器插入
 ```c
-&lt;Matrix&gt;
-&lt;pluginsCompatibility&gt;
- . . . . 
- . . . . 
-&lt;PluginPackageid=&quot;com.vmware.vrops.install&quot;status=&quot;incompatible&quot;/&gt;
-&lt;/pluginsCompatibility&gt;
-&lt;/Matrix&gt;
+<Matrix>
+<pluginsCompatibility>
+ . . . .
+ . . . .
+<PluginPackageid="com.vmware.vrops.install"status="incompatible"/>
+</pluginsCompatibility>
+</Matrix>
 ```
 需要重启 vsphere-ui 服务生效，更多操作参考KB：
 [VMware vCenter Server Workaround Instructions for CVE-2021-21972 and CVE-2021-21973 (82374)](https://kb.vmware.com/s/article/82374 "VMware vCenter Server Workaround Instructions for CVE-2021-21972 and CVE-2021-21973 (82374)")

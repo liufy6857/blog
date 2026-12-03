@@ -14,7 +14,7 @@ VID：全称Vendor Identification，又称Vendor ID，是代表发明设备的�
 
 DID：全称Device Identification，又称Device ID，是针对设备本身标识的代码，即常说的设备ID。这个ID标识主要区别同类设备的不同型号，一般由技术发明厂商按PCI规范命名，不同厂商的设备可以有重名(由于不同厂商都有唯一的VID，因此并不会混淆
 
-份)。例如：同样研发代号为R350的ATI 9800和ATI 9800XT，设备ID却不同，分别为：0x4E48和0x4E4A。 
+份)。例如：同样研发代号为R350的ATI 9800和ATI 9800XT，设备ID却不同，分别为：0x4E48和0x4E4A。
 
 SID/SSID：全称 Subsystem-Identification，又称Sub-ID子(次要)系统(设备)识别码，是授权被制造的设备的二次编码。和DID的区别是这个代码不是原技术厂商设备的代码，而是二级制造厂商代工设备的代码。有时候，如果是由技术厂商自己组织制造设备，这个编码也可以和DID同名。
 

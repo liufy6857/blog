@@ -11,7 +11,7 @@ aliases:
 ---
 ```bash
 fengyuanliu@FengyuanLiu ~ % ssh admin@nbu5240
-admin@nbu5240&#039;s password: 
+admin@nbu5240's password:
 Last login: Wed Jul 16 09:12:58 2025 from 192.168.128.100
 
 
@@ -32,7 +32,7 @@ Settings   Change NetBackup appliance settings.
 Shell      Shell operations.
 Support    NetBackup Support.
 
-nbu5240.Main_Menu&gt; Support  #进入支持模式
+nbu5240.Main_Menu> Support  #进入支持模式
 Entering NetBackup support view...
 
 Checkpoint      Appliance Checkpoint Management.
@@ -68,20 +68,20 @@ Shutdown        Shut down the appliance.
 Storage         Storage data and configuration
 Test            Test the current status of various appliance components.
 
-nbu5240.Support&gt; Maintenance #进入维护模式
-&lt;!-- Maintenance Mode --!&gt;
-maintenance&#039;s password:  #输入Maintenance密码
-maintenance-!&gt; /opt/Symantec/sdcssagent/IPS/sisipsoverride.sh
+nbu5240.Support> Maintenance #进入维护模式
+<!-- Maintenance Mode --!>
+maintenance's password:  #输入Maintenance密码
+maintenance-!> /opt/Symantec/sdcssagent/IPS/sisipsoverride.sh
 Symantec Data Center Security Server Policy Override
 
     Agent Version: 6.9.3 (build 2543)
    Current Policy: NetBackup Appliance Prevention Policy, r296
 Policy Prevention: Enabled
   Policy Override: Allowed
-   Override State: Not overridden 
+   Override State: Not overridden
 
 To override the policy and disable protection, enter your login password.
-Password: 
+Password:
 
 Choose the type of override that you wish to perform:
  1. Override Prevention except for Self-Protection
@@ -103,7 +103,7 @@ Enter a comment. Press Enter to continue.
 Please wait while the policy is being overridden.
 
 The policy was successfully overridden.
-maintenance-!&gt; elevate  #提升权限
+maintenance-!> elevate  #提升权限
 nbu5240:/home/maintenance   #进入到Shell模式
 
 ```

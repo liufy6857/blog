@@ -11,7 +11,7 @@ aliases:
 ![](img_001.webp)
 在vmop pod日志中看到
 ```c
-2024-03-08T00:53:52.148847094Z stderr F E0308 00:53:52.148820 1 contentsource_controller.go:343] controllers/ContentSource &quot;msg&quot;=&quot;failed to difference images&quot; &quot;error&quot;=&quot;Error exporting file ubuntu-ova.ovf. Reason: HTTP request error: cannot authenticate SSL certificate for host wp-content.vmware.com.&quot;
+2024-03-08T00:53:52.148847094Z stderr F E0308 00:53:52.148820 1 contentsource_controller.go:343] controllers/ContentSource "msg"="failed to difference images" "error"="Error exporting file ubuntu-ova.ovf. Reason: HTTP request error: cannot authenticate SSL certificate for host wp-content.vmware.com."
 ```
 
 这是由于 VMware 向 wp-content.vmware.com 推送的证书更改

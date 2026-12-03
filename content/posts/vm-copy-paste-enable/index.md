@@ -28,18 +28,18 @@ aliases:
 
 我想在所有后端虚拟机上启用它，但不在我的其他虚拟机（DMZ 等）上启用它。为此，我使用了以下PowerCLI脚本：
 ```powershell
-$esxi = &quot;lab01.mdb-lab.com&quot;
+$esxi = "lab01.mdb-lab.com"
 $credential = Get-Credential
-$tgtVLAN = &#039;VLAN70&#039;,&#039;VLAN80&#039;,&#039;VLAN120&#039;
- 
+$tgtVLAN = 'VLAN70','VLAN80','VLAN120'
+
 Connect-VIServer $esxi -Credential $credential
- 
+
 Get-VM |where {
    (Get-NetworkAdapter -VM $_ | %{$tgtVLAN -contains $_.NetworkName}) -contains $true} | %{
       New-AdvancedSetting $_ -Name isolation.tools.copy.disable -Value false -Confirm:$false -Force:$true
       New-AdvancedSetting $_ -Name isolation.tools.paste.disable -Value false -Confirm:$false -Force:$true
    }
 }
- 
+
 Disconnect-VIServer $esxi -Confirm:$false
 ```

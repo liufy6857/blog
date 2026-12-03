@@ -33,36 +33,36 @@ Using keyboard-interactive authentication.
 Password:
 Last login: Tue Jan 21 xx:xx:xx 2020 from x.x.x.x
 Connected to service
-    * List APIs: &quot;help api list&quot;
-    * List Plugins: &quot;help pi list&quot;
-    * Launch BASH: &quot;shell&quot;
-Command&gt; shell
+    * List APIs: "help api list"
+    * List Plugins: "help pi list"
+    * Launch BASH: "shell"
+Command> shell
 Shell access is granted to root
-root@&lt;vcenter server&gt; [ ~ ]#
+root@<vcenter server> [ ~ ]#
 ```
 
 在停止服务之前，您可能需要检查这是否也是您的问题。
 找出您的数据库密码：`cat /etc/vmware-vpx/vcdb.properties`并连接到数据库`：/opt/vmware/vpostgres/current/bin/psql -d VCDB -U vc`
 
 ```shell
-root@&lt;vcenter server&gt; [ ~ ]# cat /etc/vmware-vpx/vcdb.properties
+root@<vcenter server> [ ~ ]# cat /etc/vmware-vpx/vcdb.properties
 driver = org.postgresql.Driver
 dbtype = PostgreSQL
 url = jdbc:postgresql://localhost:5432/VCDB
 username = vc
-password = &lt;your db password&gt;
+password = <your db password>
 password.encrypted = false
-root@&lt;vcenter server&gt;[ ~ ]# /opt/vmware/vpostgres/current/bin/psql -d VCDB -U vc
+root@<vcenter server>[ ~ ]# /opt/vmware/vpostgres/current/bin/psql -d VCDB -U vc
 Password for user vc:
 psql.bin (9.4.15 (VMware Postgres 9.4.15.0-7748409 release))
-Type &quot;help&quot; for help.
-VCDB=&gt;
+Type "help" for help.
+VCDB=>
 ```
 
 运行命令以查看`thin_prov_space_flag`数据存储的：（`select id,thin_prov_space_flag from vpx_datastore;`
 不要忘了最后的分号）
 ```shell
-VCDB=&gt; select id,thin_prov_space_flag from vpx_datastore;
+VCDB=> select id,thin_prov_space_flag from vpx_datastore;
   id  | thin_prov_space_flag
 ------+----------------------
   151 |                    0
@@ -77,37 +77,37 @@ VCDB=&gt; select id,thin_prov_space_flag from vpx_datastore;
  3134 |                    0
 (10 rows)
 
-VCDB=&gt;
+VCDB=>
 ```
 `thin_prov_space_flag`问题数据存储区下带有“ 1”的数据存储区。“ 1”阻止创建虚拟机。现在输入`/q`以退出Postgress提示符并返回到bash shell。之后，停止Vmware服务`（service-control --stop vmware-vpxd）`
 ```shell
-VCDB=&gt; \q
-root@&lt;vcenter server&gt; [ ~ ]# service-control --stop vmware-vpxd
-Perform stop operation. vmon_profile=None, svc_names=[&#039;vmware-vpxd&#039;], include_coreossvcs=False, include_leafossvcs=False
+VCDB=> \q
+root@<vcenter server> [ ~ ]# service-control --stop vmware-vpxd
+Perform stop operation. vmon_profile=None, svc_names=['vmware-vpxd'], include_coreossvcs=False, include_leafossvcs=False
 
 Successfully stopped service vpxd
-root@&lt;vcenter server&gt;[ ~ ]#
+root@<vcenter server>[ ~ ]#
 ```
 再次输入PSQL提示。连接后，将tha数据存储区的值从1更改为0 ：（update vpx_datastore set thin_prov_space_flag=0 where id=<datastore id>;同样不要忘记分号），并在必要时重复。完成使用后 `/q` ，离开Postgress提示符并返回bash shell。之后，启动Vmware服务（service-control --start vmware-vpxd）
 ```shell
-root@&lt;vcenter server&gt;[ ~ ]# /opt/vmware/vpostgres/current/bin/psql -d VCDB -U vc
+root@<vcenter server>[ ~ ]# /opt/vmware/vpostgres/current/bin/psql -d VCDB -U vc
 Password for user vc:
 psql.bin (9.4.15 (VMware Postgres 9.4.15.0-7748409 release))
-Type &quot;help&quot; for help.
-VCDB=&gt; update vpx_datastore set thin_prov_space_flag=0 where id=3159;
+Type "help" for help.
+VCDB=> update vpx_datastore set thin_prov_space_flag=0 where id=3159;
 UPDATE 1
-VCDB=&gt; \q
-root@&lt;vcenter server&gt; [ ~ ]# service-control --start vmware-vpxd
-Perform start operation. vmon_profile=None, svc_names=[&#039;vmware-vpxd&#039;], include_coreossvcs=False, include_leafossvcs=False
+VCDB=> \q
+root@<vcenter server> [ ~ ]# service-control --start vmware-vpxd
+Perform start operation. vmon_profile=None, svc_names=['vmware-vpxd'], include_coreossvcs=False, include_leafossvcs=False
 xxxx-xx-xxTxx:16:50.306Z   Service vpxd state STOPPED
 Successfully started service vpxd
-root@&lt;vcenter server&gt; [ ~ ]#
+root@<vcenter server> [ ~ ]#
 ```
 ## 验证结果
 
 （可选）您可以在离开Postgress提示符之前检查该标志是否正确设置为零。` select id,thin_prov_space_flag from vpx_datastore;`
 ```shell
-VCDB=&gt; select id,thin_prov_space_flag from vpx_datastore;
+VCDB=> select id,thin_prov_space_flag from vpx_datastore;
   id  | thin_prov_space_flag
 ------+----------------------
   151 |                    0
@@ -122,8 +122,8 @@ VCDB=&gt; select id,thin_prov_space_flag from vpx_datastore;
  3134 |                    0
 (10 rows)
 
-VCDB=&gt; \q
-root@&lt;vcenter server&gt; [ ~ ]#
+VCDB=> \q
+root@<vcenter server> [ ~ ]#
 ```
 ## 总结
 

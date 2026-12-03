@@ -18,7 +18,7 @@ NSX Intelligence 主要有以下几种应用场景：
 因为 NSX Intelligence 有关于整个网络中所有节点之间的通信的完备记录，可以对节点之间的网络通信是否符合安全规定进行检查，并提示管理员做出相应的整改和修复动作。
 - 简化安全事件的排查工作
 当网络通信发生故障或异常情况时，NSX Intelligence 提供的图示化展示可以让管理员更加方便地进行故障排查，管理员可以根据数据的流动方向而在节点之间跳转，这对于快速定位故障原因是很有帮助的。
- 
+
 
 ## NSX Intelligence 功能一览
 下图展现的就是 NSX Intelligence 所收集到的网络安全姿态 (Security Posture)，可以看到大部分虚机都已经归在不同的安全组中，但是也有2个虚机还不属于任何一个安全组 (中间浅蓝色标注)，这2个虚机值得管理员进一步分析，然后把它们归到对应的安全组中去。
@@ -34,6 +34,6 @@ NSX Intelligence 也可以把某一个虚机和它所有关联的虚机展现出
 
 NSX Intelligence 主要定位于网络和应用安全团队，帮助他们自动发现、推荐虚机和应用隔离规则；
 vRNI 主要定位于网络运维团队，帮助他们快速了解网络现状、快速解决问题，而且 vRNI 还支持 SD-WAN，这是 NSX Intelligence 所不具备的。
- 
+
 
 NSX Intelligence 是 NSX-T 中的功能，在 NSX-V 中类似的功能叫 [Application Rule Manager](https://blogs.vmware.com/china/2019/06/15/%e5%88%a9%e7%94%a8-application-rule-manager-%e6%9d%a5%e4%b8%ba%e5%ba%94%e7%94%a8%e5%ae%9a%e4%b9%89%e5%be%ae%e5%88%86%e6%ae%b5/)。目前 NSX Data Center 产品有两个分枝 (edition)，一个是基于 vSphere 的传统 NSX，我们称之为 NSX-V，到版本 6.4.x 为止 NSX-V 就不再开发新版本；另一个是全新开发的下一代 NSX 产品，项目代号”变形金刚 (Transformer)”，称之为 NSX-T，从 2019 年初发布的 2.4 开始，全面接续 NSX Data Center 产品线。

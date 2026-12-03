@@ -66,39 +66,39 @@ SSH登录VC，使用lsblk命令确定磁盘分区信息
 ```C
 root@vcenter [ ~ ]# lsblk
 NAME                           MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
-sda                              8:0    0   48G  0 disk 
-├─sda1                           8:1    0    2M  0 part 
+sda                              8:0    0   48G  0 disk
+├─sda1                           8:1    0    2M  0 part
 ├─sda2                           8:2    0  128M  0 part /boot
 ├─sda3                           8:3    0 46.9G  0 part /
 └─sda4                           8:4    0    1G  0 part [SWAP]
-sdb                              8:16   0    5G  0 disk 
-sdc                              8:32   0   50G  0 disk 
+sdb                              8:16   0    5G  0 disk
+sdc                              8:32   0   50G  0 disk
 └─swap_vg-swap1                254:0    0   50G  0 lvm  [SWAP]
-sdd                              8:48   0   50G  0 disk 
+sdd                              8:48   0   50G  0 disk
 └─core_vg-core                 254:3    0   50G  0 lvm  /storage/core
-sde                              8:64   0   50G  0 disk 
+sde                              8:64   0   50G  0 disk
 └─log_vg-log                   254:5    0   50G  0 lvm  /storage/log
-sdf                              8:80   0   25G  0 disk 
+sdf                              8:80   0   25G  0 disk
 └─db_vg-db                     254:2    0   25G  0 lvm  /storage/db
-sdg                              8:96   0   25G  0 disk 
+sdg                              8:96   0   25G  0 disk
 └─dblog_vg-dblog               254:1    0   25G  0 lvm  /storage/dblog
-sdh                              8:112  0  1.4T  0 disk 
+sdh                              8:112  0  1.4T  0 disk
 └─seat_vg-seat                 254:11   0  1.4T  0 lvm  /storage/seat
-sdi                              8:128  0   10G  0 disk 
+sdi                              8:128  0   10G  0 disk
 └─netdump_vg-netdump           254:9    0   10G  0 lvm  /storage/netdump
-sdj                              8:144  0   25G  0 disk 
+sdj                              8:144  0   25G  0 disk
 └─autodeploy_vg-autodeploy     254:10   0   25G  0 lvm  /storage/autodeploy
-sdk                              8:160  0   25G  0 disk 
+sdk                              8:160  0   25G  0 disk
 └─imagebuilder_vg-imagebuilder 254:7    0   25G  0 lvm  /storage/imagebuilder
-sdl                              8:176  0  100G  0 disk 
+sdl                              8:176  0  100G  0 disk
 └─updatemgr_vg-updatemgr       254:6    0  100G  0 lvm  /storage/updatemgr
-sdm                              8:192  0  200G  0 disk 
+sdm                              8:192  0  200G  0 disk
 └─archive_vg-archive           254:8    0  200G  0 lvm  /storage/archive
-sdn                              8:208  0  1.4T  0 disk 
+sdn                              8:208  0  1.4T  0 disk
 └─vtsdb_vg-vtsdb               254:4    0  1.4T  0 lvm  /storage/vtsdb
-sdo                              8:224  0   25G  0 disk 
+sdo                              8:224  0   25G  0 disk
 └─vtsdblog_vg-vtsdblog         254:13   0   25G  0 lvm  /storage/vtsdblog
-sdp                              8:240  0  100G  0 disk 
+sdp                              8:240  0  100G  0 disk
 └─lifecycle_vg-lifecycle       254:12   0  100G  0 lvm  /storage/lifecycle
 ```
 在vSphere Client中为VC虚拟机调大已有磁盘空间[VCSA磁盘作用参考](/blog/posts/vcsa-6-vmdk-partition-list/)，然后SSH执行命令：

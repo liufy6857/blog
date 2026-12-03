@@ -24,7 +24,7 @@ curl: (7) Failed to connect to raw.githubusercontent.com port 443: Operation tim
 https://brew.idayer.com/
 
 ```c
-/bin/bash -c &quot;$(curl -fsSL https://cdn.jsdelivr.net/gh/ineo6/homebrew-install/install.sh)&quot;
+/bin/bash -c "$(curl -fsSL https://cdn.jsdelivr.net/gh/ineo6/homebrew-install/install.sh)"
 ```
 
 安装完成后提示添加环境变量，命令在提示地方有

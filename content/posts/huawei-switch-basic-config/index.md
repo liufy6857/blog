@@ -13,8 +13,8 @@ aliases:
 
 ## 1、创建vlan
 ```bash
-&lt; Quidway &gt; //用户视图，也就是在Quidway模式下运行命令。
-&lt; Quidway &gt;system-view //进入配置视图
+< Quidway > //用户视图，也就是在Quidway模式下运行命令。
+< Quidway >system-view //进入配置视图
 [Quidway] vlan 10 //创建vlan 10，并进入vlan10配置视图，如果vlan10存在就直接进入vlan10配置视图
 [Quidway-vlan10] quit //回到配置视图
 [Quidway] vlan 100 //创建vlan 100，并进入vlan100配置视图，如果vlan10存在就直接进入vlan100配置视图
@@ -35,7 +35,7 @@ aliases:
 
 3、将多个端口加入到VLAN中
 ```bash
-&lt; Quidway &gt;system-view
+< Quidway >system-view
 [Quidway]vlan 10
 [Quidway-vlan10]port GigabitEthernet 1/0/0 to 1/0/29 //将0到29号口加入到vlan10中
 [Quidway-vlan10]quit
@@ -58,21 +58,21 @@ aliases:
 
 6、 交换机保存设置和重置命令
 ```bash
-&lt; Quidway &gt;save //保存配置信息
-&lt; Quidway &gt;reset saved-configuration //重置交换机的配置
-&lt; Quidway &gt;reboot //重新启动交换机
+< Quidway >save //保存配置信息
+< Quidway >reset saved-configuration //重置交换机的配置
+< Quidway >reboot //重新启动交换机
 ```
 
 7、交换机常用的显示命令
 ```bash
-用户视图模式下： &lt; Quidway &gt;display current-configuration //显示现在交换机正在运行的配置明细
-&lt; Quidway &gt;display device //显示各设备状态
-&lt; Quidway &gt;display interface ？ //显示端口状态，用？可以查看后边跟的选项
-&lt; Quidway &gt;display version //查看交换机固件版本信息
-&lt; Quidway &gt;display vlan ？ // 查看vlan的配置信息
+用户视图模式下： < Quidway >display current-configuration //显示现在交换机正在运行的配置明细
+< Quidway >display device //显示各设备状态
+< Quidway >display interface ？ //显示端口状态，用？可以查看后边跟的选项
+< Quidway >display version //查看交换机固件版本信息
+< Quidway >display vlan ？ // 查看vlan的配置信息
 ```
 
 8、恢复交换机出厂设置
 ```bash
-&lt; Quidway &gt;reset saved-configuration //重置交换机的配置
+< Quidway >reset saved-configuration //重置交换机的配置
 ```

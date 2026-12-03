@@ -12,12 +12,12 @@ aliases:
 ## NBU10.5.0.1Master/Media安装（Liunx）
 
 ```bash
-[root@mastersite-b ~]# 
+[root@mastersite-b ~]#
 [root@mastersite-b ~]# cd /
-[root@mastersite-b /]# 
+[root@mastersite-b /]#
 [root@mastersite-b /]# ls
 bin  boot  dev  etc  home  lib  lib64  media  mnt  nbudata  NetBackup_10.5.0.1_LinuxR_x86_64.tar.gz  opt  proc  root  run  sbin  srv  sys  tmp  usr  var
-[root@mastersite-b /]# tar -zxvf NetBackup_10.5.0.1_LinuxR_x86_64.tar.gz 
+[root@mastersite-b /]# tar -zxvf NetBackup_10.5.0.1_LinuxR_x86_64.tar.gz
 NetBackup_10.5.0.1_LinuxR_x86_64/
 NetBackup_10.5.0.1_LinuxR_x86_64/linuxR_x86/
 NetBackup_10.5.0.1_LinuxR_x86_64/linuxR_x86/catalog/
@@ -71,26 +71,26 @@ Removed /etc/systemd/system/dbus-org.fedoraproject.FirewallD1.service.
 
 Aug 29 13:19:26 mastersite-b systemd[1]: Starting firewalld - dynamic firewall daemon...
 Aug 29 13:19:27 mastersite-b systemd[1]: Started firewalld - dynamic firewall daemon.
-Aug 29 13:19:27 mastersite-b firewalld[1197]: WARNING: AllowZoneDrifting is enabled. This is considered an insecure configuration option. It will be remo&gt;
+Aug 29 13:19:27 mastersite-b firewalld[1197]: WARNING: AllowZoneDrifting is enabled. This is considered an insecure configuration option. It will be remo>
 Aug 29 14:11:36 mastersite-b systemd[1]: Stopping firewalld - dynamic firewall daemon...
 Aug 29 14:11:37 mastersite-b systemd[1]: firewalld.service: Succeeded.
 Aug 29 14:11:37 mastersite-b systemd[1]: Stopped firewalld - dynamic firewall daemon.
-[root@mastersite-b /]# sed -i &#039;s/SELINUX=enforcing/SELINUX=disabled/g&#039; /etc/selinux/config
-[root@mastersite-b /]# 
-[root@mastersite-b /]# 
-[root@mastersite-b /]# 
+[root@mastersite-b /]# sed -i 's/SELINUX=enforcing/SELINUX=disabled/g' /etc/selinux/config
+[root@mastersite-b /]#
+[root@mastersite-b /]#
+[root@mastersite-b /]#
 [root@mastersite-b /]# groupadd netbackupgroup
 [root@mastersite-b /]# groupadd nbwebgrp
-[root@mastersite-b /]# useradd -g netbackupgroup -c &#039;NetBackup Step 6 Account&#039; -d /usr/openv/ netbackup
+[root@mastersite-b /]# useradd -g netbackupgroup -c 'NetBackup Step 6 Account' -d /usr/openv/ netbackup
 [root@mastersite-b /]# usermod -a -G nbwebgrp netbackup
-[root@mastersite-b /]# 
-[root@mastersite-b /]# useradd -g nbwebgrp -c &#039;NetBackup Web Services account&#039; -d /usr/openv/wmc nbwebsvc
+[root@mastersite-b /]#
+[root@mastersite-b /]# useradd -g nbwebgrp -c 'NetBackup Web Services account' -d /usr/openv/wmc nbwebsvc
 [root@mastersite-b /]# cd /usr/openv/
 [root@mastersite-b openv]# cd /NetBackup_10.5.0.1_LinuxR_x86_64/
-[root@mastersite-b NetBackup_10.5.0.1_LinuxR_x86_64]# 
-[root@mastersite-b NetBackup_10.5.0.1_LinuxR_x86_64]# 
-[root@mastersite-b NetBackup_10.5.0.1_LinuxR_x86_64]# 
-[root@mastersite-b NetBackup_10.5.0.1_LinuxR_x86_64]# ./install 
+[root@mastersite-b NetBackup_10.5.0.1_LinuxR_x86_64]#
+[root@mastersite-b NetBackup_10.5.0.1_LinuxR_x86_64]#
+[root@mastersite-b NetBackup_10.5.0.1_LinuxR_x86_64]#
+[root@mastersite-b NetBackup_10.5.0.1_LinuxR_x86_64]# ./install
 
 
 Veritas Installation Script
@@ -111,9 +111,9 @@ and the Hot Fix and EEB Release Auditor, both available on the Veritas
 Services and Operations Readiness Tools (SORT) page:
 https://sort.veritas.com/netbackup.
 
-ATTENTION! NetBackup IT Analytics replaces OpsCenter as the 
+ATTENTION! NetBackup IT Analytics replaces OpsCenter as the
 reporting tool for NetBackup. Any OpsCenter configuration
-settings will be removed after a successful upgrade. 
+settings will be removed after a successful upgrade.
 For more information, please see:
 https://www.veritas.com/support/en_US/article.100052742
 
@@ -264,12 +264,12 @@ Terminating NetBackup and/or Media Manager processes.
 
 Installing NB-Java.
 Installing VRTSnbjre ...
-	
+
 Installation of VRTSnbjre was successful.
 	More details regarding VRTSnbjre can be found in file
 	/tmp/install_VRTSnbjre.rpm_trace.5555 on mastersite-b.
 Installing VRTSnbjava ...
-	
+
 Installation of VRTSnbjava was successful.
 	More details regarding VRTSnbjava can be found in file
 	/tmp/install_VRTSnbjava.rpm_trace.5555 on mastersite-b.
@@ -317,7 +317,7 @@ More details regarding VRTSnbslibs can be found in file
 /tmp/install_nbslibspkg_trace.3395 on mastersite-b.
 Done executing NB.inst.
 
-If you ran NB.inst instead of &lt;media kit&gt;/install, you must
+If you ran NB.inst instead of <media kit>/install, you must
 run /usr/openv/netbackup/bin/install_bp to initiate NetBackup.
 Running /usr/openv/netbackup/bin/install_bp
 Value of TMPDIR set to : [/tmp]
@@ -346,7 +346,7 @@ default (mastersite-b), the name of the preferred interface should be used
 as the configured server name.  If this machine will be part of a
 cluster, the virtual name should be used as the configured server name.
 
-Would you like to use &quot;mastersite-b&quot; as the configured
+Would you like to use "mastersite-b" as the configured
 NetBackup server name of this machine? [y,n] (y) y
 
 Resolved service user with [netbackup] from /usr/openv/tmp/service_user_tmp.
@@ -354,7 +354,7 @@ Resolved service user with [netbackup] from /usr/openv/tmp/service_user_tmp.
 
 Media servers can be added during this installation or
 to a NetBackup environment after installation completes.
-Refer to the NetBackup Administrator&#039;s Guide, Volume I for
+Refer to the NetBackup Administrator's Guide, Volume I for
 more information.
 
 Do you want to add any media servers now? [y,n] (n) n
@@ -372,21 +372,21 @@ Successfully repaired or initialized peer validation cache
 
 Machine mastersite-b is a primary server, and it is the EMMSERVER.
 INFO: Successfully disabled the TLS 1.1 and below protocol for fresh install.
-set_value: Key &quot;AZDBPasswordFilePath&quot; successfully updated
-set_value: Key &quot;LibPwdCryptFilePath&quot; successfully updated
-set_value: Key &quot;AZ_DBMS_TYPE&quot; successfully updated
-WEBSVC_USER &#039;nbwebsvc&#039; and WEBSVC_GROUP &#039;nbwebgrp&#039; were saved in bp.conf.
+set_value: Key "AZDBPasswordFilePath" successfully updated
+set_value: Key "LibPwdCryptFilePath" successfully updated
+set_value: Key "AZ_DBMS_TYPE" successfully updated
+WEBSVC_USER 'nbwebsvc' and WEBSVC_GROUP 'nbwebgrp' were saved in bp.conf.
 Setting Security Properties for JRE
 Removing old webtoken files
-DATABASE_USER &#039;netbackup&#039; saved in bp.conf.
-SERVICE_USER &#039;netbackup&#039; saved in bp.conf.
+DATABASE_USER 'netbackup' saved in bp.conf.
+SERVICE_USER 'netbackup' saved in bp.conf.
 
-Setting the user &quot;netbackup&quot; as the owner of all files in the directory &quot;/usr/openv&quot;.
+Setting the user "netbackup" as the owner of all files in the directory "/usr/openv".
 This operation may take some time.
-Not pruning &quot;/usr/openv/netbackup/db/images&quot;. Reason: [Directory &quot;/usr/openv/netbackup/db/images&quot; is owned by &quot;root&quot;].
-ServiceUser &#039;netbackup&#039; saved in VRTSatlocal.conf.
-ServiceUser &#039;netbackup&#039; saved in VRTSaz.conf.
-VXDBMS_NB_PGCONF &#039;/usr/openv/db/data/instance&#039; saved in bp.conf.
+Not pruning "/usr/openv/netbackup/db/images". Reason: [Directory "/usr/openv/netbackup/db/images" is owned by "root"].
+ServiceUser 'netbackup' saved in VRTSatlocal.conf.
+ServiceUser 'netbackup' saved in VRTSaz.conf.
+VXDBMS_NB_PGCONF '/usr/openv/db/data/instance' saved in bp.conf.
 Database server is NB_mastersite-b
 NetBackup database (NBDB) does not exist in folder (/usr/openv/db/data).
 Creating the NetBackup PostgreSQL database [NBDB].
@@ -409,7 +409,7 @@ Database [NBAZDB] is alive and well on server [NB_mastersite-b].
 Exiting from create_nbdb, status[0].
 Resolved pg_bouncer_port with [13787] from /usr/openv/tmp/nb_pgb_port_tmp.
 listen_port entry in pgbouncer.ini updated successfully.
-VXDBMS_POSTGRESQL_POOLER_ODBC_PORT &#039;13787&#039; was saved in vxdbms.conf.
+VXDBMS_POSTGRESQL_POOLER_ODBC_PORT '13787' was saved in vxdbms.conf.
 
 Starting the NetBackup PostgreSQL Connection Pooler.
 Starting the NetBackup Authentication daemon.
@@ -419,7 +419,7 @@ Starting the NetBackup client daemon.
 Configuring nbatd.
 Gathering configuration information.
 Waiting for the security services to start operation.
-Generating identity for host &#039;mastersite-b&#039;
+Generating identity for host 'mastersite-b'
 Setting up security on target host: mastersite-b
 nbatd is successfully configured on NetBackup Primary Server.
 Operation completed successfully.
@@ -604,6 +604,6 @@ Running install analysis tool.
 
 File /usr/openv/tmp/install_trace.2942 contains a trace of this install.
 That file can be deleted after you are sure the install was successful.
-[root@mastersite-b NetBackup_10.5.0.1_LinuxR_x86_64]# 
+[root@mastersite-b NetBackup_10.5.0.1_LinuxR_x86_64]#
 
 ```

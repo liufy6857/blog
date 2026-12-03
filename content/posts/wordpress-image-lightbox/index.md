@@ -17,22 +17,22 @@ WordPress博客中图片显示太小？想点击放大？除去安装WordPress�
 首先在服务器上找到WordPress站点目录
 在目录底下找到 wp-content/themes/[WordPress使用的主题名称]/header.php，添加以下代码
 ```c
-&lt;!-- 图片放大 --&gt;
-&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css&quot; /&gt;
+<!-- 图片放大 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
 ```
 在同级目录下的footer.php，添加以下代码
 ```c
-&lt;!-- 图片放大 --&gt;
-&lt;script src=&quot;https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js&quot;&gt;&lt;/script&gt;
+<!-- 图片放大 -->
+<script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
 ```
 
 在同级目录下的functions.php，添加以下代码
 ```c
 /**图片灯箱自动给图片加链接**/
-add_filter(&#039;the_content&#039;, &#039;fancybox&#039;);
-function fancybox($content){ 
-    $pattern = array(&quot;/&lt;img(.*?)src=(&#039;|\&quot;)([^&gt;]*).(bmp|gif|jpeg|jpg|png|swf)(&#039;|\&quot;)(.*?)&gt;/i&quot;,&quot;/&lt;a(.*?)href=(&#039;|\&quot;)([^&gt;]*).(bmp|gif|jpeg|jpg|png|swf)(&#039;|\&quot;)(.*?)&gt;(.*?)&lt;\/a&gt;/i&quot;);
-    $replacement = array(&#039;&lt;a$1href=$2$3.$4$5 data-fancybox=&quot;gallery&quot;&gt;&lt;img$1src=$2$3.$4$5$6&gt;&lt;/a&gt;&#039;,&#039;&lt;a$1href=$2$3.$4$5 data-fancybox=&quot;images&quot;$6&gt;$7&lt;/a&gt;&#039;);
+add_filter('the_content', 'fancybox');
+function fancybox($content){
+    $pattern = array("/<img(.*?)src=('|\")([^>]*).(bmp|gif|jpeg|jpg|png|swf)('|\")(.*?)>/i","/<a(.*?)href=('|\")([^>]*).(bmp|gif|jpeg|jpg|png|swf)('|\")(.*?)>(.*?)<\/a>/i");
+    $replacement = array('<a$1href=$2$3.$4$5 data-fancybox="gallery"><img$1src=$2$3.$4$5$6></a>','<a$1href=$2$3.$4$5 data-fancybox="images"$6>$7</a>');
     $content = preg_replace($pattern, $replacement, $content);
     return $content;
 }

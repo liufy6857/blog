@@ -15,12 +15,12 @@ aliases:
 1、docker-compose代码
 以下是全平台通用的compose代码，唯一需要修改的就是volumes处，左侧的NAS路径。
 ```yaml
-version: &#039;3&#039;
+version: '3'
 services:
   video-duplicate-finder:
     image: jlesage/video-duplicate-finder
     ports:
-      - &quot;5800:5800&quot;
+      - "5800:5800"
     volumes:
       # 容器本身持久化存储路径
       - /volume1/docker/video-duplicate-finder:/config

@@ -46,7 +46,7 @@ Tire-1网关与Tire-0网关之间不运行动态路由协议，是由NSX-T自动
 
 从虚拟机t1访问外部时，数据包首先到达T1-GW-01在t1所在ESXi主机上的DR。此时，DR-T1-GW-01的路由表如下:
 ```c
-localhost&gt; get logical-router 9ddc145a-f076-4d2e-9280-bebdbeb250de forwarding
+localhost> get logical-router 9ddc145a-f076-4d2e-9280-bebdbeb250de forwarding
                                        Logical Routers Forwarding Table
 --------------------------------------------------------------------------------------------------------------
 Flags Legend: [U: Up], [G: Gateway], [C: Connected], [I: Interface]
@@ -73,7 +73,7 @@ ff02:c20:100::1:ff56:5300/128                               ::                  
 
 查看此时DR-T0-GW-1的路由表:
 ```c
-localhost&gt; get logical-router d70e64df-c577-473b-ac7a-89665d623a57 forwarding
+localhost> get logical-router d70e64df-c577-473b-ac7a-89665d623a57 forwarding
                                        Logical Routers Forwarding Table
 --------------------------------------------------------------------------------------------------------------
 Flags Legend: [U: Up], [G: Gateway], [C: Connected], [I: Interface]
@@ -108,27 +108,27 @@ ff02:a20:100::1:ff56:4452/128                               ::                  
 
 SR-T0-GW-01的路由表如下:
 ```c
-edge-01(tier0_sr)&gt; get route
+edge-01(tier0_sr)> get route
 
 Flags: t0c - Tier0-Connected, t0s - Tier0-Static, b - BGP,
 t0n - Tier0-NAT, t1s - Tier1-Static, t1c - Tier1-Connected,
 t1n: Tier1-NAT, t1l: Tier1-LB VIP, t1ls: Tier1-LB SNAT,
 t1d: Tier1-DNS FORWARDER, t1ipsec: Tier1-IPSec, isr: Inter-SR,
-&gt; - selected route, * - FIB route
+> - selected route, * - FIB route
 
 Total number of routes: 11
 
-t0s&gt; * 0.0.0.0/0 [1/0] via 10.10.100.1, uplink-363, 00:00:30
-t0c&gt; * 10.10.10.0/24 is directly connected, uplink-363, 00:12:13
-t0c&gt; * 100.64.80.0/31 is directly connected, linked-361, 00:12:13
-t0c&gt; * 100.64.80.2/31 is directly connected, linked-371, 00:12:13
-t0c&gt; * 169.254.0.0/24 is directly connected, downlink-353, 00:12:13
-t1c&gt; * 192.168.0.0/24 [3/0] via 100.64.80.1, linked-361, 00:12:11
-t1c&gt; * 192.168.1.0/24 [3/0] via 100.64.80.1, linked-361, 00:12:11
-t1c&gt; * 192.168.2.0/24 [3/0] via 100.64.80.3, linked-371, 00:12:11
-t0c&gt; * fc15:7264:6244:2800::/64 is directly connected, linked-361, 00:12:13
-t0c&gt; * fc15:7264:6244:2801::/64 is directly connected, linked-371, 00:12:13
-t0c&gt; * fe80::/64 is directly connected, linked-361, 00:12:13
+t0s> * 0.0.0.0/0 [1/0] via 10.10.100.1, uplink-363, 00:00:30
+t0c> * 10.10.10.0/24 is directly connected, uplink-363, 00:12:13
+t0c> * 100.64.80.0/31 is directly connected, linked-361, 00:12:13
+t0c> * 100.64.80.2/31 is directly connected, linked-371, 00:12:13
+t0c> * 169.254.0.0/24 is directly connected, downlink-353, 00:12:13
+t1c> * 192.168.0.0/24 [3/0] via 100.64.80.1, linked-361, 00:12:11
+t1c> * 192.168.1.0/24 [3/0] via 100.64.80.1, linked-361, 00:12:11
+t1c> * 192.168.2.0/24 [3/0] via 100.64.80.3, linked-371, 00:12:11
+t0c> * fc15:7264:6244:2800::/64 is directly connected, linked-361, 00:12:13
+t0c> * fc15:7264:6244:2801::/64 is directly connected, linked-371, 00:12:13
+t0c> * fe80::/64 is directly connected, linked-361, 00:12:13
 ```
 因而数据包通过SR-T0-GW-01的上联VLAN接口流向外部网络。
 
@@ -142,7 +142,7 @@ t0c&gt; * fe80::/64 is directly connected, linked-361, 00:12:13
 ![](img_007.webp)
 此时虚拟机t1访问外部网络的数据包同样到达DR-T1-GW-01, DR-T1-GW-01的路由表如下:
 ```c
-localhost&gt; get logical-router 9ddc145a-f076-4d2e-9280-bebdbeb250de forwarding
+localhost> get logical-router 9ddc145a-f076-4d2e-9280-bebdbeb250de forwarding
                                        Logical Routers Forwarding Table
 --------------------------------------------------------------------------------------------------------------
 Flags Legend: [U: Up], [G: Gateway], [C: Connected], [I: Interface]
@@ -162,7 +162,7 @@ ff02:c20:100::1:ff56:5300/128                               ::                  
 ```
 默认路由为169.254.0.2, 数据包通过传输节点隧道到达Edge节点上SR-T1-GW-01的169.254.0.2/24接口。SR-T1-GW-01的路由表为:
 ```c
-edge-02(tier1_sr)&gt; get forwarding
+edge-02(tier1_sr)> get forwarding
 Logical Router
 UUID                                   VRF    LR-ID  Name                              Type
 970176ea-8d00-4ceb-92f5-9cd05c8860c0   27     20     SR-T1-GW-01                       SERVICE_ROUTER_TIER1
@@ -188,7 +188,7 @@ fc15:7264:6244:2800::2/128                                                      
 ```
 数据包经过默认路由100.64.80.0到达DR-T0-GW-01的接口100.64.80.0/31接口。DR-T0-GW-01的路由表如下:
 ```c
-edge-02(vrf)&gt; get forwarding
+edge-02(vrf)> get forwarding
 Logical Router
 UUID                                   VRF    LR-ID  Name                              Type
 d70e64df-c577-473b-ac7a-89665d623a57   21     10     DR-T0-GW-01                       DISTRIBUTED_ROUTER_TIER0
@@ -217,7 +217,7 @@ fc15:7264:6244:2801::1/128                                                      
 ```
 经由默认路由到达SR-T0-GW-01。我们再查看SR-T0-GW-01的路由表:
 ```c
-edge-01(tier0_sr)&gt; get forwarding
+edge-01(tier0_sr)> get forwarding
 Logical Router
 UUID                                   VRF    LR-ID  Name                              Type
 6ff30c16-57f7-4a8b-a43d-0b207e38e798   11     16     SR-T0-GW-01                       SERVICE_ROUTER_TIER0

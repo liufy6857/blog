@@ -12,6 +12,6 @@ aliases:
 运行此脚本以获取系统中所有 HBA 的驱动程序版本和固件：
 
 ```ssh
-for name in &#x60;vmkchdev -l | grep vmhba | awk &#039;{print$5}&#039;&#x60;;do echo $name ; echo &quot;VID :DID  SVID:SDID&quot;; vmkchdev -l | grep $name | awk &#039;{print $2 , $3}&#039;;printf &quot;Driver: &quot;;echo &#x60;esxcfg-scsidevs -a | grep $name |awk &#039;{print $2}&#039;&#x60;;vmkload_mod -s &#x60;esxcfg-scsidevs -a | grep $name|awk &#039;{print $2}&#039;&#x60; |grep -i version;echo &#x60;lspci -vvv | grep $name | awk &#039;{print $1=$NF=&quot;&quot;,$0}&#039;&#x60;;printf &quot;\n&quot;;done
+for name in `vmkchdev -l | grep vmhba | awk '{print$5}'`;do echo $name ; echo "VID :DID  SVID:SDID"; vmkchdev -l | grep $name | awk '{print $2 , $3}';printf "Driver: ";echo `esxcfg-scsidevs -a | grep $name |awk '{print $2}'`;vmkload_mod -s `esxcfg-scsidevs -a | grep $name|awk '{print $2}'` |grep -i version;echo `lspci -vvv | grep $name | awk '{print $1=$NF="",$0}'`;printf "\n";done
 ```
 >https://knowledge.broadcom.com/external/article/323110/determining-networkstorage-firmware-and.html#VSAN

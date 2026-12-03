@@ -32,7 +32,7 @@ instant clone 为即时克隆，composer agent为链接克隆时需要安装的�
 ![](/blog/images/2021/12/22/oFfdcn.webp)
 保持默认
 ![](/blog/images/2021/12/22/TxMUbf.webp)
-安装 
+安装
 ![](/blog/images/2021/12/22/rBJyCT.webp)
 ![](/blog/images/2021/12/22/FP0Oby.webp)
 ![](/blog/images/2021/12/22/mzzk7p.webp)

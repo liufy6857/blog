@@ -11,22 +11,22 @@ aliases:
 ---
 - 方式一、
 ```c
-&lt;center&gt;
-    &lt;img style=&quot;border-radius: 0.3125em;
-    box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08);&quot; 
-    src=&quot;这里输入图片地址&quot;&gt;
-    &lt;br&gt;
-    &lt;div style=&quot;color:orange; border-bottom: 1px solid #d9d9d9;
+<center>
+    <img style="border-radius: 0.3125em;
+    box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08);"
+    src="这里输入图片地址">
+    <br>
+    <div style="color:orange; border-bottom: 1px solid #d9d9d9;
     display: inline-block;
     color: #999;
-    padding: 2px;&quot;&gt;这里输入题注&lt;/div&gt;
-&lt;/center&gt;
+    padding: 2px;">这里输入题注</div>
+</center>
 ```
 
 效果图：
 <center>
     <img style="border-radius: 0.3125em;
-    box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08);" 
+    box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08);"
     src="markdown-e6-b7-bb-e5-8a-a0-e5-9b-be-e7-89-87-e5-b9-b6-e5-b1-85-e4-b8-ad_assets/img_001.webp">
     <br>
     <div style="color:orange; border-bottom: 1px solid #d9d9d9;
@@ -39,16 +39,16 @@ aliases:
 
 方式二
 必须在`<center>`和`![]`中间隔开一行，否则不能正常识别，有的平台不需要。
-	
+
 ```c
-&lt;center&gt;
-	
+<center>
+
 ![](/blog/images/external/markdown-center-images-center.webp)
-&lt;/center&gt;
+</center>
 ```
 效果图：
 <center>
-	
+
 ![](img_001.webp)
 </center>
 
@@ -57,10 +57,10 @@ aliases:
 借助html标签`<div>`标签和`align`属性的支持
 
 ```c
-&lt;div align=&#039;center&#039;&gt;
+<div align='center'>
 
 ![](img_001.webp)
-&lt;/div&gt;
+</div>
 ```
 
 ```

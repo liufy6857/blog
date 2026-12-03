@@ -15,12 +15,12 @@ aliases:
 - vmkchdev -l |grep vmnicX  显示网卡的VID，DID 等信息
 ![](img_001.webp)
 ## 二、HBA卡信息查询
-- esxcfg-scsidevs -a  显示 IDEV 插槽的列表信息 
+- esxcfg-scsidevs -a  显示 IDEV 插槽的列表信息
 - esxcli storage san fc list   显示FC的列表信息
 - vmkchdev -l | gerp vmhba2  显示HBA卡的VID，DID等信息
 ![](img_002.webp)
 ## 三、RAID卡信息查询
-- esxcfg-scsidevs -a  显示 IDEV 插槽的列表信息 
+- esxcfg-scsidevs -a  显示 IDEV 插槽的列表信息
 - esxcli storage san sas list  显示RAID卡的详细信息
 - vmkchdev -l |grep vmhba X   显示RAID的VID，DID 等信息
 ![](img_003.webp)

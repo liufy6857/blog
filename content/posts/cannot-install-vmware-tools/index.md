@@ -25,7 +25,7 @@ first uninstall the currently installed version. Do you wish to continue?
 
 ```
 Error: Unable to find the binary installation directory (answer BINDIR)
-in the installer database file &quot;/etc/vmware-tools/locations&quot;.
+in the installer database file "/etc/vmware-tools/locations".
 
 Uninstall failed. Please correct the failure and re run the install.
 

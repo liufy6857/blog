@@ -47,7 +47,7 @@ SSID=0008
 ![](img_007.webp)
 此时在Drive Info下可以看到需要的信息
 ```c
-   Driver Info: 
+   Driver Info:
          Bus Info: 0000:05:00:1
          Driver: i40en
          Firmware Version: 6.01 0x800035b1 1.1747.0
@@ -80,7 +80,7 @@ SSID=1f49
 ![](img_014.webp)
 使用`vmkchdev -l | grep vmhb2`和`vmkchedev -l | grep vmhba3`查看当前网卡的VID、DID、SVID、SSID
 ![](img_015.webp)
-使用`esxcli storage san fc list`查看当前HBA的驱动和固件版本 
+使用`esxcli storage san fc list`查看当前HBA的驱动和固件版本
 ![](img_016.webp)
 在VMware的[兼容性列表](https://www.vmware.com/resources/compatibility/search.php)网站中选择【IO Device】
 ![](img_017.webp)

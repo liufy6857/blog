@@ -13,17 +13,17 @@ aliases:
 为了加快关闭所有虚拟机（目前为 68 个）的过程，我决定敲出一个非常简单的 PowerCLI 脚本：
 ```powershell
 # Variables
- 
-$esxi = &quot;esxi.mdb-lab.com&quot;
+
+$esxi = "esxi.mdb-lab.com"
 $credential = Get-Credential
- 
+
 Connect-VIServer $esxi -Credential $credential
- 
-Get-VM | where {$_.Powerstate -eq &quot;PoweredOn&quot;} | Shutdown-VMGuest -Confirm:$false
- 
+
+Get-VM | where {$_.Powerstate -eq "PoweredOn"} | Shutdown-VMGuest -Confirm:$false
+
 Start-Sleep -s 600
- 
+
 Stop-VMHost -Confirm:$false -Force:$true
- 
+
 Disconnect-VIserver $esxi -Confirm:$false
 ```

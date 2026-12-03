@@ -23,7 +23,7 @@ aliases:
   - 如果勾选了第一个，则同时会将当时的内存状态保存成一份 .vmem 文件。恢复后，虚拟机是开机的。
   - 如果只勾了第二个，则会先将内存数据写入磁盘，然后只对磁盘做快照。恢复后虚拟机是关机的。
   - 两个不能同时勾
-  
+
 ## 快照生成的文件
 
 ```c
@@ -32,7 +32,7 @@ Snapshot#.vmem: Memory state(optional)
 00000#.vmdk: Disk descriptor
 00000#-delta.vmdk: VMFS5 delta
 00000#-sesparse.vmdk: VMFS6 delta
-vmsd: Stores names, descriptions, and relationships for all the VM&#039;s snapshots（不做快照也有）
+vmsd: Stores names, descriptions, and relationships for all the VM's snapshots（不做快照也有）
 ```
 
 
@@ -56,12 +56,12 @@ For example, a virtual machine with one virtual disk (disk.vmdk) and one snapsho
 
 If you choose to remove or consolidate the snapshot:
 
-1.An additional snapshot delta is created, the Consolidate Helper: 
+1.An additional snapshot delta is created, the Consolidate Helper:
 
 - disk.vmdk with extent disk-flat.vmdk
 - disk-000001.vmdk with extent disk-000001-delta.vmdk
 - disk-000002.vmdk with extent disk-000002-delta.vmdk.
-The virtual machine is no longer writing to the above two files; all current writes while the snapshot removal is in progress are committed to the disk-000002-delta.vmdk extent file via disk-000002.vmdk. 
+The virtual machine is no longer writing to the above two files; all current writes while the snapshot removal is in progress are committed to the disk-000002-delta.vmdk extent file via disk-000002.vmdk.
 
 2.The VMware ESXi host's DiskLib API consolidates disk-flat.vmdk with disk-000001-delta.vmdk. Meanwhile, the virtual machine continues writing to disk-000002-delta.vmdk.
 3.After completing the consolidation of the snapshot, the ESXi host consolidates the Consolidate Helper disk-000002-delta.vmdk with disk-flat.vmdk.

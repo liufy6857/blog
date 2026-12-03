@@ -96,7 +96,7 @@ interface range GigabitEthernet 0/0/1 to 0/0/24
  port default vlan 10   # 根据实际VLAN设计修改
  stp edged-port enable  # 启用边缘端口（防止STP阻塞）
  quit
- &#x60;&#x60;&#x60;
+ ```
 ## 六、端口安全（可选）
 ```bash
 ## 启用端口安全（限制MAC数量）

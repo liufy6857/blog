@@ -73,15 +73,15 @@ cp /root/ansible-for-nsxt-master/examples/setup_infra/* /root/ansible-for-nsxt-m
 #
 # Common NSX Appliance variables
 # 以下是nsx-manager的用户名和密码
-&quot;nsx_username&quot;: &quot;admin&quot;,
-&quot;nsx_password&quot;: &quot;VMware123456&quot;,
-&quot;validate_certs&quot;: False,
+"nsx_username": "admin",
+"nsx_password": "VMware123456",
+"validate_certs": False,
 
 #
 # OVA/OVF Information. Path can be on local file system or a HTTP URL
 # nsx-manager ova的文件路径
-&quot;nsx_ova_path&quot;: &quot;/home/vmware&quot;,
-&quot;nsx_ova&quot;: &quot;nsx-unified-appliance-2.5.1.0.0.15314292.ova&quot;,
+"nsx_ova_path": "/home/vmware",
+"nsx_ova": "nsx-unified-appliance-2.5.1.0.0.15314292.ova",
 
 #
 # Common network details. This assumes all NSX appliance nodes are on the
@@ -89,26 +89,26 @@ cp /root/ansible-for-nsxt-master/examples/setup_infra/* /root/ansible-for-nsxt-m
 # on different subnets, add node specific details in the blocks below and
 # use them in the playbooks instead.
 # 为nsx-manager配置子网掩码、网关、dns和ntp
-&quot;domain&quot;: &quot;corp.local&quot;,
-&quot;netmask&quot;: &quot;255.255.255.0&quot;,
-&quot;gateway&quot;: &quot;192.168.110.1&quot;,
-&quot;dns_server&quot;: &quot;192.168.110.10&quot;,
-&quot;ntp_server&quot;: &quot;192.168.110.10&quot;,
+"domain": "corp.local",
+"netmask": "255.255.255.0",
+"gateway": "192.168.110.1",
+"dns_server": "192.168.110.10",
+"ntp_server": "192.168.110.10",
 
 #
 # First NSX appliance node. Defined separate based on the consumption.
-# Accepts both IP (IPv4) and FQDN for &#039;mgmt_ip&#039;
+# Accepts both IP (IPv4) and FQDN for 'mgmt_ip'
 # 部署第一个nsx-manager，在vc中显示的名称是nsxmgr-01b.corp.local
 # mgmt_ip为nsx-manager的管理IP
 # datacenter为在vc中显示的Datacenter，cluster为VC中显示的cluster名称
 # nsx-manager这个VM要安装到哪一个datastore上，它的管理网连接到VM Network
-&quot;nsx_node1&quot;: {
-&quot;hostname&quot;: &quot;nsxmgr-01b.corp.local&quot;,
-&quot;mgmt_ip&quot;: &quot;192.168.110.199&quot;,
-&quot;datacenter&quot;: &quot;Datacenter&quot;,
-&quot;cluster&quot;: &quot;Cluster&quot;,
-&quot;datastore&quot;: &quot;datastore1&quot;,
-&quot;portgroup&quot;: &quot;VM Network&quot;
+"nsx_node1": {
+"hostname": "nsxmgr-01b.corp.local",
+"mgmt_ip": "192.168.110.199",
+"datacenter": "Datacenter",
+"cluster": "Cluster",
+"datastore": "datastore1",
+"portgroup": "VM Network"
 },
 
 #
@@ -117,38 +117,38 @@ cp /root/ansible-for-nsxt-master/examples/setup_infra/* /root/ansible-for-nsxt-m
 # NOTE: The Datacenter/Cluster/Datastore/Network requires the vCenter MOID
 # (Module Object ID) and not the name
 # 如果是需要一个nsx-manager，下边的additional_nodes不需要配置。
-&quot;additional_nodes&quot;: [
+"additional_nodes": [
 {
-&quot;hostname&quot;: &quot;mynsx-02.mylab.local&quot;,
-&quot;mgmt_ip&quot;: &quot;10.114.200.12&quot;,
-&quot;prefix&quot;: &quot;27&quot;,
-&quot;datacenter_moid&quot;: &quot;datacenter-2&quot;,
-&quot;cluster_moid&quot;: &quot;domain-c7&quot;,
-&quot;datastore_moid&quot;: &quot;datastore-15&quot;,
-&quot;portgroup_moid&quot;: &quot;network-16&quot;
+"hostname": "mynsx-02.mylab.local",
+"mgmt_ip": "10.114.200.12",
+"prefix": "27",
+"datacenter_moid": "datacenter-2",
+"cluster_moid": "domain-c7",
+"datastore_moid": "datastore-15",
+"portgroup_moid": "network-16"
 },
 {
-&quot;hostname&quot;: &quot;mynsx-03.mylab.local&quot;,
-&quot;mgmt_ip&quot;: &quot;10.114.200.13&quot;,
-&quot;prefix&quot;: &quot;27&quot;,
-&quot;datacenter_moid&quot;: &quot;datacenter-2&quot;,
-&quot;cluster_moid&quot;: &quot;domain-c9&quot;,
-&quot;datastore_moid&quot;: &quot;datastore-21&quot;,
-&quot;portgroup_moid&quot;: &quot;network-16&quot;
+"hostname": "mynsx-03.mylab.local",
+"mgmt_ip": "10.114.200.13",
+"prefix": "27",
+"datacenter_moid": "datacenter-2",
+"cluster_moid": "domain-c9",
+"datastore_moid": "datastore-21",
+"portgroup_moid": "network-16"
 }
 ],
 
 #
 # One or more compute managers that have to be registered with NSX
 # 把VC注册到nsx-manager上，vc的名称是vcsa-01b，管理IP是192.168.110.200，密码是XXX
-&quot;compute_managers&quot;: [
+"compute_managers": [
 {
-&quot;display_name&quot;: &quot;vcsa-01b&quot;,
-&quot;mgmt_ip&quot;: &quot;192.168.110.200&quot;,
-&quot;origin_type&quot;: &quot;vCenter&quot;,
-&quot;credential_type&quot;: &quot;UsernamePasswordLoginCredential&quot;,
-&quot;username&quot;: &quot;administrator@vsphere.local&quot;,
-&quot;password&quot;: &quot;VMware12&quot;
+"display_name": "vcsa-01b",
+"mgmt_ip": "192.168.110.200",
+"origin_type": "vCenter",
+"credential_type": "UsernamePasswordLoginCredential",
+"username": "administrator@vsphere.local",
+"password": "VMware12"
 }
 ]
 }
@@ -157,10 +157,10 @@ cp /root/ansible-for-nsxt-master/examples/setup_infra/* /root/ansible-for-nsxt-m
 > 如果通过ansbile安装nsx-t 2.5，需要修改01_deploy_first_node.yml，将role改为NSX-Manager
 
 ```C
-# Note: In case of deploying NSX 2.5, the role should be &quot;NSX Manager&quot;. The below
+# Note: In case of deploying NSX 2.5, the role should be "NSX Manager". The below
 # is valid for NSX 2.4 release
-# role: &quot;nsx-manager nsx-controller&quot;
-role: &quot;NSX Manager&quot;
+# role: "nsx-manager nsx-controller"
+role: "NSX Manager"
 ```
 2. 创建一个名称为create_nsxmgr.yml的文件，文件中包括自动执行01_deploy_first_node.yml和02_configure_compute_manager.yml，文件内容如下：
 ```C
@@ -200,571 +200,571 @@ root@AnsibleVM:~/ansible-for-nsxt-master#ansible-planbook create_nsxmgr.yml -v
 
 #
 # Flag to create or delete all the objects
-# Accepts: &#039;present&#039; to create; &#039;absent&#039; to delete
+# Accepts: 'present' to create; 'absent' to delete
 #
-&quot;state&quot;: &quot;present&quot;,
+"state": "present",
 
 #
 # Common NSX Appliance variables
 #
-&quot;nsx_username&quot;: &quot;admin&quot;,
-&quot;nsx_password&quot;: &quot;VMware1!VMware1!&quot;,
-&quot;validate_certs&quot;: False,
+"nsx_username": "admin",
+"nsx_password": "VMware1!VMware1!",
+"validate_certs": False,
 
 #
 # First NSX appliance node. Defined separate based on the consumption.
-# Accepts both IP (IPv4) and FQDN for &#039;mgmt_ip&#039;
+# Accepts both IP (IPv4) and FQDN for 'mgmt_ip'
 #
-&quot;nsx_node1&quot;: {
-&quot;hostname&quot;: &quot;msxmgr-01b.corp.local&quot;,
-&quot;mgmt_ip&quot;: &quot;192.168.110.199&quot;,
-&quot;datacenter&quot;: &quot;Datacenter&quot;,
-&quot;cluster&quot;: &quot;Cluster&quot;,
-&quot;datastore&quot;: &quot;datastore1&quot;,
-&quot;portgroup&quot;: &quot;VM Network&quot;
+"nsx_node1": {
+"hostname": "msxmgr-01b.corp.local",
+"mgmt_ip": "192.168.110.199",
+"datacenter": "Datacenter",
+"cluster": "Cluster",
+"datastore": "datastore1",
+"portgroup": "VM Network"
 },
 
-&quot;transport_zones&quot;: [
+"transport_zones": [
 {
-&quot;display_name&quot;: &quot;Overlay-TZ&quot;,
-&quot;description&quot;: &quot;NSX Configured Overlay Transport Zone&quot;,
-&quot;transport_type&quot;: &quot;OVERLAY&quot;,
-&quot;host_switch_name&quot;: &quot;nvds-overlay&quot;
+"display_name": "Overlay-TZ",
+"description": "NSX Configured Overlay Transport Zone",
+"transport_type": "OVERLAY",
+"host_switch_name": "nvds-overlay"
 },
 {
-&quot;display_name&quot;: &quot;VLAN-TZ&quot;,
-&quot;description&quot;: &quot;NSX Configured VLAN Transport Zone&quot;,
-&quot;transport_type&quot;: &quot;VLAN&quot;,
-&quot;host_switch_name&quot;: &quot;nvds-vlan&quot;
+"display_name": "VLAN-TZ",
+"description": "NSX Configured VLAN Transport Zone",
+"transport_type": "VLAN",
+"host_switch_name": "nvds-vlan"
 }
 ],
 
 # 指定TEP的地址池，网关IP地址
-&quot;ip_pools&quot;: [
+"ip_pools": [
 {
-&quot;display_name&quot;: &quot;TEP-IP-Pool&quot;,
-&quot;subnets&quot;: [
+"display_name": "TEP-IP-Pool",
+"subnets": [
 {
-&quot;allocation_ranges&quot;: [
+"allocation_ranges": [
 {
-&quot;start&quot;: &quot;1.1.1.201&quot;,
-&quot;end&quot;: &quot;1.1.1.210&quot;
+"start": "1.1.1.201",
+"end": "1.1.1.210"
 }
 ],
-&quot;gateway_ip&quot;: &quot;1.1.1.1&quot;,
-&quot;cidr&quot;: &quot;1.1.1.0/24&quot;
+"gateway_ip": "1.1.1.1",
+"cidr": "1.1.1.0/24"
 }
 ]
 }
 ],
 
-&quot;transport_node_profiles&quot;: [
+"transport_node_profiles": [
 {
-&quot;display_name&quot;: &quot;Compute-Profile-1&quot;,
-&quot;description&quot;: &quot;Compute Transport Node Profile&quot;,
-&quot;host_switches&quot;: [
+"display_name": "Compute-Profile-1",
+"description": "Compute Transport Node Profile",
+"host_switches": [
 {
-&quot;host_switch_profiles&quot;: [
+"host_switch_profiles": [
 {
-&quot;name&quot;: &quot;nsx-default-uplink-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;UplinkHostSwitchProfile&quot;
+"name": "nsx-default-uplink-hostswitch-profile",
+"type": "UplinkHostSwitchProfile"
 },
 {
-&quot;name&quot;: &quot;nsx-default-nioc-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;NiocProfile&quot;
+"name": "nsx-default-nioc-hostswitch-profile",
+"type": "NiocProfile"
 },
 {
-&quot;name&quot;: &quot;LLDP [Send Packet Disabled]&quot;,
-&quot;type&quot;: &quot;LldpHostSwitchProfile&quot;
+"name": "LLDP [Send Packet Disabled]",
+"type": "LldpHostSwitchProfile"
 }
 ],
-&quot;host_switch_name&quot;: &quot;nvds-overlay&quot;,
-&quot;pnics&quot;: [
+"host_switch_name": "nvds-overlay",
+"pnics": [
 {
-&quot;device_name&quot;: &quot;vmnic1&quot;,
-&quot;uplink_name&quot;: &quot;uplink-1&quot;
+"device_name": "vmnic1",
+"uplink_name": "uplink-1"
 }
 ],
-&quot;ip_assignment_spec&quot;:
+"ip_assignment_spec":
 {
-&quot;resource_type&quot;: &quot;StaticIpPoolSpec&quot;,
-&quot;ip_pool_name&quot;: &quot;TEP-IP-Pool&quot;
+"resource_type": "StaticIpPoolSpec",
+"ip_pool_name": "TEP-IP-Pool"
 }
 },
 {
-&quot;host_switch_profiles&quot;: [
+"host_switch_profiles": [
 {
-&quot;name&quot;: &quot;nsx-default-uplink-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;UplinkHostSwitchProfile&quot;
+"name": "nsx-default-uplink-hostswitch-profile",
+"type": "UplinkHostSwitchProfile"
 },
 {
-&quot;name&quot;: &quot;nsx-default-nioc-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;NiocProfile&quot;
+"name": "nsx-default-nioc-hostswitch-profile",
+"type": "NiocProfile"
 },
 {
-&quot;name&quot;: &quot;LLDP [Send Packet Disabled]&quot;,
-&quot;type&quot;: &quot;LldpHostSwitchProfile&quot;
+"name": "LLDP [Send Packet Disabled]",
+"type": "LldpHostSwitchProfile"
 }
 ],
-&quot;host_switch_name&quot;: &quot;nvds-vlan&quot;,
-&quot;pnics&quot;: [
+"host_switch_name": "nvds-vlan",
+"pnics": [
 {
-&quot;device_name&quot;: &quot;vmnic2&quot;,
-&quot;uplink_name&quot;: &quot;uplink-1&quot;
+"device_name": "vmnic2",
+"uplink_name": "uplink-1"
 }
 ],
 }
 ],
-&quot;transport_zone_endpoints&quot;: [
+"transport_zone_endpoints": [
 {
-&quot;transport_zone_name&quot;: &quot;Overlay-TZ&quot;
+"transport_zone_name": "Overlay-TZ"
 },
 {
-&quot;transport_zone_name&quot;: &quot;VLAN-TZ&quot;
+"transport_zone_name": "VLAN-TZ"
 }
 ]
 }
 ],
 
-&quot;transport_nodes&quot;: [
+"transport_nodes": [
 {
-&quot;display_name&quot;: &quot;EdgeNode-01&quot;,
-&quot;description&quot;: &quot;NSX Edge Node 01&quot;,
-&quot;host_switches&quot;: [
+"display_name": "EdgeNode-01",
+"description": "NSX Edge Node 01",
+"host_switches": [
 {
-&quot;host_switch_profiles&quot;: [
+"host_switch_profiles": [
 {
-&quot;name&quot;: &quot;nsx-edge-single-nic-uplink-profile&quot;,
-&quot;type&quot;: &quot;UplinkHostSwitchProfile&quot;
+"name": "nsx-edge-single-nic-uplink-profile",
+"type": "UplinkHostSwitchProfile"
 },
 {
-&quot;name&quot;: &quot;LLDP [Send Packet Disabled]&quot;,
-&quot;type&quot;: &quot;LldpHostSwitchProfile&quot;
+"name": "LLDP [Send Packet Disabled]",
+"type": "LldpHostSwitchProfile"
 }
 ],
-&quot;host_switch_name&quot;: &quot;nvds-overlay&quot;,
-&quot;pnics&quot;: [
+"host_switch_name": "nvds-overlay",
+"pnics": [
 {
-&quot;device_name&quot;: &quot;fp-eth0&quot;,
-&quot;uplink_name&quot;: &quot;uplink-1&quot;
+"device_name": "fp-eth0",
+"uplink_name": "uplink-1"
 }
 ],
-&quot;ip_assignment_spec&quot;:
+"ip_assignment_spec":
 {
-&quot;resource_type&quot;: &quot;StaticIpPoolSpec&quot;,
-&quot;ip_pool_name&quot;: &quot;TEP-IP-Pool&quot;
+"resource_type": "StaticIpPoolSpec",
+"ip_pool_name": "TEP-IP-Pool"
 }
 },
 {
-&quot;host_switch_profiles&quot;: [
+"host_switch_profiles": [
 {
-&quot;name&quot;: &quot;nsx-edge-single-nic-uplink-profile&quot;,
-&quot;type&quot;: &quot;UplinkHostSwitchProfile&quot;
+"name": "nsx-edge-single-nic-uplink-profile",
+"type": "UplinkHostSwitchProfile"
 },
 {
-&quot;name&quot;: &quot;LLDP [Send Packet Disabled]&quot;,
-&quot;type&quot;: &quot;LldpHostSwitchProfile&quot;
+"name": "LLDP [Send Packet Disabled]",
+"type": "LldpHostSwitchProfile"
 }
 ],
-&quot;host_switch_name&quot;: &quot;nvds-vlan&quot;,
-&quot;pnics&quot;: [
+"host_switch_name": "nvds-vlan",
+"pnics": [
 {
-&quot;device_name&quot;: &quot;fp-eth1&quot;,
-&quot;uplink_name&quot;: &quot;uplink-1&quot;
+"device_name": "fp-eth1",
+"uplink_name": "uplink-1"
 }
 ],
 }
 ],
-&quot;transport_zone_endpoints&quot;: [
+"transport_zone_endpoints": [
 {
-&quot;transport_zone_name&quot;: &quot;Overlay-TZ&quot;
+"transport_zone_name": "Overlay-TZ"
 },
 {
-&quot;transport_zone_name&quot;: &quot;VLAN-TZ&quot;
+"transport_zone_name": "VLAN-TZ"
 }
 ],
 # vm_name是在nsxmgr中显示的名字，
 # compute_id代于的是vc中cluster的ID，storage_id/host_id/management_network_id都可以通过https://vc-fqdn/mod中获得
 # data_network_ids可以通过https://vc-fqdn/mod中获得，第一行的network-20代表要将edge-node管理口连接的VM Network，
 # 第二行和第三行的network-20代表将edge-node ovelay和vlan连接的VM Network
-&quot;node_deployment_info&quot;: {
-&quot;deployment_type&quot;: &quot;VIRTUAL_MACHINE&quot;,
-&quot;deployment_config&quot;: {
-&quot;vm_deployment_config&quot;: {
-&quot;vc_name&quot;: &quot;vcsa-01b&quot;,
-&quot;compute_id&quot;: &quot;domain-c7&quot;,
-&quot;storage_id&quot;: &quot;datastore-21&quot;,
-&quot;host_id&quot;: &quot;host-15&quot;,
-&quot;management_network_id&quot;: &quot;network-20&quot;,
-&quot;hostname&quot;: &quot;edgenode-01.corp.local&quot;,
-&quot;data_network_ids&quot;: [
-&quot;network-20&quot;,
-&quot;network-20&quot;,
-&quot;network-20&quot;
-# &quot;dvportgroup-24&quot;
+"node_deployment_info": {
+"deployment_type": "VIRTUAL_MACHINE",
+"deployment_config": {
+"vm_deployment_config": {
+"vc_name": "vcsa-01b",
+"compute_id": "domain-c7",
+"storage_id": "datastore-21",
+"host_id": "host-15",
+"management_network_id": "network-20",
+"hostname": "edgenode-01.corp.local",
+"data_network_ids": [
+"network-20",
+"network-20",
+"network-20"
+# "dvportgroup-24"
 ],
-&quot;management_port_subnets&quot;: [
+"management_port_subnets": [
 {
-&quot;ip_addresses&quot;: [ &quot;192.168.110.204&quot; ],
-&quot;prefix_length&quot;: 24
-}
-],
-&quot;default_gateway_addresses&quot;: [ &quot;192.168.110.1&quot; ],
-&quot;allow_ssh_root_login&quot;: true,
-&quot;enable_ssh&quot;: true,
-&quot;placement_type&quot;: &quot;VsphereDeploymentConfig&quot;
-},
-&quot;form_factor&quot;: &quot;MEDIUM&quot;,
-&quot;node_user_settings&quot;: {
-&quot;cli_username&quot;: &quot;admin&quot; ,
-&quot;root_password&quot;: &quot;VMware123456&quot;,
-&quot;cli_password&quot;: &quot;VMware123456&quot;,
-&quot;audit_username&quot;: &quot;audit&quot;,
-&quot;audit_password&quot;: &quot;VMware123456&quot;
-}
-},
-&quot;resource_type&quot;: &quot;EdgeNode&quot;,
-&quot;display_name&quot;: &quot;EdgeNode-01&quot;
-},
-},
-{
-&quot;display_name&quot;: &quot;EdgeNode-02&quot;,
-&quot;description&quot;: &quot;NSX Edge Node 02&quot;,
-&quot;host_switches&quot;: [
-{
-&quot;host_switch_profiles&quot;: [
-{
-&quot;name&quot;: &quot;nsx-edge-single-nic-uplink-profile&quot;,
-&quot;type&quot;: &quot;UplinkHostSwitchProfile&quot;
-},
-{
-&quot;name&quot;: &quot;LLDP [Send Packet Disabled]&quot;,
-&quot;type&quot;: &quot;LldpHostSwitchProfile&quot;
+"ip_addresses": [ "192.168.110.204" ],
+"prefix_length": 24
 }
 ],
-&quot;host_switch_name&quot;: &quot;nvds-overlay&quot;,
-&quot;pnics&quot;: [
+"default_gateway_addresses": [ "192.168.110.1" ],
+"allow_ssh_root_login": true,
+"enable_ssh": true,
+"placement_type": "VsphereDeploymentConfig"
+},
+"form_factor": "MEDIUM",
+"node_user_settings": {
+"cli_username": "admin" ,
+"root_password": "VMware123456",
+"cli_password": "VMware123456",
+"audit_username": "audit",
+"audit_password": "VMware123456"
+}
+},
+"resource_type": "EdgeNode",
+"display_name": "EdgeNode-01"
+},
+},
 {
-&quot;device_name&quot;: &quot;fp-eth0&quot;,
-&quot;uplink_name&quot;: &quot;uplink-1&quot;
+"display_name": "EdgeNode-02",
+"description": "NSX Edge Node 02",
+"host_switches": [
+{
+"host_switch_profiles": [
+{
+"name": "nsx-edge-single-nic-uplink-profile",
+"type": "UplinkHostSwitchProfile"
+},
+{
+"name": "LLDP [Send Packet Disabled]",
+"type": "LldpHostSwitchProfile"
 }
 ],
-&quot;ip_assignment_spec&quot;:
+"host_switch_name": "nvds-overlay",
+"pnics": [
 {
-&quot;resource_type&quot;: &quot;StaticIpPoolSpec&quot;,
-&quot;ip_pool_name&quot;: &quot;TEP-IP-Pool&quot;
-}
-},
-{
-&quot;host_switch_profiles&quot;: [
-{
-&quot;name&quot;: &quot;nsx-edge-single-nic-uplink-profile&quot;,
-&quot;type&quot;: &quot;UplinkHostSwitchProfile&quot;
-},
-{
-&quot;name&quot;: &quot;LLDP [Send Packet Disabled]&quot;,
-&quot;type&quot;: &quot;LldpHostSwitchProfile&quot;
+"device_name": "fp-eth0",
+"uplink_name": "uplink-1"
 }
 ],
-&quot;host_switch_name&quot;: &quot;nvds-vlan&quot;,
-&quot;pnics&quot;: [
+"ip_assignment_spec":
 {
-&quot;device_name&quot;: &quot;fp-eth1&quot;,
-&quot;uplink_name&quot;: &quot;uplink-1&quot;
+"resource_type": "StaticIpPoolSpec",
+"ip_pool_name": "TEP-IP-Pool"
+}
+},
+{
+"host_switch_profiles": [
+{
+"name": "nsx-edge-single-nic-uplink-profile",
+"type": "UplinkHostSwitchProfile"
+},
+{
+"name": "LLDP [Send Packet Disabled]",
+"type": "LldpHostSwitchProfile"
 }
 ],
-}
-],
-&quot;transport_zone_endpoints&quot;: [
+"host_switch_name": "nvds-vlan",
+"pnics": [
 {
-&quot;transport_zone_name&quot;: &quot;Overlay-TZ&quot;
-},
-{
-&quot;transport_zone_name&quot;: &quot;VLAN-TZ&quot;
-}
-],
-&quot;node_deployment_info&quot;: {
-&quot;deployment_type&quot;: &quot;VIRTUAL_MACHINE&quot;,
-&quot;deployment_config&quot;: {
-&quot;vm_deployment_config&quot;: {
-&quot;vc_name&quot;: &quot;vcsa-01b&quot;,
-&quot;compute_id&quot;: &quot;domain-c7&quot;,
-&quot;storage_id&quot;: &quot;datastore-23&quot;,
-&quot;host_id&quot;: &quot;host-18&quot;,
-&quot;management_network_id&quot;: &quot;network-20&quot;,
-&quot;hostname&quot;: &quot;edgenode-02.corp.local&quot;,
-&quot;data_network_ids&quot;: [
-&quot;network-20&quot;,
-&quot;network-20&quot;,
-&quot;network-20&quot;
-],
-&quot;management_port_subnets&quot;: [
-{
-&quot;ip_addresses&quot;: [ &quot;192.168.110.205&quot; ],
-&quot;prefix_length&quot;: 24
-}
-],
-&quot;default_gateway_addresses&quot;: [ &quot;192.168.110.1&quot; ],
-&quot;allow_ssh_root_login&quot;: true,
-&quot;enable_ssh&quot;: true,
-&quot;placement_type&quot;: &quot;VsphereDeploymentConfig&quot;
-},
-&quot;form_factor&quot;: &quot;MEDIUM&quot;,
-&quot;node_user_settings&quot;: {
-&quot;cli_username&quot;: &quot;admin&quot; ,
-&quot;root_password&quot;: &quot;VMware123456&quot;,
-&quot;cli_password&quot;: &quot;VMware123456&quot;,
-&quot;audit_username&quot;: &quot;audit&quot;,
-&quot;audit_password&quot;: &quot;VMware123456&quot;
-}
-},
-&quot;resource_type&quot;: &quot;EdgeNode&quot;,
-&quot;display_name&quot;: &quot;EdgeNode-02&quot;
-},
-},
-{
-&quot;resource_type&quot;: &quot;TransportNode&quot;,
-&quot;display_name&quot;: &quot;esx-01b&quot;,
-&quot;description&quot;: &quot;Host Transport Node for first ESXi host&quot;,
-&quot;host_switches&quot;: [
-{
-&quot;host_switch_name&quot;: &quot;nvds-overlay&quot;,
-&quot;host_switch_profiles&quot;: [
-{
-&quot;name&quot;: &quot;nsx-default-uplink-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;UplinkHostSwitchProfile&quot;
-},
-{
-&quot;name&quot;: &quot;nsx-default-nioc-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;NiocProfile&quot;
-},
-{
-&quot;name&quot;: &quot;LLDP [Send Packet Disabled]&quot;,
-&quot;type&quot;: &quot;LldpHostSwitchProfile&quot;
-}
-],
-&quot;pnics&quot;: [
-{
-&quot;device_name&quot;: &quot;vmnic1&quot;,
-&quot;uplink_name&quot;: &quot;uplink-1&quot;
-}
-],
-&quot;ip_assignment_spec&quot;: {
-&quot;resource_type&quot;: &quot;StaticIpPoolSpec&quot;,
-&quot;ip_pool_name&quot;: &quot;TEP-IP-Pool&quot;
-}
-},
-{
-&quot;host_switch_name&quot;: &quot;nvds-vlan&quot;,
-&quot;host_switch_profiles&quot;: [
-{
-&quot;name&quot;: &quot;nsx-default-uplink-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;UplinkHostSwitchProfile&quot;
-},
-{
-&quot;name&quot;: &quot;nsx-default-nioc-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;NiocProfile&quot;
-},
-{
-&quot;name&quot;: &quot;LLDP [Send Packet Disabled]&quot;,
-&quot;type&quot;: &quot;LldpHostSwitchProfile&quot;
-}
-],
-&quot;pnics&quot;: [
-{
-&quot;device_name&quot;: &quot;vmnic2&quot;,
-&quot;uplink_name&quot;: &quot;uplink-1&quot;
+"device_name": "fp-eth1",
+"uplink_name": "uplink-1"
 }
 ],
 }
 ],
-&quot;transport_zone_endpoints&quot;: [
+"transport_zone_endpoints": [
 {
-&quot;transport_zone_name&quot;: &quot;Overlay-TZ&quot;
+"transport_zone_name": "Overlay-TZ"
 },
 {
-&quot;transport_zone_name&quot;: &quot;VLAN-TZ&quot;
+"transport_zone_name": "VLAN-TZ"
+}
+],
+"node_deployment_info": {
+"deployment_type": "VIRTUAL_MACHINE",
+"deployment_config": {
+"vm_deployment_config": {
+"vc_name": "vcsa-01b",
+"compute_id": "domain-c7",
+"storage_id": "datastore-23",
+"host_id": "host-18",
+"management_network_id": "network-20",
+"hostname": "edgenode-02.corp.local",
+"data_network_ids": [
+"network-20",
+"network-20",
+"network-20"
+],
+"management_port_subnets": [
+{
+"ip_addresses": [ "192.168.110.205" ],
+"prefix_length": 24
+}
+],
+"default_gateway_addresses": [ "192.168.110.1" ],
+"allow_ssh_root_login": true,
+"enable_ssh": true,
+"placement_type": "VsphereDeploymentConfig"
+},
+"form_factor": "MEDIUM",
+"node_user_settings": {
+"cli_username": "admin" ,
+"root_password": "VMware123456",
+"cli_password": "VMware123456",
+"audit_username": "audit",
+"audit_password": "VMware123456"
+}
+},
+"resource_type": "EdgeNode",
+"display_name": "EdgeNode-02"
+},
+},
+{
+"resource_type": "TransportNode",
+"display_name": "esx-01b",
+"description": "Host Transport Node for first ESXi host",
+"host_switches": [
+{
+"host_switch_name": "nvds-overlay",
+"host_switch_profiles": [
+{
+"name": "nsx-default-uplink-hostswitch-profile",
+"type": "UplinkHostSwitchProfile"
+},
+{
+"name": "nsx-default-nioc-hostswitch-profile",
+"type": "NiocProfile"
+},
+{
+"name": "LLDP [Send Packet Disabled]",
+"type": "LldpHostSwitchProfile"
+}
+],
+"pnics": [
+{
+"device_name": "vmnic1",
+"uplink_name": "uplink-1"
+}
+],
+"ip_assignment_spec": {
+"resource_type": "StaticIpPoolSpec",
+"ip_pool_name": "TEP-IP-Pool"
+}
+},
+{
+"host_switch_name": "nvds-vlan",
+"host_switch_profiles": [
+{
+"name": "nsx-default-uplink-hostswitch-profile",
+"type": "UplinkHostSwitchProfile"
+},
+{
+"name": "nsx-default-nioc-hostswitch-profile",
+"type": "NiocProfile"
+},
+{
+"name": "LLDP [Send Packet Disabled]",
+"type": "LldpHostSwitchProfile"
+}
+],
+"pnics": [
+{
+"device_name": "vmnic2",
+"uplink_name": "uplink-1"
+}
+],
+}
+],
+"transport_zone_endpoints": [
+{
+"transport_zone_name": "Overlay-TZ"
+},
+{
+"transport_zone_name": "VLAN-TZ"
 }
 ],
 # thumbprint通过ssh登录到每台ESX中获得，openssl x509 -in /etc/vmware/ssl/rui.crt -fingerprint -sha256 -noout
-&quot;node_deployment_info&quot;: {
-&quot;resource_type&quot;: &quot;HostNode&quot;,
-&quot;ip_addresses&quot;: [&quot;192.168.110.201&quot;],
-&quot;os_type&quot;: &quot;ESXI&quot;,
-&quot;host_credential&quot;: {
-&quot;username&quot;: &quot;root&quot;,
-&quot;password&quot;: &quot;VMware12&quot;,
-&quot;thumbprint&quot;: &quot;E1:52:39:84:A9:D1:A1:13:3E:74:12:CD:B2:10:EA:B3:D9:47:5C:3C:F3:AD:45:A4:BB:3F:3F:ED:DB:52:E9:49&quot;
+"node_deployment_info": {
+"resource_type": "HostNode",
+"ip_addresses": ["192.168.110.201"],
+"os_type": "ESXI",
+"host_credential": {
+"username": "root",
+"password": "VMware12",
+"thumbprint": "E1:52:39:84:A9:D1:A1:13:3E:74:12:CD:B2:10:EA:B3:D9:47:5C:3C:F3:AD:45:A4:BB:3F:3F:ED:DB:52:E9:49"
 }
 }
 },
 {
-&quot;resource_type&quot;: &quot;TransportNode&quot;,
-&quot;display_name&quot;: &quot;esx-02b&quot;,
-&quot;description&quot;: &quot;Host Transport Node for second ESXi host&quot;,
-&quot;host_switches&quot;: [
+"resource_type": "TransportNode",
+"display_name": "esx-02b",
+"description": "Host Transport Node for second ESXi host",
+"host_switches": [
 {
-&quot;host_switch_name&quot;: &quot;nvds-overlay&quot;,
-&quot;host_switch_profiles&quot;: [
+"host_switch_name": "nvds-overlay",
+"host_switch_profiles": [
 {
-&quot;name&quot;: &quot;nsx-default-uplink-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;UplinkHostSwitchProfile&quot;
+"name": "nsx-default-uplink-hostswitch-profile",
+"type": "UplinkHostSwitchProfile"
 },
 {
-&quot;name&quot;: &quot;nsx-default-nioc-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;NiocProfile&quot;
+"name": "nsx-default-nioc-hostswitch-profile",
+"type": "NiocProfile"
 },
 {
-&quot;name&quot;: &quot;LLDP [Send Packet Disabled]&quot;,
-&quot;type&quot;: &quot;LldpHostSwitchProfile&quot;
+"name": "LLDP [Send Packet Disabled]",
+"type": "LldpHostSwitchProfile"
 }
 ],
-&quot;pnics&quot;: [
+"pnics": [
 {
-&quot;device_name&quot;: &quot;vmnic1&quot;,
-&quot;uplink_name&quot;: &quot;uplink-1&quot;
+"device_name": "vmnic1",
+"uplink_name": "uplink-1"
 }
 ],
-&quot;ip_assignment_spec&quot;: {
-&quot;resource_type&quot;: &quot;StaticIpPoolSpec&quot;,
-&quot;ip_pool_name&quot;: &quot;TEP-IP-Pool&quot;
+"ip_assignment_spec": {
+"resource_type": "StaticIpPoolSpec",
+"ip_pool_name": "TEP-IP-Pool"
 }
 },
 {
-&quot;host_switch_name&quot;: &quot;nvds-vlan&quot;,
-&quot;host_switch_profiles&quot;: [
+"host_switch_name": "nvds-vlan",
+"host_switch_profiles": [
 {
-&quot;name&quot;: &quot;nsx-default-uplink-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;UplinkHostSwitchProfile&quot;
+"name": "nsx-default-uplink-hostswitch-profile",
+"type": "UplinkHostSwitchProfile"
 },
 {
-&quot;name&quot;: &quot;nsx-default-nioc-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;NiocProfile&quot;
+"name": "nsx-default-nioc-hostswitch-profile",
+"type": "NiocProfile"
 },
 {
-&quot;name&quot;: &quot;LLDP [Send Packet Disabled]&quot;,
-&quot;type&quot;: &quot;LldpHostSwitchProfile&quot;
+"name": "LLDP [Send Packet Disabled]",
+"type": "LldpHostSwitchProfile"
 }
 ],
-&quot;pnics&quot;: [
+"pnics": [
 {
-&quot;device_name&quot;: &quot;vmnic2&quot;,
-&quot;uplink_name&quot;: &quot;uplink-1&quot;
+"device_name": "vmnic2",
+"uplink_name": "uplink-1"
 }
 ],
 }
 ],
-&quot;transport_zone_endpoints&quot;: [
+"transport_zone_endpoints": [
 {
-&quot;transport_zone_name&quot;: &quot;Overlay-TZ&quot;
+"transport_zone_name": "Overlay-TZ"
 },
 {
-&quot;transport_zone_name&quot;: &quot;VLAN-TZ&quot;
+"transport_zone_name": "VLAN-TZ"
 }
 ],
-&quot;node_deployment_info&quot;: {
-&quot;resource_type&quot;: &quot;HostNode&quot;,
-&quot;ip_addresses&quot;: [&quot;192.168.110.202&quot;],
-&quot;os_type&quot;: &quot;ESXI&quot;,
-&quot;host_credential&quot;: {
-&quot;username&quot;: &quot;root&quot;,
-&quot;password&quot;: &quot;VMware12&quot;,
-&quot;thumbprint&quot;: &quot;B1:97:F3:72:70:59:A9:6E:22:9B:8B:ED:AC:CB:82:F9:30:B3:23:FF:B0:92:1E:49:27:0B:92:ED:09:7C:36:03&quot;
+"node_deployment_info": {
+"resource_type": "HostNode",
+"ip_addresses": ["192.168.110.202"],
+"os_type": "ESXI",
+"host_credential": {
+"username": "root",
+"password": "VMware12",
+"thumbprint": "B1:97:F3:72:70:59:A9:6E:22:9B:8B:ED:AC:CB:82:F9:30:B3:23:FF:B0:92:1E:49:27:0B:92:ED:09:7C:36:03"
 }
-}
-},
-{
-&quot;resource_type&quot;: &quot;TransportNode&quot;,
-&quot;display_name&quot;: &quot;esx-03b&quot;,
-&quot;description&quot;: &quot;Host Transport Node for third ESXi host&quot;,
-&quot;host_switches&quot;: [
-{
-&quot;host_switch_name&quot;: &quot;nvds-overlay&quot;,
-&quot;host_switch_profiles&quot;: [
-{
-&quot;name&quot;: &quot;nsx-default-uplink-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;UplinkHostSwitchProfile&quot;
-},
-{
-&quot;name&quot;: &quot;nsx-default-nioc-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;NiocProfile&quot;
-},
-{
-&quot;name&quot;: &quot;LLDP [Send Packet Disabled]&quot;,
-&quot;type&quot;: &quot;LldpHostSwitchProfile&quot;
-}
-],
-&quot;pnics&quot;: [
-{
-&quot;device_name&quot;: &quot;vmnic1&quot;,
-&quot;uplink_name&quot;: &quot;uplink-1&quot;
-}
-],
-&quot;ip_assignment_spec&quot;: {
-&quot;resource_type&quot;: &quot;StaticIpPoolSpec&quot;,
-&quot;ip_pool_name&quot;: &quot;TEP-IP-Pool&quot;
 }
 },
 {
-&quot;host_switch_name&quot;: &quot;nvds-vlan&quot;,
-&quot;host_switch_profiles&quot;: [
+"resource_type": "TransportNode",
+"display_name": "esx-03b",
+"description": "Host Transport Node for third ESXi host",
+"host_switches": [
 {
-&quot;name&quot;: &quot;nsx-default-uplink-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;UplinkHostSwitchProfile&quot;
+"host_switch_name": "nvds-overlay",
+"host_switch_profiles": [
+{
+"name": "nsx-default-uplink-hostswitch-profile",
+"type": "UplinkHostSwitchProfile"
 },
 {
-&quot;name&quot;: &quot;nsx-default-nioc-hostswitch-profile&quot;,
-&quot;type&quot;: &quot;NiocProfile&quot;
+"name": "nsx-default-nioc-hostswitch-profile",
+"type": "NiocProfile"
 },
 {
-&quot;name&quot;: &quot;LLDP [Send Packet Disabled]&quot;,
-&quot;type&quot;: &quot;LldpHostSwitchProfile&quot;
+"name": "LLDP [Send Packet Disabled]",
+"type": "LldpHostSwitchProfile"
 }
 ],
-&quot;pnics&quot;: [
+"pnics": [
 {
-&quot;device_name&quot;: &quot;vmnic2&quot;,
-&quot;uplink_name&quot;: &quot;uplink-1&quot;
+"device_name": "vmnic1",
+"uplink_name": "uplink-1"
 }
 ],
-&quot;ip_assignment_spec&quot;: {
-&quot;resource_type&quot;: &quot;StaticIpPoolSpec&quot;,
-&quot;ip_pool_name&quot;: &quot;TEP-IP-Pool&quot;
+"ip_assignment_spec": {
+"resource_type": "StaticIpPoolSpec",
+"ip_pool_name": "TEP-IP-Pool"
 }
-}
-],
-&quot;transport_zone_endpoints&quot;: [
-{
-&quot;transport_zone_name&quot;: &quot;Overlay-TZ&quot;
 },
 {
-&quot;transport_zone_name&quot;: &quot;VLAN-TZ&quot;
+"host_switch_name": "nvds-vlan",
+"host_switch_profiles": [
+{
+"name": "nsx-default-uplink-hostswitch-profile",
+"type": "UplinkHostSwitchProfile"
+},
+{
+"name": "nsx-default-nioc-hostswitch-profile",
+"type": "NiocProfile"
+},
+{
+"name": "LLDP [Send Packet Disabled]",
+"type": "LldpHostSwitchProfile"
 }
 ],
-&quot;node_deployment_info&quot;: {
-&quot;resource_type&quot;: &quot;HostNode&quot;,
-&quot;ip_addresses&quot;: [&quot;192.168.110.203&quot;],
-&quot;os_type&quot;: &quot;ESXI&quot;,
-&quot;host_credential&quot;: {
-&quot;username&quot;: &quot;root&quot;,
-&quot;password&quot;: &quot;VMware12&quot;,
-&quot;thumbprint&quot;: &quot;A9:D8:90:C6:E8:3C:4C:44:85:42:A4:C9:47:62:D7:8C:04:01:0E:C0:7B:BA:96:F1:90:6A:AF:A7:C1:A5:BC:C5&quot;
+"pnics": [
+{
+"device_name": "vmnic2",
+"uplink_name": "uplink-1"
+}
+],
+"ip_assignment_spec": {
+"resource_type": "StaticIpPoolSpec",
+"ip_pool_name": "TEP-IP-Pool"
+}
+}
+],
+"transport_zone_endpoints": [
+{
+"transport_zone_name": "Overlay-TZ"
+},
+{
+"transport_zone_name": "VLAN-TZ"
+}
+],
+"node_deployment_info": {
+"resource_type": "HostNode",
+"ip_addresses": ["192.168.110.203"],
+"os_type": "ESXI",
+"host_credential": {
+"username": "root",
+"password": "VMware12",
+"thumbprint": "A9:D8:90:C6:E8:3C:4C:44:85:42:A4:C9:47:62:D7:8C:04:01:0E:C0:7B:BA:96:F1:90:6A:AF:A7:C1:A5:BC:C5"
 }
 }
 }
 ],
 
 # cluster_profile_binding_id需要登录到nsxmgr中去查看
-&quot;edge_clusters&quot;: [
+"edge_clusters": [
 {
-&quot;display_name&quot;: &quot;Edge-Cluster-01&quot;,
-&quot;cluster_profile_binding_id&quot;: &quot;91bcaa06-47a1-11e4-8316-17ffc770799b&quot;,
-&quot;members&quot;: [
+"display_name": "Edge-Cluster-01",
+"cluster_profile_binding_id": "91bcaa06-47a1-11e4-8316-17ffc770799b",
+"members": [
 {
-&quot;transport_node_name&quot;: &quot;EdgeNode-01&quot;
+"transport_node_name": "EdgeNode-01"
 },
 {
-&quot;transport_node_name&quot;: &quot;EdgeNode-02&quot;
+"transport_node_name": "EdgeNode-02"
 }
 ]
 }

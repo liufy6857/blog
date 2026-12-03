@@ -22,7 +22,7 @@ aliases:
 以下这些版本可以使用该命令
 ![](/blog/images/2021/05/21/watermarktype_ZmFuZ3poZW5naGVpdGkshadow_10text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3hpbWVuamlhbnh1ZQsize_16color_FFFFFFt_70pic_center.webp)
 ```c
-echo ‘adminPassword=&lt;Password&gt;’ &gt; /opt/vmware/gateway/conf/firstboot.properties  //3.3版本中不存在该文件
+echo ‘adminPassword=<Password>’ > /opt/vmware/gateway/conf/firstboot.properties  //3.3版本中不存在该文件
 chown gateway /opt/vmware/gateway/conf/firstboot.properties
 supervisorctl rstart admin
 ```

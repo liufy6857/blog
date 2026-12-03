@@ -11,7 +11,7 @@ aliases:
 通过 SSH 以 Root 用户登录到 ESXi 主机的命令行，使用以下命令重新生成新的 SSL 证书。
 ```c
 /sbin/generate-certificates
-/etc/init.d/hostd restart &amp;&amp; /etc/init.d/vpxa restart
+/etc/init.d/hostd restart && /etc/init.d/vpxa restart
 ```
 ![](img_001.png)
 
@@ -22,9 +22,9 @@ aliases:
 Install-Module -Name Posh-SSH -Force
 
 # Define the ESXi host details
-$esxiHost = &quot;192.168.32.62&quot;
-$username = &quot;root&quot;
-$password = &quot;Vcf5@password&quot;
+$esxiHost = "192.168.32.62"
+$username = "root"
+$password = "Vcf5@password"
 
 # Convert the password to a secure string
 $securePassword = ConvertTo-SecureString $password -AsPlainText -Force
@@ -36,10 +36,10 @@ $credential = New-Object System.Management.Automation.PSCredential ($username, $
 $session = New-SSHSession -ComputerName $esxiHost -Credential $credential
 
 # Run the command to regenerate certificates
-Invoke-SSHCommand -SessionId $session.SessionId -Command &#039;/sbin/generate-certificates&#039;
+Invoke-SSHCommand -SessionId $session.SessionId -Command '/sbin/generate-certificates'
 
 # Restart the hostd service
-Invoke-SSHCommand -SessionId $session.SessionId -Command &#039;/etc/init.d/hostd restart &amp;&amp; /etc/init.d/vpxa restart&#039;
+Invoke-SSHCommand -SessionId $session.SessionId -Command '/etc/init.d/hostd restart && /etc/init.d/vpxa restart'
 
 # Close the SSH session
 Remove-SSHSession -SessionId $session.SessionId

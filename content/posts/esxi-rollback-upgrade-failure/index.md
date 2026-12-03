@@ -16,7 +16,7 @@ aliases:
  - 从 ISO 进行更新
 - 由于引导设备的分区有所更改，因此在升级到 ESXi 7.0 的情况下，将无法恢复到早期版本。
 >注意：要在升级到 7.0 版之后使用 ESXi 的早期版本，必须在升级之前创建引导设备的备份，或者重新安装所需的版本。
- 
+
 1. 在 ESXi 主机的控制台屏幕中，按 Ctrl+Alt+F2 以查看直接控制台用户界面 (DCUI) 屏幕。
 2. 按 F12 可查看 ESXi 主机的关机选项。
 3. 按 F11 可重新引导。
@@ -26,6 +26,6 @@ aliases:
 内部版本: X.X.X-XXXXXX。是否确定?[Y/n]
 (Current hypervisor will permanently be replaced
 with build: X.X.X-XXXXXX. Are you sure? [Y/n])
- 
+
 5. 按 Y 可回滚至该内部版本。
 6. 按 Enter 引导。

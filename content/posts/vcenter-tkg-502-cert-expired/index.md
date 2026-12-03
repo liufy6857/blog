@@ -34,7 +34,7 @@ The TKG plugin should help configuring some options from the vCenter UI under Ho
 When the TLS certificate in tkgs-plugin-tls-secret expires, this communication fails with status code 502 Bad Gateway. The masterproxy-tkgs-plugin logs should report this error:
 
 ```c
-2023-03-01T11:45:30.846010245Z stderr F 2023/02/08 11:45:30 [error] 8#0: *5167 upstream SSL certificate verify error: (10:certificate has expired) while SSL handshaking to upstream, client: 127.0.0.1, server: localhost, request: &quot;GET /plugin.json HTTP/1.0&quot;, upstream: &quot;https://10.96.0.77:8099/plugin.json&quot;, host: &quot;127.0.0.1:9900&quot;
+2023-03-01T11:45:30.846010245Z stderr F 2023/02/08 11:45:30 [error] 8#0: *5167 upstream SSL certificate verify error: (10:certificate has expired) while SSL handshaking to upstream, client: 127.0.0.1, server: localhost, request: "GET /plugin.json HTTP/1.0", upstream: "https://10.96.0.77:8099/plugin.json", host: "127.0.0.1:9900"
 ```
 
 The tkgs-plugin-tls-secret should contain an expired TLS certificate:
@@ -46,8 +46,8 @@ Check the expiry date of the TLS certificate for TKG plugin:
 
 ## 检查证书的有效期间
 ```c
-# kubectl get secret -n vmware-system-tkg tkgs-plugin-tls-secret -o jsonpath=&#039;{.data.tls\.crt}&#039; |base64 -d |openssl x509 -noout -text |grep After
-            Not After : Dec 20 11:12:12 2022 GMT &lt;---- expired
+# kubectl get secret -n vmware-system-tkg tkgs-plugin-tls-secret -o jsonpath='{.data.tls\.crt}' |base64 -d |openssl x509 -noout -text |grep After
+            Not After : Dec 20 11:12:12 2022 GMT <---- expired
 ```
 
 ## 重新生成证书
@@ -65,6 +65,6 @@ kubectl replace -f tkgs-plugin-deployment.yaml --force
 4- Ensure the certificate is now rotated:
 
 ```c
-kubectl get secret -n vmware-system-tkg tkgs-plugin-tls-secret -o jsonpath=&#039;{.data.tls\.crt}&#039; |base64 -d |openssl x509 -noout -text |grep After
+kubectl get secret -n vmware-system-tkg tkgs-plugin-tls-secret -o jsonpath='{.data.tls\.crt}' |base64 -d |openssl x509 -noout -text |grep After
             Not After : Mar  2 08:46:17 2024 GMT
 ```

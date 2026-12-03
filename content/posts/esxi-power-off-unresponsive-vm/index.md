@@ -10,7 +10,7 @@ aliases:
   - "/posts/在-esxi-主机上关闭无响应的虚拟机电源/"
 ---
 如果从 vSphere Web Client 或 Host Client 关闭虚拟机电源不起作用，则必须使用命令行方法。
- 
+
 - 确定虚拟机的位置
 - 确定虚拟机运行所在的主机。在 vCenter Web Client 中查看时，此信息在虚拟机的摘要选项卡中。
 
@@ -36,8 +36,8 @@ vim-cmd vmsvc/get.tasklist VMID
 
 ```c
 (ManagedObjectReference) [
-&#039;vim.Task:haTask-2-vim.VirtualMachine.createSnapshot-182550283&#039;,
-&#039;vim.Task:haTask-2-vim.VirtualMachine.consolidateDisks-182550274&#039;
+'vim.Task:haTask-2-vim.VirtualMachine.createSnapshot-182550283',
+'vim.Task:haTask-2-vim.VirtualMachine.consolidateDisks-182550274'
 ]
 ```
 6. 运行 `vim-cmd vimsvc/task_info task_id` 命令查看任务的更多信息。
@@ -46,33 +46,33 @@ vim-cmd vmsvc/get.tasklist VMID
 ```c
 
 vim-cmd vimsvc/task_info haTask-2-vim.VirtualMachine.createSnapshot-182550283
- 
+
 vim.TaskInfo) {
-dynamicType = &lt;unset&gt;,
-key = &quot;haTask-2-vim.VirtualMachine.createSnapshot-182550283&quot;,
-task = &#039;vim.Task:haTask-2-vim.VirtualMachine.createSnapshot-182550283&#039;,
+dynamicType = <unset>,
+key = "haTask-2-vim.VirtualMachine.createSnapshot-182550283",
+task = 'vim.Task:haTask-2-vim.VirtualMachine.createSnapshot-182550283',
 description = (vmodl.LocalizableMessage) null,
-name = &quot;vim.VirtualMachine.createSnapshot&quot;,
-descriptionId = &quot;VirtualMachine.createSnapshot&quot;,
-entity = &#039;vim.VirtualMachine:2&#039;,
-entityName = &quot;VMware vCenter Server Appliance5-1&quot;,
-state = &quot;running&quot;,
+name = "vim.VirtualMachine.createSnapshot",
+descriptionId = "VirtualMachine.createSnapshot",
+entity = 'vim.VirtualMachine:2',
+entityName = "VMware vCenter Server Appliance5-1",
+state = "running",
 cancelled = false,
 cancelable = false,
 error = (vmodl.MethodFault) null,
-result = &lt;unset&gt;,
+result = <unset>,
 progress = 50,
 reason = (vim.TaskReasonUser) {
-dynamicType = &lt;unset&gt;,
-userName = &quot;vpxuser&quot;,
+dynamicType = <unset>,
+userName = "vpxuser",
 },
-queueTime = &quot;2014-11-09T17:49:01.171933Z&quot;,
-startTime = &quot;2014-11-09T17:49:01.175521Z&quot;,
-completeTime = &lt;unset&gt;,
+queueTime = "2014-11-09T17:49:01.171933Z",
+startTime = "2014-11-09T17:49:01.175521Z",
+completeTime = <unset>,
 eventChainId = 182550283,
-changeTag = &lt;unset&gt;,
-parentTaskKey = &lt;unset&gt;,
-rootTaskKey = &lt;unset&gt;,
+changeTag = <unset>,
+parentTaskKey = <unset>,
+rootTaskKey = <unset>,
 }
 ```
 7. 任务挂起，需要取消，使用如下命令：

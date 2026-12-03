@@ -48,7 +48,7 @@ commit
 
 save
 
-Saving configuration to &#039;/config/config.boot&#039;...
+Saving configuration to '/config/config.boot'...
 
 #回退
 
@@ -88,7 +88,7 @@ set nat source rule 100 translation address 10.0.1.101-10.0.1.132
 
 # NAT Reflection 这个没搞懂是做什么用的？
 
-set nat source rule 110 description &#039;NAT Reflection: INSIDE&#039;
+set nat source rule 110 description 'NAT Reflection: INSIDE'
 
 set nat source rule 110 destination address 192.168.100.0/24
 
@@ -108,9 +108,9 @@ Destination NAT
 
 端口映射
 
-# 10.0.1.100:80 -&gt; 192.168.100.101:80
+# 10.0.1.100:80 -> 192.168.100.101:80
 
-set nat destination rule 10 description &#039;Port Forward: 10.0.1.100:80 to 192.168.100.101:80&#039;
+set nat destination rule 10 description 'Port Forward: 10.0.1.100:80 to 192.168.100.101:80'
 
 set nat destination rule 10 inbound-interface eth0
 
@@ -124,9 +124,9 @@ set nat destination rule 10 translation address 192.168.100.101
 
 set nat destination rule 10 translation port 80
 
-# 10.0.1.100:29922 -&gt; 192.168.100.101:22
+# 10.0.1.100:29922 -> 192.168.100.101:22
 
-set nat destination rule 20 description &#039;Port Forward: 10.0.1.100:29922 to 192.168.100.101:22&#039;
+set nat destination rule 20 description 'Port Forward: 10.0.1.100:29922 to 192.168.100.101:22'
 
 set nat destination rule 20 inbound-interface eth0
 
@@ -146,9 +146,9 @@ ip映射
 
 set interfaces ethernet eth0 address 10.0.1.200/24
 
-# 10.0.1.200 -&gt; 192.168.100.102
+# 10.0.1.200 -> 192.168.100.102
 
-set nat destination rule 30 description &#039;NAT 1 to 1: 10.0.1.200 to 192.168.100.102&#039;
+set nat destination rule 30 description 'NAT 1 to 1: 10.0.1.200 to 192.168.100.102'
 
 set nat destination rule 30 inbound-interface eth0
 
@@ -156,7 +156,7 @@ set nat destination rule 30 destination address 10.0.1.200
 
 set nat destination rule 30 translation address 192.168.100.102
 
-set nat source rule 30 description &#039;NAT 1 to 1: 10.0.1.200 to 192.168.100.102&#039;
+set nat source rule 30 description 'NAT 1 to 1: 10.0.1.200 to 192.168.100.102'
 
 set nat source rule 30 outbound-interface eth1
 
@@ -180,7 +180,7 @@ set firewall all-ping disable
 
 set firewall name private-public default-action drop
 
-# private　-&gt; public 方向的防火墙策略
+# private　-> public 方向的防火墙策略
 
 # 规则1 匹配成功的请求，允许建立与关联
 
@@ -248,7 +248,7 @@ set firewall name private-public rule 600 source address 10.0.1.0/24
 
 set zone-policy zone public from private firewall name private-public
 
-# public -&gt; private方向的防火墙策略
+# public -> private方向的防火墙策略
 
 set firewall name public-private default-action drop
 

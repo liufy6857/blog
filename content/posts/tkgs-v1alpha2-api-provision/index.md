@@ -20,7 +20,7 @@ spec:
       replicas: 3
       vmClass: best-effort-large
       storageClass: goldsp
-      tkr:  
+      tkr:
         reference:
           name: v1.22.9---vmware.1-tkg.1.cc71bc8
     nodePools:
@@ -28,7 +28,7 @@ spec:
       replicas: 3
       vmClass: best-effort-large
       storageClass: goldsp
-      tkr:  
+      tkr:
         reference:
           name: v1.22.9---vmware.1-tkg.1.cc71bc8
   settings:
@@ -38,8 +38,8 @@ spec:
       cni:
         name: antrea
       services:
-        cidrBlocks: [&quot;10.95.0.0/23&quot;]
+        cidrBlocks: ["10.95.0.0/23"]
       pods:
-        cidrBlocks: [&quot;10.243.0.0/20&quot;]
+        cidrBlocks: ["10.243.0.0/20"]
       serviceDomain: tkg.io
 ```

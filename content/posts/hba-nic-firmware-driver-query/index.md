@@ -39,7 +39,7 @@ version: 1.2.3a-1vmw
 firmware-version: 7.8.9
 bus-info: 0000:02:04.00
 
- 
+
 
 二，查看esxi系统下的HBA卡信息
 

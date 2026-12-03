@@ -17,7 +17,7 @@ aliases:
 
 VMware会继续在商业版本中，提供VMtools tools 及相关的支持，但是
 
-建议用户转向Open-vm-tools, 
+建议用户转向Open-vm-tools,
 
 建议用户转向Open-vm-tools,
 
@@ -34,7 +34,7 @@ Recent Ubuntu releases (12.04 LTS, 13.10 and later)
 Red Hat Enterprise Linux 7.0 and later releases
 SUSE Linux Enterprise 12 and later releases
 CentOS 7 and later releases
-Oracle Linux 7 and later 
+Oracle Linux 7 and later
 ## 开源模块
 
 为了实现这个集成，VMware开源了VMtools的下列模块：
@@ -72,5 +72,5 @@ Workstation和Fution中，在Guest OS和Host之间共享文件夹
 在Host/桌面客户端和GuestOS之间的文本、图像和文件的拷贝粘贴
 用户可以在Linux发型版本中选择使用VMtools或者Open-vm-tools，VMware不提供open-vm-tools的 OSPs*
 >  *Operating System Specific Packages (OSPs): 提供操作系统升级所需的机制，如apt，yum等，以下载、安装和管理组件。
- 
+
 Open-vm-tools项目的Github网址：[参考地址](https://github.com/vmware/open-vm-tools "参考地址")

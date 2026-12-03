@@ -16,6 +16,6 @@ aliases:
 /usr/pgsql/13/bin/psql -U postgres -d bringup -h localhost
 
 delete from execution;
-delete from &quot;Resource&quot;;
+delete from "Resource";
 \q
 ```

@@ -19,7 +19,7 @@ aliases:
 
 DragonKMS下载地址1：https://wwod.lanzout.com/imJQq2aj5jhi
 
-DragonKMS下载地址2：https://pan.baidu.com/s/1GUsqAzSzILwam6eDnIYUEg?pwd=6666  (提取码: 6666) 
+DragonKMS下载地址2：https://pan.baidu.com/s/1GUsqAzSzILwam6eDnIYUEg?pwd=6666  (提取码: 6666)
 
 下载后，请使用最新版winrar进行解压缩，winrar官网：www.winrar.com.cn
 

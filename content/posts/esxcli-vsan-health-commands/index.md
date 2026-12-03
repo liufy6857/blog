@@ -94,7 +94,7 @@ Performance service                                 green
 
 ## 单个更详细的检查
 ```bash
-[mgmtlocal@esxi-vxrail-dell:~] esxcli vsan health cluster get -t &quot;vSAN Disk Balance&quot;
+[mgmtlocal@esxi-vxrail-dell:~] esxcli vsan health cluster get -t "vSAN Disk Balance"
 vSAN Disk Balance        green
 
 Checks the vSAN disk balance status in all of hosts.
@@ -112,7 +112,7 @@ Disk Balance
 Host     Device     Rebalance State     Data To Move
 ---------------------------------------------------------
 
-[mgmtlocal@esxi-vxrail-dell:~] esxcli vsan health cluster get -t &quot;Advanced vSAN configuration in sync&quot;
+[mgmtlocal@esxi-vxrail-dell:~] esxcli vsan health cluster get -t "Advanced vSAN configuration in sync"
 Advanced vSAN configuration in sync        red
 
 Checks if all of the hosts in a vSAN cluster have consistent non-default advanced configuration options. The advanced configuration with default value will be skipped and not shown in the result.
@@ -126,7 +126,7 @@ VSAN.ClomRepairDelay     60        40.40.40.84
 VSAN.ClomRepairDelay     300       40.40.40.83
 VSAN.ClomRepairDelay     360       40.40.40.82
 
-[mgmtlocal@esxi-vxrail-dell:~] esxcli vsan health cluster get -t &quot;Disk format version&quot;
+[mgmtlocal@esxi-vxrail-dell:~] esxcli vsan health cluster get -t "Disk format version"
 Disk format version        green
 
 Checks format version of all in-use vSAN disks, expected format version is 5.
@@ -141,7 +141,7 @@ esxi-vxrail-dell-02.Domain.com     0/4                         green            
 esxi-vxrail-dell-01.Domain.com     0/4                         green            OK
 
 
-[mgmtlocal@esxi-vxrail-dell:~] esxcli vsan health cluster get -t &quot;Disk capacity&quot;
+[mgmtlocal@esxi-vxrail-dell:~] esxcli vsan health cluster get -t "Disk capacity"
 Disk capacity        green
 
 Checks the free space on physical disks in the vSAN cluster.
@@ -152,23 +152,23 @@ Host     Disk     Capacity     Free Space     Rebalance State     UUID
 ---------------------------------------------------------------------------
 
 
-[mgmtlocal@esxi-vxrail-dell:~] esxcli vsan health cluster get -t &quot;vSAN object health&quot;
+[mgmtlocal@esxi-vxrail-dell:~] esxcli vsan health cluster get -t "vSAN object health"
 vSAN object health        green
 
 Checks the health status of all vSAN objects.
 Ask VMware: http://www.vmware.com/esx/support/askvmware/index.php?eventtype=com.vmware.vsan.health.test.objecthealth
 
 Object health overview
-Health/Objects                                       Number     Objects UUID                                                                                                                                        
+Health/Objects                                       Number     Objects UUID
 ------------------------------------------------------------------------------------------------------------------------------------------
-inaccessible                                         0                                                                                                                                                              
+inaccessible                                         0
 healthy                                              9          c8f1145b-a27f-aa0f-769f-2c600cc0a269,c8f1145b-f240-0222-91db-2c600cc0a269,....
-reduced-availability-with-no-rebuild                 0                                                                                                                                                              
-non-availability-related-reconfig                    0                                                                                                                                                              
-datamove                                             0                                                                                                                                                              
-non-availability-related-incompliance                0                                                                                                                                                              
-reduced-availability-with-active-rebuild             0                                                                     
-reduced-availability-with-no-rebuild-delay-timer     0 
+reduced-availability-with-no-rebuild                 0
+non-availability-related-reconfig                    0
+datamove                                             0
+non-availability-related-incompliance                0
+reduced-availability-with-active-rebuild             0
+reduced-availability-with-no-rebuild-delay-timer     0
 ```
 
 ## 详细的调试级别信息
@@ -287,5 +287,5 @@ Device Name: vmhba0
    Reserved Read Cache Size: 0 bytes
    Reserved Read Cache Size (GB): 0.00 GB
    Total Read Cache Size: 0 bytes
-   Total Read Cache Size (GB): 0.00 GB 
+   Total Read Cache Size (GB): 0.00 GB
 ```

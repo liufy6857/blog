@@ -20,21 +20,21 @@ aliases:
 
 ```shell
 {
-    &quot;service_type&quot;: &quot;CMB_API&quot;,
-    &quot;node_id&quot;: &quot;c1862a42-f52e-af01-f090-ed6482cad394&quot;
-}&#039;
+    "service_type": "CMB_API",
+    "node_id": "c1862a42-f52e-af01-f090-ed6482cad394"
+}'
 ```
 
 现在可以SSH到NSX Manager节点使用admin账号登录
 然后使用`st e`进入系统控制CLI
 ```shell
-curl -k -X POST -H &quot;Content-Type: application/json&quot; -H &#039;X-NSX-Username:admin&#039; -H &#039;X-NSX-Groups:superuser&#039; -d &#039;{&quot;service_type&quot;:&quot;CBM_API&quot;,&quot;node_id&quot;:&quot;a1c41542-e74f-d82f-fac3-628fe4ed4f4b&quot;}&#039;  &quot;http://localhost:7440/nsxapi/api/v1/trust-management/certificates/6cce6bb2-d14b-4d55-b2f1-495c574b7ce5?action=release&quot;
+curl -k -X POST -H "Content-Type: application/json" -H 'X-NSX-Username:admin' -H 'X-NSX-Groups:superuser' -d '{"service_type":"CBM_API","node_id":"a1c41542-e74f-d82f-fac3-628fe4ed4f4b"}'  "http://localhost:7440/nsxapi/api/v1/trust-management/certificates/6cce6bb2-d14b-4d55-b2f1-495c574b7ce5?action=release"
 ```
 可以通过这个命令进行证书的释放
 
 ```txt
-service_type&quot;:&quot;CBM_API(修改为对应的证书类型)
-node_id&quot;:&quot;a1c41542-e74f-d82f-fac3-628fe4ed4f4b（修改为对应的node id）
+service_type":"CBM_API(修改为对应的证书类型)
+node_id":"a1c41542-e74f-d82f-fac3-628fe4ed4f4b（修改为对应的node id）
 6cce6bb2-d14b-4d55-b2f1-495c574b7ce5?action=release（修改为对应的证书id）
 ```
 

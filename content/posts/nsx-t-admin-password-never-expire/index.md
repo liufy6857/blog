@@ -24,21 +24,21 @@ NSX 账号密码有效期默认90天。
 
 注意：至少12位长度的复杂密码，连续数字最多1-4位。
 ```c
-nsxt&gt; set user admin password Abcd@1234!@#$
-Current password: 
-nsxt&gt; 
+nsxt> set user admin password Abcd@1234!@#$
+Current password:
+nsxt>
 ```
 
 设置密码有效期（默认值90天，最大值9999天）
 ```c
-nsxtmgr&gt; set user admin password-expiration
-&lt;password-expiration&gt; Number of days password valid after change (1 - 9999)
-nsxtmgr&gt; set user admin password-expiration 9999
+nsxtmgr> set user admin password-expiration
+<password-expiration> Number of days password valid after change (1 - 9999)
+nsxtmgr> set user admin password-expiration 9999
 ```
 
 设置密码不过期
 ```c
-nsxtmgr&gt; clear user &lt;username&gt; password-expiration
+nsxtmgr> clear user <username> password-expiration
 clear user root password-expiration
 clear user admin password-expiration
 clear user audit password-expiration

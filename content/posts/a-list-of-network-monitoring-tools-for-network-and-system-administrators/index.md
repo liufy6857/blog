@@ -9,7 +9,7 @@ tags: ["系统", "网络", "开源", "端口"]
 ![](img_001.webp)
 Monitoring, analyzing, managing, and diagraming a network can often be a huge problem for Network and System Administrators.  They are often vendor specific or cost large sums of money to license.  We also have the challenge of so many different network infrastructures, like Wi-Fi and wired.
 
-If you are looking for a tool that may save you money, or is relatively vendor agnostic, you may find something useful in the following list.  
+If you are looking for a tool that may save you money, or is relatively vendor agnostic, you may find something useful in the following list.
 
 We have expanded the list to include some other essential tools as well.
 
@@ -17,7 +17,7 @@ Not all these tools are perfect, nor all encompassing.  You may need to use some
 
 Below, I have compiled a list of tools below that may be possible solutions.  They are in no particular order per se.  I did put Wi-Fi stuff in the middle and stand alone, application specific (sniffers, etc.) towards the end of the list.
 
-If you are looking for a Networking Tools list – check out our article here. 
+If you are looking for a Networking Tools list – check out our article here.
 
 ## Network Monitoring Tools
 
@@ -26,7 +26,7 @@ Web Page:  https://www.librenms.org/
 
 Cost: Free
 ![](img_001.webp)
-LibreNMS, is a fully featured network monitoring system that provides a wealth of features and device support.LibreNMS is a fork of Observium.  
+LibreNMS, is a fully featured network monitoring system that provides a wealth of features and device support.LibreNMS is a fork of Observium.
 
 IPTraf
 Web Page:  http://iptraf.seul.org/
@@ -51,7 +51,7 @@ Cost: Free
 ![](img_004.webp)
 Query, visualize, alert on, and understand your data no matter where it’s stored. With Grafana you can create, explore and share all of your data through beautiful, flexible dashboards.
 
- 
+
 
 Checkmk
 Web Page:  https://checkmk.com
@@ -84,7 +84,7 @@ Web Page: https://www.spiceworks.com/
 
 Cost: Free to get started
 ![](img_009.webp)
-SpiceWorks actually has a suite of tools of which Network Monitor is one.  Spiceworks Network Monitor is simple to install and easy to set up. Quickly add devices to the dashboard and see data lightning fast.  Get real-time network insights and spot slow, sluggish, or overwhelmed systems and devices long before they crash or users start calling.  
+SpiceWorks actually has a suite of tools of which Network Monitor is one.  Spiceworks Network Monitor is simple to install and easy to set up. Quickly add devices to the dashboard and see data lightning fast.  Get real-time network insights and spot slow, sluggish, or overwhelmed systems and devices long before they crash or users start calling.
 
 Node Red
 Website: https://nodered.org/
@@ -120,7 +120,7 @@ Cost: Free
 Cacti is an open-source, web-based network monitoring and graphing tool designed as a front-end application for the open-source, industry-standard data logging tool RRDtool. Cacti allows a user to poll services at predetermined intervals and graph the resulting data. It is generally used to graph time-series data of metrics such as CPU load and network bandwidth utilization.  A common usage is to monitor network traffic by polling a network switch or router interface via Simple Network Management Protocol (SNMP).
 
 Circonus
-Website: https://www.circonus.com/ 
+Website: https://www.circonus.com/
 
 Cost: Free to Try
 ![](img_014.webp)
@@ -128,7 +128,7 @@ Cost: Free to Try
 Circonus is a platform to enable engineers to understand the behavior of their systems. The monitoring and analytics platform provides the engineering team with the tools, support, & insight with fast, accurate results to deliver the best online experience for customers. More reliable than the systems it monitors, Circonus handles any tech at any scale, storing the complete distribution of data.
 
 Intermapper
-Website: https://www.helpsystems.com/products/network-monitoring-software 
+Website: https://www.helpsystems.com/products/network-monitoring-software
 
 Cost: Free to Try
 ![](img_016.webp)
@@ -141,7 +141,7 @@ Cost: Free
 ![](img_017.webp)
 How often do you have to edit a configuration file or review a log or hack some code? If you’re in the IT business these tasks come up all the time, so what tools do you use? If the answer is a list of applications rather than a single tool, check out Atom, a free, open source editor that’s incredibly versatile, extensible, small and runs on Windows, macOS and Linux. Atom is also eminently hackable as it’s built on Electron, a framework for building cross-platform apps that’s based on HTML, JavaScript, CSS and Node.js.
 
- 
+
 
 ProcessMaker
 Website:  https://www.joget.org/
@@ -151,7 +151,7 @@ Cost:  Free
 ProcessMaker offers an eponymous free, open source Web-based workflow development and deployment system that runs on all major platforms including Windows, macOS, Linux, Google Cloud, OpenShift and Cloud Foundry, as well as several Java EE application servers. ProcessMaker also has premium editions with extra features and support, but for internal purposes and testing, the community edition is incredibly useful and powerful.
 
 Monitis
-Website: http://www.monitis.com 
+Website: http://www.monitis.com
 
 Cost: Free to get started
 ![](img_019.webp)
@@ -177,11 +177,11 @@ NetXMS is an enterprise grade multi-platform open source network management and 
 
 The system has three-tier architecture: the information is collected by monitoring agents (either our own high-performance agents or SNMP agents) and delivered to monitoring server for processing and storing. Network administrator can access collected data using rich client application or web interface.
 
- 
+
 
 Having been designed with flexibility and scalability in mind, NetXMS features a wide range of supported platforms, operating systems and database engines, thus ensuring seamless integration with any infrastructure.
 
- 
+
 
 OpManager
 Website:
@@ -237,7 +237,7 @@ Cost: Free
 ![](img_030.webp)
 Zenoss is the ultimate unified monitoring platform, purpose-built specifically for modern IT infrastructures. We have a package to fit your needs whether you are a small business or enterprise.
 
- 
+
 
 PRTG Network Monitor
 Website: https://www.paessler.com/prtg
@@ -262,7 +262,7 @@ Website: http://www.nedi.ch/
 
 Cost: Free
 ![](img_032.webp)
-Discover your network and find every end-node connected to it. Visualize the topology to get the big picture and find out where your assets are located.  Check if your networking devices are alive or have been rebooted. Stay ahead of increasing traffic, drops, errors, failed links or replaced modules.  Stay on top of the complete lifecycle from purchase to trade-in. Keep the configs organized and gain valuable insights for troubleshooting. 
+Discover your network and find every end-node connected to it. Visualize the topology to get the big picture and find out where your assets are located.  Check if your networking devices are alive or have been rebooted. Stay ahead of increasing traffic, drops, errors, failed links or replaced modules.  Stay on top of the complete lifecycle from purchase to trade-in. Keep the configs organized and gain valuable insights for troubleshooting.
 
 Splunk
 Website: https://www.splunk.com/
@@ -271,7 +271,7 @@ Cost: Free Trial
 ![](img_033.webp)
 You see servers and devices, apps and logs, traffic and clouds. We see data—everywhere. Splunk®offers the leading platform for Operational Intelligence. It enables the curious to look closely at what others ignore—machine data—and find what others never see: insights that can help make your company more productive, profitable, competitive and secure. What can you do with Splunk?
 
- 
+
 
 Just ask.
 
@@ -298,14 +298,14 @@ Cost: Free Trial
 ![](img_036.webp)
 Over 12 years in the making, ESSTM maintains its reputation as the easiest to use, enterprise-grade Wi-Fi design and maintenance tool for Wi-Fi professionals. With crystal clear heat maps and easy-to-use reports, ESS makes it simple to optimize Wi-Fi.  ESS allows you to plan and create Wi-Fi networks according to your performance and capacity requirements—taking into consideration the increasing amount of wireless clients and applications such as VoIP, HD video streaming and web browsing.
 
- 
+
 
 AirMagnet Wi-Fi Analyzer PRO
 Website: http://enterprise.netscout.com/enterprise-network/wireless-network/AirMagnet-WiFi-Analyzer
 
 Cost: Free Trial
 ![](img_037.webp)
-Wireless network monitor provides real-time accurate, independent and reliable Wi-Fi analysis of 802.11a/b/g/n and ac wireless networks, including 3 X 3 802.11ac wireless network analysis without missing any traffic . Highly portable wireless network analyzer that travels to the source of the wireless network troubleshooting problems enabling faster and accurate fault-finding without any AP downtime.  Dedicated Wi-Fi network monitoring and troubleshooting software solution guaranteeing any wireless network fault detection as compared to “time-slicing monitoring functionality” built inside the wireless network infrastructure. 
+Wireless network monitor provides real-time accurate, independent and reliable Wi-Fi analysis of 802.11a/b/g/n and ac wireless networks, including 3 X 3 802.11ac wireless network analysis without missing any traffic . Highly portable wireless network analyzer that travels to the source of the wireless network troubleshooting problems enabling faster and accurate fault-finding without any AP downtime.  Dedicated Wi-Fi network monitoring and troubleshooting software solution guaranteeing any wireless network fault detection as compared to “time-slicing monitoring functionality” built inside the wireless network infrastructure.
 
 Windows 10 App – Wi-Fi Scanner
 Website: https://www.microsoft.com/en-us/store/p/wifi-analyzer/9nblggh33n0n
@@ -313,7 +313,7 @@ Website: https://www.microsoft.com/en-us/store/p/wifi-analyzer/9nblggh33n0n
 Cost: Free
 ![](img_038.webp)
 LinSSID – Linux Scanner
-Website: 
+Website:
 
 Cost: Free
 
@@ -364,7 +364,7 @@ Cost: Free Trial
 ![](img_044.webp)
 No one likes repetitive tasks. With Ansible, IT admins can begin automating away the drudgery from their daily tasks. Automation frees admins up to focus on efforts that help deliver more value to the business by speeding time to application delivery, and building on a culture of success. Ultimately, Ansible gives teams the one thing they can never get enough of: time. Allowing smart people to focus on smart things.  Ansible is a simple automation language that can perfectly describe an IT application infrastructure. It’s easy-to-learn, self-documenting, and doesn’t require a grad-level computer science degree to read. Automation shouldn’t be more complex than the tasks it’s replacing.
 
- 
+
 
 Network Miner
 Website: http://www.netresec.com/?page=NetworkMiner
@@ -427,7 +427,7 @@ Website: http://www.advanced-ip-scanner.com/
 
 Cost: Free
 ![](img_052.webp)
-Reliable and free network scanner to analyze LAN. The program shows all network devices, gives you access to shared folders, provides remote control of computers (via RDP and Radmin), and can even remotely switch computers off. It is easy to use and runs as a portable edition. It should be the first choice for every network admin.  
+Reliable and free network scanner to analyze LAN. The program shows all network devices, gives you access to shared folders, provides remote control of computers (via RDP and Radmin), and can even remotely switch computers off. It is easy to use and runs as a portable edition. It should be the first choice for every network admin.
 
 iPerf
 Website: https://iperf.fr/
