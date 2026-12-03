@@ -9,11 +9,14 @@ params:
 aliases:
   - "/posts/hba卡和万兆网卡驱动和固件查询方法/"
 ---
-```c
-一，查看esxi系统下网卡信息
 
-1.1查看驱动信息
+## 查看esxi系统下网卡信息
 
+
+### 查看驱动信息
+
+
+```bash
 [root@G14ESXI01:~] esxcfg-nics -l   ——查看网卡接口名称
 Name    PCI          Driver      Link Speed      Duplex MAC Address       MTU    Description
 vmnic0  0000:28:00.2 i40en       Up   1000Mbps   Full   58:25:75:45:db:e8 1500   Intel(R) Ethernet Connection X722 for 1GbE
@@ -30,8 +33,12 @@ ixgben                         1.7.1.16-1vmw.670.3.73.14320388       VMW     VMw
 i40en                          1.7.11-1OEM.670.0.0.8169922           INT     VMwareCertified   2020-08-25
 [root@G14ESXI01:~]
 
-1.2 查看固件信息
+```
 
+### 查看固件信息
+
+
+```bash
 [root@G14ESXI01:~]  ethtool -i vmnic0
 
 ......
@@ -41,10 +48,15 @@ bus-info: 0000:02:04.00
 
 
 
-二，查看esxi系统下的HBA卡信息
+```
 
-2.1  查看驱动信息
+## 查看esxi系统下的HBA卡信息
 
+
+### 查看驱动信息
+
+
+```bash
 [root@G14ESXI01:~] esxcfg-scsidevs -a    ——查看HBA卡接口名称
 vmhba0  vmw_ahci          link-n/a  sata.vmhba0                             (0000:00:17.0) Intel Corporation Lewisburg SATA AHCI Controller
 vmhba1  vmw_ahci          link-n/a  sata.vmhba1                             (0000:00:11.5) Intel Corporation Lewisburg SATA AHCI Controller
@@ -57,7 +69,11 @@ vmhba7  lpfc              link-n/a  fc.200000109ba03093:100000109ba03093    (000
 vmhba8  lpfc              link-n/a  fc.200000109ba03094:100000109ba03094    (0000:46:00.1) Emulex Corporation Emulex LightPulse LPe16000 PCIe Fibre Channel Adapter
 [root@G14ESXI01:~] localcli software vib list  | grep -i  lpfc
 lpfc                           12.0.257.5-1OEM.670.0.0.8169922       EMU     VMwareCertified   2020-08-25
-HBA卡固件查看
+```
+
+### HBA卡固件查看
+
+```bash
 [root@G14ESXI01:~] localcli storage san fc list
 
 FcDevice:
@@ -74,4 +90,5 @@ FcDevice:
    Firmware Version: 12.4.243.11
    Driver Name: lpfc
    Error getting field DriverVersion
-   ```
+
+```

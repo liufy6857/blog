@@ -63,4 +63,3 @@ VIBs Removed: EMU_bootbank_lpfc_12.8.351.29-1OEM.670.0.0.8169922
 VIBs Skipped:
 ```
 重启ESXI主机生效，重启后通过第2步骤查看驱动版本
-```

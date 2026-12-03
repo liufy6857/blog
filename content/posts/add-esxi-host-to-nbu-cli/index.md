@@ -16,7 +16,9 @@ aliases:
 从 UNIX Shell 启动 tpconfig
 
 在 UNIX Shell 中输入以下命令（你必须具有 root 用户权限）：
-```/usr/openv/volmgr/bin/tpconfig```
+```bash
+/usr/openv/volmgr/bin/tpconfig
+```
 ```
 tpconfig -add -virtual_machine 172.32.100.2 -vm_user_id root  -vm_type 2  -requiredport 443 -password password
 ```

@@ -12,13 +12,19 @@ aliases:
 
 vmware vcenter converter 转换失败，一般一开始不到1%就能收到这个错误，错误提示如下：
 
-```Status: FAILED: Unable to create a VSS snapshot of the source volume(s). Error code:```
+```text
+Status: FAILED: Unable to create a VSS snapshot of the source volume(s). Error code:
+```
 
-```2147754776 (0x80042318).```
+```text
+2147754776 (0x80042318).
+```
 
 如果用的中文版，提示如下：
 
-```失败: 无法为源卷创建 VSS 快照。错误代码: 2147754776 (0x80042318)```
+```text
+失败: 无法为源卷创建 VSS 快照。错误代码: 2147754776 (0x80042318)
+```
 
 ## 解决办法
 
@@ -28,7 +34,9 @@ vmware vcenter converter 转换失败，一般一开始不到1%就能收到这�
 
 2. 找到并单击下面的注册表子项：
 
-```HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\EventSystem\{26c409cc-ae86-11d1-b616-00805fc79216}\Subscriptions```
+```text
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\EventSystem\{26c409cc-ae86-11d1-b616-00805fc79216}\Subscriptions
+```
 
 3. 在Subscriptions上点击鼠标右键-删除（注，如果点开Subscriptions会发现下面其实有很多子项，这个不用管，全部删除就可以了，按后面的流程操作后还会新生成）
 

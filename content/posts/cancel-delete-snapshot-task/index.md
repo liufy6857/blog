@@ -15,15 +15,21 @@ aliases:
 ## 取消删除快照任务
 
 通过运行以下命令，打开与正在执行合并和快照删除任务的主机的 SSH shell 会话：
-```vim-cmd vimsvc/task_list```
+```bash
+vim-cmd vimsvc/task_list
+```
 
 您会看到类似以下内容的任务：
-```（ManagedObjectReference） 'vim.Task：haTask-9-vim.VirtualMachine.removeAllSnapshots-304060994```
+```text
+（ManagedObjectReference） 'vim.Task：haTask-9-vim.VirtualMachine.removeAllSnapshots-304060994
+```
 
 ## 判断任务是否可取消
 
 根据下面的命令输出，您可以知道是否可以使用可取消的参数取消它，该参数在下面的输出中为True。
-```vim-cmd vimsvc/task_info haTask-9-vim.VirtualMachine.removeAllSnapshots-304060994```
+```bash
+vim-cmd vimsvc/task_info haTask-9-vim.VirtualMachine.removeAllSnapshots-304060994
+```
 您会看到类似以下内容的输出：
 
 ```（vim.TaskInfo） {dynamicType = ，key = “haTask-9-vim.VirtualMachine.removeAllSnapshots-304060994”，task = 'vim.Task：haTask-9-vim.VirtualMachine.removeAllSnapshots-304060994
@@ -40,7 +46,9 @@ cancelled = false，cancelable = True，error
 
 您的 vm 将损坏。
 
-```vim-cmd vimsvc/task_cancel haTask-9-vim.VirtualMachine.removeAllSnapshots-304060994```
+```bash
+vim-cmd vimsvc/task_cancel haTask-9-vim.VirtualMachine.removeAllSnapshots-304060994
+```
 
 
 ## 后续磁盘整合

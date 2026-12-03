@@ -34,7 +34,7 @@ re-sca vmware-sps vmware-sts-idmd vmware-stsd vmware-topologysvc vmware-updatemg
 `cd /etc/vmware/vmware-vmon/svcCfgfiles/`
 备份 applmgmt 和 statsmonitor json 文件：
 
-```shll
+```shell
 mkdir /root/backup
 cp /etc/vmware/vmware-vmon/svcCfgfiles/applmgmt.json /root/backup/
 cp /etc/vmware/vmware-vmon/svcCfgfiles/statsmonitor.json /root/backup/
@@ -44,7 +44,7 @@ cp /etc/vmware/vmware-vmon/svcCfgfiles/statsmonitor.json /root/backup/
 ```shell
 chmod 700 applmgmt.json
 chmod 700 statsmonitor.json
-````
+```
 将 applmgmt 文件中的超时值手动增加到600秒（使用 VI 编辑器）。
 默认情况下，此文件中的超时为60秒。
 `vi /etc/vmware/vmware-vmon/svcCfgfiles/applmgmt.json`
