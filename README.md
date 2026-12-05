@@ -2,7 +2,7 @@
 
 Omom 的技术博客 —— 记录 **虚拟化 / 网络 / 存储 / 系统 / 容器 / Linux** 方向的技术笔记与部署实践,以 VMware 生态为主线。
 
-- **站点**:https://page.omom.cc/blog/
+- **站点**:https://blog.omom.cc/
 - **技术栈**:[Hugo](https://gohugo.io) 静态站点 + 自研 `omom` 杂志风主题
 - **文章**:300+ 篇
 
@@ -22,7 +22,7 @@ themes/omom/                         自研主题(布局 / 样式 / 数据)
 ## 本地开发
 
 ```bash
-hugo serve          # http://localhost:1313/blog/
+hugo serve          # http://localhost:1313/
 hugo                # 构建到 public/
 ```
 
