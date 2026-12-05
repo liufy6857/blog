@@ -9,7 +9,7 @@ params:
 aliases:
   - "/posts/wordpress自动为文章添加最后修改时间/"
 ---
-![](/blog/images/2021/03/20/WechatIMG20.webp)
+![](/images/2021/03/20/WechatIMG20.webp)
 如上图，参考微信公众号文章，在文章底部自动添加文章最新修改时间。
 我比较讨厌网站后台装一大堆的插件，今天分享的是不使用插件如何实现这个功能。
 

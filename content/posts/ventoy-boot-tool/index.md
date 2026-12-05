@@ -9,7 +9,7 @@ params:
 aliases:
   - "/posts/超级好用的装机神器-ventoy/"
 ---
-![Ventoy](/blog/images/2021/08/31/screen_uefi.webp)
+![Ventoy](/images/2021/08/31/screen_uefi.webp)
 ## 简介
 
 简单来说，Ventoy 是一个制作可启动 U 盘的开源工具。

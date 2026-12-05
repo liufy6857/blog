@@ -23,7 +23,7 @@ aliases:
 
 首先启用对您的 vCenter Appliance 的 SSH 访问（如果尚未启用）：
 浏览至 https：\\ <您的vcenter ip或主机名>：5480，使用登录 root 并启用 SSH
-![](/blog/images/2021/04/16/image.webp)
+![](/images/2021/04/16/image.webp)
 接下来，使用 SSH 客户端（例如 Putty）与设备建立 SSH 连接，然后再次使用登录 root。运行 shell 命令以启用 bash-shell。
 ```shell
 login as: root

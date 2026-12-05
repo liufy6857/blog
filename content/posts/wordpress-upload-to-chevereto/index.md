@@ -10,7 +10,7 @@ aliases:
   - "/posts/wordpress编辑器中添加-上传到chevereto图床/"
 ---
 ## 效果图
-[![Chevereto](/blog/images/2021/03/02/Chevereto.webp)](/blog/images/2021/03/02/Chevereto.png)
+[![Chevereto](/images/2021/03/02/Chevereto.webp)](/images/2021/03/02/Chevereto.png)
 `支持多张图片上传`
 ## 获取 API Key
 准备一个 Chevereto 搭建的图床，转到仪表盘-设置-API，将 API v1 key 记录下来，一会儿要用
@@ -106,4 +106,4 @@ jQuery('#up_to_chevereto').change(function() {
 style 里的样式可以根据自己偏好自定义
 
 这里我的编辑器用的是 WP Editor.md，界面不同但不影响上传按钮的使用
-![29cc590dd171182f21d9772b635f8f64](/blog/images/2021/03/02/29cc590dd171182f21d9772b635f8f64.gif)
+![29cc590dd171182f21d9772b635f8f64](/images/2021/03/02/29cc590dd171182f21d9772b635f8f64.gif)

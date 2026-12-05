@@ -1,4 +1,4 @@
-baseURL: 'https://page.omom.cc/blog/'
+baseURL: 'https://blog.omom.cc/'
 theme: 'omom'
 title: 'Omom'
 timeZone: 'Asia/Shanghai'

@@ -10,7 +10,7 @@ aliases:
   - "/posts/horizon-web客户端自定义/"
 ---
 您可以对 Connection Brokers 进行与 HTML 页面访问相关的自定义
-![](/blog/images/external/horizon-web-client-html-customize-image001.webp)
+![](/images/external/horizon-web-client-html-customize-image001.webp)
 详细说明：:
 
 ## 背景

@@ -6,4 +6,4 @@ categories:
 tags: ["网络", "Cisco", "协议"]
 
 ---
-![Frame Mode MPLS](/blog/images/2022/03/22/Frame_Mode_MPLS.png)
+![Frame Mode MPLS](/images/2022/03/22/Frame_Mode_MPLS.png)

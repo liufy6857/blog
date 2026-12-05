@@ -6,4 +6,4 @@ categories:
 tags: ["网络", "Cisco", "防火墙"]
 
 ---
-![IOS Zone-Based Firewall](/blog/images/2022/03/22/IOS_Zone-Based_Firewall.png)
+![IOS Zone-Based Firewall](/images/2022/03/22/IOS_Zone-Based_Firewall.png)

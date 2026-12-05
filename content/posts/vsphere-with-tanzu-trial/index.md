@@ -12,9 +12,9 @@ VSphere 7 中内置了 Kubernetes 平台，这一功能使得 vSphere 具有了�
 
 ## vSphere 内置的试用申请
 从 vSphere 7 Update 1 开始，内置了 vSphere with Tanzu 的试用申请功能，你可以申请为期 60 天的试用。在 vSphere Client 中点击 “**Workload Management (工作负载管理)**” (如下）。
-![tanzu](/blog/images/2021/11/04/Workload-Management-Menu-554x1024af895eb250ab3eba.webp)
+![tanzu](/images/2021/11/04/Workload-Management-Menu-554x1024af895eb250ab3eba.webp)
 然后就会弹出以下的申请表格，填入你的联系方法和其他信息并提交。
-![tanzu](/blog/images/2021/11/04/Workload-Management-In-product-evaluation-768x798.webp)
+![tanzu](/images/2021/11/04/Workload-Management-In-product-evaluation-768x798.webp)
 一旦激活，你就可以在接下来的 60 天里评估 vSphere with Tanzu 的全部功能，就这么简单。 在评估期结束之后，你在评估期内创建的工作负载（K8s 集群、容器 Pod 等）还可以继续正常运行，但无法再创建新的工作负载或对现有的工作负载进行修改。
 
 ## 从 VMware 官网申请

@@ -6,4 +6,4 @@ categories:
 tags: ["网络", "端口"]
 
 ---
-![Common Ports](/blog/images/2022/03/22/common_ports.png)
+![Common Ports](/images/2022/03/22/common_ports.png)

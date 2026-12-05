@@ -43,7 +43,7 @@ aliases:
 ```c
 <center>
 
-![](/blog/images/external/markdown-center-images-center.webp)
+![](/images/external/markdown-center-images-center.webp)
 </center>
 ```
 效果图：

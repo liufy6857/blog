@@ -459,7 +459,7 @@ User Space
 - 发送数据的流程大致就是接收数据流程的反转
 - 不同主要在于发送的流程多了一个 qdisc（为了控制网络流量）
 
-![](/blog/images/external/ipconfig-linuxjournal-skb.webp)
+![](/images/external/ipconfig-linuxjournal-skb.webp)
 
 > [↑ 发送数据时：Queueing Disciplines（Qdisc） 与 Driver Queue（Ring Buffer）与 SKB（Socket Buffer 或 sk_buff）与 NIC（网卡）的关系](https://www.linuxjournal.com/content/queueing-linux-network-stack)
 
@@ -1108,7 +1108,7 @@ IPv6 地址 `fe80::4001:aff:feaa:3` 实际代表：`fe8000000000000040010afffeaa
 
 从结论说，`txqueuelen` 是 **发送数据** 时 qdisc 的允许队列大小。
 
-![](/blog/images/external/ipconfig-linuxjournal-skb.webp)
+![](/images/external/ipconfig-linuxjournal-skb.webp)
 
 > [↑ 发送数据时：Queueing Disciplines（Qdisc） 与 Driver Queue（Ring Buffer）与 SKB（Socket Buffer 或 sk_buff）与 NIC（网卡）的关系](https://www.linuxjournal.com/content/queueing-linux-network-stack)
 

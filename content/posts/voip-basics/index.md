@@ -6,4 +6,4 @@ categories:
 tags: ["网络"]
 
 ---
-![VOIP Basics](/blog/images/2022/03/22/VOIP_Basics.png)
+![VOIP Basics](/images/2022/03/22/VOIP_Basics.png)

@@ -21,4 +21,4 @@ aliases:
 
 其中 n.n.n.n 是子网，m 是子网掩码中的位数。具体而言，必须用于 horizon Agent 与各种组件（Horizon Client、连接服务器等）之间连接的网络。
 
-![](/blog/images/external/horizon-client-vpn-client-image-1024x634.webp)
+![](/images/external/horizon-client-vpn-client-image-1024x634.webp)

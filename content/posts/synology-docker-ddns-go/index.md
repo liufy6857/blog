@@ -21,27 +21,27 @@ aliases:
 ## 安装步骤
 
 1、打开群晖 File Station，在群晖的共享文件夹下建立一个子文件夹，取名 ddns-go（本文在 docker 共享文件夹下建立子文件夹）
-![File Station](/blog/images/2021/11/15/5gCUXL.webp)
+![File Station](/images/2021/11/15/5gCUXL.webp)
 2、打开套件中心，安装 Docker，如果已经安装的，此步骤可跳过；
-![](/blog/images/2021/11/15/PhAIfi.webp)
+![](/images/2021/11/15/PhAIfi.webp)
 3、打开 Docker，在注册表输入“ddns-go”，搜索；找到“jeessy/ddns-go”，选中，下载；
-![](/blog/images/2021/11/15/XQXs7U.webp)
+![](/images/2021/11/15/XQXs7U.webp)
 4、在 Docker 的映像，找到下载好的“jeessy/ddns-go”，选中，启动；
-![](/blog/images/2021/11/15/ypr81Q.webp)
+![](/images/2021/11/15/ypr81Q.webp)
 5、在弹出的界面中，点“高级设置”，按截图配置系统运行参数；
-![](/blog/images/2021/11/15/Yf3Bpw.webp)
-![](/blog/images/2021/11/15/2HRb0F.webp)
-![](/blog/images/2021/11/15/jYmXIl.webp)
+![](/images/2021/11/15/Yf3Bpw.webp)
+![](/images/2021/11/15/2HRb0F.webp)
+![](/images/2021/11/15/jYmXIl.webp)
 6、配置完成后点应用启动容器
-![](/blog/images/2021/11/15/aXJmrC.webp)
+![](/images/2021/11/15/aXJmrC.webp)
 7、浏览器打开 `http://<群晖IP地址>:9876/`，进入DDNS-GO的设置界面
-![](/blog/images/2021/11/15/8r6gqj.webp)
+![](/images/2021/11/15/8r6gqj.webp)
 8、根据你的 dns 服务商填写下面内容；
-![](/blog/images/2021/11/15/qKzKPr.webp)
+![](/images/2021/11/15/qKzKPr.webp)
 9、下面填写你的域名，使用 IPv4 解析还是 IPv6 解析
-![](/blog/images/2021/11/15/bhnizA.webp)
-![](/blog/images/2021/11/15/aURj2o.webp)
+![](/images/2021/11/15/bhnizA.webp)
+![](/images/2021/11/15/aURj2o.webp)
 10、保存后程序就运行开始解析了，在右边可以看到解析日志，如果接口获取不到 IP 可以使用通过网卡获取
-![](/blog/images/2021/11/15/gTllb4.webp)
-![](/blog/images/2021/11/15/hHvBey.webp)
+![](/images/2021/11/15/gTllb4.webp)
+![](/images/2021/11/15/hHvBey.webp)
 11、DDNS 的设置就设置好了接下来还需要到光猫或者路由器上做相应的端口映射：这样就可以通过域名访问内网资源了。

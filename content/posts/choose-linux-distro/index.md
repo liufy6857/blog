@@ -11,6 +11,6 @@ aliases:
 ---
 ## Linux 发行版时间线
 
-![](/blog/images/2021/03/10/Linux_Distribution_Timeline.webp)
+![](/images/2021/03/10/Linux_Distribution_Timeline.webp)
 
 [Linux_Distribution_Timeline](https://upload.wikimedia.org/wikipedia/commons/1/1b/Linux_Distribution_Timeline.svg)

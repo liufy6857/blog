@@ -6,4 +6,4 @@ categories:
 tags: ["网络", "Rip", "路由协议"]
 
 ---
-![Rip](/blog/images/2022/03/22/RIP.png)
+![Rip](/images/2022/03/22/RIP.png)

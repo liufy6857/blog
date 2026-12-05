@@ -7,4 +7,4 @@ categories:
 tags: ["网络", "Cisco", "路由协议"]
 
 ---
-![First Hop Redundancy](/blog/images/2022/03/22/First_Hop_Redundancycccc2b461c5abd1a.png)
+![First Hop Redundancy](/images/2022/03/22/First_Hop_Redundancycccc2b461c5abd1a.png)

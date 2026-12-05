@@ -6,4 +6,4 @@ categories:
 tags: ["网络", "Cisco", "IOS"]
 
 ---
-![Cisco IOS Versions](/blog/images/2022/03/22/Cisco_IOS_Versions.png)
+![Cisco IOS Versions](/images/2022/03/22/Cisco_IOS_Versions.png)

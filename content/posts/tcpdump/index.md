@@ -6,4 +6,4 @@ categories:
 tags: ["网络"]
 
 ---
-![tcpdump](/blog/images/2022/03/22/tcpdump.png)
+![tcpdump](/images/2022/03/22/tcpdump.png)

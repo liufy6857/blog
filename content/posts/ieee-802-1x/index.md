@@ -6,4 +6,4 @@ categories:
 tags: ["网络", "WLAN", "无线"]
 
 ---
-![IEEE 802.1X](/blog/images/2022/03/22/IEEE_802.1X.png)
+![IEEE 802.1X](/images/2022/03/22/IEEE_802.1X.png)

@@ -12,13 +12,13 @@ aliases:
 VMware 在 2 月更新了 vExpert 列表，很荣幸获取到 VMware vExpert2020 认证。没想到第一次申请竟然通过，非常感谢 VMware，还是挺兴奋的。
 作为中国第六个获得 vExpert 认证的挺开心的，哈哈😄
 
-![](/blog/images/2022/03/14/NGFf4q.webp)
+![](/images/2022/03/14/NGFf4q.webp)
 vExpert 目录
 
  https://vexpert.vmware.com/directory
-![](/blog/images/2022/03/14/6uAE0j.webp)
-![](/blog/images/2022/03/14/eeM06S.webp)
-![](/blog/images/2022/03/14/F5d4Js.webp)
+![](/images/2022/03/14/6uAE0j.webp)
+![](/images/2022/03/14/eeM06S.webp)
+![](/images/2022/03/14/F5d4Js.webp)
 
 ------------
 

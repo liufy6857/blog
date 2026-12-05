@@ -6,4 +6,4 @@ categories:
 tags: ["网络", "Cisco", "VPN", "安全"]
 
 ---
-![IPsec](/blog/images/2022/03/22/IPsec.png)
+![IPsec](/images/2022/03/22/IPsec.png)

@@ -6,4 +6,4 @@ categories:
 tags: ["网络", "BGP", "Cisco", "IOS", "Rip", "路由协议"]
 
 ---
-![Cisco IOS Interior Routing Protocols](/blog/images/2022/03/22/IOS_Interior_Routing_Protocols.png)
+![Cisco IOS Interior Routing Protocols](/images/2022/03/22/IOS_Interior_Routing_Protocols.png)

@@ -6,5 +6,5 @@ categories:
 tags: ["网络", "BGP", "Cisco", "路由协议"]
 
 ---
-![BGP-1](/blog/images/2022/03/22/BGP__1.png)
-![BGP-2](/blog/images/2022/03/22/BGP__2.png)
+![BGP-1](/images/2022/03/22/BGP__1.png)
+![BGP-2](/images/2022/03/22/BGP__2.png)

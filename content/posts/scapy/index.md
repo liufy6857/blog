@@ -6,4 +6,4 @@ categories:
 tags: ["网络", "数据包"]
 
 ---
-![scapy](/blog/images/2022/03/22/scapy.png)
+![scapy](/images/2022/03/22/scapy.png)

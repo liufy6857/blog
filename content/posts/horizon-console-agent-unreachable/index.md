@@ -32,4 +32,4 @@ aliases:
 ## 总结
 
 为了规避这类问题发生，可以将虚拟机（模板）添加一个参数。
-- 附 <[在Esxi中对虚拟机禁用热添加/热插拔](/blog/posts/esxi-disable-hot-add-remove/)>
+- 附 <[在Esxi中对虚拟机禁用热添加/热插拔](/posts/esxi-disable-hot-add-remove/)>

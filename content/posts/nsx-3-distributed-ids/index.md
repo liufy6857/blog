@@ -9,7 +9,7 @@ aliases:
   - "/posts/nsx-3-0-发布分布式入侵检测功能/"
 ---
 [入侵检测](https://baike.baidu.com/item/%E5%85%A5%E4%BE%B5%E6%A3%80%E6%B5%8B%E7%B3%BB%E7%BB%9F/404710)是一种积极主动的安全防护技术，它可以对网络传输进行即时监视，在发现可疑传输时发出警报或者采取主动反应措施，已经在网络安全领域得到了较为广泛的应用。传统的入侵检测系统 IDS (Intrusion Detect System) 和入侵保护系统 IPS (Intrusion Protect System) 都是以硬件方式实现的，入侵检测和保护功能集中在一个外部的硬件系统中，受保护的系统需要把网络流量导流到这些外置的 IDPS 系统，才能对网络流量进行检测，这就会导致发卡流量 (Hair-pin Traffic)。
-![Traditional-IDS-Hair-pin-Traffic](/blog/images/2021/11/04/Traditional-IDS-Hair-pin-Traffic.webp)
+![Traditional-IDS-Hair-pin-Traffic](/images/2021/11/04/Traditional-IDS-Hair-pin-Traffic.webp)
 除了发卡流量，传统的集中式硬件入侵检测和保护系统还存在着以下问题：
 
 - 安全检测模型和粒度不够灵活
@@ -23,7 +23,7 @@ NSX 3.0 在分布式防火墙中增加了入侵检测和入侵保护功能，利
 - 为应用对供针对性检测，效率和准确性更高
 - 支持虚机迁移
 - 易于部署，易于使用
-![Traditional-IDS-vs.-NSX-Distributed-IDS](/blog/images/2021/11/04/Traditional-IDS-vs.-NSX-Distributed-IDS.webp)
+![Traditional-IDS-vs.-NSX-Distributed-IDS](/images/2021/11/04/Traditional-IDS-vs.-NSX-Distributed-IDS.webp)
 ## 分布式的弹性架构，灵活应对性能压力
 
 NSX 采用分布式的架构来提供入侵检测和入侵保护功能，可以理解为 NSX 分布式防火墙增加了 IDS 和 IPS 的功能，所以它能够对每个虚机提供安全检测和保护。分布式防火墙位于每一台服务器上，访问虚机的网络流量可以就近由分布式防火墙来处器，不再需要把流量导向到集中式的 IDS/IPS 设备，彻底消除了发夹式流量。

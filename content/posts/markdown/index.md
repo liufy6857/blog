@@ -6,4 +6,4 @@ categories:
 tags: ["未分类", "markdown"]
 
 ---
-![Markdown](/blog/images/2022/03/22/Markdown.png)
+![Markdown](/images/2022/03/22/Markdown.png)

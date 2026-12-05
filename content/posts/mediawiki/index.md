@@ -6,4 +6,4 @@ categories:
 tags: ["网络"]
 
 ---
-![MediaWiki](/blog/images/2022/03/22/MediaWiki.png)
+![MediaWiki](/images/2022/03/22/MediaWiki.png)

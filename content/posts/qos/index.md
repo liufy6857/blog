@@ -6,5 +6,5 @@ categories:
 tags: ["网络"]
 
 ---
-![QOS-1](/blog/images/2022/03/22/QoS__1.png)
-![QOS-2](/blog/images/2022/03/22/QoS__2.png)
+![QOS-1](/images/2022/03/22/QoS__1.png)
+![QOS-2](/images/2022/03/22/QoS__2.png)

@@ -6,4 +6,4 @@ categories:
 tags: ["网络", "IP", "IPV4"]
 
 ---
-![IPv4 Multicast](/blog/images/2022/03/22/IPv4_Multicast.png)
+![IPv4 Multicast](/images/2022/03/22/IPv4_Multicast.png)

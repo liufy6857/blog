@@ -6,4 +6,4 @@ categories:
 tags: ["网络", "VLAN"]
 
 ---
-![VLANs](/blog/images/2022/03/22/VLANs.png)
+![VLANs](/images/2022/03/22/VLANs.png)

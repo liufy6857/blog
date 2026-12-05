@@ -8,7 +8,7 @@ params:
 aliases:
   - "/posts/vmware-开启新时代/"
 ---
-![](/blog/images/2021/11/04/515508921a7e.webp)
+![](/images/2021/11/04/515508921a7e.webp)
 ## 正式分拆
 
 今天是 VMware 具有里程碑意义的一天。我们再次成为一家独立的公司。

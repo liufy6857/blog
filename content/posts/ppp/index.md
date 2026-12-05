@@ -6,4 +6,4 @@ categories:
 tags: ["网络", "协议"]
 
 ---
-![PPP](/blog/images/2022/03/22/PPP.png)
+![PPP](/images/2022/03/22/PPP.png)

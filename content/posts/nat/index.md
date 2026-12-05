@@ -6,4 +6,4 @@ categories:
 tags: ["网络"]
 
 ---
-![NAT](/blog/images/2022/03/22/NAT.png)
+![NAT](/images/2022/03/22/NAT.png)

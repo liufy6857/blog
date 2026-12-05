@@ -6,4 +6,4 @@ categories:
 tags: ["网络", "IPV4"]
 
 ---
-![IPv4 Subnetting](/blog/images/2022/03/22/IPv4_Subnetting.png)
+![IPv4 Subnetting](/images/2022/03/22/IPv4_Subnetting.png)
