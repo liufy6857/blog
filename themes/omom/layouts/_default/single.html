@@ -24,6 +24,12 @@
           <span>{{ .WordCount }} 字</span>
           <span class="cat-hero__sep">·</span>
           <span>约 {{ .ReadingTime }} 分钟</span>
+          {{- if site.Params.walineServerURL }}
+          <span class="cat-hero__sep">·</span>
+          <span><span class="waline-pageview-count">0</span> 阅读</span>
+          <span class="cat-hero__sep">·</span>
+          <span><span class="waline-comment-count" data-path="{{ .RelPermalink }}">0</span> 评论</span>
+          {{- end }}
         </div>
       </header>
       {{- end }}
@@ -51,7 +57,7 @@
       </nav>
       {{- end }}
 
-      {{- partial "comments.html" . }}
+      {{- if $isPost }}{{ partial "comments.html" . }}{{ end }}
     </div>
 
     {{- if $isPost }}{{ with .TableOfContents }}{{ if in (string .) "<ul>" }}

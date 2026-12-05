@@ -1,23 +1,28 @@
 {{- /* Waline 评论组件:需在 hugo.yaml 的 params 下配置 walineServerURL 才会渲染。
-    前端资源已本地化到 static/vendor/waline/(摆脱国外 CDN,国内稳定加载)。 */ -}}
+     前端资源已本地化到 static/vendor/waline/,加载引导见 partials/waline.html。 */ -}}
 {{- with site.Params.walineServerURL -}}
 <link rel="stylesheet" href="{{ "vendor/waline/waline.css" | relURL }}">
 <section class="comments" id="comments" aria-label="评论">
   <div id="waline"></div>
 </section>
-<script src="{{ "vendor/waline/waline.umd.js" | relURL }}"></script>
 <script>
-  (function () {
-    if (!window.Waline) return;
+(function () {
+  function boot() {
+    if (!window.Waline) return false;
+    if (window.__walineInit) return true;
+    window.__walineInit = true;
     Waline.init({
-      el: '#waline',
+      el: "#waline",
       serverURL: {{ . | jsonify | safeJS }},
-      lang: 'zh-CN',
-      // 跟随站点 data-theme 深浅色切换(选择器匹配 html[data-theme="dark"] 时启用暗色)
-      dark: 'html[data-theme="dark"]',
+      lang: "zh-CN",
+      // 跟随站点 data-theme 深浅色切换
+      dark: "html[data-theme=\"dark\"]",
       // 默认允许访客匿名评论(昵称+邮箱),无需登录
-      requiredMeta: ['nick', 'mail'],
+      requiredMeta: ["nick", "mail"]
     });
-  })();
+    return true;
+  }
+  if (!boot() && window.__walineReady) window.__walineReady(boot);
+})();
 </script>
 {{- end -}}

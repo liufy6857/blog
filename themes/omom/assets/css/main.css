@@ -485,8 +485,32 @@ button { font-family: inherit; cursor: pointer; }
 /* ==========================================================================
    评论(Waline)
    ========================================================================== */
-.comments { margin-top: 8px; border-top: 1px solid var(--border); padding-top: 28px; margin-bottom: 24px; }
-.comments #waline { --waline-theme-color: var(--accent); }
+.comments { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 28px; margin-bottom: 28px; }
+.comments #waline {
+  /* 将 Waline 颜色映射到主题变量,深浅色自动跟随 */
+  --waline-font-family: var(--font-sans);
+  --waline-font-size: 15px;
+  --waline-theme-color: var(--accent);
+  --waline-active-color: var(--accent);
+  --waline-color: var(--text);
+  --waline-light-grey: var(--text-muted);
+  --waline-dark-grey: var(--text-faint);
+  --waline-bg-color: var(--bg-elevated);
+  --waline-bg-color-light: var(--bg-soft);
+  --waline-bg-color-hover: var(--bg-soft);
+  --waline-border-color: var(--border);
+  --waline-disable-bg-color: var(--bg-soft);
+  --waline-disable-color: var(--text-faint);
+  --waline-code-bg-color: var(--code-bg);
+  --waline-bq-color: var(--bg-soft);
+  --waline-info-bg-color: var(--bg-soft);
+  --waline-info-color: var(--text-muted);
+  --waline-border: 1px solid var(--border);
+  --waline-badge-color: var(--accent);
+}
+
+/* 卡片上的评论数*/
+.card-cnt { white-space: nowrap; }
 
 /* ==========================================================================
    搜索面板

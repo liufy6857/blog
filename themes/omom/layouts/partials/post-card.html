@@ -11,6 +11,10 @@
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
       <span class="meta-sep">·</span>
       <span class="card-words" title="全文字数 {{ .WordCount }}">{{ .ReadingTime }} 分钟 · {{ .WordCount }} 字</span>
+      {{- if site.Params.walineServerURL }}
+      <span class="meta-sep">·</span>
+      <span class="card-cnt" title="评论数"><span class="waline-comment-count" data-path="{{ .RelPermalink }}">0</span> 评论</span>
+      {{- end }}
     </div>
   </div>
 </article>

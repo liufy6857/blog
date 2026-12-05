@@ -41,6 +41,8 @@
     })();
   </script>
 
+  {{- partial "waline.html" . }}
+
   {{- $css := resources.Get "css/main.css" | resources.Minify | resources.Fingerprint }}
   <link rel="preload" href="{{ $css.RelPermalink }}" as="style">
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">
