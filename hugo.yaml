@@ -22,6 +22,8 @@ params:
   # 首页头条轮播数量 / 侧栏置顶推荐数量
   heroCount: 4
   pinnedCount: 4
+  # 评论系统(Waline):填入你的服务端地址(如 https://your-waline.vercel.app)后文章页才会渲染评论区;留空则不显示
+  walineServerURL: ''
   # 备案号(可选,填写后才会在页脚显示)
   # beian:
   #   - text: '粤ICP备XXXXXXXX号'

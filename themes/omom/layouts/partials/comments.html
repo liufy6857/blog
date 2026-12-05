@@ -1,0 +1,22 @@
+{{- /* Waline 评论组件:需在 hugo.yaml 的 params 下配置 walineServerURL 才会渲染 */ -}}
+{{- with site.Params.walineServerURL -}}
+<link rel="stylesheet" href="https://unpkg.com/@waline/client@v3/dist/waline.css">
+<section class="comments" id="comments" aria-label="评论">
+  <div id="waline"></div>
+</section>
+<script src="https://unpkg.com/@waline/client@v3/dist/waline.js"></script>
+<script>
+  (function () {
+    if (!window.Waline) return;
+    Waline.init({
+      el: '#waline',
+      serverURL: {{ . | jsonify | safeJS }},
+      lang: 'zh-CN',
+      // 跟随站点 data-theme 深浅色切换(选择器匹配 html[data-theme="dark"] 时启用暗色)
+      dark: 'html[data-theme="dark"]',
+      // 默认允许访客匿名评论(昵称+邮箱),无需登录
+      requiredMeta: ['nick', 'mail'],
+    });
+  })();
+</script>
+{{- end -}}

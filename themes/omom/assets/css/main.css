@@ -483,6 +483,12 @@ button { font-family: inherit; cursor: pointer; }
 .is-empty { visibility: hidden; }
 
 /* ==========================================================================
+   评论(Waline)
+   ========================================================================== */
+.comments { margin-top: 8px; border-top: 1px solid var(--border); padding-top: 28px; margin-bottom: 24px; }
+.comments #waline { --waline-theme-color: var(--accent); }
+
+/* ==========================================================================
    搜索面板
    ========================================================================== */
 .panel-overlay {

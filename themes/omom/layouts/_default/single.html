@@ -50,6 +50,8 @@
         {{- with .NextInSection }}<a class="post-nav__next" href="{{ .Permalink }}"><span>下一篇 ›</span><b>{{ .Title }}</b></a>{{ else }}<span class="post-nav__next is-empty"></span>{{ end }}
       </nav>
       {{- end }}
+
+      {{- partial "comments.html" . }}
     </div>
 
     {{- if $isPost }}{{ with .TableOfContents }}{{ if in (string .) "<ul>" }}
