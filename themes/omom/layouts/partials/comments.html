@@ -1,10 +1,11 @@
-{{- /* Waline 评论组件:需在 hugo.yaml 的 params 下配置 walineServerURL 才会渲染 */ -}}
+{{- /* Waline 评论组件:需在 hugo.yaml 的 params 下配置 walineServerURL 才会渲染。
+    前端资源已本地化到 static/vendor/waline/(摆脱国外 CDN,国内稳定加载)。 */ -}}
 {{- with site.Params.walineServerURL -}}
-<link rel="stylesheet" href="https://unpkg.com/@waline/client@v3/dist/waline.css">
+<link rel="stylesheet" href="{{ "vendor/waline/waline.css" | relURL }}">
 <section class="comments" id="comments" aria-label="评论">
   <div id="waline"></div>
 </section>
-<script src="https://unpkg.com/@waline/client@v3/dist/waline.js"></script>
+<script src="{{ "vendor/waline/waline.umd.js" | relURL }}"></script>
 <script>
   (function () {
     if (!window.Waline) return;
