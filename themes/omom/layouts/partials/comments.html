@@ -18,7 +18,9 @@
       // 跟随站点 data-theme 深浅色切换
       dark: "html[data-theme=\"dark\"]",
       // 默认允许访客匿名评论(昵称+邮箱),无需登录
-      requiredMeta: ["nick", "mail"]
+      requiredMeta: ["nick", "mail"],
+      // 本地化微博表情包(摆脱 unpkg CDN)
+      emoji: [{{ "vendor/waline/emojis/weibo" | relURL | jsonify | safeJS }}]
     });
     return true;
   }
