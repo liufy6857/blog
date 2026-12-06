@@ -1,10 +1,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  {{- $title := .Title }}{{ if eq .Data.Singular "category" }}{{ with index hugo.Data.categories (.Title | urlize) }}{{ with .name }}{{ $title = . }}{{ end }}{{ end }}{{ end }}
+
+  {{- /* ---- 标题 ---- */}}
+  {{- $isPost := eq .Type "posts" }}
+  {{- $title := .Title }}
+  {{- $catSlug := "" }}{{ $catName := "" }}
+  {{- if $isPost }}{{ $catSlug = index .Params.categories 0 }}{{ if $catSlug }}{{ $catName = $catSlug }}{{ with index hugo.Data.categories $catSlug }}{{ with .name }}{{ $catName = . }}{{ end }}{{ end }}{{ end }}{{ end }}
+  {{- if eq .Data.Singular "category" }}{{ with index hugo.Data.categories (.Title | urlize) }}{{ with .name }}{{ $title = . }}{{ end }}{{ end }}{{ end }}
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $title }} | {{ site.Title }}{{ end }}</title>
-  {{- $desc := or .Description .Summary site.Params.description }}
-  <meta name="description" content="{{ $desc | plainify | truncate 160 }}">
+
+  {{- /* ---- 描述：description > 分类简介 > 摘要 > 站点描述 ---- */}}
+  {{- $desc := .Description }}
+  {{- if not $desc }}{{ if eq .Data.Singular "category" }}{{ with index hugo.Data.categories (.Title | urlize) }}{{ with .desc }}{{ $desc = . }}{{ end }}{{ end }}{{ end }}{{ end }}
+  {{- if not $desc }}{{ $desc = .Summary }}{{ end }}
+  {{- if not $desc }}{{ $desc = site.Params.description }}{{ end }}
+  {{- $desc = $desc | plainify | replaceRE "[[:space:]]+" " " | strings.TrimSpace | truncate 155 }}
+  <meta name="description" content="{{ $desc }}">
+
   <meta name="author" content="{{ site.Params.author | default site.Title }}">
   <meta name="color-scheme" content="light dark">
   {{- $canonical := or (.Params.canonical) .Permalink }}
@@ -12,17 +25,37 @@
   {{- if and (eq .Kind "term") (eq .Data.Singular "tag") }}<meta name="robots" content="noindex, follow">{{ end }}
   <link rel="icon" type="image/svg+xml" href="{{ "images/logo.svg" | relURL }}">
   {{- with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
-  <link rel="alternate" type="application/atom+xml" href="{{ "index.xml" | relURL }}" title="{{ site.Title }}">
 
-  {{/* Open Graph / Twitter */}}
-  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+  {{- /* ---- 社交分享封面：cover 参数 > 文章 bundle 图 > 正文首图 > 默认 og-image.png ---- */}}
+  {{- $ogImage := "images/og-image.png" }}
+  {{- if .Params.cover }}{{ $ogImage = .Params.cover }}{{ end }}
+  {{- if and $isPost (not .Params.cover) }}
+    {{- $found := "" }}
+    {{- with .Resources.ByType "image" }}{{ with index . 0 }}{{ $found = .RelPermalink }}{{ end }}{{ end }}
+    {{- if not $found }}{{ range findRESubmatch `!\[[^\]]*\]\(\s*([^)\s]+)` .RawContent }}{{ $src := index . 1 }}{{ if and (not (in $src "/icons")) (not (hasPrefix $src "img_")) }}{{ $found = $src }}{{ break }}{{ end }}{{ end }}{{ end }}
+    {{- if $found }}{{ $ogImage = $found }}{{ end }}
+  {{- end }}
+
+  {{- /* ---- Open Graph ---- */}}
+  <meta property="og:type" content="{{ if $isPost }}article{{ else }}website{{ end }}">
   <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $title }}{{ end }}">
-  <meta property="og:description" content="{{ $desc | plainify | truncate 160 }}">
+  <meta property="og:description" content="{{ $desc }}">
   <meta property="og:url" content="{{ $canonical }}">
   <meta property="og:site_name" content="{{ site.Title }}">
-  <meta property="og:image" content="{{ "images/og-image.svg" | relURL | absURL }}">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="{{ $ogImage | absURL }}">
+  {{- if $isPost }}
+  <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">
+  <meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}">
+  {{- with $catName }}<meta property="article:section" content="{{ . }}">{{ end }}
+  {{- range .Params.tags }}<meta property="article:tag" content="{{ . }}">{{ end }}
+  {{- end }}
+
+  {{- /* ---- Twitter ---- */}}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $title }}{{ end }}">
+  <meta name="twitter:description" content="{{ $desc }}">
+  <meta name="twitter:image" content="{{ $ogImage | absURL }}">
 
   <script>
     (function () {
@@ -43,6 +76,30 @@
   </script>
 
   {{- partial "waline.html" . }}
+
+  {{- /* ---- JSON-LD 结构化数据 ---- */}}
+  {{- $author := site.Params.author | default site.Title }}
+  {{- if $isPost }}
+  <script type="application/ld+json">
+  {{- dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" .Title "image" ($ogImage | absURL) "datePublished" (.Date.Format "2006-01-02T15:04:05-07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05-07:00") "author" (dict "@type" "Person" "name" $author) "publisher" (dict "@type" "Organization" "name" site.Title "logo" (dict "@type" "ImageObject" "url" ("images/logo.svg" | relURL | absURL))) "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink) "description" $desc "inLanguage" "zh-CN" | jsonify | safeJS }}
+  </script>
+  <script type="application/ld+json">
+  {{- $items := slice (dict "@type" "ListItem" "position" 1 "name" "首页" "item" site.Home.Permalink) }}
+  {{- if $catName }}
+    {{- $catPage := site.GetPage (printf "/categories/%s" $catSlug) }}
+    {{- $catURL := printf "%scategories/%s/" site.BaseURL $catSlug }}
+    {{- with $catPage }}{{ $catURL = .Permalink }}{{ end }}
+    {{- $items = $items | append (dict "@type" "ListItem" "position" 2 "name" $catName "item" $catURL) }}
+  {{- end }}
+  {{- $items = $items | append (dict "@type" "ListItem" "position" (cond $catName 3 2) "name" .Title) }}
+  {{- dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items | jsonify | safeJS }}
+  </script>
+  {{- end }}
+  {{- if .IsHome }}
+  <script type="application/ld+json">
+  {{- dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Title "url" site.Home.Permalink "description" $desc | jsonify | safeJS }}
+  </script>
+  {{- end }}
 
   {{- $css := resources.Get "css/main.css" | resources.Minify | resources.Fingerprint }}
   <link rel="preload" href="{{ $css.RelPermalink }}" as="style">
