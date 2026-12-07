@@ -20,6 +20,7 @@
 
   <meta name="author" content="{{ site.Params.author | default site.Title }}">
   <meta name="color-scheme" content="light dark">
+  <meta name="baidu-site-verification" content="codeva-bl8LpVZSJq">
   {{- $canonical := or (.Params.canonical) .Permalink }}
   <link rel="canonical" href="{{ $canonical }}">
   {{- if and (eq .Kind "term") (eq .Data.Singular "tag") }}<meta name="robots" content="noindex, follow">{{ end }}
