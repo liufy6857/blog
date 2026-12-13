@@ -3,6 +3,11 @@
   var CONFIG = window.__OMOM__ || { index: "/index.json" };
   var store = { /* no-op */ };
 
+  /* A7s 埋点助手:脚本被拦截或缺失时不影响站点功能 */
+  function track(name, props) {
+    try { if (window.a7s) window.a7s(name, props); } catch (e) {}
+  }
+
   function tryGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function trySet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 
@@ -102,6 +107,7 @@
   }
   function normalize(s) { return esc(s).toLowerCase(); }
 
+  var lastSearchQ = "";
   function renderSearch(q) {
     if (!searchResults) return;
     ACTIVE = -1;
@@ -109,6 +115,7 @@
       searchResults.innerHTML = '<div class="empty-state">输入关键词开始搜索</div>';
       return;
     }
+    if (q !== lastSearchQ) { lastSearchQ = q; track("search", { query: q.slice(0, 100) }); }
     loadIndex().then(function (posts) {
       var kw = normalize(q);
       var hits = posts.filter(function (p) {
@@ -322,6 +329,7 @@
     function ok() {
       btn.classList.add("is-copied");
       btn.textContent = "已复制";
+      track("post_copy");
       setTimeout(function () { btn.classList.remove("is-copied"); btn.textContent = "复制"; }, 1800);
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
