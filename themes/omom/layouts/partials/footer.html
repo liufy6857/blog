@@ -6,6 +6,7 @@
     </div>
     <div class="footer-meta">
       <span class="footer-copy">© {{ now.Year }} {{ site.Params.author | default site.Title }} · 经验分享与技术笔记</span>
+      <span class="footer-age">已运营 <span data-site-age>…</span></span>
       {{- if site.Params.beian }}
       <span class="footer-beian">
         {{- range site.Params.beian }}
@@ -15,4 +16,5 @@
       {{- end }}
     </div>
   </div>
+  <script>(function(){try{var s=new Date("2020-04-14T00:00:00+08:00");var d=Math.floor((Date.now()-s.getTime())/864e5);var y=Math.floor(d/365);var e=document.querySelector("[data-site-age]");if(e)e.textContent="已运营 "+y+" 年 "+(d%365)+" 天";}catch(_){}})();</script>
 </footer>
