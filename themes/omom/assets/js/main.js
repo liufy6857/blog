@@ -528,4 +528,70 @@
       if (lightbox && lightbox.classList.contains("is-open")) { lbClamp(); lbApply(false); }
     });
   }
+
+  /* ---------- 动效 #149 Hide-on-scroll header ----------
+     Motion Prompt #149 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#149 */
+  (function () {
+    var header = document.querySelector(".site-header");
+    if (!header) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var lastY = window.pageYOffset || document.documentElement.scrollTop || 0;
+    var hidden = false, ticking = false;
+    function apply() {
+      ticking = false;
+      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+      // 滚动时头部下方 12px 阴影: 前 30px 内透明度 0 → 0.14
+      header.style.setProperty("--header-shadow", String(Math.min(1, Math.max(0, y / 30))));
+      var panelOpen = (searchPanel && !searchPanel.hidden) || (settingsPanel && settingsPanel.getAttribute("aria-hidden") === "false");
+      if (y < 34 || panelOpen) {
+        lastY = y;
+        if (hidden) { hidden = false; header.classList.remove("is-hidden"); }
+        return;
+      }
+      var dy = y - lastY;
+      if (Math.abs(dy) > 1) {
+        var shouldHide = dy > 0; // 向下滚隐藏, 向上滚立刻出现
+        if (shouldHide !== hidden) {
+          hidden = shouldHide;
+          header.classList.toggle("is-hidden", hidden);
+        }
+        lastY = y;
+      }
+    }
+    window.addEventListener("scroll", function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(apply); }
+    }, { passive: true });
+  })();
+
+  /* ---------- 动效 #074 Fade-in on scroll ----------
+     Motion Prompt #074 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#074 */
+  (function () {
+    var cards = document.querySelectorAll(".post-card");
+    if (!cards.length) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!("IntersectionObserver" in window)) return;
+    var EASE = "cubic-bezier(0.215, 0.61, 0.355, 1)";
+    Array.prototype.forEach.call(cards, function (el) { el.classList.add("reveal-ready"); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        var el = en.target;
+        if (en.isIntersecting) {
+          if (el.dataset.revealed === "1") return;
+          el.dataset.revealed = "1";
+          el.classList.remove("reveal-ready");
+          if (el.animate) {
+            el.animate(
+              [{ opacity: 0, transform: "translateY(28px)" }, { opacity: 1, transform: "translateY(0)" }],
+              { duration: 700, easing: EASE }
+            );
+          }
+        } else if (en.boundingClientRect.top >= window.innerHeight) {
+          // 向上滚出视口底部时复位, 下次滚回来重播
+          el.dataset.revealed = "0";
+          el.classList.add("reveal-ready");
+        }
+      });
+    }, { rootMargin: "0px 0px -15% 0px" });
+    Array.prototype.forEach.call(cards, function (el) { io.observe(el); });
+  })();
 })();
