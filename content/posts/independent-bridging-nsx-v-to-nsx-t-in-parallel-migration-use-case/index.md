@@ -66,7 +66,7 @@ NSX for vSphere（NSX-V）自 2022 年 1 月起已结束常规支持（General S
 
 [https://configmax.esp.vmware.com/guest?vmwareproduct=NSX%20Data%20Center%20for%20vSphere&release=NSX%20for%20vSphere%206.4.0&categories=16-0](https://configmax.esp.vmware.com/guest?vmwareproduct=NSX%20Data%20Center%20for%20vSphere&release=NSX%20for%20vSphere%206.4.0&categories=16-0)
 
-> *（注：原文此处配图因外链图片源不可访问，未能转存。）*
+![](img_002.webp)
 
 ![](img_003.webp)
 
@@ -151,11 +151,11 @@ NSX for vSphere（NSX-V）自 2022 年 1 月起已结束常规支持（General S
 - 创建一个 Overlay Segment 并保存，本例中为“Bridge-Segment”。
 - 无需配置网关和子网，因为我们将把它与基于 VLAN 的 Segment 进行映射。
 
-> *（注：原文此处配图因外链图片源不可访问，未能转存。）*
+![](img_009.webp)
 
 - 编辑并展开额外设置，为此 Segment 添加 Edge 桥接配置文件，如图所示。
 
-> *（注：原文此处配图因外链图片源不可访问，未能转存。）*
+![](img_010.webp)
 
 - 添加我们创建的 Edge 桥接配置文件，同时选择 TZ 为基于 VLAN，并填写 VLAN ID。这是我们将 Overlay Segment 与 Underlay 映射起来、使 L2bridge 正常工作的关键步骤。
 
