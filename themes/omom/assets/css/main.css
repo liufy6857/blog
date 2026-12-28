@@ -966,6 +966,314 @@ html { scroll-behavior: smooth; }
   .lightbox__nav { width: 39px; height: 39px; }
 }
 
+/* ==========================================================================
+   徽章与技能页（Credly）
+   ========================================================================== */
+.badges-page { padding-bottom: 56px; }
+.badges-page [hidden] { display: none !important; }
+
+.cred-hero-link {
+  display: inline-flex; align-items: center; gap: 5px;
+  margin-left: 4px; padding: 4px 12px; border-radius: 999px;
+  background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.32);
+  color: #fff; font-size: .82rem; font-weight: 600;
+  transition: background .15s;
+}
+.cred-hero-link:hover { color: #fff; background: rgba(255,255,255,.28); }
+
+.cred-tabs {
+  display: inline-flex; gap: 4px; padding: 4px; margin: 4px 0 22px;
+  background: var(--bg-soft); border: 1px solid var(--border); border-radius: 999px;
+}
+.cred-tab {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 9px 22px; border: none; border-radius: 999px;
+  background: transparent; color: var(--text-muted);
+  font-size: .95rem; font-weight: 600; line-height: 1.2;
+  transition: color .15s, background .15s, box-shadow .15s;
+}
+.cred-tab:hover { color: var(--text-strong); }
+.cred-tab.is-active { background: var(--bg-elevated); color: var(--text-strong); box-shadow: var(--shadow-sm); }
+.cred-tab:focus-visible, .cred-dim:focus-visible, .cred-card:focus-visible,
+.cred-skill:focus-visible, .cred-topskill:focus-visible, .cred-chip--btn:focus-visible,
+.cred-related:focus-visible, .cred-modal__close:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px;
+}
+.cred-tab__count {
+  padding: 1px 8px; border-radius: 999px; font-size: .74rem; font-weight: 700;
+  background: var(--accent-soft); color: var(--accent);
+}
+
+.cred-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px; margin: 0 0 24px;
+}
+.cred-toolbar--skills { align-items: center; gap: 16px; }
+.cred-hint { margin: 0; font-size: .88rem; color: var(--text-muted); line-height: 1.6; }
+.cred-hint b { color: var(--text-strong); }
+
+.cred-dims { display: flex; flex-wrap: wrap; gap: 6px; }
+.cred-dim {
+  padding: 7px 14px; border-radius: 999px; border: 1px solid transparent;
+  background: var(--bg-soft); color: var(--text-muted);
+  font-size: .84rem; font-weight: 600; line-height: 1.2;
+  transition: color .15s, background .15s, border-color .15s;
+}
+.cred-dim:hover { color: var(--text-strong); border-color: var(--border); }
+.cred-dim.is-active { color: var(--accent); background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 38%, transparent); }
+
+.cred-search {
+  position: relative; display: flex; align-items: center;
+  flex: 0 1 280px; min-width: 210px;
+}
+.cred-search__icon {
+  position: absolute; left: 12px; color: var(--text-faint); pointer-events: none;
+}
+.cred-search__input {
+  width: 100%; padding: 8px 32px 8px 34px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--bg-soft); color: var(--text);
+  font: inherit; font-size: .86rem; line-height: 1.3;
+  transition: border-color .15s, background .15s, box-shadow .15s;
+}
+.cred-search__input::placeholder { color: var(--text-faint); }
+.cred-search__input:focus {
+  outline: none; background: var(--bg-elevated);
+  border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft);
+}
+.cred-search__input::-webkit-search-cancel-button { display: none; }
+.cred-search__clear {
+  position: absolute; right: 7px; width: 22px; height: 22px; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: none; border-radius: 50%; background: var(--border);
+  color: var(--text-muted); font-size: .9rem; line-height: 1;
+}
+.cred-search__clear:hover { background: var(--border-strong); color: var(--text-strong); }
+
+.cred-group { margin: 0 0 36px; }
+.cred-group__head { margin: 0 0 14px; }
+.cred-group__title {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  margin: 0; padding-left: 12px; border-left: 4px solid var(--accent);
+  font-size: 1.22rem; font-weight: 700; line-height: 1.35; color: var(--text-strong);
+}
+.cred-group__count {
+  padding: 2px 10px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--bg-soft); color: var(--text-muted);
+  font-size: .75rem; font-weight: 600;
+}
+.cred-group__desc { margin: 8px 0 0 16px; font-size: .86rem; color: var(--text-muted); }
+
+.cred-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px;
+}
+.cred-card {
+  display: flex; align-items: center; gap: 14px; width: 100%;
+  padding: 14px; border-radius: var(--radius-sm); border: 1px solid var(--border);
+  background: var(--bg-elevated); color: var(--text); text-align: left; font: inherit; cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.cred-card:hover {
+  transform: translateY(-3px); box-shadow: var(--shadow-md);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+.cred-card__imgwrap {
+  flex: 0 0 68px; width: 68px; height: 68px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center; overflow: hidden;
+  background: radial-gradient(circle at 50% 32%, var(--bg-soft), transparent 78%);
+}
+.cred-card__img {
+  width: 64px; height: 64px; object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgba(0,0,0,.12));
+}
+.cred-card__body { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
+.cred-card__issuer {
+  font-size: .68rem; font-weight: 700; letter-spacing: .5px; text-transform: uppercase;
+  color: var(--text-faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.cred-card__name {
+  font-size: .9rem; font-weight: 600; line-height: 1.4; color: var(--text-strong);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.cred-card__meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: .74rem; color: var(--text-faint); }
+.cred-card__date { font-family: var(--font-mono); font-size: .72rem; }
+.cred-card__skills { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; overflow: hidden; max-height: 22px; }
+.cred-card__skill {
+  max-width: 130px; padding: 1px 7px; border-radius: 6px; background: var(--bg-soft);
+  border: 1px solid var(--border); color: var(--text-muted); font-size: .66rem;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.cred-card__more { font-size: .66rem; color: var(--text-faint); padding: 1px 2px; }
+
+.cred-pill {
+  display: inline-flex; align-items: center; padding: 1px 8px; border-radius: 999px;
+  border: 1px solid transparent; font-size: .68rem; font-weight: 600; line-height: 1.6; white-space: nowrap;
+}
+.cred-pill--foundational { color: #0f766e; background: rgba(13,148,136,.12); border-color: rgba(13,148,136,.25); }
+.cred-pill--intermediate { color: #1d4ed8; background: rgba(37,99,235,.12); border-color: rgba(37,99,235,.25); }
+.cred-pill--advanced { color: #6d28d9; background: rgba(124,58,237,.12); border-color: rgba(124,58,237,.25); }
+.cred-pill--none { color: var(--text-muted); background: var(--bg-soft); border-color: var(--border); }
+[data-theme="dark"] .cred-pill--foundational { color: #5eead4; background: rgba(45,212,191,.12); border-color: rgba(45,212,191,.25); }
+[data-theme="dark"] .cred-pill--intermediate { color: #93c5fd; background: rgba(96,165,250,.14); border-color: rgba(96,165,250,.28); }
+[data-theme="dark"] .cred-pill--advanced { color: #c4b5fd; background: rgba(167,139,250,.14); border-color: rgba(167,139,250,.28); }
+
+/* 技能标签页 */
+.cred-topskills {
+  margin: 0 0 32px; padding: 20px 22px; border-radius: var(--radius);
+  background: var(--bg-elevated); border: 1px solid var(--border); box-shadow: var(--shadow-sm);
+}
+.cred-topskills__title {
+  display: flex; align-items: center; gap: 10px; margin: 0 0 14px;
+  font-size: 1.05rem; font-weight: 700; color: var(--text-strong);
+}
+.cred-topskills__title span {
+  font-family: var(--font-mono); font-size: .72rem; font-weight: 700; letter-spacing: .8px;
+  color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 999px;
+}
+.cred-topskills__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 24px; }
+.cred-topskill {
+  display: grid; grid-template-columns: 22px minmax(0, 1fr) 84px 44px; align-items: center; gap: 10px;
+  padding: 7px 8px; border: none; border-radius: 8px; background: transparent;
+  color: var(--text); font: inherit; font-size: .86rem; text-align: left;
+  transition: background .15s;
+}
+.cred-topskill:hover { background: var(--bg-soft); }
+.cred-topskill__rank { font-family: var(--font-mono); font-size: .74rem; color: var(--text-faint); text-align: center; }
+.cred-topskill:nth-child(-n+3) .cred-topskill__rank { color: var(--accent); font-weight: 700; }
+.cred-topskill__name { font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cred-topskill__bar { height: 6px; border-radius: 999px; background: var(--bg-soft); overflow: hidden; }
+.cred-topskill__bar i {
+  display: block; height: 100%; border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent), #7c3aed);
+}
+.cred-topskill__count { font-family: var(--font-mono); font-size: .74rem; color: var(--text-faint); text-align: right; white-space: nowrap; }
+
+.cred-skill-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+.cred-skill {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 7px 11px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--bg-elevated); color: var(--text); font: inherit; font-size: .83rem; line-height: 1.3;
+  box-shadow: var(--shadow-sm); cursor: pointer;
+  transition: transform .15s ease, border-color .15s, color .15s, box-shadow .15s;
+}
+.cred-skill:hover {
+  transform: translateY(-1px); border-color: var(--accent); color: var(--accent);
+  box-shadow: var(--shadow-md);
+}
+.cred-skill__count {
+  font-family: var(--font-mono); font-size: .68rem; color: var(--text-faint);
+  background: var(--bg-soft); border-radius: 999px; padding: 0 6px;
+}
+.cred-skill:hover .cred-skill__count { color: var(--accent); background: var(--accent-soft); }
+
+.cred-empty {
+  margin: 8px 0 24px; padding: 38px 16px; text-align: center;
+  color: var(--text-muted); font-size: .92rem;
+  border: 1px dashed var(--border-strong); border-radius: var(--radius);
+  background: var(--bg-soft);
+}
+
+/* 徽章 / 技能详情弹窗 */
+.cred-modal {
+  width: min(680px, calc(100vw - 28px)); max-height: 88vh; padding: 0;
+  border: 1px solid var(--border); border-radius: 20px;
+  background: var(--bg-elevated); color: var(--text);
+  box-shadow: var(--shadow-lg); overflow: hidden;
+}
+.cred-modal::backdrop { background: rgba(15, 23, 42, .55); backdrop-filter: blur(4px); }
+.cred-modal[open] { animation: credModalIn .22s cubic-bezier(.2, .8, .2, 1); }
+@keyframes credModalIn {
+  from { opacity: 0; transform: translateY(12px) scale(.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.cred-modal__close {
+  position: absolute; top: 14px; right: 14px; z-index: 2;
+  width: 36px; height: 36px; padding: 0; display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 50%; border: 1px solid var(--border); background: var(--bg-soft);
+  color: var(--text-muted); font-size: 1.25rem; line-height: 1;
+  transition: color .15s, background .15s;
+}
+.cred-modal__close:hover { color: var(--text-strong); background: var(--border); }
+.cred-modal__body { padding: 28px; max-height: 88vh; overflow-y: auto; }
+.cred-modal__top { display: flex; align-items: flex-start; gap: 20px; padding-right: 30px; }
+.cred-modal__img {
+  flex: 0 0 128px; width: 128px; height: 128px; object-fit: contain;
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, .16));
+}
+.cred-modal__info { min-width: 0; flex: 1; }
+.cred-modal__issuer {
+  margin: 0 0 6px; font-size: .72rem; font-weight: 700; letter-spacing: .8px;
+  text-transform: uppercase; color: var(--accent);
+}
+.cred-modal__title { margin: 0 0 10px; font-size: 1.28rem; font-weight: 700; line-height: 1.38; color: var(--text-strong); }
+.cred-modal__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: .82rem; color: var(--text-muted); }
+.cred-meta-tag {
+  display: inline-flex; align-items: center; padding: 1px 8px; border-radius: 999px;
+  background: var(--bg-soft); border: 1px solid var(--border);
+  font-family: var(--font-mono); font-size: .7rem; line-height: 1.6; color: var(--text-muted);
+}
+.cred-modal__desc { margin: 14px 0 0; font-size: .9rem; line-height: 1.7; color: var(--text-muted); }
+.cred-modal__section { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); }
+.cred-modal__label {
+  margin: 0 0 10px; font-size: .72rem; font-weight: 700; letter-spacing: 1px;
+  text-transform: uppercase; color: var(--text-faint);
+}
+.cred-modal__hint { margin: 14px 0 0; font-size: .78rem; color: var(--text-faint); }
+.cred-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.cred-chip {
+  display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px;
+  background: var(--bg-soft); border: 1px solid var(--border); color: var(--text-muted);
+  font: inherit; font-size: .79rem; line-height: 1.4;
+}
+.cred-chip--btn { cursor: pointer; transition: color .15s, border-color .15s, background .15s; }
+.cred-chip--btn:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+.cred-verify {
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 22px;
+  padding: 9px 16px; border-radius: 999px; background: var(--accent); color: #fff;
+  font-size: .86rem; font-weight: 600; transition: filter .15s;
+}
+.cred-verify:hover { color: #fff; filter: brightness(1.08); }
+.cred-modal__related { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.cred-related {
+  display: flex; align-items: center; gap: 10px; padding: 10px; width: 100%;
+  border-radius: 10px; border: 1px solid var(--border); background: var(--bg-soft);
+  color: var(--text); font: inherit; text-align: left; cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+.cred-related:hover { border-color: var(--accent); background: var(--bg-elevated); }
+.cred-related__img { flex: 0 0 38px; width: 38px; height: 38px; object-fit: contain; }
+.cred-related__info { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.cred-related__name {
+  font-size: .8rem; font-weight: 600; color: var(--text-strong); line-height: 1.35;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.cred-related__meta {
+  font-size: .68rem; color: var(--text-faint);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+
+@media (max-width: 720px) {
+  .cred-tabs { display: flex; width: 100%; }
+  .cred-tab { flex: 1; justify-content: center; padding: 9px 12px; }
+  .cred-toolbar { align-items: stretch; }
+  .cred-search { flex: 1 1 100%; min-width: 0; }
+  .cred-topskills { padding: 16px; }
+  .cred-topskills__grid { grid-template-columns: 1fr; }
+  .cred-grid { grid-template-columns: 1fr; }
+  .cred-group__title { font-size: 1.1rem; }
+  .cred-group__desc { margin-left: 0; }
+}
+@media (max-width: 560px) {
+  .cred-topskill { grid-template-columns: 20px minmax(0, 1fr) 42px; }
+  .cred-topskill__bar { display: none; }
+  .cred-modal__body { padding: 22px 18px; }
+  .cred-modal__top { flex-direction: column; align-items: center; text-align: center; gap: 14px; padding-right: 0; }
+  .cred-modal__img { flex-basis: auto; width: 112px; height: 112px; }
+  .cred-modal__meta { justify-content: center; }
+  .cred-modal__chips, .cred-chips { justify-content: center; }
+  .cred-modal__related { grid-template-columns: 1fr; }
+}
+
 /* 尊重用户"减少动态效果"偏好 */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }

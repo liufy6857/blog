@@ -594,4 +594,322 @@
     }, { rootMargin: "0px 0px -15% 0px" });
     Array.prototype.forEach.call(cards, function (el) { io.observe(el); });
   })();
+
+  /* ---------- 徽章与技能页 (Credly) ---------- */
+  (function () {
+    var root = document.querySelector("[data-badges-page]");
+    if (!root) return;
+    var dataEl = document.getElementById("credly-data");
+    if (!dataEl) return;
+    var DATA;
+    try { DATA = JSON.parse(dataEl.textContent || "{}"); } catch (e) { return; }
+    var badges = DATA.badges || [];
+    var skills = DATA.skills || [];
+    var badgeById = {}, skillByName = {};
+    badges.forEach(function (b) { badgeById[b.id] = b; });
+    skills.forEach(function (s) { skillByName[s.name] = s; });
+    var imgBase = root.getAttribute("data-img-base") || "/images/badges/";
+
+    function each(list, fn) { Array.prototype.forEach.call(list, fn); }
+    function make(tag, cls, text) {
+      var n = document.createElement(tag);
+      if (cls) n.className = cls;
+      if (text != null) n.textContent = text;
+      return n;
+    }
+    function badgeImg(b) {
+      var p = b.image || "";
+      return imgBase + p.split("/").pop();
+    }
+    function tokens(q) {
+      return String(q || "").toLowerCase().trim().split(/\s+/).filter(Boolean);
+    }
+    function matches(toks, hay) {
+      hay = hay || "";
+      for (var i = 0; i < toks.length; i++) {
+        if (hay.indexOf(toks[i]) === -1) return false;
+      }
+      return true;
+    }
+
+    /* ---------- 顶层 Tab：徽章 / 技能 ---------- */
+    var tabs = root.querySelectorAll("[data-cred-tab]");
+    var panels = root.querySelectorAll("[data-cred-panel]");
+
+    function activateTab(name, syncHash) {
+      each(tabs, function (t) {
+        var on = t.getAttribute("data-cred-tab") === name;
+        t.classList.toggle("is-active", on);
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        t.tabIndex = on ? 0 : -1;
+      });
+      each(panels, function (p) {
+        p.hidden = p.getAttribute("data-cred-panel") !== name;
+      });
+      if (syncHash) {
+        try { history.replaceState(null, "", location.pathname + location.search + "#" + name); } catch (e) {}
+      }
+      if (name === "badges") applyBadgeFilter();
+      else applySkillFilter();
+    }
+    each(tabs, function (t, i) {
+      t.addEventListener("click", function () {
+        activateTab(t.getAttribute("data-cred-tab"), true);
+        track("cred_tab", { tab: t.getAttribute("data-cred-tab") });
+      });
+      t.addEventListener("keydown", function (e) {
+        if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+        e.preventDefault();
+        var next = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
+        if (next) { next.focus(); next.click(); }
+      });
+    });
+
+    /* ---------- 徽章维度切换 ---------- */
+    var dimBtns = root.querySelectorAll("[data-cred-dim]");
+    var dimPanels = root.querySelectorAll("[data-dim-panel]");
+
+    function activateDim(name) {
+      each(dimBtns, function (b) {
+        var on = b.getAttribute("data-cred-dim") === name;
+        b.classList.toggle("is-active", on);
+        b.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      each(dimPanels, function (p) {
+        p.hidden = p.getAttribute("data-dim-panel") !== name;
+      });
+      applyBadgeFilter();
+    }
+    each(dimBtns, function (b, i) {
+      b.addEventListener("click", function () {
+        activateDim(b.getAttribute("data-cred-dim"));
+        track("cred_dim", { dim: b.getAttribute("data-cred-dim") });
+      });
+      b.addEventListener("keydown", function (e) {
+        if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+        e.preventDefault();
+        var next = dimBtns[(i + (e.key === "ArrowRight" ? 1 : dimBtns.length - 1)) % dimBtns.length];
+        if (next) { next.focus(); next.click(); }
+      });
+    });
+
+    /* ---------- 搜索过滤 ---------- */
+    var badgeInput = root.querySelector("[data-badge-search]");
+    var badgeClear = root.querySelector("[data-badge-search-clear]");
+    var skillInput = root.querySelector("[data-skill-search]");
+    var skillClear = root.querySelector("[data-skill-search-clear]");
+
+    function applyBadgeFilter() {
+      var q = badgeInput ? badgeInput.value : "";
+      var toks = tokens(q);
+      var panel = root.querySelector('[data-cred-panel="badges"] [data-dim-panel]:not([hidden])');
+      if (!panel) return;
+      var visible = 0;
+      each(panel.querySelectorAll(".cred-card"), function (card) {
+        var show = !toks.length || matches(toks, card.getAttribute("data-search"));
+        card.hidden = !show;
+        if (show) visible++;
+      });
+      each(panel.querySelectorAll("[data-cred-group]"), function (g) {
+        g.hidden = !g.querySelector(".cred-card:not([hidden])");
+      });
+      var empty = panel.querySelector("[data-badge-empty]");
+      if (empty) empty.hidden = visible !== 0;
+      if (badgeClear) badgeClear.hidden = !q;
+    }
+
+    function applySkillFilter() {
+      var q = skillInput ? skillInput.value : "";
+      var toks = tokens(q);
+      var panel = root.querySelector('[data-cred-panel="skills"]');
+      if (!panel) return;
+      var visible = 0;
+      each(panel.querySelectorAll(".cred-skill"), function (card) {
+        var show = !toks.length || matches(toks, card.getAttribute("data-search"));
+        card.hidden = !show;
+        if (show) visible++;
+      });
+      each(panel.querySelectorAll("[data-cred-group]"), function (g) {
+        g.hidden = !g.querySelector(".cred-skill:not([hidden])");
+      });
+      var top = panel.querySelector("[data-cred-top]");
+      if (top) top.hidden = toks.length > 0;
+      var empty = panel.querySelector("[data-skill-empty]");
+      if (empty) empty.hidden = visible !== 0;
+      if (skillClear) skillClear.hidden = !q;
+    }
+
+    if (badgeInput) badgeInput.addEventListener("input", applyBadgeFilter);
+    if (skillInput) skillInput.addEventListener("input", applySkillFilter);
+    if (badgeClear) badgeClear.addEventListener("click", function () {
+      if (badgeInput) { badgeInput.value = ""; badgeInput.focus(); }
+      applyBadgeFilter();
+    });
+    if (skillClear) skillClear.addEventListener("click", function () {
+      if (skillInput) { skillInput.value = ""; skillInput.focus(); }
+      applySkillFilter();
+    });
+
+    /* ---------- 详情弹窗 ---------- */
+    var modal = root.querySelector("[data-cred-modal]");
+    var modalBody = root.querySelector("[data-cred-modal-body]");
+    var modalClose = root.querySelector("[data-cred-modal-close]");
+
+    function openModal() {
+      if (!modal) return;
+      if (typeof modal.showModal === "function") {
+        if (!modal.open) modal.showModal();
+      } else {
+        modal.setAttribute("open", "");
+      }
+    }
+    function closeModal() {
+      if (!modal) return;
+      if (typeof modal.close === "function" && modal.open) modal.close();
+      else modal.removeAttribute("open");
+    }
+    if (modalClose) modalClose.addEventListener("click", closeModal);
+    if (modal) modal.addEventListener("click", function (e) {
+      if (e.target === modal) closeModal();
+    });
+
+    function levelPill(b) {
+      return make("span", "cred-pill cred-pill--" + (b.level_key || "none"), b.level_label || "未分级");
+    }
+
+    function renderBadge(b) {
+      if (!modalBody || !b) return;
+      modalBody.textContent = "";
+      var top = make("div", "cred-modal__top");
+      var img = document.createElement("img");
+      img.className = "cred-modal__img";
+      img.src = badgeImg(b);
+      img.alt = b.name + " 徽章";
+      img.width = 128;
+      img.height = 128;
+      var info = make("div", "cred-modal__info");
+      info.appendChild(make("p", "cred-modal__issuer", b.issuer_label || b.issuer || ""));
+      var title = make("h2", "cred-modal__title", b.name);
+      title.id = "cred-modal-title";
+      info.appendChild(title);
+      var meta = make("div", "cred-modal__meta");
+      meta.appendChild(levelPill(b));
+      meta.appendChild(make("span", "cred-meta-tag", b.date || ""));
+      if (b.type_label) meta.appendChild(make("span", "cred-meta-tag", b.type_label));
+      if (b.domain_name) meta.appendChild(make("span", "cred-meta-tag", b.domain_name));
+      info.appendChild(meta);
+      if (b.description) info.appendChild(make("p", "cred-modal__desc", b.description));
+      top.appendChild(img);
+      top.appendChild(info);
+      modalBody.appendChild(top);
+
+      if (b.skills && b.skills.length) {
+        var sec = make("div", "cred-modal__section");
+        sec.appendChild(make("p", "cred-modal__label", "关联技能 · " + b.skills.length));
+        var chips = make("div", "cred-chips");
+        b.skills.forEach(function (name) {
+          var btn = make("button", "cred-chip cred-chip--btn", name);
+          btn.type = "button";
+          btn.setAttribute("data-modal-skill", name);
+          chips.appendChild(btn);
+        });
+        sec.appendChild(chips);
+        modalBody.appendChild(sec);
+      }
+
+      var link = make("a", "cred-verify", "在 Credly 查看并验证");
+      link.href = b.url;
+      link.target = "_blank";
+      link.rel = "noopener";
+      var arrow = make("span", "", "↗");
+      arrow.setAttribute("aria-hidden", "true");
+      link.appendChild(arrow);
+      modalBody.appendChild(link);
+
+      if (modal) modal.setAttribute("aria-labelledby", "cred-modal-title");
+      modalBody.scrollTop = 0;
+    }
+
+    function renderSkill(name) {
+      var s = skillByName[name];
+      if (!modalBody || !s) return;
+      modalBody.textContent = "";
+      modalBody.appendChild(make("p", "cred-modal__issuer", "SKILL"));
+      var title = make("h2", "cred-modal__title", s.name);
+      title.id = "cred-modal-title";
+      modalBody.appendChild(title);
+      var dirs = (s.domains || []).map(function (k) {
+        return (DATA.domains && DATA.domains[k] && DATA.domains[k].name) || k;
+      });
+      var scDesc = "该技能出现在 " + s.count + " 枚徽章中";
+      if (dirs.length) scDesc += "，涉及方向：" + dirs.join("、");
+      scDesc += "。点击下方徽章可查看详情。";
+      modalBody.appendChild(make("p", "cred-modal__desc", scDesc));
+      var sec = make("div", "cred-modal__section");
+      sec.appendChild(make("p", "cred-modal__label", "关联徽章 · " + (s.badges ? s.badges.length : 0)));
+      var list = make("div", "cred-modal__related");
+      (s.badges || []).forEach(function (id) {
+        var b = badgeById[id];
+        if (!b) return;
+        var tile = make("button", "cred-related");
+        tile.type = "button";
+        tile.setAttribute("data-modal-badge", id);
+        var timg = document.createElement("img");
+        timg.className = "cred-related__img";
+        timg.src = badgeImg(b);
+        timg.alt = "";
+        timg.width = 38;
+        timg.height = 38;
+        timg.loading = "lazy";
+        var tinfo = make("span", "cred-related__info");
+        tinfo.appendChild(make("span", "cred-related__name", b.name));
+        tinfo.appendChild(make("span", "cred-related__meta", (b.issuer_label || "") + " · " + (b.date || "")));
+        tile.appendChild(timg);
+        tile.appendChild(tinfo);
+        list.appendChild(tile);
+      });
+      sec.appendChild(list);
+      modalBody.appendChild(sec);
+      modalBody.appendChild(make("p", "cred-modal__hint", "点击关联徽章可查看徽章详情。"));
+      if (modal) modal.setAttribute("aria-labelledby", "cred-modal-title");
+      modalBody.scrollTop = 0;
+    }
+
+    root.addEventListener("click", function (e) {
+      var t = e.target;
+      if (!t || !t.closest) return;
+      var card = t.closest("[data-badge]");
+      if (card) {
+        var b = badgeById[card.getAttribute("data-badge")];
+        if (b) {
+          renderBadge(b);
+          openModal();
+          track("cred_badge_open", { name: b.name });
+        }
+        return;
+      }
+      var sk = t.closest("[data-skill]");
+      if (sk) {
+        var sn = sk.getAttribute("data-skill");
+        if (skillByName[sn]) {
+          renderSkill(sn);
+          openModal();
+          track("cred_skill_open", { skill: sn });
+        }
+        return;
+      }
+      var mb = t.closest("[data-modal-badge]");
+      if (mb) {
+        renderBadge(badgeById[mb.getAttribute("data-modal-badge")]);
+        return;
+      }
+      var ms = t.closest("[data-modal-skill]");
+      if (ms) {
+        renderSkill(ms.getAttribute("data-modal-skill"));
+      }
+    });
+
+    /* 初始状态：#skills 直接打开技能页 */
+    activateTab(location.hash === "#skills" ? "skills" : "badges", false);
+  })();
 })();

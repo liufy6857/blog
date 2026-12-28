@@ -1,0 +1,139 @@
+{{- define "main" }}
+{{- $d := hugo.Data.credly }}
+{{- $badges := $d.badges }}
+{{- $skills := $d.skills }}
+{{- $stats := $d.stats }}
+{{- $dims := slice
+  (dict "key" "domain" "label" "技术方向")
+  (dict "key" "issuer" "label" "颁发机构")
+  (dict "key" "level" "label" "认证等级")
+  (dict "key" "year" "label" "获得年份")
+-}}
+<div class="container badges-page" data-badges-page data-img-base="{{ "images/badges/" | relURL }}">
+  <header class="cat-hero" style="--cf:#1d4ed8;--ct:#7c3aed">
+    <div class="cat-hero__glow"></div>
+    <p class="cat-hero__eyebrow">CREDENTIALS &amp; SKILLS</p>
+    <h1 class="cat-hero__title">{{ .Title }}</h1>
+    {{- with .Params.tagline }}<p class="cat-hero__desc">{{ . }}</p>{{ end }}
+    <div class="cat-hero__meta">
+      <span>{{ $stats.badges }} 枚徽章</span>
+      <span class="cat-hero__sep">·</span>
+      <span>{{ $stats.skills }} 项技能</span>
+      <span class="cat-hero__sep">·</span>
+      <span>{{ $stats.issuers }} 家颁发机构</span>
+      <span class="cat-hero__sep">·</span>
+      <span>{{ $stats.first_year }} — {{ $stats.latest_year }}</span>
+      <a class="cred-hero-link" href="{{ $d.source }}" target="_blank" rel="noopener">
+        Credly 主页
+        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <div class="stat-strip">
+    <div class="stat"><b class="stat__num">{{ $stats.badges }}</b><span class="stat__label">认证徽章</span></div>
+    <div class="stat"><b class="stat__num">{{ $stats.skills }}</b><span class="stat__label">技能标签</span></div>
+    <div class="stat"><b class="stat__num">{{ $stats.issuers }}</b><span class="stat__label">颁发机构</span></div>
+    <div class="stat"><b class="stat__num">{{ $stats.first_year }}</b><span class="stat__label">最早获得年份</span></div>
+  </div>
+
+  <div class="cred-tabs" role="tablist" aria-label="徽章与技能">
+    <button type="button" class="cred-tab is-active" role="tab" id="cred-tab-badges" aria-selected="true" aria-controls="cred-panel-badges" data-cred-tab="badges">
+      徽章 <span class="cred-tab__count">{{ $stats.badges }}</span>
+    </button>
+    <button type="button" class="cred-tab" role="tab" id="cred-tab-skills" aria-selected="false" aria-controls="cred-panel-skills" data-cred-tab="skills" tabindex="-1">
+      技能 <span class="cred-tab__count">{{ $stats.skills }}</span>
+    </button>
+  </div>
+
+  {{- /* ================= 徽章 ================= */}}
+  <div class="cred-panel" id="cred-panel-badges" role="tabpanel" aria-labelledby="cred-tab-badges" data-cred-panel="badges">
+    <div class="cred-toolbar">
+      <div class="cred-dims" role="tablist" aria-label="徽章划分维度">
+        {{- range $i, $dm := $dims }}
+        <button type="button" class="cred-dim{{ if eq $i 0 }} is-active{{ end }}" role="tab" aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}" data-cred-dim="{{ $dm.key }}">{{ $dm.label }}</button>
+        {{- end }}
+      </div>
+      <div class="cred-search">
+        <svg class="cred-search__icon" viewBox="0 0 24 24" width="15" height="15" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" class="cred-search__input" placeholder="搜索徽章、技能或机构…" aria-label="搜索徽章" autocomplete="off" data-badge-search>
+        <button type="button" class="cred-search__clear" aria-label="清空搜索" data-badge-search-clear hidden>×</button>
+      </div>
+    </div>
+
+    {{- range $i, $dm := $dims }}
+    {{- $view := index $d.dimensions $dm.key }}
+    <div class="cred-dim-view" data-dim-panel="{{ $dm.key }}" role="tabpanel" aria-label="{{ $dm.label }}"{{ if ne $i 0 }} hidden{{ end }}>
+      {{- range $view.groups }}
+      {{- $key := .key }}
+      {{- $field := $view.field }}
+      <section class="cred-group" data-cred-group>
+        <header class="cred-group__head">
+          <h2 class="cred-group__title">{{ .name }}<span class="cred-group__count">{{ .count }} 枚</span></h2>
+          {{- with .desc }}<p class="cred-group__desc">{{ . }}</p>{{ end }}
+        </header>
+        <div class="cred-grid">
+          {{- range where $badges $field $key }}
+          {{- partial "badge-card.html" . }}
+          {{- end }}
+        </div>
+      </section>
+      {{- end }}
+      <div class="cred-empty" data-badge-empty hidden>没有找到匹配的徽章，换个关键词试试。</div>
+    </div>
+    {{- end }}
+  </div>
+
+  {{- /* ================= 技能 ================= */}}
+  <div class="cred-panel" id="cred-panel-skills" role="tabpanel" aria-labelledby="cred-tab-skills" data-cred-panel="skills" hidden>
+    <div class="cred-toolbar cred-toolbar--skills">
+      <p class="cred-hint">共 <b>{{ $stats.skills }}</b> 项技能标签，累计被徽章引用 {{ $stats.skill_mentions }} 次；按出现频次排序，标签后的 ×N 表示出现于 N 枚徽章中，点击可查看关联徽章。</p>
+      <div class="cred-search">
+        <svg class="cred-search__icon" viewBox="0 0 24 24" width="15" height="15" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" class="cred-search__input" placeholder="搜索技能…" aria-label="搜索技能" autocomplete="off" data-skill-search>
+        <button type="button" class="cred-search__clear" aria-label="清空搜索" data-skill-search-clear hidden>×</button>
+      </div>
+    </div>
+
+    {{- if $skills }}
+    {{- $max := (index $skills 0).count }}
+    <section class="cred-topskills" data-cred-top>
+      <h2 class="cred-topskills__title">高频技能 <span>TOP 12</span></h2>
+      <div class="cred-topskills__grid">
+        {{- range $i, $s := first 12 $skills }}
+        <button type="button" class="cred-topskill" data-skill="{{ $s.name }}" aria-label="{{ $s.name }}，出现在 {{ $s.count }} 枚徽章中">
+          <span class="cred-topskill__rank">{{ add $i 1 }}</span>
+          <span class="cred-topskill__name">{{ $s.name }}</span>
+          <span class="cred-topskill__bar" aria-hidden="true"><i style="width: {{ printf "%.1f%%" (div (mul $s.count 100.0) $max) }}"></i></span>
+          <span class="cred-topskill__count">{{ $s.count }} 枚</span>
+        </button>
+        {{- end }}
+      </div>
+    </section>
+    {{- end }}
+
+    <section class="cred-group cred-skill-group" data-cred-group>
+      <header class="cred-group__head">
+        <h2 class="cred-group__title">全部技能<span class="cred-group__count">{{ len $skills }} 项</span></h2>
+        <p class="cred-group__desc">来自 Credly 徽章的官方技能标签，按被徽章引用的次数排序。</p>
+      </header>
+      <div class="cred-skill-cloud" data-skill-cloud>
+        {{- range $skills }}
+        <button type="button" class="cred-skill" data-skill="{{ .name }}" data-search="{{ lower .name }}" data-domains="{{ delimit .domains " " }}">
+          <span class="cred-skill__name">{{ .name }}</span>
+          <span class="cred-skill__count" title="出现在 {{ .count }} 枚徽章中">×{{ .count }}</span>
+        </button>
+        {{- end }}
+      </div>
+    </section>
+    <div class="cred-empty" data-skill-empty hidden>没有找到匹配的技能，换个关键词试试。</div>
+  </div>
+
+  <dialog class="cred-modal" data-cred-modal aria-modal="true">
+    <button type="button" class="cred-modal__close" data-cred-modal-close aria-label="关闭">×</button>
+    <div class="cred-modal__body" data-cred-modal-body></div>
+  </dialog>
+
+  <script type="application/json" id="credly-data">{{ dict "badges" $d.badges "skills" $d.skills "domains" $d.domains | jsonify | safeJS }}</script>
+</div>
+{{- end }}

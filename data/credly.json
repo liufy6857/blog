@@ -1,0 +1,4559 @@
+{
+  "updated": "2026-12-28",
+  "source": "https://www.credly.com/users/liufengyuan/badges/credly",
+  "stats": {
+    "badges": 44,
+    "skills": 246,
+    "skill_mentions": 540,
+    "issuers": 7,
+    "first_year": "2018",
+    "latest_year": "2025"
+  },
+  "domain_order": [
+    "dataprotection",
+    "virtualization",
+    "network",
+    "cloud",
+    "euc",
+    "cloudnative",
+    "hci",
+    "presales",
+    "doublevcp"
+  ],
+  "domains": {
+    "dataprotection": {
+      "name": "数据保护与存储",
+      "desc": "Veritas NetBackup、APTARE、Arctera Merge1 等备份、归档、灾备与数据保护方向。"
+    },
+    "virtualization": {
+      "name": "数据中心虚拟化",
+      "desc": "vSphere / ESXi / VCF 数据中心虚拟化与云基础架构方向。"
+    },
+    "network": {
+      "name": "网络虚拟化",
+      "desc": "NSX 与 VCF Networking 网络虚拟化、网络架构方向。"
+    },
+    "cloud": {
+      "name": "云管理与自动化",
+      "desc": "vRealize 与 VCF Automation 云管理、自动化与运维方向。"
+    },
+    "euc": {
+      "name": "终端与数字工作空间",
+      "desc": "Horizon 桌面与移动化、终端用户计算方向。"
+    },
+    "cloudnative": {
+      "name": "云原生与容器",
+      "desc": "Kubernetes 与云原生容器方向。"
+    },
+    "hci": {
+      "name": "超融合与云基础架构",
+      "desc": "Nutanix 超融合基础设施与多云方案方向。"
+    },
+    "presales": {
+      "name": "售前与商业能力",
+      "desc": "售前方案、解决方案销售、客户价值与商业能力方向。"
+    },
+    "doublevcp": {
+      "name": "Double VCP 综合认证",
+      "desc": "同时覆盖两个 VMware 技术方向的 Double VCP 组合认证。"
+    }
+  },
+  "issuer_order": [
+    "Broadcom · VMware",
+    "Veritas · Cohesity",
+    "Hitachi Vantara",
+    "Nutanix",
+    "Splunk",
+    "Arctera",
+    "Linux Foundation"
+  ],
+  "level_order": [
+    "foundational",
+    "intermediate",
+    "advanced",
+    "none"
+  ],
+  "levels": {
+    "foundational": {
+      "name": {
+        "name": "基础"
+      }
+    },
+    "intermediate": {
+      "name": {
+        "name": "进阶"
+      }
+    },
+    "advanced": {
+      "name": {
+        "name": "专家"
+      }
+    },
+    "none": {
+      "name": {
+        "name": "未分级"
+      }
+    }
+  },
+  "year_order": [
+    "2025",
+    "2024",
+    "2023",
+    "2021",
+    "2020",
+    "2019",
+    "2018"
+  ],
+  "dimensions": {
+    "domain": {
+      "label": "技术方向",
+      "field": "domain",
+      "groups": [
+        {
+          "key": "dataprotection",
+          "name": "数据保护与存储",
+          "count": 13,
+          "desc": "Veritas NetBackup、APTARE、Arctera Merge1 等备份、归档、灾备与数据保护方向。"
+        },
+        {
+          "key": "virtualization",
+          "name": "数据中心虚拟化",
+          "count": 4,
+          "desc": "vSphere / ESXi / VCF 数据中心虚拟化与云基础架构方向。"
+        },
+        {
+          "key": "network",
+          "name": "网络虚拟化",
+          "count": 7,
+          "desc": "NSX 与 VCF Networking 网络虚拟化、网络架构方向。"
+        },
+        {
+          "key": "cloud",
+          "name": "云管理与自动化",
+          "count": 5,
+          "desc": "vRealize 与 VCF Automation 云管理、自动化与运维方向。"
+        },
+        {
+          "key": "euc",
+          "name": "终端与数字工作空间",
+          "count": 1,
+          "desc": "Horizon 桌面与移动化、终端用户计算方向。"
+        },
+        {
+          "key": "cloudnative",
+          "name": "云原生与容器",
+          "count": 1,
+          "desc": "Kubernetes 与云原生容器方向。"
+        },
+        {
+          "key": "hci",
+          "name": "超融合与云基础架构",
+          "count": 3,
+          "desc": "Nutanix 超融合基础设施与多云方案方向。"
+        },
+        {
+          "key": "presales",
+          "name": "售前与商业能力",
+          "count": 4,
+          "desc": "售前方案、解决方案销售、客户价值与商业能力方向。"
+        },
+        {
+          "key": "doublevcp",
+          "name": "Double VCP 综合认证",
+          "count": 6,
+          "desc": "同时覆盖两个 VMware 技术方向的 Double VCP 组合认证。"
+        }
+      ]
+    },
+    "issuer": {
+      "label": "颁发机构",
+      "field": "issuer_label",
+      "groups": [
+        {
+          "key": "Broadcom · VMware",
+          "name": "Broadcom · VMware",
+          "count": 24
+        },
+        {
+          "key": "Veritas · Cohesity",
+          "name": "Veritas · Cohesity",
+          "count": 10
+        },
+        {
+          "key": "Hitachi Vantara",
+          "name": "Hitachi Vantara",
+          "count": 2
+        },
+        {
+          "key": "Nutanix",
+          "name": "Nutanix",
+          "count": 3
+        },
+        {
+          "key": "Splunk",
+          "name": "Splunk",
+          "count": 2
+        },
+        {
+          "key": "Arctera",
+          "name": "Arctera",
+          "count": 2
+        },
+        {
+          "key": "Linux Foundation",
+          "name": "Linux Foundation",
+          "count": 1
+        }
+      ]
+    },
+    "level": {
+      "label": "认证等级",
+      "field": "level_key",
+      "groups": [
+        {
+          "key": "foundational",
+          "name": "基础",
+          "count": 21
+        },
+        {
+          "key": "intermediate",
+          "name": "进阶",
+          "count": 7
+        },
+        {
+          "key": "advanced",
+          "name": "专家",
+          "count": 2
+        },
+        {
+          "key": "none",
+          "name": "未分级",
+          "count": 14
+        }
+      ]
+    },
+    "year": {
+      "label": "获得年份",
+      "field": "year",
+      "groups": [
+        {
+          "key": "2025",
+          "name": "2025 年",
+          "count": 2
+        },
+        {
+          "key": "2024",
+          "name": "2024 年",
+          "count": 25
+        },
+        {
+          "key": "2023",
+          "name": "2023 年",
+          "count": 1
+        },
+        {
+          "key": "2021",
+          "name": "2021 年",
+          "count": 5
+        },
+        {
+          "key": "2020",
+          "name": "2020 年",
+          "count": 3
+        },
+        {
+          "key": "2019",
+          "name": "2019 年",
+          "count": 5
+        },
+        {
+          "key": "2018",
+          "name": "2018 年",
+          "count": 3
+        }
+      ]
+    }
+  },
+  "badges": [
+    {
+      "id": "6bbefa45-af78-4294-9d0e-5c508c45295b",
+      "name": "VSE+ Veritas NetBackup Flex Scale 3.1",
+      "issuer": "Veritas now part of Cohesity",
+      "issuer_label": "Veritas · Cohesity",
+      "date": "2025-01-01",
+      "year": "2025",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Certification",
+      "type_label": "认证",
+      "domain": "dataprotection",
+      "domain_name": "数据保护与存储",
+      "image": "images/badges/vse-veritas-netbackup-flex-scale-3-1-6bbefa.webp",
+      "url": "https://www.credly.com/badges/6bbefa45-af78-4294-9d0e-5c508c45295b",
+      "description": "NetBackup Flex Scale extends NetBackup with an automated, containerized scale-out architecture. Application owners can easily manage data protection for their workloads with an intuitive interface based on a comprehensive set of APIs and (SDKs). For completing the VSE+ Veritas NetBackup Flex Scale 3.1 course, this badge earner has the pre-sales technical knowledge to advise on how to keep customer data secure with intuitive, simplicity, automation, and easy upgrades.",
+      "skills": [
+        "Administration",
+        "Backup And Recovery",
+        "Backup Architecture",
+        "Configuration",
+        "Data Deduplication",
+        "Data Protection Solutions",
+        "Disaster Recovery",
+        "Installation",
+        "NetBackup",
+        "Node Management",
+        "Ransomware Security",
+        "Resiliency",
+        "Storage",
+        "Storage Lifecycle Policies",
+        "Virtualization"
+      ],
+      "skills_count": 15
+    },
+    {
+      "id": "ec099859-a336-4c3e-b3b6-db0295f7cc8f",
+      "name": "VSE+ Veritas NetBackup 10.3",
+      "issuer": "Veritas now part of Cohesity",
+      "issuer_label": "Veritas · Cohesity",
+      "date": "2025-01-01",
+      "year": "2025",
+      "level": "Intermediate",
+      "level_key": "intermediate",
+      "level_label": "进阶",
+      "type": "Validation",
+      "type_label": "验证",
+      "domain": "dataprotection",
+      "domain_name": "数据保护与存储",
+      "image": "images/badges/vse-veritas-netbackup-10-3-ec0998.webp",
+      "url": "https://www.credly.com/badges/ec099859-a336-4c3e-b3b6-db0295f7cc8f",
+      "description": "Veritas NetBackup eliminates the cost and complexity of point products while keeping your data secure, compliant, and available. Offering rapid recovery of business-critical data, NetBackup scales to any size workload and delivers breakthrough capabilities for virtualized and cloud-based deployments. As a result of the VSE+ Veritas NetBackup 10.3 course, this badge earner can advise how to keep customers' data secure regardless of where it resides - cloud, hybrid, virtual, or multi-cloud.",
+      "skills": [
+        "Backup And Recovery",
+        "Backup Architecture",
+        "Cloud And Virtualization",
+        "Cloud-based Data Protection",
+        "Data Deduplication",
+        "Data Protection Solutions",
+        "NetBackup MSDP Cloud",
+        "Storage",
+        "Storage Lifecycle Policies",
+        "Virtualization"
+      ],
+      "skills_count": 10
+    },
+    {
+      "id": "9777bc23-e1d9-4f1e-901f-b29bef549e82",
+      "name": "VSE+ Veritas NetBackup Flex Appliance 3.0",
+      "issuer": "Veritas now part of Cohesity",
+      "issuer_label": "Veritas · Cohesity",
+      "date": "2024-12-30",
+      "year": "2024",
+      "level": "Intermediate",
+      "level_key": "intermediate",
+      "level_label": "进阶",
+      "type": "Validation",
+      "type_label": "验证",
+      "domain": "dataprotection",
+      "domain_name": "数据保护与存储",
+      "image": "images/badges/vse-veritas-netbackup-flex-appliance-3-0-9777bc.webp",
+      "url": "https://www.credly.com/badges/9777bc23-e1d9-4f1e-901f-b29bef549e82",
+      "description": "This badge showcases your expertise in managing Veritas NetBackup Flex 3.0, a solution for data protection that simplifies backup and recovery for physical, virtual, and cloud environments. You possess knowledge in configuring backup policies, managing backup tasks, and troubleshooting issues. You are valuable to any organization seeking to protect their critical data assets.",
+      "skills": [
+        "Appliance",
+        "Application Instances",
+        "Backup And Recovery",
+        "Configure",
+        "Containers",
+        "Deploy",
+        "Factory Reset",
+        "Install",
+        "NetBackup Container",
+        "Reconfigure",
+        "Rollback",
+        "Upgrade",
+        "Users"
+      ],
+      "skills_count": 13
+    },
+    {
+      "id": "4afb16c8-45aa-49e9-990b-98ac7545cdea",
+      "name": "VSE+ Veritas NetBackup Appliances 5.0",
+      "issuer": "Veritas now part of Cohesity",
+      "issuer_label": "Veritas · Cohesity",
+      "date": "2024-12-30",
+      "year": "2024",
+      "level": "Intermediate",
+      "level_key": "intermediate",
+      "level_label": "进阶",
+      "type": "Validation",
+      "type_label": "验证",
+      "domain": "dataprotection",
+      "domain_name": "数据保护与存储",
+      "image": "images/badges/vse-veritas-netbackup-appliances-5-0-4afb16.webp",
+      "url": "https://www.credly.com/badges/4afb16c8-45aa-49e9-990b-98ac7545cdea",
+      "description": "Veritas NetBackup Appliances bring together the power of NetBackup software with state-of-the-art servers and storage technology to enable fast deployment of enterprise-class data protection that is proven ransomware-resilient. As a result of successfully completing the VSE+ Veritas NetBackup Appliance 5.0 course, this badge earner can advise how to eliminate the time and effort of installing, configuring, and maintaining your backup and disaster recovery.",
+      "skills": [
+        "Appliances",
+        "Backup And Recovery",
+        "Backup Architecture",
+        "CloudCatalyst",
+        "Clustering",
+        "Monitor",
+        "NetBackup Appliance",
+        "Operations",
+        "Reconfiguring",
+        "Troubleshooting",
+        "Updating",
+        "Virtual Appliances"
+      ],
+      "skills_count": 12
+    },
+    {
+      "id": "60af17eb-68c7-4c6e-b17a-c8abba2d3dde",
+      "name": "VSE+ APTARE IT Analytics",
+      "issuer": "Veritas now part of Cohesity",
+      "issuer_label": "Veritas · Cohesity",
+      "date": "2024-12-30",
+      "year": "2024",
+      "level": "Intermediate",
+      "level_key": "intermediate",
+      "level_label": "进阶",
+      "type": "Validation",
+      "type_label": "验证",
+      "domain": "dataprotection",
+      "domain_name": "数据保护与存储",
+      "image": "images/badges/vse-aptare-it-analytics-60af17.webp",
+      "url": "https://www.credly.com/badges/60af17eb-68c7-4c6e-b17a-c8abba2d3dde",
+      "description": "APTARE IT Analytics offers unified insights for all major storage, backup and virtual infrastructures through a single view, both on-premises and multi-cloud. Providing ability to identify underutilized IT resources for possible repurposing to achieve cost savings. As a result of completing the VSE+ APTARE IT Analytics course, this badge earner has the pre-sales tech skills to advise how to optimize storage and costs, mitigate SLA risk and gain visibility into backup performance/integrity.",
+      "skills": [
+        "Analytics",
+        "Backup Data Collection",
+        "Cloud Applications",
+        "Cloud-Based Solutions",
+        "Configure",
+        "Data Collection",
+        "Dynamic Template Designer SQL Template Designer",
+        "Install",
+        "Manage",
+        "Management and Operations",
+        "Monitor",
+        "Reports",
+        "Schedule And Organize",
+        "Troubleshooting",
+        "Virtualization"
+      ],
+      "skills_count": 15
+    },
+    {
+      "id": "357174bc-a3f6-45b8-ae9a-8e71f1e6aad6",
+      "name": "VSE Veritas NetBackup Flex Scale 2.x",
+      "issuer": "Veritas now part of Cohesity",
+      "issuer_label": "Veritas · Cohesity",
+      "date": "2024-12-30",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Learning",
+      "type_label": "学习",
+      "domain": "dataprotection",
+      "domain_name": "数据保护与存储",
+      "image": "images/badges/vse-veritas-netbackup-flex-scale-2-x-357174.webp",
+      "url": "https://www.credly.com/badges/357174bc-a3f6-45b8-ae9a-8e71f1e6aad6",
+      "description": "NetBackup Flex Scale extends NetBackup with an automated, containerized, scale-out architecture designed to meet the needs of the modern data center. As a result of completion of the VSE Veritas NetBackup Flex Scale 2.x course, this badge earner has the product knowledge to advise on how to keep customer data secure with intuitive simplicity, automation, and easy upgrades.",
+      "skills": [
+        "Backup And Recovery",
+        "Backup Architecture",
+        "Data Deduplication",
+        "Data Protection Solutions",
+        "Disaster Recovery",
+        "NetBackup",
+        "Ransomware Security",
+        "Resiliency",
+        "Storage",
+        "Storage Lifecycle Policies",
+        "Virtualization"
+      ],
+      "skills_count": 11
+    },
+    {
+      "id": "e48b04dd-9217-478f-bb38-47ade65eaf66",
+      "name": "VSE Veritas NetBackup Flex Appliance 3.0",
+      "issuer": "Veritas now part of Cohesity",
+      "issuer_label": "Veritas · Cohesity",
+      "date": "2024-12-30",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Validation",
+      "type_label": "验证",
+      "domain": "dataprotection",
+      "domain_name": "数据保护与存储",
+      "image": "images/badges/vse-veritas-netbackup-flex-appliance-3-0-1-e48b04.webp",
+      "url": "https://www.credly.com/badges/e48b04dd-9217-478f-bb38-47ade65eaf66",
+      "description": "NetBackup Flex provides a secure, simple, and cost-effective solution to achieve operational efficiency, defend, and recover from cyber-attacks. As a result of completing the VSE Veritas NetBackup Flex Scale 3.0 course, this badge earner has the product knowledge to advise on how to keep customer data secure with multilayered security, monitoring and insights, and manageability.",
+      "skills": [
+        "Appliance",
+        "Application Instances",
+        "Backup And Recovery",
+        "Containers",
+        "NetBackup Containers"
+      ],
+      "skills_count": 5
+    },
+    {
+      "id": "ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+      "name": "VSE Veritas NetBackup Appliances 5.0",
+      "issuer": "Veritas now part of Cohesity",
+      "issuer_label": "Veritas · Cohesity",
+      "date": "2024-12-30",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Validation",
+      "type_label": "验证",
+      "domain": "dataprotection",
+      "domain_name": "数据保护与存储",
+      "image": "images/badges/vse-veritas-netbackup-appliances-5-0-ca2ed3.webp",
+      "url": "https://www.credly.com/badges/ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+      "description": "Veritas NetBackup Appliances bring together the power of NetBackup software with state-of-the-art servers and storage technology to enable fast deployment of enterprise-class data protection that is proven ransomware-resilient. As a result of successfully completing the VSE Veritas NetBackup Appliance 5.0 course, this badge earner can advise how to eliminate the time and effort of installing, configuring, and maintaining your backup and disaster recovery.",
+      "skills": [
+        "Appliances",
+        "Backup And Recovery",
+        "Backup Architecture",
+        "CloudCatalyst",
+        "Clustering",
+        "Monitor",
+        "NetBackup Appliance",
+        "Operations",
+        "Reconfiguring",
+        "Troubleshooting",
+        "Updating",
+        "Virtual Appliances"
+      ],
+      "skills_count": 12
+    },
+    {
+      "id": "e3909865-fc18-4a1d-9812-8c502899c04b",
+      "name": "VSE Veritas NetBackup 10.0",
+      "issuer": "Veritas now part of Cohesity",
+      "issuer_label": "Veritas · Cohesity",
+      "date": "2024-12-30",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Learning",
+      "type_label": "学习",
+      "domain": "dataprotection",
+      "domain_name": "数据保护与存储",
+      "image": "images/badges/vse-veritas-netbackup-10-0-e39098.webp",
+      "url": "https://www.credly.com/badges/e3909865-fc18-4a1d-9812-8c502899c04b",
+      "description": "Veritas NetBackup eliminates the cost and complexity of point products while keeping your data secure, compliant, and available. Offering rapid recovery of business-critical data, NetBackup scales to any size workload and delivers breakthrough capabilities for virtualized and cloud-based deployments. As a result of the VSE Veritas NetBackup 10.0 course, this badge earner can advise how to keep customers data secure regardless of where it resides - Cloud, hybrid, virtual, or multi-cloud.",
+      "skills": [
+        "Backup And Recovery",
+        "Backup Architecture",
+        "Cloud And Virtualization",
+        "Cloud-based Data Protection",
+        "Data Deduplication",
+        "Data Protection Solutions",
+        "NetBackup MSDP Cloud",
+        "Storage",
+        "Storage Lifecycle Policies",
+        "Virtualization"
+      ],
+      "skills_count": 10
+    },
+    {
+      "id": "301a4b90-29e5-4343-9c82-816201f8ed86",
+      "name": "VSE APTARE IT Analytics",
+      "issuer": "Veritas now part of Cohesity",
+      "issuer_label": "Veritas · Cohesity",
+      "date": "2024-12-30",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Learning",
+      "type_label": "学习",
+      "domain": "dataprotection",
+      "domain_name": "数据保护与存储",
+      "image": "images/badges/vse-aptare-it-analytics-301a4b.webp",
+      "url": "https://www.credly.com/badges/301a4b90-29e5-4343-9c82-816201f8ed86",
+      "description": "APTARE IT Analytics offers unified insights for all major storage, backup and virtual infrastructures through a single view, both on-premises and multi-cloud. Providing ability to identify underutilized IT resources for possible repurposing to achieve cost savings. As a result of completing the VSE APTARE IT Analytics course, this badge earner has the product knowledge to advise how to optimize storage and costs, mitigate SLA risk and gain visibility into backup performance/integrity.",
+      "skills": [
+        "Analytics And Reports",
+        "Backup Data Collection",
+        "Cloud Applications",
+        "Cloud-Based Solutions",
+        "Data Collection",
+        "Dynamic Template Designer",
+        "Management and Operations",
+        "SQL Template Designer",
+        "Schedule And Organize",
+        "Troubleshooting",
+        "Virtualization"
+      ],
+      "skills_count": 11
+    },
+    {
+      "id": "47fcd83a-ef22-46d6-8d8a-648204fd540a",
+      "name": "Splunk Accredited Technical Selling Foundations (Partner)",
+      "issuer": "Splunk",
+      "issuer_label": "Splunk",
+      "date": "2024-11-25",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Certification",
+      "type_label": "认证",
+      "domain": "presales",
+      "domain_name": "售前与商业能力",
+      "image": "images/badges/splunk-accredited-technical-selling-foundations-par-47fcd8.webp",
+      "url": "https://www.credly.com/badges/47fcd83a-ef22-46d6-8d8a-648204fd540a",
+      "description": "This light-weight Accreditation provides you with the basic information you need to build a strong foundation of knowledge in order to successfully sell Splunk.",
+      "skills": [
+        "Demos",
+        "Splunk Offerings",
+        "Tools",
+        "Workload pricing"
+      ],
+      "skills_count": 4
+    },
+    {
+      "id": "a66fd545-c97b-46c4-8868-aceed712a7df",
+      "name": "Splunk Accredited Sales Rep I",
+      "issuer": "Splunk",
+      "issuer_label": "Splunk",
+      "date": "2024-11-22",
+      "year": "2024",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "presales",
+      "domain_name": "售前与商业能力",
+      "image": "images/badges/splunk-accredited-sales-rep-i-a66fd5.webp",
+      "url": "https://www.credly.com/badges/a66fd545-c97b-46c4-8868-aceed712a7df",
+      "description": "A Splunk Accredited Sales Rep I communicates the business value of Splunk with new and current accounts. This accreditation determines that an individual can describe the challenges and value of machine data, highlight the Splunk offerings and differentiators, articulate Splunk platform messaging and success stories, and handle common objections.",
+      "skills": [
+        "Machine Data",
+        "Splunk Differentiators",
+        "Splunk Offerings",
+        "Splunk Sales"
+      ],
+      "skills_count": 4
+    },
+    {
+      "id": "2cafc5ab-712d-410c-88ff-58303fd8704f",
+      "name": "ASE+ Arctera Merge1",
+      "issuer": "Arctera",
+      "issuer_label": "Arctera",
+      "date": "2024-08-01",
+      "year": "2024",
+      "level": "Intermediate",
+      "level_key": "intermediate",
+      "level_label": "进阶",
+      "type": "Validation",
+      "type_label": "验证",
+      "domain": "dataprotection",
+      "domain_name": "数据保护与存储",
+      "image": "images/badges/ase-arctera-merge1-2cafc5.webp",
+      "url": "https://www.credly.com/badges/2cafc5ab-712d-410c-88ff-58303fd8704f",
+      "description": "Merge1 is a powerfully simple tool that helps archive all of your communications and content to your existing infrastructure for compliance and eDiscovery. As a result of successfully completing the ASE+ Arctera Merge1 course, this badge earner has the pre-sales technical knowledge to advise you on using Merge1 to avoid burdensome migration of your existing data to a 3rd party store, the hassle of running two archives in parallel and spending money on expensive, recurring monthly fees.",
+      "skills": [
+        "Archive",
+        "Dynamic Multi-Pathing",
+        "FastResync",
+        "Load Balancing",
+        "Monitor",
+        "Offline and Off-host Processing",
+        "SmartIO",
+        "Storage",
+        "Virtual Objects",
+        "Volume Manager"
+      ],
+      "skills_count": 10
+    },
+    {
+      "id": "1cd41f50-1789-4ea1-9f05-d797b2087948",
+      "name": "ASE Arctera Merge1",
+      "issuer": "Arctera",
+      "issuer_label": "Arctera",
+      "date": "2024-08-01",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Learning",
+      "type_label": "学习",
+      "domain": "dataprotection",
+      "domain_name": "数据保护与存储",
+      "image": "images/badges/ase-arctera-merge1-1-1cd41f.webp",
+      "url": "https://www.credly.com/badges/1cd41f50-1789-4ea1-9f05-d797b2087948",
+      "description": "Merge1 is a powerfully simple tool that helps archive all of your communications and content to your existing infrastructure for compliance and eDiscovery. As a result of successfully completing the ASE Arctera Merge1 course, this badge earner has the product knowledge to advise you on using Arctera Merge1 to avoid burdensome migration of your existing data to a 3rd party store, the hassle of running two archives in parallel and spending money on expensive, recurring monthly fees.",
+      "skills": [
+        "Archive",
+        "Communications",
+        "Compliance",
+        "Ediscovery",
+        "Infrastructure",
+        "Retention"
+      ],
+      "skills_count": 6
+    },
+    {
+      "id": "4c47dd4e-3d13-452a-8d33-21ab78b22095",
+      "name": "Hitachi Qualified Professional - Solution Selling",
+      "issuer": "Hitachi Vantara",
+      "issuer_label": "Hitachi Vantara",
+      "date": "2024-06-05",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Validation",
+      "type_label": "验证",
+      "domain": "presales",
+      "domain_name": "售前与商业能力",
+      "image": "images/badges/hitachi-qualified-professional-solution-selling-4c47dd.webp",
+      "url": "https://www.credly.com/badges/4c47dd4e-3d13-452a-8d33-21ab78b22095",
+      "description": "Earners of this designation have the knowledge and skills to sell the Hitachi Vantara portfolio of products, technologies, and solutions. They can articulate the Hitachi Vantara vision and execute on its strategy to successfully identify, qualify and position Hitachi Vantara solutions that meet customers’ requirements, address their data challenges and deliver on their expectations.",
+      "skills": [
+        "AI-Driven Solutions",
+        "AIOps",
+        "Backup And Recovery",
+        "Backup solutions",
+        "Backup to Cloud",
+        "Cloud",
+        "Converged Solutions",
+        "Data Analytics",
+        "Data Compliance",
+        "Data Management Solutions",
+        "Data Protection Solutions",
+        "Data Resiliency",
+        "Hitachi Ops Center",
+        "Hitachi Vantara",
+        "Hitachi Vantara Portfolio",
+        "Hitachi Vantara Sales Plays",
+        "Hitachi Vantara Solutions",
+        "Hybrid Cloud",
+        "HyperOps",
+        "Infrastructure Solutions",
+        "Object Storage",
+        "Object Storage Solutions",
+        "Public Cloud",
+        "Ransomware",
+        "Ransomware Solutions",
+        "Solution Selling",
+        "Solution positioning",
+        "Storage Management",
+        "Storage Virtualization",
+        "Value Proposition"
+      ],
+      "skills_count": 30
+    },
+    {
+      "id": "feb81f08-1372-4bee-9d53-c581eecabb3f",
+      "name": "Hitachi Qualified Professional - Presales Data Infrastructure",
+      "issuer": "Hitachi Vantara",
+      "issuer_label": "Hitachi Vantara",
+      "date": "2024-06-05",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Validation",
+      "type_label": "验证",
+      "domain": "presales",
+      "domain_name": "售前与商业能力",
+      "image": "images/badges/hitachi-qualified-professional-presales-data-infras-feb81f.webp",
+      "url": "https://www.credly.com/badges/feb81f08-1372-4bee-9d53-c581eecabb3f",
+      "description": "Earners of this designation have the knowledge and skills to support the sales of Hitachi Vantara data infrastructure solutions. They have a technical understanding of the Hitachi Vantara portfolio of data storage, data protection, data intelligence, integrated systems and service offerings, and can propose and recommend solutions that meet customer requirements.",
+      "skills": [
+        "Business Continuity",
+        "Data Management",
+        "Data Protection",
+        "EverFlex",
+        "Hitachi Content Platform",
+        "Hitachi Content Platform For Cloud Scale",
+        "Hitachi Converged Solutions",
+        "Hitachi Global-Active Device",
+        "Hitachi Ops Center",
+        "Hitachi Ops Center Protector",
+        "Hitachi Storage",
+        "Hitachi Unified Compute Platform",
+        "Hitachi VSP 5000",
+        "Hitachi VSP E-series",
+        "Hitachi VSP One Block",
+        "Hitachi VSP One File",
+        "Hitachi VSP One Object",
+        "Hitachi VSP One SDS Block",
+        "Hitachi Vantara",
+        "Hitachi Vantara Portfolio",
+        "Hitachi Vantara Service Offerings",
+        "Hitachi Vantara Solutions",
+        "Storage As A Service",
+        "Storage Virtualization",
+        "Value Proposition"
+      ],
+      "skills_count": 25
+    },
+    {
+      "id": "755abbfc-7927-437b-8431-15c9514bf392",
+      "name": "Broadcom Partner Certification - Proven Professional - VMware Cloud Foundation - Pre-Sales",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2024-05-02",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Learning",
+      "type_label": "学习",
+      "domain": "virtualization",
+      "domain_name": "数据中心虚拟化",
+      "image": "images/badges/broadcom-partner-certification-proven-professional-109-755abb.webp",
+      "url": "https://www.credly.com/badges/755abbfc-7927-437b-8431-15c9514bf392",
+      "description": "Earners of this Broadcom Partner certification have validated their capability to demonstrate the features and functions of the indicated Broadcom product to a Customer. This certification is earned through the successful completion of an online assessment (80% or higher), or through a capability validation by a Broadcom Subject Matter Expert.",
+      "skills": [
+        "Demonstration Skills",
+        "Product Knowledge",
+        "Technical Understanding"
+      ],
+      "skills_count": 3
+    },
+    {
+      "id": "24758cca-ad60-491a-b4d1-0a81350424f2",
+      "name": "Broadcom Partner Certification - Proven Professional - VCF Storage - Pre-Sales",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2024-05-02",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Learning",
+      "type_label": "学习",
+      "domain": "dataprotection",
+      "domain_name": "数据保护与存储",
+      "image": "images/badges/broadcom-partner-certification-proven-professional-113-24758c.webp",
+      "url": "https://www.credly.com/badges/24758cca-ad60-491a-b4d1-0a81350424f2",
+      "description": "Earners of this Broadcom Partner certification have validated their capability to demonstrate the features and functions of the indicated Broadcom product to a Customer. This certification is earned through the successful completion of an online assessment (80% or higher), or through a capability validation by a Broadcom Subject Matter Expert.",
+      "skills": [
+        "Demonstration Skills",
+        "Product Knowledge",
+        "Technical Understanding"
+      ],
+      "skills_count": 3
+    },
+    {
+      "id": "b0ac662e-7404-4772-bf43-4790055a8a92",
+      "name": "Broadcom Partner Certification - Proven Professional - VCF Networking - Support",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2024-03-01",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Learning",
+      "type_label": "学习",
+      "domain": "network",
+      "domain_name": "网络虚拟化",
+      "image": "images/badges/broadcom-partner-certification-proven-professional-140-b0ac66.webp",
+      "url": "https://www.credly.com/badges/b0ac662e-7404-4772-bf43-4790055a8a92",
+      "description": "Earners of this Broadcom Partner certification have validated their understanding of foundational technical areas of study, including basic installation, configuration, and product support concepts, for the Broadcom product indicated. This certification is earned through the successful completion of a third-party proctored exam (70% or higher).",
+      "skills": [
+        "Capability",
+        "Technical Understanding",
+        "Theoretical Knowledge"
+      ],
+      "skills_count": 3
+    },
+    {
+      "id": "0df120e3-b088-4f20-82ff-77bbe93f2e8b",
+      "name": "Broadcom Partner Certification - Proven Professional - VCF Networking - Implementation",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2024-03-01",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Learning",
+      "type_label": "学习",
+      "domain": "network",
+      "domain_name": "网络虚拟化",
+      "image": "images/badges/broadcom-partner-certification-proven-professional-126-0df120.webp",
+      "url": "https://www.credly.com/badges/0df120e3-b088-4f20-82ff-77bbe93f2e8b",
+      "description": "Earners of this Broadcom Partner certification have validated their understanding of foundational technical areas of study, including basic installation and configuration concepts, for the Broadcom product indicated. This certification is earned through the successful completion of a third-party proctored exam (70% or higher).",
+      "skills": [
+        "Capability",
+        "Technical Understanding",
+        "Theoretical Knowledge"
+      ],
+      "skills_count": 3
+    },
+    {
+      "id": "8b4afd9b-fe6c-4cf1-8bcf-4fe57ca35ec2",
+      "name": "Broadcom Partner Certification - Proven Professional - VCF Networking - Architecture",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2024-03-01",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Learning",
+      "type_label": "学习",
+      "domain": "network",
+      "domain_name": "网络虚拟化",
+      "image": "images/badges/broadcom-partner-certification-proven-professional-150-8b4afd.webp",
+      "url": "https://www.credly.com/badges/8b4afd9b-fe6c-4cf1-8bcf-4fe57ca35ec2",
+      "description": "Earners of this Broadcom Partner certification have validated their understanding of foundational technical areas of study, including basic solution design concepts, for the Broadcom product indicated. This certification is earned through the successful completion of a third-party proctored exam (70% or higher).",
+      "skills": [
+        "Capability",
+        "Technical Understanding",
+        "Theoretical Knowledge"
+      ],
+      "skills_count": 3
+    },
+    {
+      "id": "b0359b15-cf85-47b0-ac42-49c1554d79a7",
+      "name": "Broadcom Partner Certification - Proven Professional - VCF Automation - Support",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2024-03-01",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Learning",
+      "type_label": "学习",
+      "domain": "cloud",
+      "domain_name": "云管理与自动化",
+      "image": "images/badges/broadcom-partner-certification-proven-professional-139-b0359b.webp",
+      "url": "https://www.credly.com/badges/b0359b15-cf85-47b0-ac42-49c1554d79a7",
+      "description": "Earners of this Broadcom Partner certification have validated their understanding of foundational technical areas of study, including basic installation, configuration, and product support concepts, for the Broadcom product indicated. This certification is earned through the successful completion of a third-party proctored exam (70% or higher).",
+      "skills": [
+        "Capability",
+        "Technical Understanding",
+        "Theoretical Knowledge"
+      ],
+      "skills_count": 3
+    },
+    {
+      "id": "94558504-e6f9-4ac7-bdf5-7f8f6aea215b",
+      "name": "Broadcom Partner Certification - Proven Professional - VCF Automation - Implementation",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2024-03-01",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Learning",
+      "type_label": "学习",
+      "domain": "cloud",
+      "domain_name": "云管理与自动化",
+      "image": "images/badges/broadcom-partner-certification-proven-professional-125-945585.webp",
+      "url": "https://www.credly.com/badges/94558504-e6f9-4ac7-bdf5-7f8f6aea215b",
+      "description": "Earners of this Broadcom Partner certification have validated their understanding of foundational technical areas of study, including basic installation and configuration concepts, for the Broadcom product indicated. This certification is earned through the successful completion of a third-party proctored exam (70% or higher).",
+      "skills": [
+        "Capability",
+        "Technical Understanding",
+        "Theoretical Knowledge"
+      ],
+      "skills_count": 3
+    },
+    {
+      "id": "28e16059-cb1d-404c-a4c2-283555bef531",
+      "name": "Broadcom Partner Certification - Proven Professional - VCF Automation - Architecture",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2024-03-01",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Learning",
+      "type_label": "学习",
+      "domain": "cloud",
+      "domain_name": "云管理与自动化",
+      "image": "images/badges/broadcom-partner-certification-proven-professional-149-28e160.webp",
+      "url": "https://www.credly.com/badges/28e16059-cb1d-404c-a4c2-283555bef531",
+      "description": "Earners of this Broadcom Partner certification have validated their understanding of foundational technical areas of study, including basic solution design concepts, for the Broadcom product indicated. This certification is earned through the successful completion of a third-party proctored exam (70% or higher).",
+      "skills": [
+        "Capability",
+        "Technical Understanding",
+        "Theoretical Knowledge"
+      ],
+      "skills_count": 3
+    },
+    {
+      "id": "ab3900eb-b597-42f0-931d-c0ef3fb5751d",
+      "name": "Broadcom Partner Certification - Certified Expert - VCF Networking - Pre-Sales",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2024-03-01",
+      "year": "2024",
+      "level": "Advanced",
+      "level_key": "advanced",
+      "level_label": "专家",
+      "type": "Experience",
+      "type_label": "实践",
+      "domain": "network",
+      "domain_name": "网络虚拟化",
+      "image": "images/badges/broadcom-partner-certification-certified-expert-vcf-10-ab3900.webp",
+      "url": "https://www.credly.com/badges/ab3900eb-b597-42f0-931d-c0ef3fb5751d",
+      "description": "Earners of this certification have demonstrated their capability and experience in performing a Proof of Concept (POC) or Proof of Value (POV) engagement at a Customer site with the Broadcom product indicated. This certification is earned through the successful completion of a third-party proctored exam (70% or higher), OR through the submission of an application form that contains proof of at least two prior Customer engagements providing POC/POV services with the Broadcom product indicated.",
+      "skills": [
+        "Professional Experience",
+        "Proof of Concept Capability",
+        "Technical Proficiency"
+      ],
+      "skills_count": 3
+    },
+    {
+      "id": "d332eb65-4924-4d5b-9373-3d6b447503a9",
+      "name": "Broadcom Partner Certification - Certified Expert - VCF Networking - Architecture",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2024-03-01",
+      "year": "2024",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Learning",
+      "type_label": "学习",
+      "domain": "network",
+      "domain_name": "网络虚拟化",
+      "image": "images/badges/broadcom-partner-certification-certified-expert-vcf-8-d332eb.webp",
+      "url": "https://www.credly.com/badges/d332eb65-4924-4d5b-9373-3d6b447503a9",
+      "description": "Earners of this Broadcom Partner certification have demonstrated their experience in performing advanced solution design activities with a Customer with the Broadcom product indicated. This certification is earned through the submission of an application form that contains proof of at least two prior Customer engagements providing solution design and architecture services with the Broadcom product indicated. Alternately, a certification exam may be used to validate proficiency in this capability",
+      "skills": [
+        "Architecture and Solution Design",
+        "Capability",
+        "Solution Architecture"
+      ],
+      "skills_count": 3
+    },
+    {
+      "id": "8a34664f-b8bc-4603-bd4d-1d566d0bf009",
+      "name": "Broadcom Partner Certification - Certified Expert - VCF Automation - Pre-Sales",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2024-03-01",
+      "year": "2024",
+      "level": "Advanced",
+      "level_key": "advanced",
+      "level_label": "专家",
+      "type": "Experience",
+      "type_label": "实践",
+      "domain": "cloud",
+      "domain_name": "云管理与自动化",
+      "image": "images/badges/broadcom-partner-certification-certified-expert-vcf-8a3466.webp",
+      "url": "https://www.credly.com/badges/8a34664f-b8bc-4603-bd4d-1d566d0bf009",
+      "description": "Earners of this certification have demonstrated their capability and experience in performing a Proof of Concept (POC) or Proof of Value (POV) engagement at a Customer site with the Broadcom product indicated. This certification is earned through the successful completion of a third-party proctored exam (70% or higher), OR through the submission of an application form that contains proof of at least two prior Customer engagements providing POC/POV services with the Broadcom product indicated.",
+      "skills": [
+        "Professional Experience",
+        "Proof of Concept Capability",
+        "Technical Proficiency"
+      ],
+      "skills_count": 3
+    },
+    {
+      "id": "ef557278-dc25-4e9c-98ae-027ad6881255",
+      "name": "CKA: Certified Kubernetes Administrator",
+      "issuer": "The Linux Foundation",
+      "issuer_label": "Linux Foundation",
+      "date": "2023-02-07",
+      "year": "2023",
+      "level": "Intermediate",
+      "level_key": "intermediate",
+      "level_label": "进阶",
+      "type": "Certification",
+      "type_label": "认证",
+      "domain": "cloudnative",
+      "domain_name": "云原生与容器",
+      "image": "images/badges/cka-certified-kubernetes-administrator-ef5572.webp",
+      "url": "https://www.credly.com/badges/ef557278-dc25-4e9c-98ae-027ad6881255",
+      "description": "Earners of this designation demonstrated the skills, knowledge and competencies to perform the responsibilities of a Kubernetes Administrator. Earners demonstrated proficiency in Application Lifecycle Management, Installation, Configuration & Validation, Core Concepts, Networking, Scheduling, Security, Cluster Maintenance, Logging / Monitoring, Storage, and Troubleshooting",
+      "skills": [
+        "API objects",
+        "Cloud",
+        "Custom Resource Definitions",
+        "Helm",
+        "Ingress",
+        "Kubernetes",
+        "Logging and Troubleshooting",
+        "Open Source Software",
+        "Orchestration",
+        "Scheduling",
+        "Security Policies",
+        "Services",
+        "Site Reliability Engineer",
+        "System Administrator",
+        "Volumes"
+      ],
+      "skills_count": 15
+    },
+    {
+      "id": "7349d557-5393-4ee5-bb19-f6ca2efd283a",
+      "name": "VMware Certified Professional - Cloud Management and Automation 2021",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2021-03-31",
+      "year": "2021",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "cloud",
+      "domain_name": "云管理与自动化",
+      "image": "images/badges/vmware-certified-professional-cloud-management-and-automation-2021-7349d5.webp",
+      "url": "https://www.credly.com/badges/7349d557-5393-4ee5-bb19-f6ca2efd283a",
+      "description": "The VCP – CMA 2021 certification validates your ability to install, configure and administer a VMware vRealize environment, used to automate key processes within your Data Center in a repeatable and scalable way that leads to efficiency and improved productivity. These skills enable you to simplify and standardize the more complex day to day activities, increasing your credibility and value within the organization.",
+      "skills": [
+        "NSX Data Center For vSphere",
+        "NSX-T",
+        "vRealize Automation",
+        "vRealize Business For Cloud Standard",
+        "vRealize Orchestrator",
+        "vRealize Suite Lifecycle Manager",
+        "vSphere"
+      ],
+      "skills_count": 7
+    },
+    {
+      "id": "ef335073-6450-4f2f-a057-95032ac63095",
+      "name": "Double VCP - Network Virtualization & Cloud Management",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2021-03-31",
+      "year": "2021",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "doublevcp",
+      "domain_name": "Double VCP 综合认证",
+      "image": "images/badges/double-vcp-network-virtualization-cloud-management-ef3350.webp",
+      "url": "https://www.credly.com/badges/ef335073-6450-4f2f-a057-95032ac63095",
+      "description": "The Double VCP for NV and CMA validates that a badge earner can install and configure a vRealize Automation solution and can manage, troubleshoot, and administer the solution and related components, including vRealize Orchestrator, vRealize Business Standard, and vRealize Application Services. This badge proves this earner can install, configure, troubleshoot, and manage a VMware NSX environment, as well as differentiate any supporting products and components.",
+      "skills": [
+        "ESXi Host",
+        "NSX API Client",
+        "NSX Controller",
+        "NSX Edge Device",
+        "NSX Manager",
+        "NSX Service Composer",
+        "Network Virtualization",
+        "vCenter Server",
+        "vCloud Air",
+        "vCloud Connector",
+        "vRealize Application Services",
+        "vRealize Automation",
+        "vRealize Business Standard",
+        "vRealize Orchestrator",
+        "vRealize Suite",
+        "vSphere Distributed Switch",
+        "vSphere Standard Switch",
+        "vSphere Web Client"
+      ],
+      "skills_count": 18
+    },
+    {
+      "id": "baeb6daf-2a40-481e-84ca-9b866774438e",
+      "name": "Double VCP - Data Center Virtualization & Cloud Management",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2021-03-31",
+      "year": "2021",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "doublevcp",
+      "domain_name": "Double VCP 综合认证",
+      "image": "images/badges/double-vcp-data-center-virtualization-cloud-management-baeb6d.webp",
+      "url": "https://www.credly.com/badges/baeb6daf-2a40-481e-84ca-9b866774438e",
+      "description": "The Double VCP for DCV and CMA validates that a badge earner can administer and troubleshoot vSphere V6 compute infrastructures. This also proves that a badge earner can install and configure a vRealize Automation solution and can monitor, manage, troubleshoot, and administer the solution and related components, including vRealize Orchestrator, vRealize Business Standard, and vRealize Application Services.",
+      "skills": [
+        "ESXi",
+        "Esx Server",
+        "Hypervisor",
+        "Server Consolidation",
+        "Server Containment",
+        "Server Virtualization",
+        "Storage Virtualization",
+        "VMserver",
+        "Virtual Appliances",
+        "Virtual Computing",
+        "Virtual Infrastructure",
+        "Virtual Machine",
+        "Virtual Server",
+        "Virtualcenter",
+        "vCenter Server",
+        "vCloud Air",
+        "vCloud Connector",
+        "vRealize Application Services",
+        "vRealize Automation",
+        "vRealize Business Standard",
+        "vRealize Orchestrator",
+        "vRealize Suite",
+        "vSAN",
+        "vSphere 6",
+        "vSphere 7",
+        "vSphere Web Client"
+      ],
+      "skills_count": 26
+    },
+    {
+      "id": "720449be-35af-4d69-bd75-370dd53510de",
+      "name": "Double VCP - Cloud Management & Desktop Mobility",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2021-03-31",
+      "year": "2021",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "doublevcp",
+      "domain_name": "Double VCP 综合认证",
+      "image": "images/badges/double-vcp-cloud-management-desktop-mobility-720449.webp",
+      "url": "https://www.credly.com/badges/720449be-35af-4d69-bd75-370dd53510de",
+      "description": "The Double VCP for CMA and DTM validates that a badge earner can install and configure a vRealize Automation solution and can manage, troubleshoot, and administer the solution and related components, including vRealize Orchestrator, vRealize Business Standard, and vRealize Application Services. This also proves that a badge earner can install, configure, and manage a VMware Horizon (with View) environment, as well as properly identify and differentiate any supporting products and components.",
+      "skills": [
+        "Administrator",
+        "Airwatch",
+        "DaaS",
+        "EUC",
+        "Horizon 6",
+        "Horizon 6 With View",
+        "Horizon 7",
+        "Horizon 7 With View",
+        "NEE",
+        "VMware Horizon Client",
+        "VMware Mirage",
+        "VMware Workspace Portal",
+        "View 6",
+        "Workforce Mobility",
+        "vCloud Air",
+        "vCloud Connector",
+        "vRealize Application Services",
+        "vRealize Automation",
+        "vRealize Business Standard",
+        "vRealize Operations For Horizon",
+        "vRealize Orchestrator",
+        "vRealize Suite",
+        "vSphere 6"
+      ],
+      "skills_count": 23
+    },
+    {
+      "id": "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b",
+      "name": "VMware Certified Advanced Professional - Network Virtualization Design 2021",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2021-03-19",
+      "year": "2021",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "network",
+      "domain_name": "网络虚拟化",
+      "image": "images/badges/vmware-certified-advanced-professional-network-virtualization-design-2021-6dd788.webp",
+      "url": "https://www.credly.com/badges/6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b",
+      "description": "The VCAP-NV Design 2021 certification validates an earner's ability to design VMware NSX solutions, as well as position supporting products and components. Badge earners are knowledgeable in documenting requirements, constraints, assumptions, and risks and making design recommendations.",
+      "skills": [
+        "Distributed Switch",
+        "Edge Node",
+        "Gateway",
+        "Logical Switch",
+        "NSX",
+        "NSX CLI",
+        "NSX Edge",
+        "NSX Manager",
+        "Network",
+        "Network Administration",
+        "Network Security",
+        "Network Virtualization",
+        "Router",
+        "Simplified UI",
+        "Tier-0 Gateway",
+        "Tier-1 Gateway",
+        "Transport Node"
+      ],
+      "skills_count": 17
+    },
+    {
+      "id": "d6a37287-41f1-468a-af3e-fdbbe969d39c",
+      "name": "VMware Certified Professional - Network Virtualization 2020",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2020-09-22",
+      "year": "2020",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "network",
+      "domain_name": "网络虚拟化",
+      "image": "images/badges/vmware-certified-professional-network-virtualization-2020-d6a372.webp",
+      "url": "https://www.credly.com/badges/d6a37287-41f1-468a-af3e-fdbbe969d39c",
+      "description": "The VCP-NV 2020 certification proves you can transform the economics of network and security operations for your company. VCP-NV 2020 certification validates your ability to install, configure, and administer NSX virtual networking implementations, regardless of the underlying physical architecture.",
+      "skills": [
+        "ESXi Host",
+        "NSX API Client",
+        "NSX Controller",
+        "NSX Edge Device",
+        "NSX Manager",
+        "NSX Service Composer",
+        "Network Virtualization",
+        "vCenter Server",
+        "vRealize Automation",
+        "vSphere Distributed Switch",
+        "vSphere Standard Switch",
+        "vSphere Web Client"
+      ],
+      "skills_count": 12
+    },
+    {
+      "id": "388247b4-310d-4eb3-9cba-1bed0a76b766",
+      "name": "Double VCP - Network Virtualization & Desktop Mobility",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2020-09-22",
+      "year": "2020",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "doublevcp",
+      "domain_name": "Double VCP 综合认证",
+      "image": "images/badges/double-vcp-network-virtualization-desktop-mobility-388247.webp",
+      "url": "https://www.credly.com/badges/388247b4-310d-4eb3-9cba-1bed0a76b766",
+      "description": "The Double VCP for NV and DTM validates that a badge earner can install, configure, and manage a VMware Horizon (with View) environment, as well as differentiate any supporting products and components. This badge also proves the earner can install, configure, troubleshoot, and manage a VMware NSX environment, as well as differentiate supporting products and components. Badge earners have a strong understanding of the relationship between physical and virtual network infrastructures.",
+      "skills": [
+        "Administrator",
+        "Airwatch",
+        "DaaS",
+        "ESXi Host",
+        "EUC",
+        "Horizon 6",
+        "Horizon 6 With View",
+        "Horizon 7",
+        "Horizon 7 With View",
+        "NEE",
+        "NSX API Client",
+        "NSX Controller",
+        "NSX Edge Device",
+        "NSX Manager",
+        "NSX Service Composer",
+        "Network Virtualization",
+        "VMware Horizon Client",
+        "VMware Mirage",
+        "VMware Workspace Portal",
+        "View 6",
+        "Workforce Mobility",
+        "vCenter Server",
+        "vRealize Automation",
+        "vRealize Operations For Horizon",
+        "vSphere 6",
+        "vSphere 7",
+        "vSphere Distributed Switch",
+        "vSphere Standard Switch",
+        "vSphere Web Client"
+      ],
+      "skills_count": 29
+    },
+    {
+      "id": "ed4fd21d-db25-4220-8838-26508a1f5414",
+      "name": "Double VCP - Data Center Virtualization & Network Virtualization",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2020-09-22",
+      "year": "2020",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "doublevcp",
+      "domain_name": "Double VCP 综合认证",
+      "image": "images/badges/double-vcp-data-center-virtualization-network-virtualization-ed4fd2.webp",
+      "url": "https://www.credly.com/badges/ed4fd21d-db25-4220-8838-26508a1f5414",
+      "description": "The Double VCP for DCV and NV badge shows that the badge holder has earned both the VCP-DCV and VCP-NV certifications, validating they can install, configure, administer, and troubleshoot vSphere V6 compute infrastructures and VMware NSX environments.",
+      "skills": [
+        "Community Source",
+        "ESXi",
+        "ESXi Host",
+        "Esx Server",
+        "Hypervisor",
+        "NSX API Client",
+        "NSX Controller",
+        "NSX Edge Device",
+        "NSX Manager",
+        "NSX Service Composer",
+        "Network Virtualization",
+        "Server Consolidation",
+        "Server Containment",
+        "Server Virtualization",
+        "Storage Virtualization",
+        "VMserver",
+        "Virtual Appliances",
+        "Virtual Computing",
+        "Virtual Infrastructure",
+        "Virtual Machine",
+        "Virtual Server",
+        "vCenter Server",
+        "vCloud Air",
+        "vRealize Automation",
+        "vSAN",
+        "vSphere 6",
+        "vSphere Distributed Switch",
+        "vSphere Standard Switch",
+        "vSphere Web Client"
+      ],
+      "skills_count": 29
+    },
+    {
+      "id": "9c9a97ad-22bc-44e0-aee8-8216c9c0dd46",
+      "name": "VMware Certified Professional - Desktop and Mobility 2019",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2019-10-25",
+      "year": "2019",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "euc",
+      "domain_name": "终端与数字工作空间",
+      "image": "images/badges/vmware-certified-professional-desktop-and-mobility-2019-9c9a97.webp",
+      "url": "https://www.credly.com/badges/9c9a97ad-22bc-44e0-aee8-8216c9c0dd46",
+      "description": "The VCP-DTM 2019 certification validates a candidate’s skills in performing in-depth configuration and management of VMware Horizon 7.7 environments. This industry leading certification proves that VCP-DTM 2019 earners can securely deliver personalized virtual desktops, applications, and online services to end-users.",
+      "skills": [
+        "Administrator",
+        "DaaS",
+        "Desktop Management",
+        "EUC Horizon 7",
+        "Mobility Managmenet",
+        "NEE",
+        "VMware Horizon Client",
+        "VMware Workspace Portal",
+        "Workforce Mobility",
+        "vRealize Operations For Horizon",
+        "vSphere"
+      ],
+      "skills_count": 11
+    },
+    {
+      "id": "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+      "name": "Double VCP - Data Center Virtualization & Desktop Mobility",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2019-10-25",
+      "year": "2019",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "doublevcp",
+      "domain_name": "Double VCP 综合认证",
+      "image": "images/badges/double-vcp-data-center-virtualization-desktop-mobility-1cd567.webp",
+      "url": "https://www.credly.com/badges/1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+      "description": "The Double VCP for DCV and DTM validates that a badge earner can administer and troubleshoot vSphere V6 compute infrastructures. This also proves that a badge earner can install, configure, and manage a VMware Horizon (with View) environment, as well as properly identify and differentiate any needed supporting products and components.",
+      "skills": [
+        "DaaS",
+        "ESXi",
+        "EUC",
+        "Esx Server",
+        "Horizon 6",
+        "Horizon 6 With View",
+        "Horizon 7",
+        "Horizon 7 With View",
+        "Hypervisor",
+        "NEE",
+        "Server Consolidation",
+        "Server Containment",
+        "Server Virtualization",
+        "Storage Virtualization",
+        "VMserver",
+        "VMware Horizon Client",
+        "VMware Mirage",
+        "VMware Workspace Portal",
+        "View 6",
+        "Virtual Appliances",
+        "Virtual Computing",
+        "Virtual Infrastructure",
+        "Virtual Machine",
+        "Virtual Server",
+        "Virtualcenter",
+        "Workforce Mobility",
+        "vCenter Server",
+        "vCloud Air",
+        "vRealize Operations For Horizon",
+        "vSAN",
+        "vSphere 6",
+        "vSphere 7",
+        "vSphere Web Client"
+      ],
+      "skills_count": 33
+    },
+    {
+      "id": "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6",
+      "name": "Nutanix Certified Sales Representative: Level 3",
+      "issuer": "Nutanix",
+      "issuer_label": "Nutanix",
+      "date": "2019-03-27",
+      "year": "2019",
+      "level": "Intermediate",
+      "level_key": "intermediate",
+      "level_label": "进阶",
+      "type": "Certification",
+      "type_label": "认证",
+      "domain": "hci",
+      "domain_name": "超融合与云基础架构",
+      "image": "images/badges/nutanix-certified-sales-representative-level-3-2bd1b5.webp",
+      "url": "https://www.credly.com/badges/2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6",
+      "description": "Recipients of the NCSR:L3 badge have demonstrated their skills and abilities communicating business value, applying TCO/ROI financial selling, leveraging appropriate resources and tools, based on a customer situation and recognizing the advantages of Nutanix and its alliance partnerships.",
+      "skills": [
+        "Business Value Assessment",
+        "Cloud Computing",
+        "Competitive Differentiation",
+        "Computer Systems Administration",
+        "Financial Selling",
+        "Hyper-converged Infrastructure",
+        "Multi Cloud",
+        "Nutanix",
+        "ROI",
+        "Storage Virtualization",
+        "TCO",
+        "Virtual Machines",
+        "Virtualization"
+      ],
+      "skills_count": 13
+    },
+    {
+      "id": "c420ae50-9348-4984-bc57-bda55e3ca65c",
+      "name": "Nutanix Certified Sales Representative: Level 2",
+      "issuer": "Nutanix",
+      "issuer_label": "Nutanix",
+      "date": "2019-03-27",
+      "year": "2019",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Certification",
+      "type_label": "认证",
+      "domain": "hci",
+      "domain_name": "超融合与云基础架构",
+      "image": "images/badges/nutanix-certified-sales-representative-level-2-c420ae.webp",
+      "url": "https://www.credly.com/badges/c420ae50-9348-4984-bc57-bda55e3ca65c",
+      "description": "Recipients of the NCSR:L2 badge have demonstrated a high-level understanding of, and case-based applications for, the Nutanix product portfolio. Recipients also demonstrate skills overcoming objections, performing competitive differentiation and positioning consumption models.",
+      "skills": [
+        "Cloud Computing",
+        "Cloud Solutions",
+        "Competitive Positioning",
+        "Computer Systems Administration",
+        "Hyper-converged Infrastructure",
+        "Multi Cloud",
+        "Nutanix",
+        "Objection Handling",
+        "ROI",
+        "Storage Virtualization",
+        "TCO",
+        "Virtual Machines",
+        "Virtualization"
+      ],
+      "skills_count": 13
+    },
+    {
+      "id": "ea83e01f-7d3d-4790-868e-9b969eccf272",
+      "name": "Nutanix Certified Sales Representative: Level 1",
+      "issuer": "Nutanix",
+      "issuer_label": "Nutanix",
+      "date": "2019-03-27",
+      "year": "2019",
+      "level": "Foundational",
+      "level_key": "foundational",
+      "level_label": "基础",
+      "type": "Certification",
+      "type_label": "认证",
+      "domain": "hci",
+      "domain_name": "超融合与云基础架构",
+      "image": "images/badges/nutanix-certified-sales-representative-level-1-ea83e0.webp",
+      "url": "https://www.credly.com/badges/ea83e01f-7d3d-4790-868e-9b969eccf272",
+      "description": "Recipients of the NCSR:L1 badge have demonstrated their skills and abilities to articulate the Nutanix value proposition, give a basic Nutanix pitch, explain hyperconverged infrastructure and communicate industry positioning.",
+      "skills": [
+        "Cloud Computing",
+        "Competitive Positioning",
+        "Computer Systems Administration",
+        "Customer Value Proposition",
+        "Hyper-converged Infrastructure",
+        "Multi Cloud",
+        "Nutanix",
+        "Storage Virtualization",
+        "Virtual Machines",
+        "Virtualization"
+      ],
+      "skills_count": 10
+    },
+    {
+      "id": "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+      "name": "VMware Certified Advanced Professional 6.5 – Data Center Virtualization Design",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2018-12-29",
+      "year": "2018",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "virtualization",
+      "domain_name": "数据中心虚拟化",
+      "image": "images/badges/vmware-certified-advanced-professional-6-5-data-center-virtualization-design-73a697.webp",
+      "url": "https://www.credly.com/badges/73a697a6-20bb-4024-80fa-e8f0560af0fd",
+      "description": "The VCAP6.5-DCV Design certification validates advanced knowledge of simplifying data center operations through virtualization with vSphere 6.5 and its related components, and is able to recommend and design VMware solutions to meet specific goals and requirements. This industry-recognized certification improves your credibility among your peers and proves that you have a deep understanding of data center virtualization design principles and methodologies.",
+      "skills": [
+        "Business Continuity",
+        "Data Center Design",
+        "ESXi",
+        "Lifecycle Management",
+        "Operations Management",
+        "Reference Architecture",
+        "Server Containment",
+        "Server Virtualization",
+        "Solution Architect",
+        "Storage Virtualization",
+        "VMserver",
+        "Virtual Appliances",
+        "Virtual Computing",
+        "Virtual Infrastructure",
+        "Virtual Machine",
+        "Virtual Server",
+        "Virtualcenter",
+        "vCenter Server",
+        "vCloud Air",
+        "vSAN",
+        "vSphere 6.5",
+        "vSphere Web Client"
+      ],
+      "skills_count": 22
+    },
+    {
+      "id": "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b",
+      "name": "VMware Certified Professional 6.5 – Data Center Virtualization",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2018-09-13",
+      "year": "2018",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "virtualization",
+      "domain_name": "数据中心虚拟化",
+      "image": "images/badges/vmware-certified-professional-6-5-data-center-virtualization-1-e2e132.webp",
+      "url": "https://www.credly.com/badges/e2e13282-cd9c-44a5-bfcf-0a04b07fd22b",
+      "description": "The VCP6.5-DCV certification validates that a badge earner can implement, manage, and troubleshoot a vSphere V6.5 infrastructure, using best practices to provide a powerful, flexible, and secure foundation for business agility that can accelerate the transformation to cloud computing.",
+      "skills": [
+        "Community Source",
+        "Development And Test",
+        "ESXi",
+        "Esx Server",
+        "Hypervisor",
+        "Server Consolidation",
+        "Server Containment",
+        "Server Virtualization",
+        "Storage Virtualization",
+        "VMserver",
+        "Virtual Appliances",
+        "Virtual Computing",
+        "Virtual Infrastructure",
+        "Virtual Machine",
+        "Virtual Server",
+        "Virtualcenter",
+        "vCenter Server",
+        "vCloud Air",
+        "vSAN",
+        "vSphere V6.5",
+        "vSphere Web Client"
+      ],
+      "skills_count": 21
+    },
+    {
+      "id": "a5907892-b9be-417c-8db9-2cdbfef30364",
+      "name": "VMware vSphere 6.5 Foundations",
+      "issuer": "Broadcom",
+      "issuer_label": "Broadcom · VMware",
+      "date": "2018-09-11",
+      "year": "2018",
+      "level": "",
+      "level_key": "none",
+      "level_label": "未分级",
+      "type": "",
+      "type_label": "",
+      "domain": "virtualization",
+      "domain_name": "数据中心虚拟化",
+      "image": "images/badges/vmware-vsphere-6-5-foundations-a59078.webp",
+      "url": "https://www.credly.com/badges/a5907892-b9be-417c-8db9-2cdbfef30364",
+      "description": "The VMware vSphere 6.5 Knowledge badge proves you have the expertise required to install, configure and manage vSphere 6.5 as the foundation for other VMware technologies in the Software-Defined Data Center. This badge also shows progression towards the industry recognized VMware Certified Professional (VCP) certification.",
+      "skills": [
+        "ESXi",
+        "Esx Server",
+        "High Availability",
+        "Server Appliance",
+        "Server Virtualization",
+        "VMware Host Client",
+        "Vcenter",
+        "Virtual Machine",
+        "vApp",
+        "vCenter Server",
+        "vMotion",
+        "vSAN",
+        "vSphere",
+        "vSphere V6.5",
+        "vSphere Web Client"
+      ],
+      "skills_count": 15
+    }
+  ],
+  "skills": [
+    {
+      "name": "Storage Virtualization",
+      "count": 10,
+      "domains": [
+        "hci",
+        "doublevcp",
+        "virtualization",
+        "presales"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "ea83e01f-7d3d-4790-868e-9b969eccf272",
+        "c420ae50-9348-4984-bc57-bda55e3ca65c",
+        "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b",
+        "feb81f08-1372-4bee-9d53-c581eecabb3f",
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Backup And Recovery",
+      "count": 9,
+      "domains": [
+        "dataprotection",
+        "presales"
+      ],
+      "badges": [
+        "ec099859-a336-4c3e-b3b6-db0295f7cc8f",
+        "6bbefa45-af78-4294-9d0e-5c508c45295b",
+        "e3909865-fc18-4a1d-9812-8c502899c04b",
+        "ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+        "4afb16c8-45aa-49e9-990b-98ac7545cdea",
+        "e48b04dd-9217-478f-bb38-47ade65eaf66",
+        "9777bc23-e1d9-4f1e-901f-b29bef549e82",
+        "357174bc-a3f6-45b8-ae9a-8e71f1e6aad6",
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "vCenter Server",
+      "count": 9,
+      "domains": [
+        "doublevcp",
+        "virtualization",
+        "network"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "a5907892-b9be-417c-8db9-2cdbfef30364",
+        "d6a37287-41f1-468a-af3e-fdbbe969d39c",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Virtualization",
+      "count": 9,
+      "domains": [
+        "dataprotection",
+        "hci"
+      ],
+      "badges": [
+        "ec099859-a336-4c3e-b3b6-db0295f7cc8f",
+        "6bbefa45-af78-4294-9d0e-5c508c45295b",
+        "301a4b90-29e5-4343-9c82-816201f8ed86",
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde",
+        "e3909865-fc18-4a1d-9812-8c502899c04b",
+        "357174bc-a3f6-45b8-ae9a-8e71f1e6aad6",
+        "ea83e01f-7d3d-4790-868e-9b969eccf272",
+        "c420ae50-9348-4984-bc57-bda55e3ca65c",
+        "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6"
+      ]
+    },
+    {
+      "name": "vSphere Web Client",
+      "count": 9,
+      "domains": [
+        "doublevcp",
+        "virtualization",
+        "network"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "a5907892-b9be-417c-8db9-2cdbfef30364",
+        "d6a37287-41f1-468a-af3e-fdbbe969d39c",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Technical Understanding",
+      "count": 8,
+      "domains": [
+        "network",
+        "cloud",
+        "dataprotection",
+        "virtualization"
+      ],
+      "badges": [
+        "24758cca-ad60-491a-b4d1-0a81350424f2",
+        "755abbfc-7927-437b-8431-15c9514bf392",
+        "28e16059-cb1d-404c-a4c2-283555bef531",
+        "94558504-e6f9-4ac7-bdf5-7f8f6aea215b",
+        "b0359b15-cf85-47b0-ac42-49c1554d79a7",
+        "8b4afd9b-fe6c-4cf1-8bcf-4fe57ca35ec2",
+        "0df120e3-b088-4f20-82ff-77bbe93f2e8b",
+        "b0ac662e-7404-4772-bf43-4790055a8a92"
+      ]
+    },
+    {
+      "name": "Capability",
+      "count": 7,
+      "domains": [
+        "network",
+        "cloud"
+      ],
+      "badges": [
+        "d332eb65-4924-4d5b-9373-3d6b447503a9",
+        "28e16059-cb1d-404c-a4c2-283555bef531",
+        "94558504-e6f9-4ac7-bdf5-7f8f6aea215b",
+        "b0359b15-cf85-47b0-ac42-49c1554d79a7",
+        "8b4afd9b-fe6c-4cf1-8bcf-4fe57ca35ec2",
+        "0df120e3-b088-4f20-82ff-77bbe93f2e8b",
+        "b0ac662e-7404-4772-bf43-4790055a8a92"
+      ]
+    },
+    {
+      "name": "vCloud Air",
+      "count": 7,
+      "domains": [
+        "doublevcp",
+        "virtualization"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Virtual Appliances",
+      "count": 7,
+      "domains": [
+        "doublevcp",
+        "dataprotection",
+        "virtualization"
+      ],
+      "badges": [
+        "ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+        "4afb16c8-45aa-49e9-990b-98ac7545cdea",
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "vRealize Automation",
+      "count": 7,
+      "domains": [
+        "doublevcp",
+        "network",
+        "cloud"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "7349d557-5393-4ee5-bb19-f6ca2efd283a",
+        "d6a37287-41f1-468a-af3e-fdbbe969d39c"
+      ]
+    },
+    {
+      "name": "Backup Architecture",
+      "count": 6,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ec099859-a336-4c3e-b3b6-db0295f7cc8f",
+        "6bbefa45-af78-4294-9d0e-5c508c45295b",
+        "e3909865-fc18-4a1d-9812-8c502899c04b",
+        "ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+        "4afb16c8-45aa-49e9-990b-98ac7545cdea",
+        "357174bc-a3f6-45b8-ae9a-8e71f1e6aad6"
+      ]
+    },
+    {
+      "name": "ESXi",
+      "count": 6,
+      "domains": [
+        "virtualization",
+        "doublevcp"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "a5907892-b9be-417c-8db9-2cdbfef30364",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Server Virtualization",
+      "count": 6,
+      "domains": [
+        "virtualization",
+        "doublevcp"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "a5907892-b9be-417c-8db9-2cdbfef30364",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Theoretical Knowledge",
+      "count": 6,
+      "domains": [
+        "network",
+        "cloud"
+      ],
+      "badges": [
+        "28e16059-cb1d-404c-a4c2-283555bef531",
+        "94558504-e6f9-4ac7-bdf5-7f8f6aea215b",
+        "b0359b15-cf85-47b0-ac42-49c1554d79a7",
+        "8b4afd9b-fe6c-4cf1-8bcf-4fe57ca35ec2",
+        "0df120e3-b088-4f20-82ff-77bbe93f2e8b",
+        "b0ac662e-7404-4772-bf43-4790055a8a92"
+      ]
+    },
+    {
+      "name": "Virtual Machine",
+      "count": 6,
+      "domains": [
+        "virtualization",
+        "doublevcp"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "a5907892-b9be-417c-8db9-2cdbfef30364",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "vSAN",
+      "count": 6,
+      "domains": [
+        "virtualization",
+        "doublevcp"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "a5907892-b9be-417c-8db9-2cdbfef30364",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Data Protection Solutions",
+      "count": 5,
+      "domains": [
+        "dataprotection",
+        "presales"
+      ],
+      "badges": [
+        "ec099859-a336-4c3e-b3b6-db0295f7cc8f",
+        "6bbefa45-af78-4294-9d0e-5c508c45295b",
+        "e3909865-fc18-4a1d-9812-8c502899c04b",
+        "357174bc-a3f6-45b8-ae9a-8e71f1e6aad6",
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Esx Server",
+      "count": 5,
+      "domains": [
+        "doublevcp",
+        "virtualization"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "a5907892-b9be-417c-8db9-2cdbfef30364",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Network Virtualization",
+      "count": 5,
+      "domains": [
+        "doublevcp",
+        "network"
+      ],
+      "badges": [
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b",
+        "d6a37287-41f1-468a-af3e-fdbbe969d39c"
+      ]
+    },
+    {
+      "name": "NSX Manager",
+      "count": 5,
+      "domains": [
+        "doublevcp",
+        "network"
+      ],
+      "badges": [
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b",
+        "d6a37287-41f1-468a-af3e-fdbbe969d39c"
+      ]
+    },
+    {
+      "name": "Server Containment",
+      "count": 5,
+      "domains": [
+        "doublevcp",
+        "virtualization"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Storage",
+      "count": 5,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ec099859-a336-4c3e-b3b6-db0295f7cc8f",
+        "6bbefa45-af78-4294-9d0e-5c508c45295b",
+        "e3909865-fc18-4a1d-9812-8c502899c04b",
+        "357174bc-a3f6-45b8-ae9a-8e71f1e6aad6",
+        "2cafc5ab-712d-410c-88ff-58303fd8704f"
+      ]
+    },
+    {
+      "name": "Virtual Computing",
+      "count": 5,
+      "domains": [
+        "doublevcp",
+        "virtualization"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Virtual Infrastructure",
+      "count": 5,
+      "domains": [
+        "doublevcp",
+        "virtualization"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Virtual Server",
+      "count": 5,
+      "domains": [
+        "doublevcp",
+        "virtualization"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "VMserver",
+      "count": 5,
+      "domains": [
+        "doublevcp",
+        "virtualization"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "vSphere 6",
+      "count": 5,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4"
+      ]
+    },
+    {
+      "name": "DaaS",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "euc"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "9c9a97ad-22bc-44e0-aee8-8216c9c0dd46"
+      ]
+    },
+    {
+      "name": "Data Deduplication",
+      "count": 4,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ec099859-a336-4c3e-b3b6-db0295f7cc8f",
+        "6bbefa45-af78-4294-9d0e-5c508c45295b",
+        "e3909865-fc18-4a1d-9812-8c502899c04b",
+        "357174bc-a3f6-45b8-ae9a-8e71f1e6aad6"
+      ]
+    },
+    {
+      "name": "ESXi Host",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "network"
+      ],
+      "badges": [
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "d6a37287-41f1-468a-af3e-fdbbe969d39c"
+      ]
+    },
+    {
+      "name": "Hypervisor",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "virtualization"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Monitor",
+      "count": 4,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde",
+        "ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+        "4afb16c8-45aa-49e9-990b-98ac7545cdea",
+        "2cafc5ab-712d-410c-88ff-58303fd8704f"
+      ]
+    },
+    {
+      "name": "NEE",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "euc"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "9c9a97ad-22bc-44e0-aee8-8216c9c0dd46"
+      ]
+    },
+    {
+      "name": "NSX API Client",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "network"
+      ],
+      "badges": [
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "d6a37287-41f1-468a-af3e-fdbbe969d39c"
+      ]
+    },
+    {
+      "name": "NSX Controller",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "network"
+      ],
+      "badges": [
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "d6a37287-41f1-468a-af3e-fdbbe969d39c"
+      ]
+    },
+    {
+      "name": "NSX Edge Device",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "network"
+      ],
+      "badges": [
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "d6a37287-41f1-468a-af3e-fdbbe969d39c"
+      ]
+    },
+    {
+      "name": "NSX Service Composer",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "network"
+      ],
+      "badges": [
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "d6a37287-41f1-468a-af3e-fdbbe969d39c"
+      ]
+    },
+    {
+      "name": "Server Consolidation",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "virtualization"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Storage Lifecycle Policies",
+      "count": 4,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ec099859-a336-4c3e-b3b6-db0295f7cc8f",
+        "6bbefa45-af78-4294-9d0e-5c508c45295b",
+        "e3909865-fc18-4a1d-9812-8c502899c04b",
+        "357174bc-a3f6-45b8-ae9a-8e71f1e6aad6"
+      ]
+    },
+    {
+      "name": "Troubleshooting",
+      "count": 4,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "301a4b90-29e5-4343-9c82-816201f8ed86",
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde",
+        "ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+        "4afb16c8-45aa-49e9-990b-98ac7545cdea"
+      ]
+    },
+    {
+      "name": "Virtualcenter",
+      "count": 4,
+      "domains": [
+        "virtualization",
+        "doublevcp"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "VMware Horizon Client",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "euc"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "9c9a97ad-22bc-44e0-aee8-8216c9c0dd46"
+      ]
+    },
+    {
+      "name": "VMware Workspace Portal",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "euc"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "9c9a97ad-22bc-44e0-aee8-8216c9c0dd46"
+      ]
+    },
+    {
+      "name": "vRealize Operations For Horizon",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "euc"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "9c9a97ad-22bc-44e0-aee8-8216c9c0dd46"
+      ]
+    },
+    {
+      "name": "vRealize Orchestrator",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "cloud"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "7349d557-5393-4ee5-bb19-f6ca2efd283a"
+      ]
+    },
+    {
+      "name": "vSphere Distributed Switch",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "network"
+      ],
+      "badges": [
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "d6a37287-41f1-468a-af3e-fdbbe969d39c"
+      ]
+    },
+    {
+      "name": "vSphere Standard Switch",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "network"
+      ],
+      "badges": [
+        "ef335073-6450-4f2f-a057-95032ac63095",
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "d6a37287-41f1-468a-af3e-fdbbe969d39c"
+      ]
+    },
+    {
+      "name": "Workforce Mobility",
+      "count": 4,
+      "domains": [
+        "doublevcp",
+        "euc"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4",
+        "9c9a97ad-22bc-44e0-aee8-8216c9c0dd46"
+      ]
+    },
+    {
+      "name": "Administrator",
+      "count": 3,
+      "domains": [
+        "doublevcp",
+        "euc"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "9c9a97ad-22bc-44e0-aee8-8216c9c0dd46"
+      ]
+    },
+    {
+      "name": "Cloud Computing",
+      "count": 3,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "ea83e01f-7d3d-4790-868e-9b969eccf272",
+        "c420ae50-9348-4984-bc57-bda55e3ca65c",
+        "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6"
+      ]
+    },
+    {
+      "name": "Computer Systems Administration",
+      "count": 3,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "ea83e01f-7d3d-4790-868e-9b969eccf272",
+        "c420ae50-9348-4984-bc57-bda55e3ca65c",
+        "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6"
+      ]
+    },
+    {
+      "name": "EUC",
+      "count": 3,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4"
+      ]
+    },
+    {
+      "name": "Horizon 6",
+      "count": 3,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4"
+      ]
+    },
+    {
+      "name": "Horizon 6 With View",
+      "count": 3,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4"
+      ]
+    },
+    {
+      "name": "Horizon 7",
+      "count": 3,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4"
+      ]
+    },
+    {
+      "name": "Horizon 7 With View",
+      "count": 3,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4"
+      ]
+    },
+    {
+      "name": "Hyper-converged Infrastructure",
+      "count": 3,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "ea83e01f-7d3d-4790-868e-9b969eccf272",
+        "c420ae50-9348-4984-bc57-bda55e3ca65c",
+        "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6"
+      ]
+    },
+    {
+      "name": "Multi Cloud",
+      "count": 3,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "ea83e01f-7d3d-4790-868e-9b969eccf272",
+        "c420ae50-9348-4984-bc57-bda55e3ca65c",
+        "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6"
+      ]
+    },
+    {
+      "name": "Nutanix",
+      "count": 3,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "ea83e01f-7d3d-4790-868e-9b969eccf272",
+        "c420ae50-9348-4984-bc57-bda55e3ca65c",
+        "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6"
+      ]
+    },
+    {
+      "name": "vCloud Connector",
+      "count": 3,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ef335073-6450-4f2f-a057-95032ac63095"
+      ]
+    },
+    {
+      "name": "View 6",
+      "count": 3,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4"
+      ]
+    },
+    {
+      "name": "Virtual Machines",
+      "count": 3,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "ea83e01f-7d3d-4790-868e-9b969eccf272",
+        "c420ae50-9348-4984-bc57-bda55e3ca65c",
+        "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6"
+      ]
+    },
+    {
+      "name": "VMware Mirage",
+      "count": 3,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4"
+      ]
+    },
+    {
+      "name": "vRealize Application Services",
+      "count": 3,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ef335073-6450-4f2f-a057-95032ac63095"
+      ]
+    },
+    {
+      "name": "vRealize Business Standard",
+      "count": 3,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ef335073-6450-4f2f-a057-95032ac63095"
+      ]
+    },
+    {
+      "name": "vRealize Suite",
+      "count": 3,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "ef335073-6450-4f2f-a057-95032ac63095"
+      ]
+    },
+    {
+      "name": "vSphere",
+      "count": 3,
+      "domains": [
+        "virtualization",
+        "cloud",
+        "euc"
+      ],
+      "badges": [
+        "a5907892-b9be-417c-8db9-2cdbfef30364",
+        "7349d557-5393-4ee5-bb19-f6ca2efd283a",
+        "9c9a97ad-22bc-44e0-aee8-8216c9c0dd46"
+      ]
+    },
+    {
+      "name": "vSphere 7",
+      "count": 3,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "baeb6daf-2a40-481e-84ca-9b866774438e",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766",
+        "1cd5670f-9b12-4ea1-b157-f39f9d1d47f4"
+      ]
+    },
+    {
+      "name": "Airwatch",
+      "count": 2,
+      "domains": [
+        "doublevcp"
+      ],
+      "badges": [
+        "720449be-35af-4d69-bd75-370dd53510de",
+        "388247b4-310d-4eb3-9cba-1bed0a76b766"
+      ]
+    },
+    {
+      "name": "Appliance",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "e48b04dd-9217-478f-bb38-47ade65eaf66",
+        "9777bc23-e1d9-4f1e-901f-b29bef549e82"
+      ]
+    },
+    {
+      "name": "Appliances",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+        "4afb16c8-45aa-49e9-990b-98ac7545cdea"
+      ]
+    },
+    {
+      "name": "Application Instances",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "e48b04dd-9217-478f-bb38-47ade65eaf66",
+        "9777bc23-e1d9-4f1e-901f-b29bef549e82"
+      ]
+    },
+    {
+      "name": "Archive",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "1cd41f50-1789-4ea1-9f05-d797b2087948",
+        "2cafc5ab-712d-410c-88ff-58303fd8704f"
+      ]
+    },
+    {
+      "name": "Backup Data Collection",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "301a4b90-29e5-4343-9c82-816201f8ed86",
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde"
+      ]
+    },
+    {
+      "name": "Business Continuity",
+      "count": 2,
+      "domains": [
+        "virtualization",
+        "presales"
+      ],
+      "badges": [
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd",
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Cloud",
+      "count": 2,
+      "domains": [
+        "cloudnative",
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095",
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "Cloud And Virtualization",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ec099859-a336-4c3e-b3b6-db0295f7cc8f",
+        "e3909865-fc18-4a1d-9812-8c502899c04b"
+      ]
+    },
+    {
+      "name": "Cloud Applications",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "301a4b90-29e5-4343-9c82-816201f8ed86",
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde"
+      ]
+    },
+    {
+      "name": "Cloud-based Data Protection",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ec099859-a336-4c3e-b3b6-db0295f7cc8f",
+        "e3909865-fc18-4a1d-9812-8c502899c04b"
+      ]
+    },
+    {
+      "name": "Cloud-Based Solutions",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "301a4b90-29e5-4343-9c82-816201f8ed86",
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde"
+      ]
+    },
+    {
+      "name": "CloudCatalyst",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+        "4afb16c8-45aa-49e9-990b-98ac7545cdea"
+      ]
+    },
+    {
+      "name": "Clustering",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+        "4afb16c8-45aa-49e9-990b-98ac7545cdea"
+      ]
+    },
+    {
+      "name": "Community Source",
+      "count": 2,
+      "domains": [
+        "virtualization",
+        "doublevcp"
+      ],
+      "badges": [
+        "ed4fd21d-db25-4220-8838-26508a1f5414",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Competitive Positioning",
+      "count": 2,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "ea83e01f-7d3d-4790-868e-9b969eccf272",
+        "c420ae50-9348-4984-bc57-bda55e3ca65c"
+      ]
+    },
+    {
+      "name": "Configure",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde",
+        "9777bc23-e1d9-4f1e-901f-b29bef549e82"
+      ]
+    },
+    {
+      "name": "Containers",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "e48b04dd-9217-478f-bb38-47ade65eaf66",
+        "9777bc23-e1d9-4f1e-901f-b29bef549e82"
+      ]
+    },
+    {
+      "name": "Data Collection",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "301a4b90-29e5-4343-9c82-816201f8ed86",
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde"
+      ]
+    },
+    {
+      "name": "Demonstration Skills",
+      "count": 2,
+      "domains": [
+        "dataprotection",
+        "virtualization"
+      ],
+      "badges": [
+        "24758cca-ad60-491a-b4d1-0a81350424f2",
+        "755abbfc-7927-437b-8431-15c9514bf392"
+      ]
+    },
+    {
+      "name": "Disaster Recovery",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "6bbefa45-af78-4294-9d0e-5c508c45295b",
+        "357174bc-a3f6-45b8-ae9a-8e71f1e6aad6"
+      ]
+    },
+    {
+      "name": "Hitachi Ops Center",
+      "count": 2,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f",
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Hitachi Vantara",
+      "count": 2,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f",
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Hitachi Vantara Portfolio",
+      "count": 2,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f",
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Hitachi Vantara Solutions",
+      "count": 2,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f",
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Install",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde",
+        "9777bc23-e1d9-4f1e-901f-b29bef549e82"
+      ]
+    },
+    {
+      "name": "Management and Operations",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "301a4b90-29e5-4343-9c82-816201f8ed86",
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde"
+      ]
+    },
+    {
+      "name": "NetBackup",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "6bbefa45-af78-4294-9d0e-5c508c45295b",
+        "357174bc-a3f6-45b8-ae9a-8e71f1e6aad6"
+      ]
+    },
+    {
+      "name": "NetBackup Appliance",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+        "4afb16c8-45aa-49e9-990b-98ac7545cdea"
+      ]
+    },
+    {
+      "name": "NetBackup MSDP Cloud",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ec099859-a336-4c3e-b3b6-db0295f7cc8f",
+        "e3909865-fc18-4a1d-9812-8c502899c04b"
+      ]
+    },
+    {
+      "name": "Operations",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+        "4afb16c8-45aa-49e9-990b-98ac7545cdea"
+      ]
+    },
+    {
+      "name": "Product Knowledge",
+      "count": 2,
+      "domains": [
+        "dataprotection",
+        "virtualization"
+      ],
+      "badges": [
+        "24758cca-ad60-491a-b4d1-0a81350424f2",
+        "755abbfc-7927-437b-8431-15c9514bf392"
+      ]
+    },
+    {
+      "name": "Professional Experience",
+      "count": 2,
+      "domains": [
+        "network",
+        "cloud"
+      ],
+      "badges": [
+        "8a34664f-b8bc-4603-bd4d-1d566d0bf009",
+        "ab3900eb-b597-42f0-931d-c0ef3fb5751d"
+      ]
+    },
+    {
+      "name": "Proof of Concept Capability",
+      "count": 2,
+      "domains": [
+        "network",
+        "cloud"
+      ],
+      "badges": [
+        "8a34664f-b8bc-4603-bd4d-1d566d0bf009",
+        "ab3900eb-b597-42f0-931d-c0ef3fb5751d"
+      ]
+    },
+    {
+      "name": "Ransomware Security",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "6bbefa45-af78-4294-9d0e-5c508c45295b",
+        "357174bc-a3f6-45b8-ae9a-8e71f1e6aad6"
+      ]
+    },
+    {
+      "name": "Reconfiguring",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+        "4afb16c8-45aa-49e9-990b-98ac7545cdea"
+      ]
+    },
+    {
+      "name": "Resiliency",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "6bbefa45-af78-4294-9d0e-5c508c45295b",
+        "357174bc-a3f6-45b8-ae9a-8e71f1e6aad6"
+      ]
+    },
+    {
+      "name": "ROI",
+      "count": 2,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "c420ae50-9348-4984-bc57-bda55e3ca65c",
+        "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6"
+      ]
+    },
+    {
+      "name": "Schedule And Organize",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "301a4b90-29e5-4343-9c82-816201f8ed86",
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde"
+      ]
+    },
+    {
+      "name": "Splunk Offerings",
+      "count": 2,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "47fcd83a-ef22-46d6-8d8a-648204fd540a",
+        "a66fd545-c97b-46c4-8868-aceed712a7df"
+      ]
+    },
+    {
+      "name": "TCO",
+      "count": 2,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "c420ae50-9348-4984-bc57-bda55e3ca65c",
+        "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6"
+      ]
+    },
+    {
+      "name": "Technical Proficiency",
+      "count": 2,
+      "domains": [
+        "network",
+        "cloud"
+      ],
+      "badges": [
+        "8a34664f-b8bc-4603-bd4d-1d566d0bf009",
+        "ab3900eb-b597-42f0-931d-c0ef3fb5751d"
+      ]
+    },
+    {
+      "name": "Updating",
+      "count": 2,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "ca2ed37d-4b3f-4405-8cbb-29447a23dd35",
+        "4afb16c8-45aa-49e9-990b-98ac7545cdea"
+      ]
+    },
+    {
+      "name": "Value Proposition",
+      "count": 2,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f",
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "vSphere V6.5",
+      "count": 2,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "a5907892-b9be-417c-8db9-2cdbfef30364",
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Administration",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "6bbefa45-af78-4294-9d0e-5c508c45295b"
+      ]
+    },
+    {
+      "name": "AI-Driven Solutions",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "AIOps",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Analytics",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde"
+      ]
+    },
+    {
+      "name": "Analytics And Reports",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "301a4b90-29e5-4343-9c82-816201f8ed86"
+      ]
+    },
+    {
+      "name": "API objects",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "Architecture and Solution Design",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "d332eb65-4924-4d5b-9373-3d6b447503a9"
+      ]
+    },
+    {
+      "name": "Backup solutions",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Backup to Cloud",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Business Value Assessment",
+      "count": 1,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6"
+      ]
+    },
+    {
+      "name": "Cloud Solutions",
+      "count": 1,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "c420ae50-9348-4984-bc57-bda55e3ca65c"
+      ]
+    },
+    {
+      "name": "Communications",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "1cd41f50-1789-4ea1-9f05-d797b2087948"
+      ]
+    },
+    {
+      "name": "Competitive Differentiation",
+      "count": 1,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6"
+      ]
+    },
+    {
+      "name": "Compliance",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "1cd41f50-1789-4ea1-9f05-d797b2087948"
+      ]
+    },
+    {
+      "name": "Configuration",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "6bbefa45-af78-4294-9d0e-5c508c45295b"
+      ]
+    },
+    {
+      "name": "Converged Solutions",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Custom Resource Definitions",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "Customer Value Proposition",
+      "count": 1,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "ea83e01f-7d3d-4790-868e-9b969eccf272"
+      ]
+    },
+    {
+      "name": "Data Analytics",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Data Center Design",
+      "count": 1,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd"
+      ]
+    },
+    {
+      "name": "Data Compliance",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Data Management",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Data Management Solutions",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Data Protection",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Data Resiliency",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Demos",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "47fcd83a-ef22-46d6-8d8a-648204fd540a"
+      ]
+    },
+    {
+      "name": "Deploy",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "9777bc23-e1d9-4f1e-901f-b29bef549e82"
+      ]
+    },
+    {
+      "name": "Desktop Management",
+      "count": 1,
+      "domains": [
+        "euc"
+      ],
+      "badges": [
+        "9c9a97ad-22bc-44e0-aee8-8216c9c0dd46"
+      ]
+    },
+    {
+      "name": "Development And Test",
+      "count": 1,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "e2e13282-cd9c-44a5-bfcf-0a04b07fd22b"
+      ]
+    },
+    {
+      "name": "Distributed Switch",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "Dynamic Multi-Pathing",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "2cafc5ab-712d-410c-88ff-58303fd8704f"
+      ]
+    },
+    {
+      "name": "Dynamic Template Designer",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "301a4b90-29e5-4343-9c82-816201f8ed86"
+      ]
+    },
+    {
+      "name": "Dynamic Template Designer SQL Template Designer",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde"
+      ]
+    },
+    {
+      "name": "Edge Node",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "Ediscovery",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "1cd41f50-1789-4ea1-9f05-d797b2087948"
+      ]
+    },
+    {
+      "name": "EUC Horizon 7",
+      "count": 1,
+      "domains": [
+        "euc"
+      ],
+      "badges": [
+        "9c9a97ad-22bc-44e0-aee8-8216c9c0dd46"
+      ]
+    },
+    {
+      "name": "EverFlex",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Factory Reset",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "9777bc23-e1d9-4f1e-901f-b29bef549e82"
+      ]
+    },
+    {
+      "name": "FastResync",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "2cafc5ab-712d-410c-88ff-58303fd8704f"
+      ]
+    },
+    {
+      "name": "Financial Selling",
+      "count": 1,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "2bd1b5c8-f2c3-481a-b0f2-fb0f825d94d6"
+      ]
+    },
+    {
+      "name": "Gateway",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "Helm",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "High Availability",
+      "count": 1,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "a5907892-b9be-417c-8db9-2cdbfef30364"
+      ]
+    },
+    {
+      "name": "Hitachi Content Platform",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hitachi Content Platform For Cloud Scale",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hitachi Converged Solutions",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hitachi Global-Active Device",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hitachi Ops Center Protector",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hitachi Storage",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hitachi Unified Compute Platform",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hitachi Vantara Sales Plays",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Hitachi Vantara Service Offerings",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hitachi VSP 5000",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hitachi VSP E-series",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hitachi VSP One Block",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hitachi VSP One File",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hitachi VSP One Object",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hitachi VSP One SDS Block",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Hybrid Cloud",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "HyperOps",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Infrastructure",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "1cd41f50-1789-4ea1-9f05-d797b2087948"
+      ]
+    },
+    {
+      "name": "Infrastructure Solutions",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Ingress",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "Installation",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "6bbefa45-af78-4294-9d0e-5c508c45295b"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "Lifecycle Management",
+      "count": 1,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd"
+      ]
+    },
+    {
+      "name": "Load Balancing",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "2cafc5ab-712d-410c-88ff-58303fd8704f"
+      ]
+    },
+    {
+      "name": "Logging and Troubleshooting",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "Logical Switch",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "Machine Data",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "a66fd545-c97b-46c4-8868-aceed712a7df"
+      ]
+    },
+    {
+      "name": "Manage",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde"
+      ]
+    },
+    {
+      "name": "Mobility Managmenet",
+      "count": 1,
+      "domains": [
+        "euc"
+      ],
+      "badges": [
+        "9c9a97ad-22bc-44e0-aee8-8216c9c0dd46"
+      ]
+    },
+    {
+      "name": "NetBackup Container",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "9777bc23-e1d9-4f1e-901f-b29bef549e82"
+      ]
+    },
+    {
+      "name": "NetBackup Containers",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "e48b04dd-9217-478f-bb38-47ade65eaf66"
+      ]
+    },
+    {
+      "name": "Network",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "Network Administration",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "Network Security",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "Node Management",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "6bbefa45-af78-4294-9d0e-5c508c45295b"
+      ]
+    },
+    {
+      "name": "NSX",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "NSX CLI",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "NSX Data Center For vSphere",
+      "count": 1,
+      "domains": [
+        "cloud"
+      ],
+      "badges": [
+        "7349d557-5393-4ee5-bb19-f6ca2efd283a"
+      ]
+    },
+    {
+      "name": "NSX Edge",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "NSX-T",
+      "count": 1,
+      "domains": [
+        "cloud"
+      ],
+      "badges": [
+        "7349d557-5393-4ee5-bb19-f6ca2efd283a"
+      ]
+    },
+    {
+      "name": "Object Storage",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Object Storage Solutions",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Objection Handling",
+      "count": 1,
+      "domains": [
+        "hci"
+      ],
+      "badges": [
+        "c420ae50-9348-4984-bc57-bda55e3ca65c"
+      ]
+    },
+    {
+      "name": "Offline and Off-host Processing",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "2cafc5ab-712d-410c-88ff-58303fd8704f"
+      ]
+    },
+    {
+      "name": "Open Source Software",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "Operations Management",
+      "count": 1,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd"
+      ]
+    },
+    {
+      "name": "Orchestration",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "Public Cloud",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Ransomware",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Ransomware Solutions",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Reconfigure",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "9777bc23-e1d9-4f1e-901f-b29bef549e82"
+      ]
+    },
+    {
+      "name": "Reference Architecture",
+      "count": 1,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd"
+      ]
+    },
+    {
+      "name": "Reports",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "60af17eb-68c7-4c6e-b17a-c8abba2d3dde"
+      ]
+    },
+    {
+      "name": "Retention",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "1cd41f50-1789-4ea1-9f05-d797b2087948"
+      ]
+    },
+    {
+      "name": "Rollback",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "9777bc23-e1d9-4f1e-901f-b29bef549e82"
+      ]
+    },
+    {
+      "name": "Router",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "Scheduling",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "Security Policies",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "Server Appliance",
+      "count": 1,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "a5907892-b9be-417c-8db9-2cdbfef30364"
+      ]
+    },
+    {
+      "name": "Services",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "Simplified UI",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "Site Reliability Engineer",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "SmartIO",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "2cafc5ab-712d-410c-88ff-58303fd8704f"
+      ]
+    },
+    {
+      "name": "Solution Architect",
+      "count": 1,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd"
+      ]
+    },
+    {
+      "name": "Solution Architecture",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "d332eb65-4924-4d5b-9373-3d6b447503a9"
+      ]
+    },
+    {
+      "name": "Solution positioning",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Solution Selling",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "Splunk Differentiators",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "a66fd545-c97b-46c4-8868-aceed712a7df"
+      ]
+    },
+    {
+      "name": "Splunk Sales",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "a66fd545-c97b-46c4-8868-aceed712a7df"
+      ]
+    },
+    {
+      "name": "SQL Template Designer",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "301a4b90-29e5-4343-9c82-816201f8ed86"
+      ]
+    },
+    {
+      "name": "Storage As A Service",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "feb81f08-1372-4bee-9d53-c581eecabb3f"
+      ]
+    },
+    {
+      "name": "Storage Management",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "4c47dd4e-3d13-452a-8d33-21ab78b22095"
+      ]
+    },
+    {
+      "name": "System Administrator",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "Tier-0 Gateway",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "Tier-1 Gateway",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "Tools",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "47fcd83a-ef22-46d6-8d8a-648204fd540a"
+      ]
+    },
+    {
+      "name": "Transport Node",
+      "count": 1,
+      "domains": [
+        "network"
+      ],
+      "badges": [
+        "6dd788e0-4ed4-4c04-8325-ed0b58bc1d4b"
+      ]
+    },
+    {
+      "name": "Upgrade",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "9777bc23-e1d9-4f1e-901f-b29bef549e82"
+      ]
+    },
+    {
+      "name": "Users",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "9777bc23-e1d9-4f1e-901f-b29bef549e82"
+      ]
+    },
+    {
+      "name": "vApp",
+      "count": 1,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "a5907892-b9be-417c-8db9-2cdbfef30364"
+      ]
+    },
+    {
+      "name": "Vcenter",
+      "count": 1,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "a5907892-b9be-417c-8db9-2cdbfef30364"
+      ]
+    },
+    {
+      "name": "Virtual Objects",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "2cafc5ab-712d-410c-88ff-58303fd8704f"
+      ]
+    },
+    {
+      "name": "vMotion",
+      "count": 1,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "a5907892-b9be-417c-8db9-2cdbfef30364"
+      ]
+    },
+    {
+      "name": "VMware Host Client",
+      "count": 1,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "a5907892-b9be-417c-8db9-2cdbfef30364"
+      ]
+    },
+    {
+      "name": "Volume Manager",
+      "count": 1,
+      "domains": [
+        "dataprotection"
+      ],
+      "badges": [
+        "2cafc5ab-712d-410c-88ff-58303fd8704f"
+      ]
+    },
+    {
+      "name": "Volumes",
+      "count": 1,
+      "domains": [
+        "cloudnative"
+      ],
+      "badges": [
+        "ef557278-dc25-4e9c-98ae-027ad6881255"
+      ]
+    },
+    {
+      "name": "vRealize Business For Cloud Standard",
+      "count": 1,
+      "domains": [
+        "cloud"
+      ],
+      "badges": [
+        "7349d557-5393-4ee5-bb19-f6ca2efd283a"
+      ]
+    },
+    {
+      "name": "vRealize Suite Lifecycle Manager",
+      "count": 1,
+      "domains": [
+        "cloud"
+      ],
+      "badges": [
+        "7349d557-5393-4ee5-bb19-f6ca2efd283a"
+      ]
+    },
+    {
+      "name": "vSphere 6.5",
+      "count": 1,
+      "domains": [
+        "virtualization"
+      ],
+      "badges": [
+        "73a697a6-20bb-4024-80fa-e8f0560af0fd"
+      ]
+    },
+    {
+      "name": "Workload pricing",
+      "count": 1,
+      "domains": [
+        "presales"
+      ],
+      "badges": [
+        "47fcd83a-ef22-46d6-8d8a-648204fd540a"
+      ]
+    }
+  ]
+}
