@@ -96,7 +96,3 @@ esxcfg-advcfg -s 1 /Net/FollowHardwareMac
 ![](img_008.webp)
 
 搞定！
-
----
-
-原文：[ESXi — дублирование MAC адреса на адаптере VMK0](https://internet-lab.ru/vmk0_mac_duplicate)（作者：Олег，2022-10-14）
