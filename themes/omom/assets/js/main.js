@@ -220,44 +220,108 @@
     track.addEventListener("scroll", function () { if (dotsWrap) updateDots(); }, { passive: true });
   }
 
-  /* ---------- 无限加载 ---------- */
+  /* ---------- 首页瀑布流 ---------- */
+  var masonryGrid = document.querySelector("[data-card-grid][data-masonry]");
+  var layoutMasonry = null;
+  if (masonryGrid) {
+    var masonryFrame = 0;
+    layoutMasonry = function () {
+      masonryFrame = 0;
+      var cards = Array.prototype.slice.call(masonryGrid.children);
+      if (!cards.length) { masonryGrid.style.height = ""; return; }
+      masonryGrid.classList.add("is-masonry");
+      var cols = window.matchMedia("(max-width: 720px)").matches ? 1 : 3;
+      var style = window.getComputedStyle(masonryGrid);
+      var gap = parseFloat(style.columnGap) || parseFloat(style.gap) || 20;
+      var totalWidth = masonryGrid.clientWidth;
+      if (!totalWidth) return;
+      var colWidth = (totalWidth - gap * (cols - 1)) / cols;
+      cards.forEach(function (card) { card.style.width = colWidth + "px"; });
+      var heights = [];
+      for (var c = 0; c < cols; c++) heights[c] = 0;
+      cards.forEach(function (card) {
+        var col = 0;
+        for (var j = 1; j < cols; j++) {
+          if (heights[j] < heights[col]) col = j;
+        }
+        card.style.left = (col * (colWidth + gap)) + "px";
+        card.style.top = heights[col] + "px";
+        heights[col] += card.offsetHeight + gap;
+      });
+      var totalHeight = 0;
+      for (var k = 0; k < cols; k++) totalHeight = Math.max(totalHeight, heights[k] - gap);
+      masonryGrid.style.height = Math.max(0, totalHeight) + "px";
+    };
+    var scheduleMasonry = function () {
+      if (masonryFrame) return;
+      masonryFrame = window.requestAnimationFrame(layoutMasonry);
+    };
+    layoutMasonry();
+    window.addEventListener("resize", scheduleMasonry);
+    window.addEventListener("load", scheduleMasonry);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(scheduleMasonry);
+  }
+
+  /* ---------- 首页滚动到底自动加载 ---------- */
   var infinite = document.querySelector("[data-infinite]");
   if (infinite) {
-    var loadBtn = infinite.querySelector("[data-load-more]");
-    var label = infinite.querySelector("[data-infinite-label]");
     var note = infinite.querySelector("[data-infinite-note]");
-    var grid = document.querySelector("[data-card-grid]");
+    var loading = false;
+    var nextURL = infinite.getAttribute("data-next") || "";
+    var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    if (loadBtn) loadBtn.addEventListener("click", function () {
-      var url = infinite.getAttribute("data-next");
-      if (!url) return;
-      loadBtn.disabled = true;
-      if (label) label.textContent = "加载中…";
-      fetch(url).then(function (r) { return r.text(); }).then(function (htmlText) {
+    function setNote(text) { if (note) note.textContent = text; }
+    function nearBottom() {
+      var rect = infinite.getBoundingClientRect();
+      return rect.top <= (window.innerHeight || document.documentElement.clientHeight) + 500;
+    }
+    function loadNext() {
+      if (loading || !nextURL) return;
+      loading = true;
+      setNote("加载中…");
+      fetch(nextURL).then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.text();
+      }).then(function (htmlText) {
         var doc = new DOMParser().parseFromString(htmlText, "text/html");
         var newGrid = doc.querySelector("[data-card-grid]");
         var nextWrap = doc.querySelector("[data-infinite]");
-        if (newGrid) {
-          Array.from(newGrid.children).forEach(function (node) { grid.appendChild(node); });
+        if (newGrid && masonryGrid) {
+          Array.prototype.slice.call(newGrid.children).forEach(function (node) {
+            masonryGrid.appendChild(node);
+            if (!reduceMotion && node.animate) {
+              node.animate(
+                [{ opacity: 0, transform: "translateY(20px)" }, { opacity: 1, transform: "translateY(0)" }],
+                { duration: 420, easing: "cubic-bezier(0.215, 0.61, 0.355, 1)" }
+              );
+            }
+          });
         }
-        if (nextWrap && nextWrap.getAttribute("data-next")) {
-          infinite.setAttribute("data-next", nextWrap.getAttribute("data-next"));
-        } else {
-          infinite.setAttribute("data-next", "");
+        nextURL = nextWrap ? (nextWrap.getAttribute("data-next") || "") : "";
+        infinite.setAttribute("data-next", nextURL);
+        if (nextWrap && nextWrap.getAttribute("data-page")) {
+          infinite.setAttribute("data-page", nextWrap.getAttribute("data-page"));
         }
-        if (!infinite.getAttribute("data-next")) {
-          if (label) label.textContent = "已加载全部";
-          if (note) note.textContent = "共 " + (grid ? grid.children.length : 0) + " 篇文章";
-          loadBtn.disabled = true;
+        if (layoutMasonry) layoutMasonry();
+        loading = false;
+        if (!nextURL) {
+          setNote("已加载全部 · 共 " + (masonryGrid ? masonryGrid.children.length : 0) + " 篇文章");
         } else {
-          if (label) label.textContent = "加载更多";
-          loadBtn.disabled = false;
+          setNote("");
+          window.requestAnimationFrame(function () { if (nearBottom()) loadNext(); });
         }
       }).catch(function () {
-        if (label) label.textContent = "加载失败,点击重试";
-        loadBtn.disabled = false;
+        loading = false;
+        setNote("加载失败，请稍后重试");
+        setTimeout(function () { if (nearBottom()) loadNext(); }, 5000);
       });
-    });
+    }
+    function maybeLoad() {
+      if (!loading && nextURL && nearBottom()) loadNext();
+    }
+    window.addEventListener("scroll", maybeLoad, { passive: true });
+    window.addEventListener("resize", maybeLoad);
+    window.requestAnimationFrame(maybeLoad);
   }
 
   /* ---------- 回到顶部 ---------- */

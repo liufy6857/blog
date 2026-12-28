@@ -43,7 +43,7 @@
 
   <div class="layout">
     <div class="layout__main">
-      <div class="card-grid" data-card-grid>
+      <div class="card-grid" data-card-grid data-masonry>
         {{- range $paginator.Pages }}
         {{- partial "post-card.html" . }}
         {{- end }}
@@ -51,9 +51,6 @@
 
       {{- if $paginator.HasNext }}
       <div class="feed-more" data-infinite data-next="{{ $paginator.Next.URL }}" data-page="{{ $paginator.PageNumber }}">
-        <button class="feed-more__button" type="button" data-load-more>
-          <span data-infinite-label>加载更多</span>
-        </button>
         <p class="feed-more__note" data-infinite-note role="status" aria-live="polite"></p>
       </div>
       {{- end }}

@@ -224,6 +224,9 @@ button { font-family: inherit; cursor: pointer; }
 .layout__main { min-width: 0; }
 
 .card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+/* 首页瀑布流：由 main.js 计算每张卡片的位置 */
+.card-grid.is-masonry { display: block; position: relative; }
+.card-grid.is-masonry .post-card { position: absolute; top: 0; left: 0; margin: 0; }
 
 .post-card {
   display: flex; flex-direction: column; border-radius: var(--radius);
@@ -264,14 +267,7 @@ button { font-family: inherit; cursor: pointer; }
 .meta-sep { color: var(--text-faint); }
 
 .feed-more { margin-top: 32px; text-align: center; }
-.feed-more__button {
-  padding: 11px 30px; border-radius: 999px; border: 1px solid var(--border-strong);
-  background: var(--bg-elevated); color: var(--text); font-size: .95rem; font-weight: 600;
-  transition: border-color .15s, box-shadow .15s;
-}
-.feed-more__button:hover { border-color: var(--accent); color: var(--accent); }
-.feed-more__button[disabled] { opacity: .55; cursor: default; }
-.feed-more__note { margin: 10px 0 0; font-size: .85rem; color: var(--text-muted); min-height: 1.2em; }
+.feed-more__note { margin: 0; font-size: .85rem; color: var(--text-muted); min-height: 1.2em; }
 
 /* ==========================================================================
    右侧栏 Rail
