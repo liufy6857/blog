@@ -1,0 +1,40 @@
+{{- $p := . -}}
+{{- if gt $p.TotalPages 1 -}}
+{{- $cur := $p.PageNumber -}}
+{{- $last := $p.TotalPages -}}
+{{- $pagers := $p.Pagers -}}
+{{- $start := sub $cur 2 -}}
+{{- if lt $start 1 }}{{ $start = 1 }}{{ end -}}
+{{- $end := add $cur 2 -}}
+{{- if gt $end $last }}{{ $end = $last }}{{ end -}}
+<nav class="pagination" aria-label="分页">
+  {{- if $p.HasPrev }}
+  <a class="page-btn page-btn--arrow" href="{{ $p.Prev.URL }}" rel="prev" aria-label="上一页">‹</a>
+  {{- else }}
+  <span class="page-btn page-btn--arrow is-disabled" aria-hidden="true">‹</span>
+  {{- end }}
+  {{- if gt $start 1 }}
+  <a class="page-btn" href="{{ (index $pagers 0).URL }}">1</a>
+  {{- if gt $start 2 }}<span class="page-ellipsis" aria-hidden="true">…</span>{{ end }}
+  {{- end }}
+  {{- range seq $start $end }}
+  {{- $n := . }}
+  {{- if eq $n $cur }}
+  <span class="page-btn is-active" aria-current="page">{{ $n }}</span>
+  {{- else }}
+  <a class="page-btn" href="{{ (index $pagers (sub $n 1)).URL }}">{{ $n }}</a>
+  {{- end }}
+  {{- end }}
+  {{- if lt $end (sub $last 1) }}
+  {{- if lt (add $end 1) $last }}<span class="page-ellipsis" aria-hidden="true">…</span>{{ end }}
+  <a class="page-btn" href="{{ (index $pagers (sub $last 1)).URL }}">{{ $last }}</a>
+  {{- else if eq $end (sub $last 1) }}
+  <a class="page-btn" href="{{ (index $pagers (sub $last 1)).URL }}">{{ $last }}</a>
+  {{- end }}
+  {{- if $p.HasNext }}
+  <a class="page-btn page-btn--arrow" href="{{ $p.Next.URL }}" rel="next" aria-label="下一页">›</a>
+  {{- else }}
+  <span class="page-btn page-btn--arrow is-disabled" aria-hidden="true">›</span>
+  {{- end }}
+</nav>
+{{- end -}}

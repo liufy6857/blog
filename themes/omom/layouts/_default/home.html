@@ -43,17 +43,13 @@
 
   <div class="layout">
     <div class="layout__main">
-      <div class="card-grid" data-card-grid data-masonry>
+      <div class="card-grid" data-card-grid>
         {{- range $paginator.Pages }}
         {{- partial "post-card.html" . }}
         {{- end }}
       </div>
 
-      {{- if $paginator.HasNext }}
-      <div class="feed-more" data-infinite data-next="{{ $paginator.Next.URL }}" data-page="{{ $paginator.PageNumber }}">
-        <p class="feed-more__note" data-infinite-note role="status" aria-live="polite"></p>
-      </div>
-      {{- end }}
+      {{- partial "pagination.html" $paginator }}
     </div>
 
     {{- partial "sidebar.html" . }}
