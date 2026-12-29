@@ -11,7 +11,8 @@ languages:
     label: 中文
     weight: 1
 
-paginate: 10
+pagination:
+  pagerSize: 12
 
 params:
   env: production
