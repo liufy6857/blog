@@ -4,8 +4,6 @@ date: 2026-12-30T14:59:00
 categories:
   - "network"
 tags: ["BGP", "HCIE", "网络协议", "面试", "黑板笔记"]
-series: ["HCIE 手绘黑板笔记"]
-series_order: 2
 params:
 aliases:
   - "/posts/BGP的13条选路背到崩溃-我把它抄成了七块黑板/"

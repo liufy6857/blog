@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""把 blog.halfcoffee.com 的 Avi 专题 18 篇文档导入为博客知识库（Avi 书籍）。
+"""把 blog.halfcoffee.com 的 Avi 专题 18 篇文档导入为博客专题（series: Avi）。
 
 用法:
     python3 scripts/import_halfcoffee_avi.py --render-only   # 仅生成 Markdown 到 /tmp/avi_md 预览
-    python3 scripts/import_halfcoffee_avi.py                 # 完整导入（下载并转换图片、写入 content/wiki/avi）
+    python3 scripts/import_halfcoffee_avi.py                 # 完整导入（下载并转换图片、写入 content/posts/<slug>/）
 """
 import concurrent.futures
 import hashlib
@@ -27,13 +27,12 @@ PAGE_DIR = Path("/tmp/half_avi_pages")
 RAW_DIR = Path("/tmp/avi_pics_raw")
 WEBP_DIR = Path("/tmp/avi_pics_webp")
 PREVIEW_DIR = Path("/tmp/avi_md")
-CONTENT_DIR = Path("content/wiki/avi")
-DATA_FILE = Path("data/wiki.json")
+POSTS_DIR = Path("content/posts")
 
-BOOK_SLUG = "avi"
-BOOK_NAME = "Avi"
-BOOK_DESC = "Avi 负载均衡与 NSX Advanced Load Balancer 部署配置手册"
-BOOK_SOURCE = "https://blog.halfcoffee.com/docs/vmware/avi"
+SOURCE_DIR = "https://blog.halfcoffee.com/docs/vmware/avi"
+SERIES_NAME = "Avi"
+CATEGORY = "network"
+TAGS = ["Avi", "负载均衡", "网络"]
 DATE = "2026-12-28T00:00:00+08:00"
 
 # 按源站侧栏顺序
@@ -636,18 +635,26 @@ def yaml_str(s):
     return json.dumps(s, ensure_ascii=False)
 
 
-def write_markdown(out_root, slug, title, weight, md):
+def write_markdown(out_root, slug, title, order, md):
     d = out_root / slug
     d.mkdir(parents=True, exist_ok=True)
+    aliases = [f"/wiki/avi/{slug}/"]
+    if order == 1:
+        aliases.append("/wiki/avi/")
     fm = [
         "---",
         f"title: {yaml_str(title)}",
         f"date: {DATE}",
         f"lastmod: {DATE}",
-        'layout: "wiki-doc"',
-        f'book: "{BOOK_SLUG}"',
-        f'source_url: "{BOOK_SOURCE}/{slug}"',
-        f"weight: {weight}",
+        "categories:",
+        f'  - "{CATEGORY}"',
+        "tags: [" + ", ".join(yaml_str(t) for t in TAGS) + "]",
+        f"series: [{yaml_str(SERIES_NAME)}]",
+        f"series_order: {order}",
+        "aliases:",
+    ]
+    fm += [f'  - {yaml_str(a)}' for a in aliases]
+    fm += [
         "---",
         "",
         md.strip() + "\n",
@@ -655,83 +662,25 @@ def write_markdown(out_root, slug, title, weight, md):
     (d / "index.md").write_text("\n".join(fm), encoding="utf-8")
 
 
-def write_book_files(out_root, full_import):
-    out_root.mkdir(parents=True, exist_ok=True)
-    (out_root / "_index.md").write_text(
-        "---\n"
-        f'title: "{BOOK_NAME}"\n'
-        'layout: "wiki-book"\n'
-        f'book: "{BOOK_SLUG}"\n'
-        f'description: "{BOOK_DESC}"\n'
-        "weight: 5\n"
-        "---\n",
-        encoding="utf-8",
-    )
-    if not full_import:
-        return
-
-    # 更新 content/wiki/_index.md description
-    wiki_index = Path("content/wiki/_index.md")
-    if wiki_index.exists():
-        txt = wiki_index.read_text(encoding="utf-8")
-        if "Avi" not in txt.split("---", 2)[1]:
-            txt = re.sub(
-                r'^(description:\s*")([^"]*)(")',
-                lambda m: m.group(1) + m.group(2).rstrip("、") + "、Avi" + m.group(3),
-                txt, count=1, flags=re.M,
-            )
-            wiki_index.write_text(txt, encoding="utf-8")
-
-    # 更新 data/wiki.json
-    data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
-    docs_list = [
-        {"title": title, "slug": slug, "level": 0, "weight": i}
-        for i, (slug, title) in enumerate(DOCS, 1)
-    ]
-    entry = {
-        "slug": BOOK_SLUG,
-        "name": BOOK_NAME,
-        "description": BOOK_DESC,
-        "source": BOOK_SOURCE,
-        "from": "#0891b2",
-        "to": "#155e75",
-        "order": 5,
-        "docs_count": len(DOCS),
-        "chapter_count": 0,
-        "toc": docs_list,
-        "docs": docs_list,
-        "sections": [{
-            "title": "",
-            "level": 0,
-            "items": [{"type": "doc", **d} for d in docs_list],
-        }],
-    }
-    data = [b for b in data if b.get("slug") != BOOK_SLUG]
-    data.append(entry)
-    data.sort(key=lambda b: b.get("order", 99))
-    DATA_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-
-
 def main():
     render_only = "--render-only" in sys.argv
-    out_root = PREVIEW_DIR if render_only else CONTENT_DIR
-    if out_root.exists():
+    out_root = PREVIEW_DIR if render_only else POSTS_DIR
+    if render_only and out_root.exists():
         shutil.rmtree(out_root)
     out_root.mkdir(parents=True, exist_ok=True)
 
     rendered = []
     all_images = {}  # url -> raw path
-    for weight, (slug, title) in enumerate(DOCS, 1):
+    for order, (slug, title) in enumerate(DOCS, 1):
         md, images = prepare_doc(slug, title)
-        rendered.append((slug, title, weight, md, images))
+        rendered.append((slug, title, order, md, images))
         for url, _ in images:
             all_images[url] = raw_name_for(url)
         print(f"[render] {slug}: {len(md)} chars, {len(images)} imgs")
 
     if render_only:
-        for slug, title, weight, md, images in rendered:
-            write_markdown(out_root, slug, title, weight, md)
-        write_book_files(out_root, full_import=False)
+        for slug, title, order, md, images in rendered:
+            write_markdown(out_root, slug, title, order, md)
         print(f"预览已写入 {out_root}")
         return
 
@@ -777,16 +726,17 @@ def main():
         sys.exit(1)
 
     # 3) 写入 Markdown + 拷贝图片
-    for slug, title, weight, md, images in rendered:
-        write_markdown(out_root, slug, title, weight, md)
+    for slug, title, order, md, images in rendered:
+        write_markdown(out_root, slug, title, order, md)
         d = out_root / slug
         for url, fname in images:
             src = WEBP_DIR / (hashlib.sha1(url.encode()).hexdigest()[:16] + ".webp")
             shutil.copyfile(src, d / fname)
 
-    write_book_files(out_root, full_import=True)
-    total = sum(p.stat().st_size for p in out_root.rglob("*.webp"))
-    print(f"完成：{len(rendered)} 篇文档，{len(all_images)} 张图片，图片总计 {total/1024/1024:.1f} MB")
+    total = sum((out_root / slug / fname).stat().st_size
+                for slug, title, order, md, images in rendered
+                for url, fname in images)
+    print(f"完成：{len(rendered)} 篇文章，{len(all_images)} 张图片，图片总计 {total/1024/1024:.1f} MB")
 
 
 if __name__ == "__main__":
