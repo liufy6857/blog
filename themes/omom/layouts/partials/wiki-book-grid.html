@@ -1,0 +1,23 @@
+{{- $books := hugo.Data.wiki -}}
+<div class="wiki-hub__grid">
+  {{- range $books }}
+  <a class="wiki-book-card" href="{{ printf "wiki/%s/" .slug | relURL }}" style="--cf:{{ .from }};--ct:{{ .to }}">
+    <div class="wiki-book-card__top">
+      <span class="wiki-book-card__mark">{{ substr .name 0 1 }}</span>
+      <span class="wiki-book-card__count">{{ .docs_count }} 篇文档</span>
+    </div>
+    <h2 class="wiki-book-card__title">{{ .name }}</h2>
+    <p class="wiki-book-card__desc">{{ .description }}</p>
+    <ul class="wiki-book-card__toc">
+      {{- range first 5 .docs }}
+      <li><span class="wiki-book-card__dot"></span><span>{{ .title }}</span></li>
+      {{- end }}
+      {{- if gt .docs_count 5 }}<li class="wiki-book-card__more-item">… 还有 {{ sub .docs_count 5 }} 篇</li>{{ end }}
+    </ul>
+    <div class="wiki-book-card__foot">
+      <span>{{ with .chapter_count }}{{ . }} 个章节{{ else }}按目录顺序阅读{{ end }}</span>
+      <span class="wiki-book-card__more">进入知识库 →</span>
+    </div>
+  </a>
+  {{- end }}
+</div>

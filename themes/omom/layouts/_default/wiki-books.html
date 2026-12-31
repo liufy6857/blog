@@ -1,0 +1,9 @@
+{{- define "main" }}
+<div class="container wiki-hub">
+  <header class="page-head wiki-hub__head">
+    <span class="page-eyebrow">WIKI · SYSTEM MANUALS</span>
+    <h1 class="page-title">{{ .Title }}</h1>
+  </header>
+  {{- partial "wiki-book-grid.html" . }}
+</div>
+{{- end }}

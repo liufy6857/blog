@@ -22,31 +22,10 @@
   <section class="knowledge-panel is-active" id="panel-wiki" role="tabpanel" aria-labelledby="tab-wiki" data-knowledge-panel="wiki">
     <div class="knowledge-panel__head">
       <p>系统学习手册：按章节组织、长期维护，适合系统学习与随时查阅。博客专题连载请切换到「专题 · 博客连载」。</p>
+      <a href="{{ "wiki/books/" | relURL }}">打开独立 Wiki 页 →</a>
     </div>
     {{- with .Content }}<div class="wiki-hub__note">{{ . }}</div>{{ end }}
-
-    <div class="wiki-hub__grid">
-      {{- range $books }}
-      <a class="wiki-book-card" href="{{ printf "wiki/%s/" .slug | relURL }}" style="--cf:{{ .from }};--ct:{{ .to }}">
-        <div class="wiki-book-card__top">
-          <span class="wiki-book-card__mark">{{ substr .name 0 1 }}</span>
-          <span class="wiki-book-card__count">{{ .docs_count }} 篇文档</span>
-        </div>
-        <h2 class="wiki-book-card__title">{{ .name }}</h2>
-        <p class="wiki-book-card__desc">{{ .description }}</p>
-        <ul class="wiki-book-card__toc">
-          {{- range first 5 .docs }}
-          <li><span class="wiki-book-card__dot"></span><span>{{ .title }}</span></li>
-          {{- end }}
-          {{- if gt .docs_count 5 }}<li class="wiki-book-card__more-item">… 还有 {{ sub .docs_count 5 }} 篇</li>{{ end }}
-        </ul>
-        <div class="wiki-book-card__foot">
-          <span>{{ with .chapter_count }}{{ . }} 个章节{{ else }}按目录顺序阅读{{ end }}</span>
-          <span class="wiki-book-card__more">进入知识库 →</span>
-        </div>
-      </a>
-      {{- end }}
-    </div>
+    {{- partial "wiki-book-grid.html" . }}
   </section>
 
   <section class="knowledge-panel" id="panel-series" role="tabpanel" aria-labelledby="tab-series" data-knowledge-panel="series" hidden>
