@@ -1,9 +1,5 @@
 {{- define "main" }}
 {{- $books := hugo.Data.wiki }}
-{{- $totalDocs := 0 }}
-{{- range $books }}{{ $totalDocs = add $totalDocs .docs_count }}{{ end }}
-{{- $seriesCount := len site.Taxonomies.series }}
-{{- $seriesPosts := 0 }}{{ range $name, $ps := site.Taxonomies.series }}{{ $seriesPosts = add $seriesPosts (len $ps) }}{{ end }}
 <div class="container wiki-hub" data-knowledge-hub>
   <header class="page-head wiki-hub__head">
     <span class="page-eyebrow">KNOWLEDGE HUB</span>
@@ -14,13 +10,11 @@
     <button class="knowledge-module is-active" type="button" role="tab" id="tab-wiki" aria-selected="true" aria-controls="panel-wiki" data-knowledge-tab="wiki">
       <span class="knowledge-module__eyebrow">WIKI</span>
       <span class="knowledge-module__title">Wiki · 系统手册</span>
-      <span class="knowledge-module__desc">按章节组织、长期维护的系统学习手册 · {{ $totalDocs }} 篇文档</span>
       <span class="knowledge-module__arrow">查看 Wiki →</span>
     </button>
     <button class="knowledge-module" type="button" role="tab" id="tab-series" aria-selected="false" aria-controls="panel-series" data-knowledge-tab="series" tabindex="-1">
       <span class="knowledge-module__eyebrow">TOPIC SERIES</span>
       <span class="knowledge-module__title">专题 · 博客连载</span>
-      <span class="knowledge-module__desc">围绕一个主题、按推荐顺序阅读的博客文章 · {{ $seriesCount }} 个专题 · {{ $seriesPosts }} 篇</span>
       <span class="knowledge-module__arrow">查看专题 →</span>
     </button>
   </div>
