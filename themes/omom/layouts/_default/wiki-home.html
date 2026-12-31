@@ -20,6 +20,9 @@
   </div>
 
   <section class="knowledge-panel is-active" id="panel-wiki" role="tabpanel" aria-labelledby="tab-wiki" data-knowledge-panel="wiki">
+    <div class="knowledge-panel__head">
+      <p>系统学习手册：按章节组织、长期维护，适合系统学习与随时查阅。博客专题连载请切换到「专题 · 博客连载」。</p>
+    </div>
     {{- with .Content }}<div class="wiki-hub__note">{{ . }}</div>{{ end }}
 
     <div class="wiki-hub__grid">
