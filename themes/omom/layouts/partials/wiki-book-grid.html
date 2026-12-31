@@ -1,22 +1,28 @@
 {{- $books := hugo.Data.wiki -}}
 <div class="wiki-hub__grid">
-  {{- range $books }}
-  <a class="wiki-book-card" href="{{ printf "wiki/%s/" .slug | relURL }}" style="--cf:{{ .from }};--ct:{{ .to }}">
+  {{- range $i, $book := $books }}
+  <a class="wiki-book-card" href="{{ printf "wiki/%s/" $book.slug | relURL }}" style="--cf:{{ $book.from }};--ct:{{ $book.to }}">
+    <span class="wiki-book-card__glow" aria-hidden="true"></span>
     <div class="wiki-book-card__top">
-      <span class="wiki-book-card__mark">{{ substr .name 0 1 }}</span>
-      <span class="wiki-book-card__count">{{ .docs_count }} 篇文档</span>
+      <span class="wiki-book-card__mark">{{ substr $book.name 0 1 }}</span>
+      <div class="wiki-book-card__heading">
+        <h2 class="wiki-book-card__title">{{ $book.name }}</h2>
+        {{- with $book.description }}<p class="wiki-book-card__desc">{{ . }}</p>{{ end }}
+      </div>
+      <span class="wiki-book-card__count">{{ $book.docs_count }} 篇</span>
     </div>
-    <h2 class="wiki-book-card__title">{{ .name }}</h2>
-    <p class="wiki-book-card__desc">{{ .description }}</p>
-    <ul class="wiki-book-card__toc">
-      {{- range first 5 .docs }}
-      <li><span class="wiki-book-card__dot"></span><span>{{ .title }}</span></li>
-      {{- end }}
-      {{- if gt .docs_count 5 }}<li class="wiki-book-card__more-item">… 还有 {{ sub .docs_count 5 }} 篇</li>{{ end }}
-    </ul>
+    <div class="wiki-book-card__preview">
+      <span class="wiki-book-card__preview-label">目录预览</span>
+      <ul class="wiki-book-card__toc">
+        {{- range first 4 $book.docs }}
+        <li><span class="wiki-book-card__dot"></span><span class="wiki-book-card__doc">{{ .title }}</span></li>
+        {{- end }}
+      </ul>
+      {{- if gt $book.docs_count 4 }}<span class="wiki-book-card__more-count">还有 {{ sub $book.docs_count 4 }} 篇文档</span>{{ end }}
+    </div>
     <div class="wiki-book-card__foot">
-      <span>{{ with .chapter_count }}{{ . }} 个章节{{ else }}按目录顺序阅读{{ end }}</span>
-      <span class="wiki-book-card__more">进入知识库 →</span>
+      <span class="wiki-book-card__meta">{{ with $book.chapter_count }}<b>{{ . }}</b> 个章节{{ else }}按目录顺序阅读{{ end }}</span>
+      <span class="wiki-book-card__more">进入知识库 <span class="wiki-book-card__arrow" aria-hidden="true">→</span></span>
     </div>
   </a>
   {{- end }}
