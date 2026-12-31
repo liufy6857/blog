@@ -5,6 +5,8 @@ lastmod: 2023-02-23T12:55:38
 categories:
   - "network"
 tags: ["NSX", "Federation", "路由", "多站点"]
+series: ["VMware NSX Federation"]
+series_order: 5
 params:
 aliases:
   - "/posts/VMwareNSXFederation——第5部分/"

@@ -34,6 +34,8 @@
       </header>
       {{- end }}
 
+      {{- if $isPost }}{{ partial "series-box.html" . }}{{ end }}
+
       <article class="article">
         {{- if not $isPost }}<h1 class="article-title">{{ .Title }}</h1>{{ end }}
         <div class="article-content">

@@ -5,6 +5,8 @@ lastmod: 2023-01-08T13:00:21
 categories:
   - "network"
 tags: ["NSX", "Federation", "故障切换", "多站点"]
+series: ["VMware NSX Federation"]
+series_order: 4
 params:
 aliases:
   - "/posts/VMwareNSXFederation——第4部分/"

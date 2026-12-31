@@ -4,6 +4,8 @@ date: 2023-03-31T11:51:44
 categories:
   - "network"
 tags: ["NSX", "VRF-Lite", "多租户", "网络"]
+series: ["NSX VRF-Lite"]
+series_order: 1
 params:
 aliases:
   - "/posts/NSXVRF-Lite——简介与配置/"

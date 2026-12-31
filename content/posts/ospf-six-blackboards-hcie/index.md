@@ -4,6 +4,8 @@ date: 2026-12-29T09:51:00
 categories:
   - "network"
 tags: ["OSPF", "HCIE", "网络协议", "面试", "黑板笔记"]
+series: ["HCIE 手绘黑板笔记"]
+series_order: 1
 params:
 aliases:
   - "/posts/OSPF背了三遍还是忘-我干脆把它抄成了六块黑板/"

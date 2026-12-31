@@ -1,28 +1,52 @@
 {{- define "main" }}
 {{- $isCat := eq .Data.Singular "category" }}
+{{- $isSeries := eq .Data.Singular "series" }}
 {{- $slug := .Title | urlize }}
 {{- $title := .Title }}{{ $from := "#2563eb" }}{{ $to := "#1e40af" }}{{ $desc := "" }}
+{{- if $isSeries }}{{ $from = "#0f766e" }}{{ $to = "#115e59" }}{{ end }}
 {{- if $isCat }}{{ with index hugo.Data.categories $slug }}{{ with .name }}{{ $title = . }}{{ end }}{{ with .from }}{{ $from = . }}{{ end }}{{ with .to }}{{ $to = . }}{{ end }}{{ with .desc }}{{ $desc = . }}{{ end }}{{ end }}{{ end }}
 {{- $posts := .Pages.ByDate.Reverse }}
+{{- if $isSeries }}{{ $posts = partial "series-pages.html" . }}{{ end }}
 {{- $words := 0 }}{{ range .Pages }}{{ $words = add $words .WordCount }}{{ end }}
-{{- $latest := "" }}{{ with index $posts 0 }}{{ $latest = .Date.Format "2006-01-02" }}{{ end }}
+{{- $latest := "" }}{{ with index (.Pages.ByDate.Reverse) 0 }}{{ $latest = .Date.Format "2006-01-02" }}{{ end }}
 <div class="container">
   <header class="cat-hero" style="--cf:{{ $from }};--ct:{{ $to }}">
     <div class="cat-hero__glow"></div>
-    <p class="cat-hero__eyebrow">{{ if $isCat }}分类 · {{ $slug }}{{ else }}标签{{ end }}</p>
+    <p class="cat-hero__eyebrow">{{ if $isCat }}分类 · {{ $slug }}{{ else if $isSeries }}系列文章{{ else }}标签{{ end }}</p>
     <h1 class="cat-hero__title">{{ $title }}</h1>
     {{- with $desc }}<p class="cat-hero__desc">{{ . }}</p>{{ end }}
     <div class="cat-hero__meta">
       <span>{{ len .Pages }} 篇文章</span>
+      {{- if $isSeries }}<span class="cat-hero__sep">·</span><span>按推荐顺序排列</span>{{ end }}
       {{- if gt $words 0 }}<span class="cat-hero__sep">·</span><span>累计 {{ $words }} 字</span>{{ end }}
       {{- with $latest }}<span class="cat-hero__sep">·</span><span>更新于 {{ . }}</span>{{ end }}
     </div>
   </header>
 
+  {{- if $isSeries }}
+  <div class="series-timeline">
+    {{- range $i, $p := $posts }}
+    <a class="series-entry" href="{{ $p.RelPermalink }}">
+      <span class="series-entry__num">{{ printf "%02d" (add $i 1) }}</span>
+      <span class="series-entry__body">
+        <span class="series-entry__title">{{ $p.Title }}</span>
+        <span class="series-entry__meta">
+          <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2006-01-02" }}</time>
+          <span class="series-entry__dot">·</span>
+          <span>{{ $p.ReadingTime }} 分钟</span>
+        </span>
+        <span class="series-entry__desc">{{ with $p.Description }}{{ . }}{{ else }}{{ $p.Summary | plainify | truncate 110 }}{{ end }}</span>
+      </span>
+      <span class="series-entry__arrow" aria-hidden="true">→</span>
+    </a>
+    {{- end }}
+  </div>
+  {{- else }}
   <div class="card-grid">
     {{- range $posts }}
     {{- partial "post-card.html" . }}
     {{- end }}
   </div>
+  {{- end }}
 </div>
 {{- end }}

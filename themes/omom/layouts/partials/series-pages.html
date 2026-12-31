@@ -1,0 +1,8 @@
+{{- /* 返回系列文章，优先按 series_order 升序，其余按日期升序 */ -}}
+{{- $term := . -}}
+{{- $ordered := slice -}}
+{{- $withOrder := where $term.Pages "Params.series_order" "!=" nil -}}
+{{- range $withOrder.ByParam "series_order" -}}{{- $ordered = $ordered | append . -}}{{- end -}}
+{{- $withoutOrder := where $term.Pages "Params.series_order" nil -}}
+{{- range $withoutOrder.ByDate -}}{{- $ordered = $ordered | append . -}}{{- end -}}
+{{- return $ordered -}}

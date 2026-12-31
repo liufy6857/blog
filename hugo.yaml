@@ -14,6 +14,11 @@ languages:
 pagination:
   pagerSize: 12
 
+taxonomies:
+  category: categories
+  tag: tags
+  series: series
+
 params:
   env: production
   description: 'Omom · 技术笔记 — 虚拟化 / 网络 / 存储 / 系统 / 容器 / Linux'
@@ -69,6 +74,10 @@ menu:
       name: 标签
       url: tags/
       weight: 30
+    - identifier: series
+      name: 系列
+      url: series/
+      weight: 32
     - identifier: badges
       name: 徽章
       url: badges/

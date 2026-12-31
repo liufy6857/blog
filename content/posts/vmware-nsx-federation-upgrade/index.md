@@ -4,6 +4,8 @@ date: 2023-09-28T16:54:10
 categories:
   - "network"
 tags: ["NSX", "Federation", "升级", "网络"]
+series: ["VMware NSX Federation"]
+series_order: 7
 params:
 aliases:
   - "/posts/VMwareNSXFederation——升级/"
