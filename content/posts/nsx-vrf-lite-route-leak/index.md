@@ -5,8 +5,6 @@ lastmod: 2023-04-21T18:02:34
 categories:
   - "network"
 tags: ["NSX", "VRF-Lite", "路由", "网络"]
-series: ["NSX VRF-Lite"]
-series_order: 2
 params:
 aliases:
   - "/posts/NSXVRF-Lite：路由泄露（RouteLeak）/"
