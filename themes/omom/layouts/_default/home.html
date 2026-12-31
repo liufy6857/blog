@@ -1,7 +1,7 @@
 {{- define "main" }}
 {{- $pages := where site.RegularPages "Type" "posts" }}
 {{- $hero := first (site.Params.heroCount | default 4) $pages }}
-{{- $paginator := .Paginate $pages }}
+{{- $paginator := .Paginate $pages 18 }}
 
 <div class="container">
   {{- if and $hero (eq $paginator.PageNumber 1) }}
