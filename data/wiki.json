@@ -717,7 +717,7 @@
   "from": "#4f46e5",
   "to": "#312e81",
   "order": 3,
-  "docs_count": 24,
+  "docs_count": 23,
   "chapter_count": 5,
   "toc": [
    {
@@ -832,13 +832,6 @@
     "slug": "ctgng3",
     "level": 1,
     "weight": 14
-   },
-   {
-    "type": "doc",
-    "title": "03-10-集群重新配置",
-    "slug": "bk54oi3lk7usw0kh",
-    "level": 1,
-    "weight": 15
    },
    {
     "type": "title",
@@ -1010,12 +1003,6 @@
     "weight": 14
    },
    {
-    "title": "03-10-集群重新配置",
-    "slug": "bk54oi3lk7usw0kh",
-    "level": 1,
-    "weight": 15
-   },
-   {
     "title": "04-1-持续集成",
     "slug": "gp8n04",
     "level": 1,
@@ -1184,13 +1171,6 @@
       "slug": "ctgng3",
       "level": 1,
       "weight": 14
-     },
-     {
-      "type": "doc",
-      "title": "03-10-集群重新配置",
-      "slug": "bk54oi3lk7usw0kh",
-      "level": 1,
-      "weight": 15
      }
     ]
    },
