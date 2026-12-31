@@ -24,7 +24,7 @@
   <meta name="baidu-site-verification" content="codeva-bl8LpVZSJq">
   {{- $canonical := or (.Params.canonical) .Permalink }}
   <link rel="canonical" href="{{ $canonical }}">
-  {{- if and (eq .Kind "term") (eq .Data.Singular "tag") }}<meta name="robots" content="noindex, follow">{{ end }}
+  {{- if or (and (eq .Kind "term") (eq .Data.Singular "tag")) .Params.noindex }}<meta name="robots" content="noindex, follow">{{ end }}
   <link rel="icon" type="image/svg+xml" href="{{ "images/logo.svg" | relURL }}">
   {{- with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
 

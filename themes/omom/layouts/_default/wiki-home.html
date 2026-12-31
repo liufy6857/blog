@@ -1,0 +1,44 @@
+{{- define "main" }}
+{{- $books := hugo.Data.wiki }}
+{{- $totalDocs := 0 }}{{- $totalChapters := 0 }}
+{{- range $books }}{{ $totalDocs = add $totalDocs .docs_count }}{{ $totalChapters = add $totalChapters .chapter_count }}{{ end }}
+<div class="container wiki-hub">
+  <header class="page-head wiki-hub__head">
+    <span class="page-eyebrow">WIKI · KNOWLEDGE BASE</span>
+    <h1 class="page-title">{{ .Title }}</h1>
+    <p class="page-desc">把零散的技术笔记整理成可以连续阅读的 Wiki：Nginx、Docker、Kubernetes、Python，按章节组织，随查随用。</p>
+  </header>
+
+  {{- with .Content }}<div class="wiki-hub__note">{{ . }}</div>{{ end }}
+
+  <div class="stat-strip wiki-hub__stats">
+    <div class="stat"><b class="stat__num">{{ len $books }}</b><span class="stat__label">知识库</span></div>
+    <div class="stat"><b class="stat__num">{{ $totalDocs }}</b><span class="stat__label">篇文档</span></div>
+    <div class="stat"><b class="stat__num">{{ $totalChapters }}</b><span class="stat__label">个章节</span></div>
+    <div class="stat"><b class="stat__num">4</b><span class="stat__label">个技术主题</span></div>
+  </div>
+
+  <div class="wiki-hub__grid">
+    {{- range $books }}
+    <a class="wiki-book-card" href="{{ printf "wiki/%s/" .slug | relURL }}" style="--cf:{{ .from }};--ct:{{ .to }}">
+      <div class="wiki-book-card__top">
+        <span class="wiki-book-card__mark">{{ substr .name 0 1 }}</span>
+        <span class="wiki-book-card__count">{{ .docs_count }} 篇文档</span>
+      </div>
+      <h2 class="wiki-book-card__title">{{ .name }}</h2>
+      <p class="wiki-book-card__desc">{{ .description }}</p>
+      <ul class="wiki-book-card__toc">
+        {{- range first 5 .docs }}
+        <li><span class="wiki-book-card__dot"></span><span>{{ .title }}</span></li>
+        {{- end }}
+        {{- if gt .docs_count 5 }}<li class="wiki-book-card__more-item">… 还有 {{ sub .docs_count 5 }} 篇</li>{{ end }}
+      </ul>
+      <div class="wiki-book-card__foot">
+        <span>{{ with .chapter_count }}{{ . }} 个章节{{ else }}按目录顺序阅读{{ end }}</span>
+        <span class="wiki-book-card__more">进入知识库 →</span>
+      </div>
+    </a>
+    {{- end }}
+  </div>
+</div>
+{{- end }}

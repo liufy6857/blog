@@ -1,0 +1,104 @@
+{{- define "main" }}
+{{- $bookSlug := .Params.book }}
+{{- $b := index (where hugo.Data.wiki "slug" $bookSlug) 0 }}
+{{- $docs := $b.docs }}
+{{- $cur := .Params.yuque_slug }}
+{{- $idx := -1 }}
+{{- range $i, $d := $docs }}{{ if eq $d.slug $cur }}{{ $idx = $i }}{{ end }}{{ end }}
+{{- $base := printf "wiki/%s/" $bookSlug | relURL }}
+<div class="container container--wiki">
+  <nav class="breadcrumb" aria-label="面包屑">
+    <a href="{{ site.Home.RelPermalink }}">首页</a>
+    <span class="breadcrumb-sep">/</span>
+    <a href="{{ "wiki/" | relURL }}">知识库</a>
+    <span class="breadcrumb-sep">/</span>
+    <a href="{{ $base }}">{{ $b.name }}</a>
+    <span class="breadcrumb-sep">/</span>
+    <span>{{ .Title }}</span>
+  </nav>
+
+  <div class="wiki-layout">
+    <aside class="wiki-sidebar">
+      <details class="wiki-nav" open>
+        <summary class="wiki-nav__summary">
+          <span class="wiki-nav__book">
+            <span class="wiki-nav__mark" style="background:linear-gradient(135deg,{{ $b.from }},{{ $b.to }})">{{ substr $b.name 0 1 }}</span>
+            <span>{{ $b.name }}</span>
+          </span>
+          <span class="wiki-nav__toggle">目录</span>
+        </summary>
+        <div class="wiki-nav__inner">
+          <div class="wiki-nav__head">
+            <a href="{{ "wiki/" | relURL }}">← 全部知识库</a>
+            <a href="{{ $base }}">知识库首页</a>
+          </div>
+          <nav class="wiki-toc" aria-label="{{ $b.name }} 目录">
+            {{- range $b.toc }}
+              {{- if eq .type "title" }}
+              <div class="wiki-toc__group level-{{ .level }}">{{ .title }}</div>
+              {{- else }}
+              {{- $active := eq .slug $cur }}
+              <a class="wiki-toc__link level-{{ .level }}{{ if $active }} is-active{{ end }}" href="{{ printf "wiki/%s/%s/" $bookSlug .slug | relURL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .title }}</a>
+              {{- end }}
+            {{- end }}
+          </nav>
+        </div>
+      </details>
+
+      <div class="wiki-switch">
+        <span class="wiki-switch__label">切换知识库</span>
+        <div class="wiki-switch__list">
+          {{- range hugo.Data.wiki }}
+          <a class="wiki-switch__item{{ if eq .slug $bookSlug }} is-active{{ end }}" href="{{ printf "wiki/%s/" .slug | relURL }}">
+            <span class="wiki-switch__dot" style="background:linear-gradient(135deg,{{ .from }},{{ .to }})"></span>
+            <span>{{ .name }}</span>
+          </a>
+          {{- end }}
+        </div>
+      </div>
+    </aside>
+
+    <main class="wiki-main">
+      <header class="wiki-doc-head">
+        <p class="wiki-doc-head__eyebrow">WIKI · {{ $b.name }}</p>
+        <h1 class="wiki-doc-head__title">{{ .Title }}</h1>
+        <div class="wiki-doc-head__meta">
+          {{- if .Params.stub }}<span class="wiki-status">框架预览</span>{{ end }}
+          <span>所属知识库：<a href="{{ $base }}">{{ $b.name }}</a></span>
+          {{- if not .Params.stub }}<span class="wiki-doc-head__sep">·</span><span>更新于 {{ .Lastmod.Format "2006-01-02" }}</span>{{ end }}
+        </div>
+      </header>
+
+      <article class="article-content wiki-content">
+        {{- .Content }}
+      </article>
+
+      <nav class="wiki-docnav" aria-label="文档导航">
+        {{- if gt $idx 0 }}{{ $prev := index $docs (sub $idx 1) }}
+        <a class="wiki-docnav__prev" href="{{ printf "wiki/%s/%s/" $bookSlug $prev.slug | relURL }}">
+          <span>‹ 上一篇</span><b>{{ $prev.title }}</b>
+        </a>
+        {{- else }}<span class="is-empty"></span>{{ end }}
+        {{- if and (ge $idx 0) (lt $idx (sub (len $docs) 1)) }}{{ $next := index $docs (add $idx 1) }}
+        <a class="wiki-docnav__next" href="{{ printf "wiki/%s/%s/" $bookSlug $next.slug | relURL }}">
+          <span>下一篇 ›</span><b>{{ $next.title }}</b>
+        </a>
+        {{- else }}<span class="is-empty"></span>{{ end }}
+      </nav>
+    </main>
+
+    {{- with .TableOfContents }}{{ if in (string .) "<ul>" }}
+    <aside class="toc wiki-doc-toc" data-toc aria-label="本页目录">
+      <span class="toc-title">本页目录</span>
+      {{ . }}
+    </aside>
+    {{- end }}{{ end }}
+  </div>
+</div>
+<script>
+  (function () {
+    var nav = document.querySelector('.wiki-nav');
+    if (nav && window.matchMedia('(max-width: 960px)').matches) nav.removeAttribute('open');
+  })();
+</script>
+{{- end }}

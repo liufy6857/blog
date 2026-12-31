@@ -1,0 +1,74 @@
+{{- define "main" }}
+{{- $slug := .Params.book }}
+{{- $b := index (where hugo.Data.wiki "slug" $slug) 0 }}
+<div class="container wiki-book">
+  <nav class="breadcrumb" aria-label="面包屑">
+    <a href="{{ site.Home.RelPermalink }}">首页</a>
+    <span class="breadcrumb-sep">/</span>
+    <a href="{{ "wiki/" | relURL }}">知识库</a>
+    <span class="breadcrumb-sep">/</span>
+    <span>{{ $b.name }}</span>
+  </nav>
+
+  <header class="cat-hero wiki-book-hero" style="--cf:{{ $b.from }};--ct:{{ $b.to }}">
+    <div class="cat-hero__glow"></div>
+    <p class="cat-hero__eyebrow">WIKI BOOK · {{ $b.docs_count }} DOCS</p>
+    <h1 class="cat-hero__title">{{ $b.name }}</h1>
+    <p class="cat-hero__desc">{{ $b.description }}</p>
+    <div class="cat-hero__meta">
+      <span>{{ $b.docs_count }} 篇文档</span>
+      {{- if $b.chapter_count }}<span class="cat-hero__sep">·</span><span>{{ $b.chapter_count }} 个章节</span>{{ end }}
+      <span class="cat-hero__sep">·</span>
+      <span>按目录顺序整理</span>
+    </div>
+  </header>
+
+  <div class="wiki-book-layout">
+    <div class="wiki-book-main">
+      {{- with .Content }}<div class="article-content wiki-book-intro">{{ . }}</div>{{ end }}
+
+      {{- range $si, $sec := $b.sections }}
+      <section class="wiki-chapter{{ if not $sec.title }} wiki-chapter--intro{{ end }}">
+        {{- if $sec.title }}
+        <h2 class="wiki-chapter__title"><span class="wiki-chapter__bar"></span>{{ $sec.title }}</h2>
+        {{- end }}
+        <div class="wiki-doc-grid">
+          {{- range $sec.items }}
+            {{- if eq .type "doc" }}
+            <a class="wiki-doc-card level-{{ .level }}" href="{{ printf "wiki/%s/%s/" $slug .slug | relURL }}">
+              <span class="wiki-doc-card__title">{{ .title }}</span>
+              <span class="wiki-doc-card__meta">阅读文档 <span class="wiki-doc-card__arrow">→</span></span>
+            </a>
+            {{- else }}
+            <div class="wiki-doc-subtitle level-{{ .level }}">{{ .title }}</div>
+            {{- end }}
+          {{- end }}
+        </div>
+      </section>
+      {{- end }}
+    </div>
+
+    <aside class="wiki-book-aside">
+      <div class="wiki-aside-card">
+        <span class="wiki-aside-card__eyebrow">MORE WIKI</span>
+        <h3 class="wiki-aside-card__title">其他知识库</h3>
+        <div class="wiki-aside-card__links">
+          {{- range hugo.Data.wiki }}{{ if ne .slug $slug }}
+          <a href="{{ printf "wiki/%s/" .slug | relURL }}">
+            <span class="wiki-aside-card__dot" style="background:linear-gradient(135deg,{{ .from }},{{ .to }})"></span>
+            <span class="wiki-aside-card__name">{{ .name }}</span>
+            <em>{{ .docs_count }}</em>
+          </a>
+          {{- end }}{{ end }}
+        </div>
+      </div>
+      <div class="wiki-aside-card wiki-aside-card--hint">
+        <span class="wiki-aside-card__eyebrow">ABOUT</span>
+        <h3 class="wiki-aside-card__title">关于本知识库</h3>
+        <p>目录结构整理自语雀知识库，共 {{ $b.docs_count }} 篇文档。当前先展示页面框架与目录导航，确认后将补全每篇文档的正文、代码块和配图。</p>
+        <a class="wiki-aside-card__source" href="{{ $b.source }}" target="_blank" rel="noopener">查看语雀原知识库 ↗</a>
+      </div>
+    </aside>
+  </div>
+</div>
+{{- end }}

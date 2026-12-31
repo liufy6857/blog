@@ -10,7 +10,9 @@
       {{- range site.Menus.main }}
       {{- $u := .URL | relURL }}
       {{- if eq .URL "/" }}{{ $u = site.Home.RelPermalink }}{{ end }}
-      <a class="nav-link{{ if eq $current $u }} is-active{{ end }}" href="{{ $u }}">
+      {{- $active := eq $current $u }}
+      {{- if and (ne .Identifier "home") (ne .URL "/") (hasPrefix $current $u) }}{{ $active = true }}{{ end }}
+      <a class="nav-link{{ if $active }} is-active{{ end }}" href="{{ $u }}">
         <span>{{ .Name }}</span>
       </a>
       {{- end }}

@@ -1,0 +1,2064 @@
+[
+ {
+  "slug": "nginx",
+  "name": "Nginx",
+  "description": "Lua模块待更新",
+  "source": "https://www.yuque.com/duduniao/nginx",
+  "from": "#059669",
+  "to": "#047857",
+  "order": 1,
+  "docs_count": 24,
+  "chapter_count": 4,
+  "toc": [
+   {
+    "type": "doc",
+    "title": "01-Nginx的安装与启动",
+    "slug": "pqshr6",
+    "level": 0,
+    "weight": 1
+   },
+   {
+    "type": "doc",
+    "title": "02-Nginx事件模型",
+    "slug": "ileqg3",
+    "level": 0,
+    "weight": 2
+   },
+   {
+    "type": "title",
+    "title": "03-静态资源服务器",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "03-1-压缩与解压",
+    "slug": "qlupgp",
+    "level": 1,
+    "weight": 3
+   },
+   {
+    "type": "doc",
+    "title": "03-2-浏览器缓存",
+    "slug": "iuvwyf",
+    "level": 1,
+    "weight": 4
+   },
+   {
+    "type": "doc",
+    "title": "03-3-CSRF",
+    "slug": "hqyqgg",
+    "level": 1,
+    "weight": 5
+   },
+   {
+    "type": "doc",
+    "title": "03-4-静态资源防盗链",
+    "slug": "yg9fco",
+    "level": 1,
+    "weight": 6
+   },
+   {
+    "type": "doc",
+    "title": "03-5-访问流控",
+    "slug": "mnkins",
+    "level": 1,
+    "weight": 7
+   },
+   {
+    "type": "doc",
+    "title": "03-6-访问控制",
+    "slug": "kvtpgt",
+    "level": 1,
+    "weight": 8
+   },
+   {
+    "type": "doc",
+    "title": "03-7-登陆认证",
+    "slug": "xmlkno",
+    "level": 1,
+    "weight": 9
+   },
+   {
+    "type": "doc",
+    "title": "03-8-VirtualHosts",
+    "slug": "gvkbu0",
+    "level": 1,
+    "weight": 10
+   },
+   {
+    "type": "title",
+    "title": "04-代理服务器",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "04-1-代理服务器",
+    "slug": "xi1fis",
+    "level": 1,
+    "weight": 11
+   },
+   {
+    "type": "doc",
+    "title": "04-2-L7负载均衡",
+    "slug": "gg8wvq",
+    "level": 1,
+    "weight": 12
+   },
+   {
+    "type": "doc",
+    "title": "04-3-L4负载均衡",
+    "slug": "hrm2x9",
+    "level": 1,
+    "weight": 13
+   },
+   {
+    "type": "doc",
+    "title": "05-缓存服务器",
+    "slug": "kvihq7",
+    "level": 0,
+    "weight": 14
+   },
+   {
+    "type": "title",
+    "title": "06-HTTPS",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "06-1-密码学基础",
+    "slug": "smgh7e",
+    "level": 1,
+    "weight": 15
+   },
+   {
+    "type": "doc",
+    "title": "06-2-HTTPS服务器",
+    "slug": "vrldz5",
+    "level": 1,
+    "weight": 16
+   },
+   {
+    "type": "title",
+    "title": "07-其它模块",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "07-1-Nginx Logs",
+    "slug": "snan44",
+    "level": 1,
+    "weight": 17
+   },
+   {
+    "type": "doc",
+    "title": "07-2-Location",
+    "slug": "otg9uu",
+    "level": 1,
+    "weight": 18
+   },
+   {
+    "type": "doc",
+    "title": "07-3-root & alias",
+    "slug": "trb32n",
+    "level": 1,
+    "weight": 19
+   },
+   {
+    "type": "doc",
+    "title": "07-4-Rewrite Rules",
+    "slug": "prvggr",
+    "level": 1,
+    "weight": 20
+   },
+   {
+    "type": "doc",
+    "title": "07-5-I/O Directives",
+    "slug": "gwxdw9",
+    "level": 1,
+    "weight": 21
+   },
+   {
+    "type": "doc",
+    "title": "07-6-Connections",
+    "slug": "ryssuf",
+    "level": 1,
+    "weight": 22
+   },
+   {
+    "type": "doc",
+    "title": "07-6-Other Directives",
+    "slug": "gkxrtu",
+    "level": 1,
+    "weight": 23
+   },
+   {
+    "type": "doc",
+    "title": "08-服务优化",
+    "slug": "khblft",
+    "level": 0,
+    "weight": 24
+   }
+  ],
+  "docs": [
+   {
+    "title": "01-Nginx的安装与启动",
+    "slug": "pqshr6",
+    "level": 0,
+    "weight": 1
+   },
+   {
+    "title": "02-Nginx事件模型",
+    "slug": "ileqg3",
+    "level": 0,
+    "weight": 2
+   },
+   {
+    "title": "03-1-压缩与解压",
+    "slug": "qlupgp",
+    "level": 1,
+    "weight": 3
+   },
+   {
+    "title": "03-2-浏览器缓存",
+    "slug": "iuvwyf",
+    "level": 1,
+    "weight": 4
+   },
+   {
+    "title": "03-3-CSRF",
+    "slug": "hqyqgg",
+    "level": 1,
+    "weight": 5
+   },
+   {
+    "title": "03-4-静态资源防盗链",
+    "slug": "yg9fco",
+    "level": 1,
+    "weight": 6
+   },
+   {
+    "title": "03-5-访问流控",
+    "slug": "mnkins",
+    "level": 1,
+    "weight": 7
+   },
+   {
+    "title": "03-6-访问控制",
+    "slug": "kvtpgt",
+    "level": 1,
+    "weight": 8
+   },
+   {
+    "title": "03-7-登陆认证",
+    "slug": "xmlkno",
+    "level": 1,
+    "weight": 9
+   },
+   {
+    "title": "03-8-VirtualHosts",
+    "slug": "gvkbu0",
+    "level": 1,
+    "weight": 10
+   },
+   {
+    "title": "04-1-代理服务器",
+    "slug": "xi1fis",
+    "level": 1,
+    "weight": 11
+   },
+   {
+    "title": "04-2-L7负载均衡",
+    "slug": "gg8wvq",
+    "level": 1,
+    "weight": 12
+   },
+   {
+    "title": "04-3-L4负载均衡",
+    "slug": "hrm2x9",
+    "level": 1,
+    "weight": 13
+   },
+   {
+    "title": "05-缓存服务器",
+    "slug": "kvihq7",
+    "level": 0,
+    "weight": 14
+   },
+   {
+    "title": "06-1-密码学基础",
+    "slug": "smgh7e",
+    "level": 1,
+    "weight": 15
+   },
+   {
+    "title": "06-2-HTTPS服务器",
+    "slug": "vrldz5",
+    "level": 1,
+    "weight": 16
+   },
+   {
+    "title": "07-1-Nginx Logs",
+    "slug": "snan44",
+    "level": 1,
+    "weight": 17
+   },
+   {
+    "title": "07-2-Location",
+    "slug": "otg9uu",
+    "level": 1,
+    "weight": 18
+   },
+   {
+    "title": "07-3-root & alias",
+    "slug": "trb32n",
+    "level": 1,
+    "weight": 19
+   },
+   {
+    "title": "07-4-Rewrite Rules",
+    "slug": "prvggr",
+    "level": 1,
+    "weight": 20
+   },
+   {
+    "title": "07-5-I/O Directives",
+    "slug": "gwxdw9",
+    "level": 1,
+    "weight": 21
+   },
+   {
+    "title": "07-6-Connections",
+    "slug": "ryssuf",
+    "level": 1,
+    "weight": 22
+   },
+   {
+    "title": "07-6-Other Directives",
+    "slug": "gkxrtu",
+    "level": 1,
+    "weight": 23
+   },
+   {
+    "title": "08-服务优化",
+    "slug": "khblft",
+    "level": 0,
+    "weight": 24
+   }
+  ],
+  "sections": [
+   {
+    "title": "",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "01-Nginx的安装与启动",
+      "slug": "pqshr6",
+      "level": 0,
+      "weight": 1
+     },
+     {
+      "type": "doc",
+      "title": "02-Nginx事件模型",
+      "slug": "ileqg3",
+      "level": 0,
+      "weight": 2
+     }
+    ]
+   },
+   {
+    "title": "03-静态资源服务器",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "03-1-压缩与解压",
+      "slug": "qlupgp",
+      "level": 1,
+      "weight": 3
+     },
+     {
+      "type": "doc",
+      "title": "03-2-浏览器缓存",
+      "slug": "iuvwyf",
+      "level": 1,
+      "weight": 4
+     },
+     {
+      "type": "doc",
+      "title": "03-3-CSRF",
+      "slug": "hqyqgg",
+      "level": 1,
+      "weight": 5
+     },
+     {
+      "type": "doc",
+      "title": "03-4-静态资源防盗链",
+      "slug": "yg9fco",
+      "level": 1,
+      "weight": 6
+     },
+     {
+      "type": "doc",
+      "title": "03-5-访问流控",
+      "slug": "mnkins",
+      "level": 1,
+      "weight": 7
+     },
+     {
+      "type": "doc",
+      "title": "03-6-访问控制",
+      "slug": "kvtpgt",
+      "level": 1,
+      "weight": 8
+     },
+     {
+      "type": "doc",
+      "title": "03-7-登陆认证",
+      "slug": "xmlkno",
+      "level": 1,
+      "weight": 9
+     },
+     {
+      "type": "doc",
+      "title": "03-8-VirtualHosts",
+      "slug": "gvkbu0",
+      "level": 1,
+      "weight": 10
+     }
+    ]
+   },
+   {
+    "title": "04-代理服务器",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "04-1-代理服务器",
+      "slug": "xi1fis",
+      "level": 1,
+      "weight": 11
+     },
+     {
+      "type": "doc",
+      "title": "04-2-L7负载均衡",
+      "slug": "gg8wvq",
+      "level": 1,
+      "weight": 12
+     },
+     {
+      "type": "doc",
+      "title": "04-3-L4负载均衡",
+      "slug": "hrm2x9",
+      "level": 1,
+      "weight": 13
+     },
+     {
+      "type": "doc",
+      "title": "05-缓存服务器",
+      "slug": "kvihq7",
+      "level": 0,
+      "weight": 14
+     }
+    ]
+   },
+   {
+    "title": "06-HTTPS",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "06-1-密码学基础",
+      "slug": "smgh7e",
+      "level": 1,
+      "weight": 15
+     },
+     {
+      "type": "doc",
+      "title": "06-2-HTTPS服务器",
+      "slug": "vrldz5",
+      "level": 1,
+      "weight": 16
+     }
+    ]
+   },
+   {
+    "title": "07-其它模块",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "07-1-Nginx Logs",
+      "slug": "snan44",
+      "level": 1,
+      "weight": 17
+     },
+     {
+      "type": "doc",
+      "title": "07-2-Location",
+      "slug": "otg9uu",
+      "level": 1,
+      "weight": 18
+     },
+     {
+      "type": "doc",
+      "title": "07-3-root & alias",
+      "slug": "trb32n",
+      "level": 1,
+      "weight": 19
+     },
+     {
+      "type": "doc",
+      "title": "07-4-Rewrite Rules",
+      "slug": "prvggr",
+      "level": 1,
+      "weight": 20
+     },
+     {
+      "type": "doc",
+      "title": "07-5-I/O Directives",
+      "slug": "gwxdw9",
+      "level": 1,
+      "weight": 21
+     },
+     {
+      "type": "doc",
+      "title": "07-6-Connections",
+      "slug": "ryssuf",
+      "level": 1,
+      "weight": 22
+     },
+     {
+      "type": "doc",
+      "title": "07-6-Other Directives",
+      "slug": "gkxrtu",
+      "level": 1,
+      "weight": 23
+     },
+     {
+      "type": "doc",
+      "title": "08-服务优化",
+      "slug": "khblft",
+      "level": 0,
+      "weight": 24
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "docker",
+  "name": "Docker",
+  "description": "更新完毕",
+  "source": "https://www.yuque.com/duduniao/docker",
+  "from": "#2563eb",
+  "to": "#1d4ed8",
+  "order": 2,
+  "docs_count": 7,
+  "chapter_count": 0,
+  "toc": [
+   {
+    "type": "doc",
+    "title": "01-容器的介绍",
+    "slug": "cseut0",
+    "level": 0,
+    "weight": 1
+   },
+   {
+    "type": "doc",
+    "title": "02-Docker镜像",
+    "slug": "cxkghg",
+    "level": 0,
+    "weight": 2
+   },
+   {
+    "type": "doc",
+    "title": "03-Dockerfile",
+    "slug": "xa7swo",
+    "level": 0,
+    "weight": 3
+   },
+   {
+    "type": "doc",
+    "title": "04-Network",
+    "slug": "il4z0h",
+    "level": 0,
+    "weight": 4
+   },
+   {
+    "type": "doc",
+    "title": "05-Volumes",
+    "slug": "lp7gtg",
+    "level": 0,
+    "weight": 5
+   },
+   {
+    "type": "doc",
+    "title": "06-Registry",
+    "slug": "ohrxds",
+    "level": 0,
+    "weight": 6
+   },
+   {
+    "type": "doc",
+    "title": "07-Cgroups",
+    "slug": "iu3nb1",
+    "level": 0,
+    "weight": 7
+   }
+  ],
+  "docs": [
+   {
+    "title": "01-容器的介绍",
+    "slug": "cseut0",
+    "level": 0,
+    "weight": 1
+   },
+   {
+    "title": "02-Docker镜像",
+    "slug": "cxkghg",
+    "level": 0,
+    "weight": 2
+   },
+   {
+    "title": "03-Dockerfile",
+    "slug": "xa7swo",
+    "level": 0,
+    "weight": 3
+   },
+   {
+    "title": "04-Network",
+    "slug": "il4z0h",
+    "level": 0,
+    "weight": 4
+   },
+   {
+    "title": "05-Volumes",
+    "slug": "lp7gtg",
+    "level": 0,
+    "weight": 5
+   },
+   {
+    "title": "06-Registry",
+    "slug": "ohrxds",
+    "level": 0,
+    "weight": 6
+   },
+   {
+    "title": "07-Cgroups",
+    "slug": "iu3nb1",
+    "level": 0,
+    "weight": 7
+   }
+  ],
+  "sections": [
+   {
+    "title": "",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "01-容器的介绍",
+      "slug": "cseut0",
+      "level": 0,
+      "weight": 1
+     },
+     {
+      "type": "doc",
+      "title": "02-Docker镜像",
+      "slug": "cxkghg",
+      "level": 0,
+      "weight": 2
+     },
+     {
+      "type": "doc",
+      "title": "03-Dockerfile",
+      "slug": "xa7swo",
+      "level": 0,
+      "weight": 3
+     },
+     {
+      "type": "doc",
+      "title": "04-Network",
+      "slug": "il4z0h",
+      "level": 0,
+      "weight": 4
+     },
+     {
+      "type": "doc",
+      "title": "05-Volumes",
+      "slug": "lp7gtg",
+      "level": 0,
+      "weight": 5
+     },
+     {
+      "type": "doc",
+      "title": "06-Registry",
+      "slug": "ohrxds",
+      "level": 0,
+      "weight": 6
+     },
+     {
+      "type": "doc",
+      "title": "07-Cgroups",
+      "slug": "iu3nb1",
+      "level": 0,
+      "weight": 7
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "k8s",
+  "name": "Kubernetes",
+  "description": "部分高级特性待更新",
+  "source": "https://www.yuque.com/duduniao/k8s",
+  "from": "#4f46e5",
+  "to": "#312e81",
+  "order": 3,
+  "docs_count": 24,
+  "chapter_count": 5,
+  "toc": [
+   {
+    "type": "title",
+    "title": "01-部署集群",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "01-1-v1.15二进制安装(废弃)",
+    "slug": "tr3hch",
+    "level": 1,
+    "weight": 1
+   },
+   {
+    "type": "doc",
+    "title": "01-2-v1.17Kubeadm安装",
+    "slug": "togtwi",
+    "level": 1,
+    "weight": 2
+   },
+   {
+    "type": "doc",
+    "title": "01-2-v1.23 Kubeadm安装",
+    "slug": "lwrq9p",
+    "level": 1,
+    "weight": 3
+   },
+   {
+    "type": "title",
+    "title": "02-kubernetes介绍",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "02-1-kubernetes模型设计",
+    "slug": "og0l2y",
+    "level": 1,
+    "weight": 4
+   },
+   {
+    "type": "doc",
+    "title": "02-2-kubernetes组件介绍",
+    "slug": "bmdbfo",
+    "level": 1,
+    "weight": 5
+   },
+   {
+    "type": "title",
+    "title": "03-kubernetes入门",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "03-1-Kubectl",
+    "slug": "yq0f5i",
+    "level": 1,
+    "weight": 6
+   },
+   {
+    "type": "doc",
+    "title": "03-2-标签/标签选择器",
+    "slug": "ib225u",
+    "level": 1,
+    "weight": 7
+   },
+   {
+    "type": "doc",
+    "title": "03-3-Pod控制器",
+    "slug": "hlzt2y",
+    "level": 1,
+    "weight": 8
+   },
+   {
+    "type": "doc",
+    "title": "03-4-服务发现",
+    "slug": "lk14ka",
+    "level": 1,
+    "weight": 9
+   },
+   {
+    "type": "doc",
+    "title": "03-5-存储",
+    "slug": "vgms23",
+    "level": 1,
+    "weight": 10
+   },
+   {
+    "type": "doc",
+    "title": "03-6-权限控制",
+    "slug": "myrwhq",
+    "level": 1,
+    "weight": 11
+   },
+   {
+    "type": "doc",
+    "title": "03-7-资源约束",
+    "slug": "ke112z",
+    "level": 1,
+    "weight": 12
+   },
+   {
+    "type": "doc",
+    "title": "03-8-K8S网络",
+    "slug": "anha5i",
+    "level": 1,
+    "weight": 13
+   },
+   {
+    "type": "doc",
+    "title": "03-9-排错",
+    "slug": "ctgng3",
+    "level": 1,
+    "weight": 14
+   },
+   {
+    "type": "doc",
+    "title": "03-10-集群重新配置",
+    "slug": "bk54oi3lk7usw0kh",
+    "level": 1,
+    "weight": 15
+   },
+   {
+    "type": "title",
+    "title": "04-kubernetes项目交付",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "04-1-持续集成",
+    "slug": "gp8n04",
+    "level": 1,
+    "weight": 16
+   },
+   {
+    "type": "doc",
+    "title": "04-2-配置中心",
+    "slug": "eaw7s4",
+    "level": 1,
+    "weight": 17
+   },
+   {
+    "type": "doc",
+    "title": "04-3-集群监控",
+    "slug": "zoky08",
+    "level": 1,
+    "weight": 18
+   },
+   {
+    "type": "doc",
+    "title": "04-4-日志收集",
+    "slug": "pvwdlq",
+    "level": 1,
+    "weight": 19
+   },
+   {
+    "type": "doc",
+    "title": "04-5-持续部署",
+    "slug": "blwrgg",
+    "level": 1,
+    "weight": 20
+   },
+   {
+    "type": "title",
+    "title": "05-其它",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "05-1-K3S",
+    "slug": "luxw91",
+    "level": 1,
+    "weight": 21
+   },
+   {
+    "type": "title",
+    "title": "05-2-etcd",
+    "level": 1
+   },
+   {
+    "type": "doc",
+    "title": "05-2-1-etcd入门",
+    "slug": "wb11uk",
+    "level": 2,
+    "weight": 22
+   },
+   {
+    "type": "doc",
+    "title": "05-2-2-etcd运维",
+    "slug": "lr02io",
+    "level": 2,
+    "weight": 23
+   },
+   {
+    "type": "title",
+    "title": "05-3-Ingress Controller",
+    "level": 1
+   },
+   {
+    "type": "doc",
+    "title": "05-3-1-nginx",
+    "slug": "xh6a55",
+    "level": 2,
+    "weight": 24
+   }
+  ],
+  "docs": [
+   {
+    "title": "01-1-v1.15二进制安装(废弃)",
+    "slug": "tr3hch",
+    "level": 1,
+    "weight": 1
+   },
+   {
+    "title": "01-2-v1.17Kubeadm安装",
+    "slug": "togtwi",
+    "level": 1,
+    "weight": 2
+   },
+   {
+    "title": "01-2-v1.23 Kubeadm安装",
+    "slug": "lwrq9p",
+    "level": 1,
+    "weight": 3
+   },
+   {
+    "title": "02-1-kubernetes模型设计",
+    "slug": "og0l2y",
+    "level": 1,
+    "weight": 4
+   },
+   {
+    "title": "02-2-kubernetes组件介绍",
+    "slug": "bmdbfo",
+    "level": 1,
+    "weight": 5
+   },
+   {
+    "title": "03-1-Kubectl",
+    "slug": "yq0f5i",
+    "level": 1,
+    "weight": 6
+   },
+   {
+    "title": "03-2-标签/标签选择器",
+    "slug": "ib225u",
+    "level": 1,
+    "weight": 7
+   },
+   {
+    "title": "03-3-Pod控制器",
+    "slug": "hlzt2y",
+    "level": 1,
+    "weight": 8
+   },
+   {
+    "title": "03-4-服务发现",
+    "slug": "lk14ka",
+    "level": 1,
+    "weight": 9
+   },
+   {
+    "title": "03-5-存储",
+    "slug": "vgms23",
+    "level": 1,
+    "weight": 10
+   },
+   {
+    "title": "03-6-权限控制",
+    "slug": "myrwhq",
+    "level": 1,
+    "weight": 11
+   },
+   {
+    "title": "03-7-资源约束",
+    "slug": "ke112z",
+    "level": 1,
+    "weight": 12
+   },
+   {
+    "title": "03-8-K8S网络",
+    "slug": "anha5i",
+    "level": 1,
+    "weight": 13
+   },
+   {
+    "title": "03-9-排错",
+    "slug": "ctgng3",
+    "level": 1,
+    "weight": 14
+   },
+   {
+    "title": "03-10-集群重新配置",
+    "slug": "bk54oi3lk7usw0kh",
+    "level": 1,
+    "weight": 15
+   },
+   {
+    "title": "04-1-持续集成",
+    "slug": "gp8n04",
+    "level": 1,
+    "weight": 16
+   },
+   {
+    "title": "04-2-配置中心",
+    "slug": "eaw7s4",
+    "level": 1,
+    "weight": 17
+   },
+   {
+    "title": "04-3-集群监控",
+    "slug": "zoky08",
+    "level": 1,
+    "weight": 18
+   },
+   {
+    "title": "04-4-日志收集",
+    "slug": "pvwdlq",
+    "level": 1,
+    "weight": 19
+   },
+   {
+    "title": "04-5-持续部署",
+    "slug": "blwrgg",
+    "level": 1,
+    "weight": 20
+   },
+   {
+    "title": "05-1-K3S",
+    "slug": "luxw91",
+    "level": 1,
+    "weight": 21
+   },
+   {
+    "title": "05-2-1-etcd入门",
+    "slug": "wb11uk",
+    "level": 2,
+    "weight": 22
+   },
+   {
+    "title": "05-2-2-etcd运维",
+    "slug": "lr02io",
+    "level": 2,
+    "weight": 23
+   },
+   {
+    "title": "05-3-1-nginx",
+    "slug": "xh6a55",
+    "level": 2,
+    "weight": 24
+   }
+  ],
+  "sections": [
+   {
+    "title": "01-部署集群",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "01-1-v1.15二进制安装(废弃)",
+      "slug": "tr3hch",
+      "level": 1,
+      "weight": 1
+     },
+     {
+      "type": "doc",
+      "title": "01-2-v1.17Kubeadm安装",
+      "slug": "togtwi",
+      "level": 1,
+      "weight": 2
+     },
+     {
+      "type": "doc",
+      "title": "01-2-v1.23 Kubeadm安装",
+      "slug": "lwrq9p",
+      "level": 1,
+      "weight": 3
+     }
+    ]
+   },
+   {
+    "title": "02-kubernetes介绍",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "02-1-kubernetes模型设计",
+      "slug": "og0l2y",
+      "level": 1,
+      "weight": 4
+     },
+     {
+      "type": "doc",
+      "title": "02-2-kubernetes组件介绍",
+      "slug": "bmdbfo",
+      "level": 1,
+      "weight": 5
+     }
+    ]
+   },
+   {
+    "title": "03-kubernetes入门",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "03-1-Kubectl",
+      "slug": "yq0f5i",
+      "level": 1,
+      "weight": 6
+     },
+     {
+      "type": "doc",
+      "title": "03-2-标签/标签选择器",
+      "slug": "ib225u",
+      "level": 1,
+      "weight": 7
+     },
+     {
+      "type": "doc",
+      "title": "03-3-Pod控制器",
+      "slug": "hlzt2y",
+      "level": 1,
+      "weight": 8
+     },
+     {
+      "type": "doc",
+      "title": "03-4-服务发现",
+      "slug": "lk14ka",
+      "level": 1,
+      "weight": 9
+     },
+     {
+      "type": "doc",
+      "title": "03-5-存储",
+      "slug": "vgms23",
+      "level": 1,
+      "weight": 10
+     },
+     {
+      "type": "doc",
+      "title": "03-6-权限控制",
+      "slug": "myrwhq",
+      "level": 1,
+      "weight": 11
+     },
+     {
+      "type": "doc",
+      "title": "03-7-资源约束",
+      "slug": "ke112z",
+      "level": 1,
+      "weight": 12
+     },
+     {
+      "type": "doc",
+      "title": "03-8-K8S网络",
+      "slug": "anha5i",
+      "level": 1,
+      "weight": 13
+     },
+     {
+      "type": "doc",
+      "title": "03-9-排错",
+      "slug": "ctgng3",
+      "level": 1,
+      "weight": 14
+     },
+     {
+      "type": "doc",
+      "title": "03-10-集群重新配置",
+      "slug": "bk54oi3lk7usw0kh",
+      "level": 1,
+      "weight": 15
+     }
+    ]
+   },
+   {
+    "title": "04-kubernetes项目交付",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "04-1-持续集成",
+      "slug": "gp8n04",
+      "level": 1,
+      "weight": 16
+     },
+     {
+      "type": "doc",
+      "title": "04-2-配置中心",
+      "slug": "eaw7s4",
+      "level": 1,
+      "weight": 17
+     },
+     {
+      "type": "doc",
+      "title": "04-3-集群监控",
+      "slug": "zoky08",
+      "level": 1,
+      "weight": 18
+     },
+     {
+      "type": "doc",
+      "title": "04-4-日志收集",
+      "slug": "pvwdlq",
+      "level": 1,
+      "weight": 19
+     },
+     {
+      "type": "doc",
+      "title": "04-5-持续部署",
+      "slug": "blwrgg",
+      "level": 1,
+      "weight": 20
+     }
+    ]
+   },
+   {
+    "title": "05-其它",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "05-1-K3S",
+      "slug": "luxw91",
+      "level": 1,
+      "weight": 21
+     },
+     {
+      "type": "title",
+      "title": "05-2-etcd",
+      "level": 1
+     },
+     {
+      "type": "doc",
+      "title": "05-2-1-etcd入门",
+      "slug": "wb11uk",
+      "level": 2,
+      "weight": 22
+     },
+     {
+      "type": "doc",
+      "title": "05-2-2-etcd运维",
+      "slug": "lr02io",
+      "level": 2,
+      "weight": 23
+     },
+     {
+      "type": "title",
+      "title": "05-3-Ingress Controller",
+      "level": 1
+     },
+     {
+      "type": "doc",
+      "title": "05-3-1-nginx",
+      "slug": "xh6a55",
+      "level": 2,
+      "weight": 24
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "python",
+  "name": "Python",
+  "description": "基础数据类型和部分Django未更新",
+  "source": "https://www.yuque.com/duduniao/python",
+  "from": "#d97706",
+  "to": "#b45309",
+  "order": 4,
+  "docs_count": 33,
+  "chapter_count": 8,
+  "toc": [
+   {
+    "type": "doc",
+    "title": "01-环境搭建",
+    "slug": "ben1wr",
+    "level": 0,
+    "weight": 1
+   },
+   {
+    "type": "title",
+    "title": "02-数据类型",
+    "level": 0
+   },
+   {
+    "type": "title",
+    "title": "03-函数",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "03-1-自定义函数",
+    "slug": "wmtrrs",
+    "level": 1,
+    "weight": 2
+   },
+   {
+    "type": "doc",
+    "title": "03-2-闭包和装饰器",
+    "slug": "opp5bn",
+    "level": 1,
+    "weight": 3
+   },
+   {
+    "type": "doc",
+    "title": "03-3-迭代器和生成器",
+    "slug": "uuh158",
+    "level": 1,
+    "weight": 4
+   },
+   {
+    "type": "doc",
+    "title": "03-4-匿名函数和递归",
+    "slug": "ok3d7s",
+    "level": 1,
+    "weight": 5
+   },
+   {
+    "type": "doc",
+    "title": "03-5-内置函数",
+    "slug": "dlld2y",
+    "level": 1,
+    "weight": 6
+   },
+   {
+    "type": "title",
+    "title": "04-面向对象",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "04-1-面向对象基础",
+    "slug": "cg5ggb",
+    "level": 1,
+    "weight": 7
+   },
+   {
+    "type": "doc",
+    "title": "04-2-OOP特性",
+    "slug": "urm2dq",
+    "level": 1,
+    "weight": 8
+   },
+   {
+    "type": "doc",
+    "title": "04-3-内置方法/反射",
+    "slug": "xr42k4",
+    "level": 1,
+    "weight": 9
+   },
+   {
+    "type": "title",
+    "title": "05-常用模块",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "05-1-random模块",
+    "slug": "zocb7k",
+    "level": 1,
+    "weight": 10
+   },
+   {
+    "type": "doc",
+    "title": "05-2-re模块",
+    "slug": "srxv49",
+    "level": 1,
+    "weight": 11
+   },
+   {
+    "type": "doc",
+    "title": "05-3-OS模块",
+    "slug": "xlhwll",
+    "level": 1,
+    "weight": 12
+   },
+   {
+    "type": "doc",
+    "title": "05-4-time/datetime模块",
+    "slug": "glcl8d",
+    "level": 1,
+    "weight": 13
+   },
+   {
+    "type": "doc",
+    "title": "05-5-sys模块",
+    "slug": "bgtvlk",
+    "level": 1,
+    "weight": 14
+   },
+   {
+    "type": "doc",
+    "title": "05-6-json/pickle模块",
+    "slug": "repzl4",
+    "level": 1,
+    "weight": 15
+   },
+   {
+    "type": "doc",
+    "title": "05-7-zipfile模块",
+    "slug": "tvvcsx",
+    "level": 1,
+    "weight": 16
+   },
+   {
+    "type": "doc",
+    "title": "05-8-logging 模块",
+    "slug": "bioyhq",
+    "level": 1,
+    "weight": 17
+   },
+   {
+    "type": "doc",
+    "title": "05-9-configparser模块",
+    "slug": "pxirpx",
+    "level": 1,
+    "weight": 18
+   },
+   {
+    "type": "doc",
+    "title": "05-10-hashlib模块",
+    "slug": "wf85rd",
+    "level": 1,
+    "weight": 19
+   },
+   {
+    "type": "title",
+    "title": "06-数据库编程",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "06-1-DB API",
+    "slug": "ugvegw",
+    "level": 1,
+    "weight": 20
+   },
+   {
+    "type": "doc",
+    "title": "06-2-MySQL",
+    "slug": "yeg62n",
+    "level": 1,
+    "weight": 21
+   },
+   {
+    "type": "title",
+    "title": "07-并发编程",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "07-1-多进程",
+    "slug": "ak1mrz",
+    "level": 1,
+    "weight": 22
+   },
+   {
+    "type": "doc",
+    "title": "07-2-多线程",
+    "slug": "yq3mo4",
+    "level": 1,
+    "weight": 23
+   },
+   {
+    "type": "title",
+    "title": "08-网络编程",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "08-1-Socket",
+    "slug": "zentax",
+    "level": 1,
+    "weight": 24
+   },
+   {
+    "type": "title",
+    "title": "08-2-Django",
+    "level": 1
+   },
+   {
+    "type": "doc",
+    "title": "08-2-1-Django环境搭建",
+    "slug": "np6bxl",
+    "level": 2,
+    "weight": 25
+   },
+   {
+    "type": "doc",
+    "title": "08-2-2-路由 视图 模板",
+    "slug": "seeyqh",
+    "level": 2,
+    "weight": 26
+   },
+   {
+    "type": "doc",
+    "title": "08-2-3-ORM",
+    "slug": "cqu901",
+    "level": 2,
+    "weight": 27
+   },
+   {
+    "type": "title",
+    "title": "09-前端基础",
+    "level": 0
+   },
+   {
+    "type": "doc",
+    "title": "09-1-HTML基础",
+    "slug": "ikxhx5",
+    "level": 1,
+    "weight": 28
+   },
+   {
+    "type": "doc",
+    "title": "09-2-CSS基础",
+    "slug": "as3kb8",
+    "level": 1,
+    "weight": 29
+   },
+   {
+    "type": "doc",
+    "title": "09-3-CSS常用样式",
+    "slug": "qgb969",
+    "level": 1,
+    "weight": 30
+   },
+   {
+    "type": "doc",
+    "title": "09-4-JS-ECMAScript",
+    "slug": "vdk42z",
+    "level": 1,
+    "weight": 31
+   },
+   {
+    "type": "doc",
+    "title": "09-5-BOM&DOM",
+    "slug": "czt7mg",
+    "level": 1,
+    "weight": 32
+   },
+   {
+    "type": "doc",
+    "title": "09-6-jQuery",
+    "slug": "gim6ua",
+    "level": 1,
+    "weight": 33
+   }
+  ],
+  "docs": [
+   {
+    "title": "01-环境搭建",
+    "slug": "ben1wr",
+    "level": 0,
+    "weight": 1
+   },
+   {
+    "title": "03-1-自定义函数",
+    "slug": "wmtrrs",
+    "level": 1,
+    "weight": 2
+   },
+   {
+    "title": "03-2-闭包和装饰器",
+    "slug": "opp5bn",
+    "level": 1,
+    "weight": 3
+   },
+   {
+    "title": "03-3-迭代器和生成器",
+    "slug": "uuh158",
+    "level": 1,
+    "weight": 4
+   },
+   {
+    "title": "03-4-匿名函数和递归",
+    "slug": "ok3d7s",
+    "level": 1,
+    "weight": 5
+   },
+   {
+    "title": "03-5-内置函数",
+    "slug": "dlld2y",
+    "level": 1,
+    "weight": 6
+   },
+   {
+    "title": "04-1-面向对象基础",
+    "slug": "cg5ggb",
+    "level": 1,
+    "weight": 7
+   },
+   {
+    "title": "04-2-OOP特性",
+    "slug": "urm2dq",
+    "level": 1,
+    "weight": 8
+   },
+   {
+    "title": "04-3-内置方法/反射",
+    "slug": "xr42k4",
+    "level": 1,
+    "weight": 9
+   },
+   {
+    "title": "05-1-random模块",
+    "slug": "zocb7k",
+    "level": 1,
+    "weight": 10
+   },
+   {
+    "title": "05-2-re模块",
+    "slug": "srxv49",
+    "level": 1,
+    "weight": 11
+   },
+   {
+    "title": "05-3-OS模块",
+    "slug": "xlhwll",
+    "level": 1,
+    "weight": 12
+   },
+   {
+    "title": "05-4-time/datetime模块",
+    "slug": "glcl8d",
+    "level": 1,
+    "weight": 13
+   },
+   {
+    "title": "05-5-sys模块",
+    "slug": "bgtvlk",
+    "level": 1,
+    "weight": 14
+   },
+   {
+    "title": "05-6-json/pickle模块",
+    "slug": "repzl4",
+    "level": 1,
+    "weight": 15
+   },
+   {
+    "title": "05-7-zipfile模块",
+    "slug": "tvvcsx",
+    "level": 1,
+    "weight": 16
+   },
+   {
+    "title": "05-8-logging 模块",
+    "slug": "bioyhq",
+    "level": 1,
+    "weight": 17
+   },
+   {
+    "title": "05-9-configparser模块",
+    "slug": "pxirpx",
+    "level": 1,
+    "weight": 18
+   },
+   {
+    "title": "05-10-hashlib模块",
+    "slug": "wf85rd",
+    "level": 1,
+    "weight": 19
+   },
+   {
+    "title": "06-1-DB API",
+    "slug": "ugvegw",
+    "level": 1,
+    "weight": 20
+   },
+   {
+    "title": "06-2-MySQL",
+    "slug": "yeg62n",
+    "level": 1,
+    "weight": 21
+   },
+   {
+    "title": "07-1-多进程",
+    "slug": "ak1mrz",
+    "level": 1,
+    "weight": 22
+   },
+   {
+    "title": "07-2-多线程",
+    "slug": "yq3mo4",
+    "level": 1,
+    "weight": 23
+   },
+   {
+    "title": "08-1-Socket",
+    "slug": "zentax",
+    "level": 1,
+    "weight": 24
+   },
+   {
+    "title": "08-2-1-Django环境搭建",
+    "slug": "np6bxl",
+    "level": 2,
+    "weight": 25
+   },
+   {
+    "title": "08-2-2-路由 视图 模板",
+    "slug": "seeyqh",
+    "level": 2,
+    "weight": 26
+   },
+   {
+    "title": "08-2-3-ORM",
+    "slug": "cqu901",
+    "level": 2,
+    "weight": 27
+   },
+   {
+    "title": "09-1-HTML基础",
+    "slug": "ikxhx5",
+    "level": 1,
+    "weight": 28
+   },
+   {
+    "title": "09-2-CSS基础",
+    "slug": "as3kb8",
+    "level": 1,
+    "weight": 29
+   },
+   {
+    "title": "09-3-CSS常用样式",
+    "slug": "qgb969",
+    "level": 1,
+    "weight": 30
+   },
+   {
+    "title": "09-4-JS-ECMAScript",
+    "slug": "vdk42z",
+    "level": 1,
+    "weight": 31
+   },
+   {
+    "title": "09-5-BOM&DOM",
+    "slug": "czt7mg",
+    "level": 1,
+    "weight": 32
+   },
+   {
+    "title": "09-6-jQuery",
+    "slug": "gim6ua",
+    "level": 1,
+    "weight": 33
+   }
+  ],
+  "sections": [
+   {
+    "title": "",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "01-环境搭建",
+      "slug": "ben1wr",
+      "level": 0,
+      "weight": 1
+     }
+    ]
+   },
+   {
+    "title": "02-数据类型",
+    "level": 0,
+    "items": []
+   },
+   {
+    "title": "03-函数",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "03-1-自定义函数",
+      "slug": "wmtrrs",
+      "level": 1,
+      "weight": 2
+     },
+     {
+      "type": "doc",
+      "title": "03-2-闭包和装饰器",
+      "slug": "opp5bn",
+      "level": 1,
+      "weight": 3
+     },
+     {
+      "type": "doc",
+      "title": "03-3-迭代器和生成器",
+      "slug": "uuh158",
+      "level": 1,
+      "weight": 4
+     },
+     {
+      "type": "doc",
+      "title": "03-4-匿名函数和递归",
+      "slug": "ok3d7s",
+      "level": 1,
+      "weight": 5
+     },
+     {
+      "type": "doc",
+      "title": "03-5-内置函数",
+      "slug": "dlld2y",
+      "level": 1,
+      "weight": 6
+     }
+    ]
+   },
+   {
+    "title": "04-面向对象",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "04-1-面向对象基础",
+      "slug": "cg5ggb",
+      "level": 1,
+      "weight": 7
+     },
+     {
+      "type": "doc",
+      "title": "04-2-OOP特性",
+      "slug": "urm2dq",
+      "level": 1,
+      "weight": 8
+     },
+     {
+      "type": "doc",
+      "title": "04-3-内置方法/反射",
+      "slug": "xr42k4",
+      "level": 1,
+      "weight": 9
+     }
+    ]
+   },
+   {
+    "title": "05-常用模块",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "05-1-random模块",
+      "slug": "zocb7k",
+      "level": 1,
+      "weight": 10
+     },
+     {
+      "type": "doc",
+      "title": "05-2-re模块",
+      "slug": "srxv49",
+      "level": 1,
+      "weight": 11
+     },
+     {
+      "type": "doc",
+      "title": "05-3-OS模块",
+      "slug": "xlhwll",
+      "level": 1,
+      "weight": 12
+     },
+     {
+      "type": "doc",
+      "title": "05-4-time/datetime模块",
+      "slug": "glcl8d",
+      "level": 1,
+      "weight": 13
+     },
+     {
+      "type": "doc",
+      "title": "05-5-sys模块",
+      "slug": "bgtvlk",
+      "level": 1,
+      "weight": 14
+     },
+     {
+      "type": "doc",
+      "title": "05-6-json/pickle模块",
+      "slug": "repzl4",
+      "level": 1,
+      "weight": 15
+     },
+     {
+      "type": "doc",
+      "title": "05-7-zipfile模块",
+      "slug": "tvvcsx",
+      "level": 1,
+      "weight": 16
+     },
+     {
+      "type": "doc",
+      "title": "05-8-logging 模块",
+      "slug": "bioyhq",
+      "level": 1,
+      "weight": 17
+     },
+     {
+      "type": "doc",
+      "title": "05-9-configparser模块",
+      "slug": "pxirpx",
+      "level": 1,
+      "weight": 18
+     },
+     {
+      "type": "doc",
+      "title": "05-10-hashlib模块",
+      "slug": "wf85rd",
+      "level": 1,
+      "weight": 19
+     }
+    ]
+   },
+   {
+    "title": "06-数据库编程",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "06-1-DB API",
+      "slug": "ugvegw",
+      "level": 1,
+      "weight": 20
+     },
+     {
+      "type": "doc",
+      "title": "06-2-MySQL",
+      "slug": "yeg62n",
+      "level": 1,
+      "weight": 21
+     }
+    ]
+   },
+   {
+    "title": "07-并发编程",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "07-1-多进程",
+      "slug": "ak1mrz",
+      "level": 1,
+      "weight": 22
+     },
+     {
+      "type": "doc",
+      "title": "07-2-多线程",
+      "slug": "yq3mo4",
+      "level": 1,
+      "weight": 23
+     }
+    ]
+   },
+   {
+    "title": "08-网络编程",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "08-1-Socket",
+      "slug": "zentax",
+      "level": 1,
+      "weight": 24
+     },
+     {
+      "type": "title",
+      "title": "08-2-Django",
+      "level": 1
+     },
+     {
+      "type": "doc",
+      "title": "08-2-1-Django环境搭建",
+      "slug": "np6bxl",
+      "level": 2,
+      "weight": 25
+     },
+     {
+      "type": "doc",
+      "title": "08-2-2-路由 视图 模板",
+      "slug": "seeyqh",
+      "level": 2,
+      "weight": 26
+     },
+     {
+      "type": "doc",
+      "title": "08-2-3-ORM",
+      "slug": "cqu901",
+      "level": 2,
+      "weight": 27
+     }
+    ]
+   },
+   {
+    "title": "09-前端基础",
+    "level": 0,
+    "items": [
+     {
+      "type": "doc",
+      "title": "09-1-HTML基础",
+      "slug": "ikxhx5",
+      "level": 1,
+      "weight": 28
+     },
+     {
+      "type": "doc",
+      "title": "09-2-CSS基础",
+      "slug": "as3kb8",
+      "level": 1,
+      "weight": 29
+     },
+     {
+      "type": "doc",
+      "title": "09-3-CSS常用样式",
+      "slug": "qgb969",
+      "level": 1,
+      "weight": 30
+     },
+     {
+      "type": "doc",
+      "title": "09-4-JS-ECMAScript",
+      "slug": "vdk42z",
+      "level": 1,
+      "weight": 31
+     },
+     {
+      "type": "doc",
+      "title": "09-5-BOM&DOM",
+      "slug": "czt7mg",
+      "level": 1,
+      "weight": 32
+     },
+     {
+      "type": "doc",
+      "title": "09-6-jQuery",
+      "slug": "gim6ua",
+      "level": 1,
+      "weight": 33
+     }
+    ]
+   }
+  ]
+ }
+]
