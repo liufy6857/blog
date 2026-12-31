@@ -132,6 +132,7 @@
       return;
     }
     if (q !== lastSearchQ) { lastSearchQ = q; track("search", { query: q.slice(0, 100) }); }
+    if (!INDEX) searchResults.innerHTML = '<div class="empty-state">正在加载搜索索引…</div>';
     loadIndex().then(function (posts) {
       var kw = normalize(q);
       var hits = posts.map(function (p, idx) {
