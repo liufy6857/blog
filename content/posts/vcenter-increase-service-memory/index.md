@@ -4,7 +4,7 @@ date: 2024-01-22T16:57:11
 lastmod: 2024-01-22T16:58:58
 categories:
   - "virtualization"
-tags: ["虚拟化", "CPU", "vcsa", "内存", "资源"]
+tags: ["虚拟化", "CPU", "VCSA", "内存", "资源"]
 params:
 aliases:
   - "/posts/手动增加vcenter-server服务组件的内存/"

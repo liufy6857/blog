@@ -3,7 +3,7 @@ title: "VMWare 兼容性列表引导式搜索向导"
 date: 2023-07-17T14:42:59
 categories:
   - "virtualization"
-tags: ["虚拟化", "esxi", "vCenter", "VMware", "兼容性"]
+tags: ["虚拟化", "ESXi", "vCenter", "VMware", "兼容性"]
 params:
 aliases:
   - "/posts/vmware-兼容性列表引导式搜索向导/"

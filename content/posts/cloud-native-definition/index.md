@@ -3,7 +3,7 @@ title: "云原生定义"
 date: 2024-06-14T16:09:46
 categories:
   - "cloud-native"
-tags: ["kubernetes"]
+tags: ["Kubernetes"]
 params:
 aliases:
   - "/posts/云原生定义/"

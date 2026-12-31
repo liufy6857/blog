@@ -3,7 +3,7 @@ title: "无法从 vSphere with Tanzu 的订阅内容库中提取映像，并显�
 date: 2024-07-24T16:14:09
 categories:
   - "cloud-native"
-tags: ["虚拟化", "Docker", "Tanzu", "tkg"]
+tags: ["虚拟化", "Docker", "Tanzu", "TKG"]
 params:
 aliases:
   - "/posts/无法从-vsphere-with-tanzu-的订阅内容库中提取映像-并显示错误-发生常规系统错误-http-请求错误-无法对主机-wp-content-vmware-com-的-ssl-证书进行身份验证/"

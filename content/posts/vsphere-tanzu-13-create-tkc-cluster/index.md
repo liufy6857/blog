@@ -3,7 +3,6 @@ title: "VMware vSphere Tanzu 7.0 部署_13_创建TKC集群"
 date: 2024-07-04T15:13:00
 categories:
   - "cloud-native"
-  - "virtualization"
 tags: ["Tanzu", "TKC", "Kubernetes", "集群"]
 series: ["VMware vSphere Tanzu 7.0 部署"]
 series_order: 13

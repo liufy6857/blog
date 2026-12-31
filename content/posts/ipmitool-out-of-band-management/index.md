@@ -3,7 +3,6 @@ title: "ipmitool 命令入门：不依赖 OS 的服务器带外管理"
 date: 2026-12-10T08:00:00
 categories:
   - "tools"
-  - "linux"
 tags: ["ipmitool", "IPMI", "BMC", "带外管理", "服务器运维"]
 params:
 aliases:

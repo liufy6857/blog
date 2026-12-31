@@ -3,7 +3,7 @@ title: "写给 VMware 用户看的 Kubernetes"
 date: 2025-01-07T14:38:47
 categories:
   - "cloud-native"
-tags: ["kubernetes", "虚拟化", "K8S", "Tanzu", "VMware", "容器"]
+tags: ["Kubernetes", "虚拟化", "K8S", "Tanzu", "VMware", "容器"]
 params:
 aliases:
   - "/posts/写给-vmware-用户看的-kubernetes/"

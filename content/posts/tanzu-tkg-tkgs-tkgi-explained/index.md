@@ -3,7 +3,7 @@ title: "搞懂什么是Tanzu、TKG、TKGS、TKGI"
 date: 2025-01-06T16:02:58
 categories:
   - "cloud-native"
-tags: ["kubernetes", "虚拟化", "K8S", "Tanzu", "VCF", "容器"]
+tags: ["Kubernetes", "虚拟化", "K8S", "Tanzu", "VCF", "容器"]
 params:
 aliases:
   - "/posts/搞懂什么是tanzu-tkg-tkgs-tkgi/"

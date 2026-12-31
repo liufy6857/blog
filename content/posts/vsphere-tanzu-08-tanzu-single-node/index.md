@@ -3,7 +3,6 @@ title: "VMware vSphere Tanzu 7.0 部署_08_配置tanzu为单节点"
 date: 2024-07-03T17:04:00
 categories:
   - "cloud-native"
-  - "virtualization"
 tags: ["Tanzu", "Supervisor", "单节点", "vSphere"]
 series: ["VMware vSphere Tanzu 7.0 部署"]
 series_order: 8

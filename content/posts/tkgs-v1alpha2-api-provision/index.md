@@ -3,7 +3,7 @@ title: "使用 TKGS v1alpha2 API 置备 TKGS"
 date: 2023-05-24T17:45:05
 categories:
   - "cloud-native"
-tags: ["kubernetes", "K8S", "Tanzu", "tkg", "vsphere"]
+tags: ["Kubernetes", "K8S", "Tanzu", "TKG", "vSphere"]
 params:
 aliases:
   - "/posts/使用-tkgs-v1alpha2-api-置备-tkgs/"

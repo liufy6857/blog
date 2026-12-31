@@ -4,7 +4,7 @@ date: 2023-10-23T09:18:20
 lastmod: 2023-10-23T11:08:42
 categories:
   - "storage"
-tags: ["虚拟化", "esxcli", "esxi", "ISCSI", "SSD", "vm", "vsphere", "虚拟机"]
+tags: ["虚拟化", "esxcli", "ESXi", "ISCSI", "SSD", "vm", "vSphere", "虚拟机"]
 params:
 aliases:
   - "/posts/在-vmware-环境中模拟-ssd-虚拟磁盘/"

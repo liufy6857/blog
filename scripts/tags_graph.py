@@ -11,7 +11,20 @@ MIN_WEIGHT = 2  # 仅保留在同一篇文章中至少共现 2 次的边,降低�
 
 def parse_tags(fm):
     t = re.search(r"^tags:\s*(.*)$", fm, re.M)
-    return [x for x in re.findall(r'"([^"]*)"', t.group(1))] if t else []
+    if not t:
+        return []
+    rest = t.group(1).strip()
+    # 行内数组: tags: ["a", "b"]
+    if rest.startswith("["):
+        return re.findall(r'"([^"]*)"', rest.strip("[]"))
+    # 块列表: tags:\n  - a\n  - "b"
+    tags = []
+    for line in fm[t.end():].splitlines():
+        if re.match(r"^\s+-\s+", line):
+            tags.append(re.sub(r"^\s+-\s+", "", line).strip().strip('"\''))
+        elif tags or rest:
+            break
+    return tags
 
 
 def main():

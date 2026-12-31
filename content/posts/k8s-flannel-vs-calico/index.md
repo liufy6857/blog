@@ -3,7 +3,7 @@ title: "在K8S中，flannel和calico的区别"
 date: 2025-10-21T09:38:45
 categories:
   - "cloud-native"
-tags: ["kubernetes", "K8S", "容器", "网络"]
+tags: ["Kubernetes", "K8S", "容器", "网络"]
 params:
 aliases:
   - "/posts/在k8s中-flannel和calico的区别/"

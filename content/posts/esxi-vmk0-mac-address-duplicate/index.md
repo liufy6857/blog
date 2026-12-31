@@ -3,7 +3,7 @@ title: "ESXi — VMK0 适配器 MAC 地址重复问题"
 date: 2026-12-28T09:45:41
 categories:
   - "virtualization"
-tags: ["虚拟化", "esxi", "vmware", "网络", "mac"]
+tags: ["虚拟化", "ESXi", "VMware", "网络", "Mac"]
 params:
 aliases:
   - "/posts/esxi-vmk0-适配器-mac-地址重复问题/"

@@ -3,7 +3,7 @@ title: "VCSA 7.0更新证书"
 date: 2023-05-09T09:22:48
 categories:
   - "security"
-tags: ["虚拟化", "SSL", "vCenter", "vcsa", "证书"]
+tags: ["虚拟化", "SSL", "vCenter", "VCSA", "证书"]
 params:
 aliases:
   - "/posts/vcsa-7-0更新证书/"

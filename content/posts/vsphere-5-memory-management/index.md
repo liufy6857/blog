@@ -4,7 +4,7 @@ date: 2021-10-25T17:39:10
 lastmod: 2024-09-19T11:28:54
 categories:
   - "virtualization"
-tags: ["虚拟化", "VMware", "vsphere", "内存"]
+tags: ["虚拟化", "VMware", "vSphere", "内存"]
 params:
 aliases:
   - "/posts/vsphere-5-内存管理和监控图表/"

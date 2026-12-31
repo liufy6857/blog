@@ -3,7 +3,7 @@ title: "Tanzu Kubernetes 集群网络连接命令"
 date: 2023-05-24T17:44:10
 categories:
   - "cloud-native"
-tags: ["kubernetes", "K8S", "Tanzu", "tkg", "vsphere"]
+tags: ["Kubernetes", "K8S", "Tanzu", "TKG", "vSphere"]
 params:
 aliases:
   - "/posts/tanzu-kubernetes-集群网络连接命令/"

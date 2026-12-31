@@ -4,7 +4,7 @@ date: 2021-02-01T14:20:02
 lastmod: 2021-03-20T16:26:07
 categories:
   - "virtualization"
-tags: ["虚拟化", "esxi"]
+tags: ["虚拟化", "ESXi"]
 params:
 aliases:
   - "/posts/vmware-vsphere-下-nvidia-vgpu-驱动的安装和配置/"

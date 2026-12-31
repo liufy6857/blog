@@ -3,7 +3,7 @@ title: "关于vSAN主机维护模式的选项"
 date: 2023-05-25T12:22:36
 categories:
   - "storage"
-tags: ["虚拟化", "esxi", "vSAN", "数据", "维护模式"]
+tags: ["虚拟化", "ESXi", "vSAN", "数据", "维护模式"]
 params:
 aliases:
   - "/posts/关于vsan主机维护模式的选项/"

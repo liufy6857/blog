@@ -3,7 +3,6 @@ title: "VMware vSphere Tanzu 7.0 部署_16_TKC集群节点VM密码获取"
 date: 2024-07-05T14:39:00
 categories:
   - "cloud-native"
-  - "virtualization"
 tags: ["Tanzu", "TKC", "密码", "虚拟机"]
 series: ["VMware vSphere Tanzu 7.0 部署"]
 series_order: 16

@@ -4,7 +4,7 @@ date: 2023-05-06T17:05:56
 lastmod: 2023-05-06T18:10:21
 categories:
   - "virtualization"
-tags: ["虚拟化", "esxi", "vsphere"]
+tags: ["虚拟化", "ESXi", "vSphere"]
 params:
 aliases:
   - "/posts/vmware-esxi安装/"

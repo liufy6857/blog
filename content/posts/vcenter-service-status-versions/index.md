@@ -3,7 +3,7 @@ title: "多个版本vCenter 服务启动状态"
 date: 2024-05-20T20:12:18
 categories:
   - "virtualization"
-tags: ["虚拟化", "vCenter", "vcsa", "服务"]
+tags: ["虚拟化", "vCenter", "VCSA", "服务"]
 params:
 aliases:
   - "/posts/多个版本vcenter-服务启动状态/"

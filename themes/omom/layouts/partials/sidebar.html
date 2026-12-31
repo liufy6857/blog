@@ -9,7 +9,7 @@
   {{- end }}
   {{- $tags := slice }}
   {{- range $name, $ps := site.Taxonomies.tags }}
-    {{- $tp := site.GetPage (printf "/tags/%s" $name) }}{{ $disp := $name }}{{ with $tp }}{{ $disp = .Title }}{{ end }}{{ $url := $name }}{{ with $tp }}{{ $url = .RelPermalink }}{{ end }}
+    {{- $tp := site.GetPage (printf "/tags/%s" $name) }}{{ $disp := partial "tag-display.html" $name }}{{ $url := $name }}{{ with $tp }}{{ $url = .RelPermalink }}{{ end }}
     {{- $tags = $tags | append (dict "disp" $disp "url" $url "count" (len $ps)) }}
   {{- end }}
   {{- $topics := slice }}

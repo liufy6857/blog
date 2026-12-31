@@ -4,7 +4,7 @@ date: 2023-05-24T15:23:01
 lastmod: 2023-05-24T15:27:43
 categories:
   - "virtualization"
-tags: ["虚拟化", "esxi", "升级", "固件", "驱动"]
+tags: ["虚拟化", "ESXi", "升级", "固件", "驱动"]
 params:
 aliases:
   - "/posts/esxi升级或降级hba驱动/"

@@ -3,7 +3,7 @@ title: "Tanzu Kubernetes 集群操作命令"
 date: 2023-05-24T17:43:12
 categories:
   - "cloud-native"
-tags: ["kubernetes", "K8S", "Tanzu", "tkg", "vsphere"]
+tags: ["Kubernetes", "K8S", "Tanzu", "TKG", "vSphere"]
 params:
 aliases:
   - "/posts/tanzu-kubernetes-集群操作命令/"

@@ -3,7 +3,7 @@ title: "由于存储 I\/O 控制 （SIOC） 的原因，无法卸载\/删除 VMW
 date: 2023-07-17T14:31:29
 categories:
   - "storage"
-tags: ["虚拟化", "esxi", "IO", "VMFS", "删除", "存储", "虚拟机"]
+tags: ["虚拟化", "ESXi", "IO", "VMFS", "删除", "存储", "虚拟机"]
 params:
 aliases:
   - "/posts/由于存储-i-o-控制-sioc-的原因-无法卸载-删除-vmware-中的-vmfs-数据存储/"

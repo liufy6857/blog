@@ -3,7 +3,7 @@ title: "重新生成ESXi的SSL证书"
 date: 2024-07-31T14:44:58
 categories:
   - "security"
-tags: ["虚拟化", "esxi", "SSL", "证书"]
+tags: ["虚拟化", "ESXi", "SSL", "证书"]
 params:
 aliases:
   - "/posts/重新生成esxi的ssl证书/"

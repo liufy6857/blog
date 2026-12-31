@@ -1,0 +1,9 @@
+{{- /* 标签展示名：优先使用 data/tag_names.json 中保留的规范大小写，缺失时回退为标题化 */ -}}
+{{- $key := lower (printf "%v" .) -}}
+{{- $out := $key -}}
+{{- with index hugo.Data.tag_names $key -}}
+  {{- $out = . -}}
+{{- else -}}
+  {{- $out = $key | title -}}
+{{- end -}}
+{{- return $out -}}

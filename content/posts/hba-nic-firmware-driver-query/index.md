@@ -4,7 +4,7 @@ date: 2023-05-24T15:18:12
 lastmod: 2023-05-24T15:19:35
 categories:
   - "storage"
-tags: ["虚拟化", "esxi", "hba", "固件", "网卡", "驱动"]
+tags: ["虚拟化", "ESXi", "hba", "固件", "网卡", "驱动"]
 params:
 aliases:
   - "/posts/hba卡和万兆网卡驱动和固件查询方法/"

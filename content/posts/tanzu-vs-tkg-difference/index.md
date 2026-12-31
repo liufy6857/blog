@@ -3,7 +3,7 @@ title: "VMware Tanzu与VMware Tanzu Kubernetes Grid 有什么区别？"
 date: 2025-01-09T12:05:33
 categories:
   - "cloud-native"
-tags: ["kubernetes", "虚拟化", "K8S", "Tanzu"]
+tags: ["Kubernetes", "虚拟化", "K8S", "Tanzu"]
 params:
 aliases:
   - "/posts/vmware-tanzu与vmware-tanzu-kubernetes-grid-有什么区别/"

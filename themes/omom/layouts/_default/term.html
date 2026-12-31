@@ -5,6 +5,7 @@
 {{- $title := .Title }}{{ $from := "#2563eb" }}{{ $to := "#1e40af" }}{{ $desc := "" }}
 {{- if $isSeries }}{{ $from = "#0f766e" }}{{ $to = "#115e59" }}{{ range first 1 .Pages }}{{ with .Params.series }}{{ $title = (index . 0) }}{{ end }}{{ end }}{{ end }}
 {{- if $isCat }}{{ with index hugo.Data.categories $slug }}{{ with .name }}{{ $title = . }}{{ end }}{{ with .from }}{{ $from = . }}{{ end }}{{ with .to }}{{ $to = . }}{{ end }}{{ with .desc }}{{ $desc = . }}{{ end }}{{ end }}{{ end }}
+{{- if not $isCat }}{{ if not $isSeries }}{{ $title = partial "tag-display.html" (lower .Data.Term) }}{{ end }}{{ end }}
 {{- $posts := .Pages.ByDate.Reverse }}
 {{- if $isSeries }}{{ $posts = partial "series-pages.html" . }}{{ end }}
 {{- $words := 0 }}{{ range .Pages }}{{ $words = add $words .WordCount }}{{ end }}

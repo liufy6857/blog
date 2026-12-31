@@ -3,7 +3,6 @@ title: "VMware vSphere Tanzu 7.0 部署_15_TKG Cluster获取永不过期Token"
 date: 2024-07-04T17:45:00
 categories:
   - "cloud-native"
-  - "virtualization"
 tags: ["Tanzu", "TKG", "Token", "Kubernetes"]
 series: ["VMware vSphere Tanzu 7.0 部署"]
 series_order: 15

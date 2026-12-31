@@ -4,7 +4,7 @@ date: 2021-10-25T17:20:08
 lastmod: 2021-10-25T17:22:01
 categories:
   - "storage"
-tags: ["虚拟化", "HA", "SSH", "vcsa", "快照"]
+tags: ["虚拟化", "HA", "SSH", "VCSA", "快照"]
 params:
 aliases:
   - "/posts/如何从隔离的-vcenter-ha-节点恢复/"

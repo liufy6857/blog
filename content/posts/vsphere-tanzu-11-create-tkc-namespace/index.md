@@ -3,7 +3,6 @@ title: "VMware vSphere Tanzu 7.0 部署_11_创建TKC命名空间"
 date: 2024-07-03T17:39:00
 categories:
   - "cloud-native"
-  - "virtualization"
 tags: ["Tanzu", "TKC", "命名空间", "Kubernetes"]
 series: ["VMware vSphere Tanzu 7.0 部署"]
 series_order: 11

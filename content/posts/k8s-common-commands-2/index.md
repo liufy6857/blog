@@ -4,7 +4,7 @@ date: 2025-12-24T10:57:22
 lastmod: 2025-12-24T11:06:53
 categories:
   - "cloud-native"
-tags: ["kubernetes", "K8S"]
+tags: ["Kubernetes", "K8S"]
 params:
 aliases:
   - "/posts/k8s高频命令/"

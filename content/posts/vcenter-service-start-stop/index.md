@@ -4,7 +4,7 @@ date: 2025-11-07T10:05:43
 lastmod: 2025-11-07T13:47:10
 categories:
   - "virtualization"
-tags: ["虚拟化", "vcsa", "服务"]
+tags: ["虚拟化", "VCSA", "服务"]
 params:
 aliases:
   - "/posts/vcenter-server启动停止服务/"

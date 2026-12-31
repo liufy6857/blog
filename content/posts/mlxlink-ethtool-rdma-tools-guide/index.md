@@ -3,8 +3,6 @@ title: "mlxlink、ethtool、mlnx_qos、rdma、lspci、devlink：一份带使用�
 date: 2026-11-05T07:59:00
 categories:
   - "network"
-  - "linux"
-  - "tools"
 tags: ["RoCE", "RDMA", "mlxlink", "ethtool", "mlnx_qos", "lspci", "devlink", "算力网络"]
 params:
 aliases:

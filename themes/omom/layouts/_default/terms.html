@@ -6,7 +6,7 @@
   {{- $gph := index hugo.Data "tags-graph" }}
   {{- $nodes := slice }}
   {{- range $name, $ps := site.Taxonomies.tags }}
-    {{- $tp := site.GetPage (printf "/tags/%s" $name) }}{{ $disp := $name }}{{ with $tp }}{{ $disp = .Title }}{{ end }}{{ $url := $name }}{{ with $tp }}{{ $url = .RelPermalink }}{{ end }}
+    {{- $tp := site.GetPage (printf "/tags/%s" $name) }}{{ $disp := partial "tag-display.html" $name }}{{ $url := $name }}{{ with $tp }}{{ $url = .RelPermalink }}{{ end }}
     {{- $nodes = $nodes | append (dict "id" $name "name" $disp "count" (len $ps) "url" $url) }}
   {{- end }}
   {{- $sorted := sort $nodes "count" "desc" }}

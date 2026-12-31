@@ -4,7 +4,7 @@ date: 2024-09-13T10:28:40
 lastmod: 2024-09-13T10:30:38
 categories:
   - "virtualization"
-tags: ["虚拟化", "vsphere"]
+tags: ["虚拟化", "vSphere"]
 params:
 aliases:
   - "/posts/不同-vsphere-版本的区别和功能区别/"

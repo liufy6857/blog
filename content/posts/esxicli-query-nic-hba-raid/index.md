@@ -4,7 +4,7 @@ date: 2021-03-23T16:19:07
 lastmod: 2021-03-23T16:28:25
 categories:
   - "storage"
-tags: ["虚拟化", "esxcli", "esxi", "hba"]
+tags: ["虚拟化", "esxcli", "ESXi", "hba"]
 params:
 aliases:
   - "/posts/使用esxicli命令查询-网卡-hba-riad卡信息-1926/"

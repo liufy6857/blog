@@ -3,7 +3,7 @@ title: "软件定义的负载均衡器 — NSX Advanced Load Balancer"
 date: 2021-11-04T11:30:16
 categories:
   - "network"
-tags: ["未分类", "AVI", "NSX-T", "负载均衡", "防火墙"]
+tags: ["未分类", "Avi", "NSX-T", "负载均衡", "防火墙"]
 params:
 aliases:
   - "/posts/软件定义的负载均衡器-nsx-advanced-load-balancer/"

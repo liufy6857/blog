@@ -3,7 +3,6 @@ title: "VMware vSphere Tanzu 7.0 部署_09_配置tanzu内容库"
 date: 2024-07-03T17:10:00
 categories:
   - "cloud-native"
-  - "virtualization"
 tags: ["Tanzu", "内容库", "vSphere", "镜像"]
 series: ["VMware vSphere Tanzu 7.0 部署"]
 series_order: 9

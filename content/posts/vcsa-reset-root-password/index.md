@@ -4,7 +4,7 @@ date: 2023-05-24T16:41:22
 lastmod: 2023-05-24T16:44:57
 categories:
   - "security"
-tags: ["虚拟化", "root", "vCenter", "vcsa", "密码", "重置"]
+tags: ["虚拟化", "root", "vCenter", "VCSA", "密码", "重置"]
 params:
 aliases:
   - "/posts/忘记vcsa的root密码和administrator-vsphere-local密码/"

@@ -4,7 +4,7 @@ date: 2023-09-01T15:20:40
 lastmod: 2024-01-30T11:11:16
 categories:
   - "virtualization"
-tags: ["虚拟化", "esxi", "VMware", "兼容性", "硬件", "网卡"]
+tags: ["虚拟化", "ESXi", "VMware", "兼容性", "硬件", "网卡"]
 params:
 aliases:
   - "/posts/vmware-兼容性查询使用说明/"

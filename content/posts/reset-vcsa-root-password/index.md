@@ -3,7 +3,7 @@ title: "重置 vCenter Server Appliance root 密码"
 date: 2023-05-25T12:13:06
 categories:
   - "security"
-tags: ["虚拟化", "root", "vCenter", "vcsa", "密码", "重置"]
+tags: ["虚拟化", "root", "vCenter", "VCSA", "密码", "重置"]
 params:
 aliases:
   - "/posts/重置-vcenter-server-appliance-root-密码/"

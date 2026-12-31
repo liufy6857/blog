@@ -3,7 +3,6 @@ title: "DHCP 地址是怎么被抢走的：从发现到 Snooping"
 date: 2026-12-27T15:25:00
 categories:
   - "network"
-  - "security"
 tags: ["DHCP", "Snooping", "网络协议", "网络安全", "HCIE"]
 params:
 aliases:

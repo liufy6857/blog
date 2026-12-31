@@ -1,6 +1,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="{{ site.Title }}">
+  <link rel="manifest" href="{{ "manifest.webmanifest" | relURL }}">
 
   {{- /* ---- 标题 ---- */}}
   {{- $isPost := eq .Type "posts" }}
@@ -9,6 +15,7 @@
   {{- if $isPost }}{{ $catSlug = index .Params.categories 0 }}{{ if $catSlug }}{{ $catName = $catSlug }}{{ with index hugo.Data.categories $catSlug }}{{ with .name }}{{ $catName = . }}{{ end }}{{ end }}{{ end }}{{ end }}
   {{- if eq .Data.Singular "category" }}{{ with index hugo.Data.categories (.Title | urlize) }}{{ with .name }}{{ $title = . }}{{ end }}{{ end }}{{ end }}
   {{- if eq .Data.Singular "series" }}{{ range first 1 .Pages }}{{ with .Params.series }}{{ $title = (index . 0) }}{{ end }}{{ end }}{{ end }}
+  {{- if eq .Data.Singular "tag" }}{{ $title = partial "tag-display.html" (lower .Data.Term) }}{{ end }}
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $title }} | {{ site.Title }}{{ end }}</title>
 
   {{- /* ---- 描述：description > 分类简介 > 摘要 > 站点描述 ---- */}}
@@ -26,6 +33,8 @@
   <link rel="canonical" href="{{ $canonical }}">
   {{- if or (and (eq .Kind "term") (eq .Data.Singular "tag")) .Params.noindex }}<meta name="robots" content="noindex, follow">{{ end }}
   <link rel="icon" type="image/svg+xml" href="{{ "images/logo.svg" | relURL }}">
+  <link rel="icon" type="image/png" sizes="192x192" href="{{ "icons/pwa/icon-192.png" | relURL }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ "icons/pwa/apple-touch-icon.png" | relURL }}">
   {{- with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
 
   {{- /* ---- 社交分享封面：cover 参数 > 文章 bundle 图 > 正文首图 > 默认 og-image.png ---- */}}
@@ -67,6 +76,8 @@
         var dark = m === 'auto' ? sys : (m === 'dark');
         document.documentElement.dataset.theme = dark ? 'dark' : 'light';
         document.documentElement.dataset.themeMode = m;
+        var tc = document.querySelector('meta[name="theme-color"]');
+        if (tc) tc.setAttribute('content', dark ? '#121417' : '#ffffff');
         var fs = localStorage.getItem('omom-font') || 'normal';
         var scale = { small: '0.9', normal: '1', large: '1.18' }[fs] || '1';
         document.documentElement.style.setProperty('--font-scale', scale);

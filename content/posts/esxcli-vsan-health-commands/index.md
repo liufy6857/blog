@@ -3,7 +3,7 @@ title: "有用的 esxcli VSAN 和对象运行状况命令"
 date: 2026-02-28T19:08:37
 categories:
   - "storage"
-tags: ["虚拟化", "esxcli", "esxi", "vSAN"]
+tags: ["虚拟化", "esxcli", "ESXi", "vSAN"]
 params:
 aliases:
   - "/posts/有用的-esxcli-vsan-和对象运行状况命令/"

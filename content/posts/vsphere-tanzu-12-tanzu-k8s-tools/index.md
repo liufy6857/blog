@@ -3,7 +3,6 @@ title: "VMware vSphere Tanzu 7.0 部署_12_下载使用Tanzu-K8S工具"
 date: 2024-07-03T17:46:00
 categories:
   - "cloud-native"
-  - "virtualization"
 tags: ["Tanzu", "Tanzu CLI", "kubectl", "Kubernetes"]
 series: ["VMware vSphere Tanzu 7.0 部署"]
 series_order: 12

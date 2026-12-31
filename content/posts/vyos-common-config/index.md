@@ -4,7 +4,7 @@ date: 2026-04-09T09:47:37
 lastmod: 2026-04-09T09:50:14
 categories:
   - "network"
-tags: ["网络", "vyos"]
+tags: ["网络", "VyOS"]
 params:
 aliases:
   - "/posts/vyos常用配置/"

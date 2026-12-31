@@ -98,7 +98,15 @@
 <script>
   (function () {
     var nav = document.querySelector('.wiki-nav');
-    if (nav && window.matchMedia('(max-width: 960px)').matches) nav.removeAttribute('open');
+    if (!nav || !window.matchMedia) return;
+    var mq = window.matchMedia('(max-width: 960px)');
+    function sync(e) {
+      if (e.matches) nav.removeAttribute('open');
+      else nav.setAttribute('open', '');
+    }
+    sync(mq);
+    if (mq.addEventListener) mq.addEventListener('change', sync);
+    else if (mq.addListener) mq.addListener(sync);
   })();
 </script>
 {{- end }}

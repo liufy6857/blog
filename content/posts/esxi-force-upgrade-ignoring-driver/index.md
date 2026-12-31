@@ -3,7 +3,7 @@ title: "ESXi忽略驱动强制升级方法"
 date: 2021-04-06T14:49:42
 categories:
   - "virtualization"
-tags: ["虚拟化", "esxcli", "esxi", "升级", "补丁"]
+tags: ["虚拟化", "esxcli", "ESXi", "升级", "补丁"]
 params:
 aliases:
   - "/posts/esxi忽略驱动强制升级方法/"

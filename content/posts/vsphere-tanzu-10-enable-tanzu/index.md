@@ -3,7 +3,6 @@ title: "VMware vSphere Tanzu 7.0 部署_10_开启Tanzu功能"
 date: 2024-07-03T17:23:00
 categories:
   - "cloud-native"
-  - "virtualization"
 tags: ["Tanzu", "Kubernetes", "vSphere", "功能开启"]
 series: ["VMware vSphere Tanzu 7.0 部署"]
 series_order: 10

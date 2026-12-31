@@ -21,6 +21,16 @@
     }
     document.documentElement.dataset.theme = dark ? "dark" : "light";
     document.documentElement.dataset.themeMode = mode;
+    var themeColor = document.querySelector('meta[name="theme-color"]');
+    if (themeColor) themeColor.setAttribute("content", dark ? "#121417" : "#ffffff");
+  }
+  var schemeMedia = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+  function onSchemeChange() {
+    if ((document.documentElement.dataset.themeMode || "auto") === "auto") applyTheme("auto");
+  }
+  if (schemeMedia) {
+    if (schemeMedia.addEventListener) schemeMedia.addEventListener("change", onSchemeChange);
+    else if (schemeMedia.addListener) schemeMedia.addListener(onSchemeChange);
   }
   function applyFont(size) {
     var scale = { small: "0.9", normal: "1", large: "1.18" }[size] || "1";
@@ -208,8 +218,9 @@
   function randomPost() {
     if (!discoveryLink) return;
     loadIndex().then(function (posts) {
-      if (!posts.length) return;
-      var p = posts[Math.floor(Math.random() * posts.length)];
+      var articles = posts.filter(function (p) { return p.kind === "post"; });
+      if (!articles.length) return;
+      var p = articles[Math.floor(Math.random() * articles.length)];
       discoveryLink.textContent = p.title || "去看看";
       discoveryLink.href = p.url || "#";
     });
@@ -243,7 +254,15 @@
     }
     if (prev) prev.addEventListener("click", function () { slideBy(-1); });
     if (next) next.addEventListener("click", function () { slideBy(1); });
+    dots.forEach(function (dot, i) {
+      dot.addEventListener("click", function () {
+        var w = carouselTrack.clientWidth || 1;
+        carouselTrack.scrollTo({ left: i * w, behavior: "smooth" });
+      });
+    });
     carouselTrack.addEventListener("scroll", function () { if (dotsWrap) updateDots(); }, { passive: true });
+    window.addEventListener("resize", updateDots);
+    updateDots();
   }
 
   /* ---------- 回到顶部 ---------- */

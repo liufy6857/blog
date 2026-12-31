@@ -1,3 +1,12 @@
 <script>window.__OMOM__ = { index: {{ "index.json" | relURL | jsonify | safeJS }} };</script>
 {{- $js := resources.Get "js/main.js" | resources.Minify | resources.Fingerprint }}
 <script src="{{ $js.RelPermalink }}" defer></script>
+{{- if eq hugo.Environment "production" }}
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('{{ "sw.js" | relURL }}').catch(function () {});
+    });
+  }
+</script>
+{{- end }}

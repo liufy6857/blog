@@ -3,7 +3,7 @@ title: "vyos配置bgp"
 date: 2025-12-10T12:57:33
 categories:
   - "network"
-tags: ["网络", "BGP", "vyos"]
+tags: ["网络", "BGP", "VyOS"]
 params:
 aliases:
   - "/posts/vyos配置bgp/"

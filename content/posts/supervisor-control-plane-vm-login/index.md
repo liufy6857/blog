@@ -4,7 +4,7 @@ date: 2025-01-10T14:45:14
 lastmod: 2025-01-10T14:45:47
 categories:
   - "cloud-native"
-tags: ["kubernetes", "网络", "虚拟化", "K8S", "Tanzu"]
+tags: ["Kubernetes", "网络", "虚拟化", "K8S", "Tanzu"]
 params:
 aliases:
   - "/posts/怎么登录supervisor-control-plane-vms以及和vcsa通讯/"

@@ -3,7 +3,6 @@ title: "VMware vSphere Tanzu 7.0 部署_14_部署容器应用"
 date: 2024-07-04T17:11:00
 categories:
   - "cloud-native"
-  - "virtualization"
 tags: ["Tanzu", "Kubernetes", "容器应用", "部署"]
 series: ["VMware vSphere Tanzu 7.0 部署"]
 series_order: 14
