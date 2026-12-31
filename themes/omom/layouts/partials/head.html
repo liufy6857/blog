@@ -8,6 +8,7 @@
   {{- $catSlug := "" }}{{ $catName := "" }}
   {{- if $isPost }}{{ $catSlug = index .Params.categories 0 }}{{ if $catSlug }}{{ $catName = $catSlug }}{{ with index hugo.Data.categories $catSlug }}{{ with .name }}{{ $catName = . }}{{ end }}{{ end }}{{ end }}{{ end }}
   {{- if eq .Data.Singular "category" }}{{ with index hugo.Data.categories (.Title | urlize) }}{{ with .name }}{{ $title = . }}{{ end }}{{ end }}{{ end }}
+  {{- if eq .Data.Singular "series" }}{{ range first 1 .Pages }}{{ with .Params.series }}{{ $title = (index . 0) }}{{ end }}{{ end }}{{ end }}
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $title }} | {{ site.Title }}{{ end }}</title>
 
   {{- /* ---- 描述：description > 分类简介 > 摘要 > 站点描述 ---- */}}

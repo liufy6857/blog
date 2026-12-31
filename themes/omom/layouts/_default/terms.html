@@ -64,6 +64,7 @@
     {{- with $tp }}
       {{- $disp = .Title }}{{ $url = .RelPermalink }}{{ $ordered = partial "series-pages.html" . }}
       {{- if not $ordered }}{{ $ordered = .Pages.ByDate }}{{ end }}
+      {{- range first 1 $ordered }}{{ with .Params.series }}{{ $disp = (index . 0) }}{{ end }}{{ end }}
       {{- with index (.Pages.ByDate.Reverse) 0 }}{{ $latest = .Date.Format "2006-01-02" }}{{ end }}
     {{- end }}
     {{- $items := slice }}
