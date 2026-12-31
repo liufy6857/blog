@@ -63,7 +63,7 @@
         <p class="wiki-doc-head__eyebrow">WIKI · {{ $b.name }}</p>
         <h1 class="wiki-doc-head__title">{{ .Title }}</h1>
         <div class="wiki-doc-head__meta">
-          {{- if .Params.stub }}<span class="wiki-status">框架预览</span>{{ end }}
+          {{- if .Params.stub }}<span class="wiki-status">源暂未公开</span>{{ end }}
           <span>所属知识库：<a href="{{ $base }}">{{ $b.name }}</a></span>
           {{- if not .Params.stub }}<span class="wiki-doc-head__sep">·</span><span>更新于 {{ .Lastmod.Format "2006-01-02" }}</span>{{ end }}
         </div>

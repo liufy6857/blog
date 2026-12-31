@@ -554,8 +554,15 @@ a.page-btn:hover { color: var(--accent); border-color: var(--accent); }
 .search-result { display: block; padding: 12px 14px; border-radius: 10px; }
 .search-result:hover, .search-result.is-active { background: var(--bg-soft); }
 .search-result-title { font-size: .98rem; font-weight: 600; color: var(--text-strong); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.search-result-meta { font-size: .8rem; color: var(--text-muted); margin-top: 3px; display: flex; gap: 8px; }
+.search-result-meta { font-size: .8rem; color: var(--text-muted); margin-top: 3px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .search-result-cat { color: var(--accent); }
+.search-result-kicker {
+  display: inline-flex; align-items: center; padding: 1px 8px; border-radius: 999px;
+  font-size: .7rem; font-weight: 700; line-height: 1.6;
+}
+.search-result-kicker--wiki { color: #0f766e; background: rgba(15, 118, 110, .1); border: 1px solid rgba(15, 118, 110, .22); }
+[data-theme="dark"] .search-result-kicker--wiki { color: #5eead4; background: rgba(45, 212, 191, .12); border-color: rgba(45, 212, 191, .25); }
+.search-result-book { color: var(--text-strong); font-weight: 600; }
 .search-hint { padding: 10px 16px; border-top: 1px solid var(--border); font-size: .76rem; color: var(--text-faint); text-align: right; }
 
 /* ==========================================================================

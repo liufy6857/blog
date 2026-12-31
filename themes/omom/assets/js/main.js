@@ -96,16 +96,32 @@
     if (searchPanel) { searchPanel.hidden = true; document.body.style.overflow = ""; }
   }
 
-  function esc(s) { return String(s == null ? "" : s); }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
   function highlight(text, q) {
     var escText = esc(text);
     if (!q) return escText;
     try {
-      var re = new RegExp("(" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig");
+      var re = new RegExp("(" + esc(q).replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig");
       return escText.replace(re, "<mark>$1</mark>");
     } catch (e) { return escText; }
   }
-  function normalize(s) { return esc(s).toLowerCase(); }
+  function normalize(s) { return String(s == null ? "" : s).toLowerCase(); }
+  function searchScore(p, kw) {
+    var t = normalize(p.title);
+    var s = 0;
+    if (t === kw) s += 100;
+    else if (t.indexOf(kw) >= 0) s += 60;
+    var book = normalize(p.book);
+    var cat = normalize(p.cat);
+    if (book === kw || cat === kw) s += 40;
+    else if (book.indexOf(kw) >= 0 || cat.indexOf(kw) >= 0) s += 25;
+    if (normalize((p.tags || []).join(" ")).indexOf(kw) >= 0) s += 20;
+    return s + 1;
+  }
 
   var lastSearchQ = "";
   function renderSearch(q) {
@@ -118,23 +134,32 @@
     if (q !== lastSearchQ) { lastSearchQ = q; track("search", { query: q.slice(0, 100) }); }
     loadIndex().then(function (posts) {
       var kw = normalize(q);
-      var hits = posts.filter(function (p) {
-        var hay = normalize([p.title, p.cat, (p.tags || []).join(" "), (p.content || "")].join(" "));
-        return hay.indexOf(kw) >= 0;
-      }).slice(0, 30);
+      var hits = posts.map(function (p, idx) {
+        var hay = normalize([p.title, p.book, p.cat, (p.tags || []).join(" "), (p.content || "")].join(" "));
+        return { p: p, idx: idx, hit: hay.indexOf(kw) >= 0, score: searchScore(p, kw) };
+      }).filter(function (x) { return x.hit; }).sort(function (a, b) {
+        return b.score - a.score || a.idx - b.idx;
+      }).slice(0, 30).map(function (x) { return x.p; });
       if (!hits.length) {
-        searchResults.innerHTML = '<div class="empty-state">没有找到与「' + esc(q) + '」相关的文章</div>';
+        searchResults.innerHTML = '<div class="empty-state">没有找到与「' + esc(q) + '」相关的文章或知识库文档</div>';
         return;
       }
       var html = hits.map(function (p, i) {
+        var isWiki = p.kind === "wiki";
+        var meta = "";
+        if (isWiki) {
+          meta += '<span class="search-result-kicker search-result-kicker--wiki">知识库</span>';
+          if (p.book) meta += '<span class="search-result-book">' + esc(p.book) + '</span>';
+          if (p.date) meta += '<span>更新于 ' + esc(p.date) + '</span>';
+        } else {
+          if (p.cat) meta += '<span class="search-result-cat">' + esc(p.cat) + '</span>';
+          if (p.date) meta += '<span>' + esc(p.date) + '</span>';
+        }
         return '<a class="search-result" data-search-result data-idx="' + i + '" href="' + esc(p.url) + '">' +
           '<div class="search-result-title">' + highlight(p.title, q) + '</div>' +
-          '<div class="search-result-meta">' +
-          (p.cat ? '<span class="search-result-cat">' + esc(p.cat) + '</span>' : '') +
-          '<span>' + esc(p.date) + '</span>' +
-          '</div></a>';
+          '<div class="search-result-meta">' + meta + '</div></a>';
       }).join("");
-      searchResults.innerHTML = html || '<div class="empty-state">没有找到相关文章</div>';
+      searchResults.innerHTML = html || '<div class="empty-state">没有找到相关文章或知识库文档</div>';
     });
   }
 

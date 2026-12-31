@@ -1,5 +1,16 @@
 {{- $out := slice -}}
 {{- range where site.RegularPages "Type" "posts" -}}
-  {{- $out = $out | append (dict "title" .Title "url" (printf "%s" .RelPermalink) "date" (.Date.Format "2006-01-02") "cat" (index .Params.categories 0) "tags" .Params.tags "content" .RawContent) -}}
+  {{- $out = $out | append (dict "title" .Title "url" (printf "%s" .RelPermalink) "date" (.Date.Format "2006-01-02") "cat" (index .Params.categories 0) "tags" .Params.tags "content" .RawContent "kind" "post") -}}
+{{- end -}}
+{{- $books := dict -}}
+{{- range hugo.Data.wiki -}}
+  {{- $books = merge $books (dict .slug .name) -}}
+{{- end -}}
+{{- range where site.RegularPages "Section" "wiki" -}}
+  {{- if not .Params.stub -}}
+    {{- $bookSlug := .Params.book -}}
+    {{- $bookName := index $books $bookSlug | default $bookSlug -}}
+    {{- $out = $out | append (dict "title" .Title "url" (printf "%s" .RelPermalink) "date" (.Lastmod.Format "2006-01-02") "book" $bookName "bookSlug" $bookSlug "tags" (slice $bookName) "content" .RawContent "kind" "wiki") -}}
+  {{- end -}}
 {{- end -}}
 {{- $out | jsonify -}}
