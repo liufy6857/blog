@@ -1,10 +1,8 @@
 {{- define "main" }}
 {{- $books := hugo.Data.wiki }}
 {{- $totalDocs := 0 }}
-{{- $totalChapters := 0 }}
 {{- range $books }}
   {{- $totalDocs = add $totalDocs (int .docs_count) }}
-  {{- $totalChapters = add $totalChapters (int (.chapter_count | default 0)) }}
 {{- end }}
 {{- $seriesCount := len site.Taxonomies.series }}
 <div class="container wiki-hub wiki-hub--home" data-knowledge-hub>
@@ -14,11 +12,6 @@
       <span class="kh-hero__eyebrow"><span class="kh-hero__pulse"></span>KNOWLEDGE HUB</span>
       <h1 class="kh-hero__title">{{ .Title }}</h1>
       <p class="kh-hero__subtitle">系统化学习手册与主题连载，按章节整理、长期维护，适合系统学习与随时查阅。</p>
-      <div class="kh-hero__stats" aria-label="知识库概览">
-        <span class="kh-stat"><b>{{ len $books }}</b><span>个知识库</span></span>
-        <span class="kh-stat"><b>{{ $totalDocs }}</b><span>篇文档</span></span>
-        <span class="kh-stat"><b>{{ $totalChapters }}</b><span>个章节</span></span>
-      </div>
     </div>
     <div class="kh-switcher" role="tablist" aria-label="知识库模块">
       <button class="kh-switch is-active" type="button" role="tab" id="tab-wiki" aria-selected="true" aria-controls="panel-wiki" data-knowledge-tab="wiki">
