@@ -2,7 +2,7 @@
 {{- $bookSlug := .Params.book }}
 {{- $b := index (where hugo.Data.wiki "slug" $bookSlug) 0 }}
 {{- $docs := $b.docs }}
-{{- $cur := .Params.yuque_slug }}
+{{- $cur := .Params.yuque_slug | default .File.ContentBaseName }}
 {{- $idx := -1 }}
 {{- range $i, $d := $docs }}{{ if eq $d.slug $cur }}{{ $idx = $i }}{{ end }}{{ end }}
 {{- $base := printf "wiki/%s/" $bookSlug | relURL }}
