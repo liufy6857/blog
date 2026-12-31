@@ -57,21 +57,6 @@
 
 {{- else if eq $plural "series" }}
   {{/* ================= 专题页：按主题串联的博客连载 ================= */}}
-  {{- $cards := slice }}
-  {{- range $name, $ps := .Data.Terms }}
-    {{- $tp := site.GetPage (printf "/series/%s" $name) }}
-    {{- $disp := $name }}{{ $url := printf "series/%s/" $name | relURL }}{{ $ordered := slice }}{{ $latest := "" }}
-    {{- with $tp }}
-      {{- $disp = .Title }}{{ $url = .RelPermalink }}{{ $ordered = partial "series-pages.html" . }}
-      {{- if not $ordered }}{{ $ordered = .Pages.ByDate }}{{ end }}
-      {{- range first 1 $ordered }}{{ with .Params.series }}{{ $disp = (index . 0) }}{{ end }}{{ end }}
-      {{- with index (.Pages.ByDate.Reverse) 0 }}{{ $latest = .Date.Format "2006-01-02" }}{{ end }}
-    {{- end }}
-    {{- $items := slice }}
-    {{- range $i, $p := $ordered }}{{ if lt $i 5 }}{{ $items = $items | append (dict "num" ($p.Params.series_order | default (add $i 1)) "title" $p.Title) }}{{ end }}{{ end }}
-    {{- $cards = $cards | append (dict "name" $disp "url" $url "count" (len $ordered) "items" $items "latest" $latest) }}
-  {{- end }}
-  {{- $sorted := sort $cards "count" "desc" }}
   <div class="container">
     <header class="page-head">
       <span class="page-eyebrow">TOPIC SERIES</span>
@@ -79,26 +64,7 @@
       <p class="page-desc">博客专题连载：围绕同一个主题、按推荐顺序阅读的系列文章。需要成体系的长期手册？前往<a class="page-desc__link" href="{{ "wiki/" | relURL }}">知识库 →</a></p>
     </header>
 
-    <div class="series-grid">
-      {{- range $sorted }}
-      <a class="series-card" href="{{ .url }}">
-        <div class="series-card__head">
-          <span class="series-card__eyebrow">TOPIC</span>
-          <span class="series-card__count">{{ .count }} 篇</span>
-        </div>
-        <h2 class="series-card__title">{{ .name }}</h2>
-        <ol class="series-card__list">
-          {{- range .items }}
-          <li><span class="series-card__num">{{ .num }}</span><span class="series-card__name">{{ .title }}</span></li>
-          {{- end }}
-        </ol>
-        <div class="series-card__foot">
-          <span>{{ with .latest }}更新于 {{ . }}{{ end }}</span>
-          <span class="series-card__more">查看专题 →</span>
-        </div>
-      </a>
-      {{- end }}
-    </div>
+    {{ partial "series-cards.html" . }}
   </div>
 {{- else }}
   {{/* ================= 分类页：渐变卡片网格 ================= */}}

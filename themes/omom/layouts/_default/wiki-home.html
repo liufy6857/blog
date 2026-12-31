@@ -2,55 +2,117 @@
 {{- $books := hugo.Data.wiki }}
 {{- $totalDocs := 0 }}{{- $totalChapters := 0 }}
 {{- range $books }}{{ $totalDocs = add $totalDocs .docs_count }}{{ $totalChapters = add $totalChapters .chapter_count }}{{ end }}
-<div class="container wiki-hub">
+{{- $seriesCount := len site.Taxonomies.series }}
+{{- $seriesPosts := 0 }}{{ range $name, $ps := site.Taxonomies.series }}{{ $seriesPosts = add $seriesPosts (len $ps) }}{{ end }}
+<div class="container wiki-hub" data-knowledge-hub>
   <header class="page-head wiki-hub__head">
-    <span class="page-eyebrow">WIKI · KNOWLEDGE BASE</span>
+    <span class="page-eyebrow">KNOWLEDGE HUB</span>
     <h1 class="page-title">{{ .Title }}</h1>
-    <p class="page-desc">系统化学习手册：Nginx、Docker、Kubernetes、Python 按章节组织、长期维护，适合系统学习与随时查阅。</p>
+    <p class="page-desc">系统手册与博客专题连载的统一入口：Wiki 按章节长期维护，专题按主题顺序阅读。</p>
   </header>
 
-  <div class="wiki-rolebar">
-    <div class="wiki-rolebar__item">
-      <span class="wiki-rolebar__eyebrow">WIKI · 系统手册</span>
-      <p>按章节长期维护，随查随用；目前展示目录框架，正文将分批次从语雀导入。</p>
+  <div class="knowledge-modules" role="tablist" aria-label="知识库模块">
+    <button class="knowledge-module is-active" type="button" role="tab" id="tab-wiki" aria-selected="true" aria-controls="panel-wiki" data-knowledge-tab="wiki">
+      <span class="knowledge-module__eyebrow">WIKI</span>
+      <span class="knowledge-module__title">Wiki · 系统手册</span>
+      <span class="knowledge-module__desc">按章节组织、长期维护的系统学习手册 · {{ $totalDocs }} 篇文档</span>
+      <span class="knowledge-module__arrow">查看 Wiki →</span>
+    </button>
+    <button class="knowledge-module" type="button" role="tab" id="tab-series" aria-selected="false" aria-controls="panel-series" data-knowledge-tab="series" tabindex="-1">
+      <span class="knowledge-module__eyebrow">TOPIC SERIES</span>
+      <span class="knowledge-module__title">专题 · 博客连载</span>
+      <span class="knowledge-module__desc">围绕一个主题、按推荐顺序阅读的博客文章 · {{ $seriesCount }} 个专题 · {{ $seriesPosts }} 篇</span>
+      <span class="knowledge-module__arrow">查看专题 →</span>
+    </button>
+  </div>
+
+  <section class="knowledge-panel is-active" id="panel-wiki" role="tabpanel" aria-labelledby="tab-wiki" data-knowledge-panel="wiki">
+    {{- with .Content }}<div class="wiki-hub__note">{{ . }}</div>{{ end }}
+
+    <div class="stat-strip wiki-hub__stats">
+      <div class="stat"><b class="stat__num">{{ len $books }}</b><span class="stat__label">知识库</span></div>
+      <div class="stat"><b class="stat__num">{{ $totalDocs }}</b><span class="stat__label">篇文档</span></div>
+      <div class="stat"><b class="stat__num">{{ $totalChapters }}</b><span class="stat__label">个章节</span></div>
+      <div class="stat"><b class="stat__num">4</b><span class="stat__label">个技术主题</span></div>
     </div>
-    <div class="wiki-rolebar__item wiki-rolebar__item--topic">
-      <span class="wiki-rolebar__eyebrow">TOPIC · 博客专题</span>
-      <p>围绕一个主题、按顺序阅读的系列文章，例如 Horizon、Tanzu。</p>
-      <a href="{{ "series/" | relURL }}">浏览专题连载 →</a>
+
+    <div class="wiki-hub__grid">
+      {{- range $books }}
+      <a class="wiki-book-card" href="{{ printf "wiki/%s/" .slug | relURL }}" style="--cf:{{ .from }};--ct:{{ .to }}">
+        <div class="wiki-book-card__top">
+          <span class="wiki-book-card__mark">{{ substr .name 0 1 }}</span>
+          <span class="wiki-book-card__count">{{ .docs_count }} 篇文档</span>
+        </div>
+        <h2 class="wiki-book-card__title">{{ .name }}</h2>
+        <p class="wiki-book-card__desc">{{ .description }}</p>
+        <ul class="wiki-book-card__toc">
+          {{- range first 5 .docs }}
+          <li><span class="wiki-book-card__dot"></span><span>{{ .title }}</span></li>
+          {{- end }}
+          {{- if gt .docs_count 5 }}<li class="wiki-book-card__more-item">… 还有 {{ sub .docs_count 5 }} 篇</li>{{ end }}
+        </ul>
+        <div class="wiki-book-card__foot">
+          <span>{{ with .chapter_count }}{{ . }} 个章节{{ else }}按目录顺序阅读{{ end }}</span>
+          <span class="wiki-book-card__more">进入知识库 →</span>
+        </div>
+      </a>
+      {{- end }}
     </div>
-  </div>
+  </section>
 
-  {{- with .Content }}<div class="wiki-hub__note">{{ . }}</div>{{ end }}
-
-  <div class="stat-strip wiki-hub__stats">
-    <div class="stat"><b class="stat__num">{{ len $books }}</b><span class="stat__label">知识库</span></div>
-    <div class="stat"><b class="stat__num">{{ $totalDocs }}</b><span class="stat__label">篇文档</span></div>
-    <div class="stat"><b class="stat__num">{{ $totalChapters }}</b><span class="stat__label">个章节</span></div>
-    <div class="stat"><b class="stat__num">4</b><span class="stat__label">个技术主题</span></div>
-  </div>
-
-  <div class="wiki-hub__grid">
-    {{- range $books }}
-    <a class="wiki-book-card" href="{{ printf "wiki/%s/" .slug | relURL }}" style="--cf:{{ .from }};--ct:{{ .to }}">
-      <div class="wiki-book-card__top">
-        <span class="wiki-book-card__mark">{{ substr .name 0 1 }}</span>
-        <span class="wiki-book-card__count">{{ .docs_count }} 篇文档</span>
-      </div>
-      <h2 class="wiki-book-card__title">{{ .name }}</h2>
-      <p class="wiki-book-card__desc">{{ .description }}</p>
-      <ul class="wiki-book-card__toc">
-        {{- range first 5 .docs }}
-        <li><span class="wiki-book-card__dot"></span><span>{{ .title }}</span></li>
-        {{- end }}
-        {{- if gt .docs_count 5 }}<li class="wiki-book-card__more-item">… 还有 {{ sub .docs_count 5 }} 篇</li>{{ end }}
-      </ul>
-      <div class="wiki-book-card__foot">
-        <span>{{ with .chapter_count }}{{ . }} 个章节{{ else }}按目录顺序阅读{{ end }}</span>
-        <span class="wiki-book-card__more">进入知识库 →</span>
-      </div>
-    </a>
-    {{- end }}
-  </div>
+  <section class="knowledge-panel" id="panel-series" role="tabpanel" aria-labelledby="tab-series" data-knowledge-panel="series" hidden>
+    <div class="knowledge-panel__head">
+      <p>博客专题连载：围绕同一个主题，按推荐顺序连续阅读。系统的长期手册请切换到「Wiki · 系统手册」。</p>
+      <a href="{{ "series/" | relURL }}">打开独立专题页 →</a>
+    </div>
+    {{ partial "series-cards.html" . }}
+  </section>
 </div>
+<script>
+  (function () {
+    var root = document.querySelector('[data-knowledge-hub]');
+    if (!root) return;
+    var tabs = Array.prototype.slice.call(root.querySelectorAll('[data-knowledge-tab]'));
+    var panels = Array.prototype.slice.call(root.querySelectorAll('[data-knowledge-panel]'));
+    function normalize(name) {
+      if (name === 'topics' || name === 'series') return 'series';
+      return name === 'wiki' ? 'wiki' : '';
+    }
+    function activate(name, updateHash) {
+      var target = normalize(name) || 'wiki';
+      tabs.forEach(function (tab) {
+        var on = tab.getAttribute('data-knowledge-tab') === target;
+        tab.classList.toggle('is-active', on);
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+        tab.setAttribute('tabindex', on ? '0' : '-1');
+      });
+      panels.forEach(function (panel) {
+        var on = panel.getAttribute('data-knowledge-panel') === target;
+        panel.classList.toggle('is-active', on);
+        panel.hidden = !on;
+      });
+      if (updateHash) {
+        var next = '#' + target;
+        if (location.hash !== next && history.replaceState) history.replaceState(null, '', next);
+      }
+    }
+    tabs.forEach(function (tab, idx) {
+      tab.addEventListener('click', function () {
+        activate(tab.getAttribute('data-knowledge-tab'), true);
+      });
+      tab.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+        e.preventDefault();
+        var next = tabs[(idx + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length];
+        next.focus();
+        activate(next.getAttribute('data-knowledge-tab'), true);
+      });
+    });
+    function syncFromHash() {
+      activate(normalize(location.hash.replace('#', '')), false);
+    }
+    syncFromHash();
+    window.addEventListener('hashchange', syncFromHash);
+  })();
+</script>
 {{- end }}

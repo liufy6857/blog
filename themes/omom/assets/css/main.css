@@ -1724,3 +1724,53 @@ html { scroll-behavior: smooth; }
   .footer-nav { order: 3; width: 100%; }
   .wiki-rolebar { grid-template-columns: 1fr; }
 }
+
+/* 知识库总入口：Wiki / 专题 模块切换 */
+.knowledge-modules {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
+  margin: 8px 0 24px;
+}
+.knowledge-module {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 5px;
+  padding: 20px 22px; border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated); color: var(--text);
+  text-align: left; font-family: inherit;
+  box-shadow: var(--shadow-sm);
+  transition: border-color .16s, transform .16s, box-shadow .16s, background .16s;
+}
+.knowledge-module:hover {
+  border-color: var(--accent); transform: translateY(-2px); box-shadow: var(--shadow-md);
+}
+.knowledge-module.is-active {
+  border-color: var(--accent);
+  background: linear-gradient(135deg, var(--bg-elevated), var(--accent-soft));
+  box-shadow: 0 0 0 1px var(--accent) inset, var(--shadow-sm);
+}
+.knowledge-module__eyebrow {
+  font-family: var(--font-mono); font-size: .66rem; font-weight: 700;
+  letter-spacing: 1.2px; color: var(--accent);
+}
+.knowledge-module__title { font-size: 1.2rem; font-weight: 800; color: var(--text-strong); line-height: 1.35; }
+.knowledge-module__desc { font-size: .86rem; color: var(--text-muted); line-height: 1.6; }
+.knowledge-module__arrow { margin-top: 3px; font-size: .82rem; font-weight: 600; color: var(--accent); }
+
+.knowledge-panel[hidden] { display: none; }
+.knowledge-panel.is-active { animation: knowledge-panel-in .22s ease both; }
+@keyframes knowledge-panel-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.knowledge-panel__head {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 10px 16px; margin: 0 0 16px;
+  color: var(--text-muted); font-size: .9rem; line-height: 1.65;
+}
+.knowledge-panel__head p { margin: 0; }
+.knowledge-panel__head a { color: var(--accent); font-weight: 600; white-space: nowrap; }
+.knowledge-panel__head a:hover { text-decoration: underline; }
+
+@media (max-width: 720px) {
+  .knowledge-modules { grid-template-columns: 1fr; }
+  .knowledge-module { padding: 16px 17px; }
+}
