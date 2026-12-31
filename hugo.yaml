@@ -78,14 +78,6 @@ menu:
       name: 标签
       url: tags/
       weight: 30
-    - identifier: series
-      name: 系列
-      url: series/
-      weight: 32
-    - identifier: badges
-      name: 徽章
-      url: badges/
-      weight: 35
     - identifier: about
       name: 关于
       url: about/

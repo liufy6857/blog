@@ -7,10 +7,10 @@
       {{- $curIdx := -1 -}}
       {{- range $i, $p := $ordered -}}{{- if eq $p.Permalink $page.Permalink -}}{{- $curIdx = $i -}}{{- end -}}{{- end -}}
       {{- $last := sub (len $ordered) 1 -}}
-      <aside class="series-box" aria-label="系列文章">
+      <aside class="series-box" aria-label="专题文章">
         <div class="series-box__head">
           <div class="series-box__heading">
-            <span class="series-box__eyebrow">SERIES · 系列</span>
+            <span class="series-box__eyebrow">TOPIC · 专题</span>
             <a class="series-box__title" href="{{ .RelPermalink }}">{{ .Title }}</a>
           </div>
           <span class="series-box__count">共 {{ len $ordered }} 篇</span>
@@ -30,10 +30,10 @@
         {{- if and (ge $curIdx 0) (or (gt $curIdx 0) (lt $curIdx $last)) }}
         <div class="series-box__nav">
           {{- if gt $curIdx 0 }}{{ with index $ordered (sub $curIdx 1) }}
-          <a class="series-box__prev" href="{{ .RelPermalink }}"><span>‹ 系列上一篇</span><b>{{ .Title }}</b></a>
+          <a class="series-box__prev" href="{{ .RelPermalink }}"><span>‹ 专题上一篇</span><b>{{ .Title }}</b></a>
           {{- end }}{{ else }}<span></span>{{- end }}
           {{- if lt $curIdx $last }}{{ with index $ordered (add $curIdx 1) }}
-          <a class="series-box__next" href="{{ .RelPermalink }}"><span>系列下一篇 ›</span><b>{{ .Title }}</b></a>
+          <a class="series-box__next" href="{{ .RelPermalink }}"><span>专题下一篇 ›</span><b>{{ .Title }}</b></a>
           {{- end }}{{ else }}<span></span>{{- end }}
         </div>
         {{- end }}

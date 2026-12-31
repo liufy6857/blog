@@ -12,18 +12,22 @@
 <div class="container">
   <header class="cat-hero" style="--cf:{{ $from }};--ct:{{ $to }}">
     <div class="cat-hero__glow"></div>
-    <p class="cat-hero__eyebrow">{{ if $isCat }}分类 · {{ $slug }}{{ else if $isSeries }}系列文章{{ else }}标签{{ end }}</p>
+    <p class="cat-hero__eyebrow">{{ if $isCat }}分类 · {{ $slug }}{{ else if $isSeries }}专题连载{{ else }}标签{{ end }}</p>
     <h1 class="cat-hero__title">{{ $title }}</h1>
     {{- with $desc }}<p class="cat-hero__desc">{{ . }}</p>{{ end }}
     <div class="cat-hero__meta">
       <span>{{ len .Pages }} 篇文章</span>
-      {{- if $isSeries }}<span class="cat-hero__sep">·</span><span>按推荐顺序排列</span>{{ end }}
+      {{- if $isSeries }}<span class="cat-hero__sep">·</span><span>按推荐顺序排列 · 博客专题</span>{{ end }}
       {{- if gt $words 0 }}<span class="cat-hero__sep">·</span><span>累计 {{ $words }} 字</span>{{ end }}
       {{- with $latest }}<span class="cat-hero__sep">·</span><span>更新于 {{ . }}</span>{{ end }}
     </div>
   </header>
 
   {{- if $isSeries }}
+  <div class="topic-note">
+    <span class="topic-note__tag">专题连载</span>
+    <span>围绕同一主题按顺序阅读的博客文章；系统化长期手册请前往 <a href="{{ "wiki/" | relURL }}">知识库</a>。</span>
+  </div>
   <div class="series-timeline">
     {{- range $i, $p := $posts }}
     <a class="series-entry" href="{{ $p.RelPermalink }}">

@@ -6,8 +6,20 @@
   <header class="page-head wiki-hub__head">
     <span class="page-eyebrow">WIKI · KNOWLEDGE BASE</span>
     <h1 class="page-title">{{ .Title }}</h1>
-    <p class="page-desc">把零散的技术笔记整理成可以连续阅读的 Wiki：Nginx、Docker、Kubernetes、Python，按章节组织，随查随用。</p>
+    <p class="page-desc">系统化学习手册：Nginx、Docker、Kubernetes、Python 按章节组织、长期维护，适合系统学习与随时查阅。</p>
   </header>
+
+  <div class="wiki-rolebar">
+    <div class="wiki-rolebar__item">
+      <span class="wiki-rolebar__eyebrow">WIKI · 系统手册</span>
+      <p>按章节长期维护，随查随用；目前展示目录框架，正文将分批次从语雀导入。</p>
+    </div>
+    <div class="wiki-rolebar__item wiki-rolebar__item--topic">
+      <span class="wiki-rolebar__eyebrow">TOPIC · 博客专题</span>
+      <p>围绕一个主题、按顺序阅读的系列文章，例如 Horizon、Tanzu。</p>
+      <a href="{{ "series/" | relURL }}">浏览专题连载 →</a>
+    </div>
+  </div>
 
   {{- with .Content }}<div class="wiki-hub__note">{{ . }}</div>{{ end }}
 

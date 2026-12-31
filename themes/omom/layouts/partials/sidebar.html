@@ -12,6 +12,12 @@
     {{- $tp := site.GetPage (printf "/tags/%s" $name) }}{{ $disp := $name }}{{ with $tp }}{{ $disp = .Title }}{{ end }}{{ $url := $name }}{{ with $tp }}{{ $url = .RelPermalink }}{{ end }}
     {{- $tags = $tags | append (dict "disp" $disp "url" $url "count" (len $ps)) }}
   {{- end }}
+  {{- $topics := slice }}
+  {{- range $name, $ps := site.Taxonomies.series }}
+    {{- $tp := site.GetPage (printf "/series/%s" $name) }}{{ $disp := $name }}{{ $url := printf "series/%s/" $name | relURL }}
+    {{- with $tp }}{{ $disp = .Title }}{{ $url = .RelPermalink }}{{ range first 1 .Pages }}{{ with .Params.series }}{{ $disp = (index . 0) }}{{ end }}{{ end }}{{ end }}
+    {{- $topics = $topics | append (dict "disp" $disp "url" $url "count" (len $ps)) }}
+  {{- end }}
 
   {{/* 灵感漫游 */}}
   <section class="rail-card rail-card--discovery">
@@ -64,6 +70,28 @@
       {{- end }}
     </div>
   </section>
+
+  {{/* 专题连载 = 系列文章 */}}
+  {{- if $topics }}
+  <section class="rail-card rail-card--series">
+    <div class="rail-card__head">
+      <div>
+        <span class="rail-eyebrow">TOPIC SERIES</span>
+        <h2 class="rail-title">专题连载</h2>
+      </div>
+      <a class="rail-more" href="{{ "series/" | relURL }}">全部专题</a>
+    </div>
+    <p class="series-rail-intro">围绕一个主题，按顺序阅读的博客连载。</p>
+    <div class="series-rail-list">
+      {{- range first 4 (sort $topics "count" "desc") }}
+      <a class="series-rail-item" href="{{ .url }}">
+        <span class="series-rail-item__name">{{ .disp }}</span>
+        <span class="series-rail-item__count">{{ .count }} 篇</span>
+      </a>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
 
   {{/* 内容频道 = 分类 */}}
   <section class="rail-card rail-card--channels">

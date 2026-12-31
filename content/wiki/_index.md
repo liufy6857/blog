@@ -6,5 +6,5 @@ noindex: true
 ---
 <div class="wiki-notice">
   <strong>框架预览</strong>
-  <span>知识库的目录结构、页面布局与阅读导航已经搭建完成，正文内容将在确认框架后陆续从语雀整理导入。</span>
+  <span>这是长期维护的系统化手册，目录结构与阅读导航已就绪，正文将分批次从语雀整理导入；想看按主题连载的博客文章，请前往<a href="/series/">专题连载</a>。</span>
 </div>

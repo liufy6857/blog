@@ -1654,3 +1654,73 @@ html { scroll-behavior: smooth; }
   .wiki-toc__link { padding-top: 7px; padding-bottom: 7px; }
   .wiki-switch__list { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ==========================================================================
+   A 方案：知识库（系统手册）与专题（博客连载）分工收敛
+   ========================================================================== */
+.page-desc__link { color: var(--accent); font-weight: 600; margin-left: 4px; }
+.page-desc__link:hover { text-decoration: underline; }
+
+.footer-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; font-size: .84rem; color: var(--text-muted); }
+.footer-nav a { transition: color .15s; }
+.footer-nav a:hover { color: var(--accent); }
+
+.browse-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 18px; font-size: .84rem; }
+.browse-links__label { color: var(--text-faint); margin-right: 4px; }
+.browse-links a {
+  padding: 4px 11px; border: 1px solid var(--border); border-radius: 999px;
+  background: var(--bg-elevated); color: var(--text-muted);
+  transition: color .15s, border-color .15s, background .15s;
+}
+.browse-links a:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+
+.topic-note {
+  display: flex; align-items: flex-start; gap: 10px; flex-wrap: wrap;
+  padding: 11px 15px; margin: 14px 0 20px;
+  border: 1px solid var(--border); border-radius: 12px;
+  background: var(--bg-soft); color: var(--text-muted);
+  font-size: .88rem; line-height: 1.7;
+}
+.topic-note__tag {
+  flex-shrink: 0; padding: 1px 9px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: .74rem; font-weight: 700;
+}
+.topic-note a { color: var(--accent); font-weight: 600; }
+.topic-note a:hover { text-decoration: underline; }
+
+.series-rail-intro { margin: 0 0 10px; font-size: .84rem; color: var(--text-muted); line-height: 1.6; }
+.series-rail-list { display: flex; flex-direction: column; gap: 4px; }
+.series-rail-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 8px 10px; border-radius: 9px;
+  color: var(--text); font-size: .87rem;
+  transition: background .15s, color .15s;
+}
+.series-rail-item:hover { background: var(--bg-elevated); color: var(--text-strong); }
+.series-rail-item__name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.series-rail-item__count {
+  flex-shrink: 0; font-family: var(--font-mono); font-size: .7rem; color: var(--text-faint);
+  padding: 1px 7px; border: 1px solid var(--border); border-radius: 999px; background: var(--bg-elevated);
+}
+
+.wiki-rolebar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 14px 0 18px; }
+.wiki-rolebar__item {
+  padding: 15px 17px; border: 1px solid var(--border); border-radius: 14px;
+  background: var(--bg-elevated); box-shadow: var(--shadow-sm);
+}
+.wiki-rolebar__item--topic { background: linear-gradient(135deg, var(--bg-elevated), var(--bg-soft)); }
+.wiki-rolebar__eyebrow {
+  display: block; font-family: var(--font-mono); font-size: .66rem; font-weight: 700;
+  letter-spacing: 1.2px; color: var(--accent);
+}
+.wiki-rolebar__item p { margin: 6px 0 0; font-size: .85rem; color: var(--text-muted); line-height: 1.65; }
+.wiki-rolebar__item a { display: inline-block; margin-top: 8px; font-size: .84rem; font-weight: 600; color: var(--accent); }
+.wiki-rolebar__item a:hover { text-decoration: underline; }
+.wiki-aside-card__source { display: block; margin-top: 8px; }
+.wiki-notice a { color: var(--accent); font-weight: 600; }
+
+@media (max-width: 720px) {
+  .footer-nav { order: 3; width: 100%; }
+  .wiki-rolebar { grid-template-columns: 1fr; }
+}

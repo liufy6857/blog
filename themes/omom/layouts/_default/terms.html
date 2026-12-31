@@ -56,7 +56,7 @@
   <script src="{{ $graphjs.RelPermalink }}" defer></script>
 
 {{- else if eq $plural "series" }}
-  {{/* ================= 系列页：按主题串联的多篇文章 ================= */}}
+  {{/* ================= 专题页：按主题串联的博客连载 ================= */}}
   {{- $cards := slice }}
   {{- range $name, $ps := .Data.Terms }}
     {{- $tp := site.GetPage (printf "/series/%s" $name) }}
@@ -74,16 +74,16 @@
   {{- $sorted := sort $cards "count" "desc" }}
   <div class="container">
     <header class="page-head">
-      <span class="page-eyebrow">SERIES</span>
-      <h1 class="page-title">全部系列</h1>
-      <p class="page-desc">按主题串联的多篇文章，进入系列可按推荐顺序连续阅读。</p>
+      <span class="page-eyebrow">TOPIC SERIES</span>
+      <h1 class="page-title">全部专题</h1>
+      <p class="page-desc">博客专题连载：围绕同一个主题、按推荐顺序阅读的系列文章。需要成体系的长期手册？前往<a class="page-desc__link" href="{{ "wiki/" | relURL }}">知识库 →</a></p>
     </header>
 
     <div class="series-grid">
       {{- range $sorted }}
       <a class="series-card" href="{{ .url }}">
         <div class="series-card__head">
-          <span class="series-card__eyebrow">SERIES</span>
+          <span class="series-card__eyebrow">TOPIC</span>
           <span class="series-card__count">{{ .count }} 篇</span>
         </div>
         <h2 class="series-card__title">{{ .name }}</h2>
@@ -94,7 +94,7 @@
         </ol>
         <div class="series-card__foot">
           <span>{{ with .latest }}更新于 {{ . }}{{ end }}</span>
-          <span class="series-card__more">查看系列 →</span>
+          <span class="series-card__more">查看专题 →</span>
         </div>
       </a>
       {{- end }}

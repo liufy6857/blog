@@ -14,6 +14,13 @@
     <p class="page-desc">共 {{ $total }} 篇文章，记录于 {{ $first }} — {{ $last }} 年。按年份倒序归档，点击年份徽章可快速跳转。</p>
   </header>
 
+  <nav class="browse-links" aria-label="更多浏览方式">
+    <span class="browse-links__label">换个方式浏览</span>
+    <a href="{{ "wiki/" | relURL }}">知识库手册</a>
+    <a href="{{ "series/" | relURL }}">专题连载</a>
+    <a href="{{ "badges/" | relURL }}">认证徽章</a>
+  </nav>
+
   <div class="stat-strip">
     <div class="stat"><b class="stat__num">{{ $total }}</b><span class="stat__label">文章总数</span></div>
     <div class="stat"><b class="stat__num">{{ $years }}</b><span class="stat__label">创作年份</span></div>

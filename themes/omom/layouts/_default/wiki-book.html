@@ -65,8 +65,9 @@
       <div class="wiki-aside-card wiki-aside-card--hint">
         <span class="wiki-aside-card__eyebrow">ABOUT</span>
         <h3 class="wiki-aside-card__title">关于本知识库</h3>
-        <p>目录结构整理自语雀知识库，共 {{ $b.docs_count }} 篇文档。当前先展示页面框架与目录导航，确认后将补全每篇文档的正文、代码块和配图。</p>
+        <p>系统手册 · 长期维护：目录结构整理自语雀，共 {{ $b.docs_count }} 篇文档。当前先展示页面框架与目录导航，确认后将补全正文、代码块和配图。</p>
         <a class="wiki-aside-card__source" href="{{ $b.source }}" target="_blank" rel="noopener">查看语雀原知识库 ↗</a>
+        <a class="wiki-aside-card__source" href="{{ "series/" | relURL }}">浏览博客专题连载 →</a>
       </div>
     </aside>
   </div>
