@@ -1431,9 +1431,9 @@ html { scroll-behavior: smooth; }
 .wiki-hub { padding-bottom: 48px; }
 .wiki-hub__head { padding-bottom: 14px; }
 .wiki-hub__note { margin-top: 4px; }
-.wiki-hub__stats { margin: 18px 0 22px; }
 .wiki-hub__grid {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px;
+  margin-top: 18px;
 }
 .wiki-book-card {
   position: relative; display: flex; flex-direction: column; overflow: hidden;
@@ -1647,7 +1647,6 @@ html { scroll-behavior: smooth; }
   .wiki-main { max-width: 100%; }
 }
 @media (max-width: 720px) {
-  .wiki-hub__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .wiki-book-card { padding: 20px 18px 16px; }
   .wiki-book-hero { padding: 26px 22px; }
   .wiki-book-aside { grid-template-columns: 1fr; }

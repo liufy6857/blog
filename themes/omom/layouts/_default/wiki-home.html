@@ -1,7 +1,7 @@
 {{- define "main" }}
 {{- $books := hugo.Data.wiki }}
-{{- $totalDocs := 0 }}{{- $totalChapters := 0 }}
-{{- range $books }}{{ $totalDocs = add $totalDocs .docs_count }}{{ $totalChapters = add $totalChapters .chapter_count }}{{ end }}
+{{- $totalDocs := 0 }}
+{{- range $books }}{{ $totalDocs = add $totalDocs .docs_count }}{{ end }}
 {{- $seriesCount := len site.Taxonomies.series }}
 {{- $seriesPosts := 0 }}{{ range $name, $ps := site.Taxonomies.series }}{{ $seriesPosts = add $seriesPosts (len $ps) }}{{ end }}
 <div class="container wiki-hub" data-knowledge-hub>
@@ -28,13 +28,6 @@
 
   <section class="knowledge-panel is-active" id="panel-wiki" role="tabpanel" aria-labelledby="tab-wiki" data-knowledge-panel="wiki">
     {{- with .Content }}<div class="wiki-hub__note">{{ . }}</div>{{ end }}
-
-    <div class="stat-strip wiki-hub__stats">
-      <div class="stat"><b class="stat__num">{{ len $books }}</b><span class="stat__label">知识库</span></div>
-      <div class="stat"><b class="stat__num">{{ $totalDocs }}</b><span class="stat__label">篇文档</span></div>
-      <div class="stat"><b class="stat__num">{{ $totalChapters }}</b><span class="stat__label">个章节</span></div>
-      <div class="stat"><b class="stat__num">4</b><span class="stat__label">个技术主题</span></div>
-    </div>
 
     <div class="wiki-hub__grid">
       {{- range $books }}
