@@ -219,7 +219,7 @@
   /* ---------- 头条轮播 ---------- */
   var carousel = document.querySelector("[data-carousel]");
   if (carousel) {
-    var track = carousel.querySelector("[data-track]");
+    var carouselTrack = carousel.querySelector("[data-track]");
     var prev = carousel.querySelector("[data-carousel-prev]");
     var next = carousel.querySelector("[data-carousel-next]");
     var dotsWrap = carousel.querySelector("[data-dots]");
@@ -227,22 +227,22 @@
     var slides = carousel.querySelectorAll(".hero-slide");
 
     function currentIndex() {
-      var w = track.clientWidth || 1;
-      return Math.round(track.scrollLeft / w);
+      var w = carouselTrack.clientWidth || 1;
+      return Math.round(carouselTrack.scrollLeft / w);
     }
     function updateDots() {
       var idx = currentIndex();
       dots.forEach(function (d, i) { d.classList.toggle("is-active", i === idx); });
     }
     function slideBy(dir) {
-      var w = track.clientWidth;
+      var w = carouselTrack.clientWidth;
       var idx = currentIndex();
       var target = (idx + dir + slides.length) % slides.length;
-      track.scrollTo({ left: target * w, behavior: "smooth" });
+      carouselTrack.scrollTo({ left: target * w, behavior: "smooth" });
     }
     if (prev) prev.addEventListener("click", function () { slideBy(-1); });
     if (next) next.addEventListener("click", function () { slideBy(1); });
-    track.addEventListener("scroll", function () { if (dotsWrap) updateDots(); }, { passive: true });
+    carouselTrack.addEventListener("scroll", function () { if (dotsWrap) updateDots(); }, { passive: true });
   }
 
   /* ---------- 回到顶部 ---------- */
