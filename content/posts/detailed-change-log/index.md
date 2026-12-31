@@ -1,0 +1,267 @@
+---
+title: "详细变更日志"
+date: 2016-11-20T16:56:29
+categories:
+  - "virtual-desktop"
+tags: ["Horizon", "VMware", "更新日志", "VDI"]
+series: ["Horizon 组件与运维"]
+series_order: 9
+aliases:
+---
+本文列出了自 2020 年 5 月以来对 carlstalhood.com 所做的所有小型和重大变更。
+
+- 2021年11月9日：
+  - [Citrix ADC 运行状况检查](https://www.carlstalhood.com/citrix-health-check/#adc) – [安全漏洞](https://support.citrix.com/article/CTX330728)
+  - [Citrix VDA 主镜像运行状况检查](https://www.carlstalhood.com/citrix-health-check/#vdamasterimage) – **FSLogix** 版本 2.9.7979.62170 修复了 Cloud Cache 中的安全漏洞。
+- 2021年11月8日：
+  - **Citrix VDA** – [硬件](https://www.carlstalhood.com/virtual-delivery-agent-vda-cr/#hardware) – 添加了 Windows 11 信息
+  - **Citrix App Layering** – 针对 [Layering 2110](https://www.citrix.com/downloads/citrix-app-layering/product-software/citrix-app-layering-2110.html) 更新了[升级](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#upgradeelm)章节、[导入设备](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#importelm)章节和 [PVS Agent](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#pvs) 章节
+- 2021年10月9日：
+  - [Windows GPO ADMX 模板](https://www.carlstalhood.com/group-policy-objects-vda-computer-settings/#admtemp) – 添加了 [Windows 11 2021 年 10 月更新 [21H2] 的 ADMX 模板](https://www.microsoft.com/en-us/download/details.aspx?id=103507)
+- 2021年9月30日：
+  - [VMware Horizon Console](https://www.carlstalhood.com/vmware-horizon-8-configuration/#horizonconsoles) – 添加了为 Horizon 2106 及更高版本禁用 CORS 以修复 HTML Access 的步骤
+- 2021年9月27日：
+  - **Citrix 策略**[计算机设置](https://www.carlstalhood.com/citrix-policy-settings/#computersettings) – 在 CVAD 2109 中添加了 **Virtual Channel Allow List**
+  - 添加了关于 CVAD 2109 中 **Adaptive Audio** 的说明
+- 2021年9月21日：
+  - **运行状况检查**[管理程序](https://www.carlstalhood.com/citrix-health-check/#vdaphysicalhardware) – 添加了 vCenter [严重漏洞](https://www.vmware.com/security/advisories/VMSA-2021-0020.html)，CVSSv3 基础评分为 9.8。
+- 2021年9月20日：
+  - **Citrix StoreFront** – [HTML5 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#html5) 已使用 [Workspace app for HTML5 2109](https://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-latest.html) 更新
+- 2021年9月18日：
+  - **Citrix StoreFront** – [部署 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#receivers) – 针对 [Workspace app 2108.1 for Mac](https://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest.html) 进行了更新
+- 2021年9月17日：
+  - 针对版本 [11.17.2.0 Build 36000](https://www.citrix.com/downloads/licensing/license-server/license-server-version-111720-36-for-windows.html) 更新了 [Citrix License Server](https://www.carlstalhood.com/delivery-controller-cr-and-licensing/#ctxlicensing)
+- 2021年9月16日：
+  - [Office 365 / 2021 / 2019 组策略模板](https://www.carlstalhood.com/group-policy-objects-vda-user-settings/#officeadmxtemplates) – 针对 [build 5224](https://www.microsoft.com/en-us/download/details.aspx?id=49030) 进行了更新
+- 2021年9月9日：
+  - [VWware Workspace ONE Access 负载均衡](https://www.carlstalhood.com/vmware-access-load-balancing/) – 针对 [VMware Workspace ONE Access 21.08](https://customerconnect.vmware.com/downloads/details?downloadGroup=WS1A_ONPREM_210800&productId=1166&rPId=72076&download=true&fileId=9105132915e73dc7c0019f80b266d79d&uuId=d74aa804-dea0-43aa-ae53-9a64c5454288) 进行了更新
+  - [VMware Workpace ONE Access](https://www.carlstalhood.com/vmware-access/) – 针对 [VMware Workspace ONE Access 21.08](https://customerconnect.vmware.com/downloads/details?downloadGroup=WS1A_ONPREM_210800&productId=1166&rPId=72076&download=true&fileId=9105132915e73dc7c0019f80b266d79d&uuId=d74aa804-dea0-43aa-ae53-9a64c5454288) 更新了整篇文章
+- 2021年9月2日：
+  - [升级 Citrix ADC 固件](https://www.carlstalhood.com/system-configuration-citrix-adc-13/#upgrade) – 添加了用于检查 ADC 13.1 中已移除功能的脚本
+- 2021年8月31日：
+  - **VMware Unified Access Gateway** – 针对 [UAG 2106.2](https://customerconnect.vmware.com/downloads/details?downloadGroup=UAG-21062&productId=1174&rPId=73287) 更新了[导入 OVF 章节](https://www.carlstalhood.com/vmware-unified-access-gateway/#importovf) – 死锁修复
+- 2021年8月30日：
+  - 针对 [Workspace app 2108](https://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html) 更新了 [Citrix Workspace app 文章](https://www.carlstalhood.com/workspace-app-for-windows/)
+- 2021年8月20日：
+  - **Citrix App Layering** – 针对 [Layering 2107](https://www.citrix.com/downloads/citrix-app-layering/product-software/citrix-app-layering-2107.html) 更新了[升级](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#upgradeelm)章节、[导入设备](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#importelm)章节和 [PVS Agent](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#pvs) 章节
+- 2021年8月16日：
+  - **Citrix StoreFront** – [HTML5 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#html5) – 已使用 [Workspace app for HTML5 2108.2](https://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-latest.html) 更新
+- 2021年8月12日：
+  - [Citrix Delivery Controller 7.15](https://www.carlstalhood.com/delivery-controller-7-15-ltsr-and-licensing/) – 针对 [7.15.8000（累积更新 8）](https://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/xenapp-and-xendesktop-715-ltsr-cu8-all-editions.html) 更新了文章
+- 2021年8月11日：
+  - **Citrix Workspace App**[版本](https://www.carlstalhood.com/workspace-app-for-windows/#versions) – 针对 [Workspace app 1912 LTSR Cumulative Update 5](https://www.citrix.com/downloads/workspace-app/workspace-app-for-windows-long-term-service-release/workspace-app-for-windows-1912ltsr.html) 进行了更新
+- 2021年8月10日：
+  - **Citrix StoreFront** – [部署 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#receivers) – 针对 [Workspace app 2108 for Mac](https://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest.html) 进行了更新
+- 2021年8月3日：
+  - **VMware Unified Access Gateway** – 针对 [UAG 2106.1](https://my.vmware.com/en/group/vmware/downloads/details?downloadGroup=UAG-21061&productId=1174) 更新了[导入 OVF 章节](https://www.carlstalhood.com/vmware-unified-access-gateway/#importovf) – 安全修复
+- 2021年7月29日：
+  - 针对 [Workspace app 2107](https://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html) 更新了 [Citrix Workspace app](https://www.carlstalhood.com/workspace-app-for-windows/) 文章
+- 2021年7月28日：
+  - [Citrix Profile Management 19.12.3000 Hotfix 3](https://www.carlstalhood.com/citrix-virtual-delivery-agent-vda-1912-ltsr/#upmhotfix) – 针对该安全修复的[修复程序](https://support.citrix.com/article/CTX322394)
+- 2021年7月21日：
+  - [导出/导入](https://www.carlstalhood.com/published-applications/#exportimport) **Citrix 配置** – 添加了指向 Steven Lemonier [导出和导入本地 Citrix 站点配置](https://stevenlemonier.fr/export-and-import-on-prem-citrix-site-configuration/) 的链接
+- 2021年7月19日：
+  - [Citrix App Layering](https://www.carlstalhood.com/app-layers-image-templates-and-publishing/) – 添加了指向 [User Layer Management Utility](https://www.citrix.com/blogs/2021/07/07/revamping-the-user-layer-repair-utility/) 的链接
+- 2021年7月16日：
+  - 来自 CTX319750 [Citrix Virtual Apps and Desktops 安全更新](https://support.citrix.com/article/CTX319750) 的 [Citrix Profile Management 修补程序](https://www.carlstalhood.com/citrix-virtual-delivery-agent-vda-1912-ltsr/#upmhotfix)
+- 2021年7月7日：
+  - **VMware Unified Access Gateway** – 针对 [UAG 2106](https://my.vmware.com/group/vmware/downloads/details?downloadGroup=UAG-2106&productId=1174&rPId=68681) 更新了[导入 OVF 章节](https://www.carlstalhood.com/vmware-unified-access-gateway/#importovf)
+  - **Windows 优化** – [DelayedDesktopSwitchTimeout 注册表值](https://www.carlstalhood.com/citrix-virtual-delivery-agent-vda-1912-ltsr/#fasterlogin)（来源 = CTP James Rankin [Windows 登录时间优化终极指南，第 6 部分](https://james-rankin.com/features/the-ultimate-guide-to-windows-logon-optimizations-part-6/)）
+- 2021年6月24日：
+  - [Citrix App Layering 2106](https://www.carlstalhood.com/app-layering/)
+- 2021年6月18日：
+  - [Citrix 运行状况检查](https://www.carlstalhood.com/citrix-health-check/#gateway) – VMware Tools 11.3 修复拒绝服务漏洞（来源 = [VMware 安全公告](https://www.vmware.com/security/advisories/VMSA-2021-0011.html)）
+- 2021年6月8日：
+  - [Citrix 运行状况检查](https://www.carlstalhood.com/citrix-health-check/#gateway) – 在 SAML Action 中配置 **relaystateRule** 以防止会话劫持（来源 = [https://support.citrix.com/article/CTX316577](https://support.citrix.com/article/CTX316577)）
+  - [Citrix 运行状况检查](https://www.carlstalhood.com/citrix-health-check/#adc) – 用于解决[安全漏洞](https://support.citrix.com/article/CTX297155)的 Citrix ADC 固件
+  - **Citrix Gateway** [SAML Action/Server](https://www.carlstalhood.com/citrix-federated-authentication-service-saml/#samlgateway111) – 从 [CTX316577](https://support.citrix.com/article/CTX316577) 添加了 Relay State Rule 以防止会话劫持
+- 2021年5月11日：
+  - [Citrix 运行状况检查](https://www.carlstalhood.com/citrix-health-check/#endpoints) – Workspace app 1912 CU4 及 Workspace app 2105 及更高版本修复了[安全漏洞](https://support.citrix.com/article/CTX307794)
+- 2021年5月10日：
+  - [Citrix Workspace app](https://www.carlstalhood.com/workspace-app-for-windows/) – 针对 [Workspace app 2105](https://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html) 更新了整篇文章
+  - **Citrix Workspace app**[版本](https://www.carlstalhood.com/workspace-app-for-windows/#versions) – 针对 [Workspace app 1912 LTSR Cumulative Update 4](https://www.citrix.com/downloads/workspace-app/workspace-app-for-windows-long-term-service-release/workspace-app-for-windows-1912ltsr.html) 进行了更新
+- 2021年5月5日：
+  - **Citrix Gateway SSL VPN** – [在 ADC 上升级 Gateway Plug-in](https://www.carlstalhood.com/citrix-gateway-ssl-vpn/#pluginupgrade)
+  - **Citrix 策略**[用户设置](https://www.carlstalhood.com/citrix-policy-settings/#usersettings) – 添加了关于 SAP 和 Citrix 策略的说明（来源 = [https://support.citrix.com/article/CTX312474](https://support.citrix.com/article/CTX312474)）
+- 2021年4月20日：
+  - **Citrix StoreFront** – [部署 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#receivers) – 添加了来自 [CTX221097 如何在 StoreFront 上重命名项目？](https://support.citrix.com/article/CTX221097) 的信息，用于将 **Receiver** 更改为 **Workspace app**
+- 2021年4月15日：
+  - **Citrix App Layering** – 针对 [Layering 2104](https://www.citrix.com/downloads/citrix-app-layering/product-software/citrix-app-layering-2104.html) 更新了[升级](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#upgradeelm)章节、[导入设备](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#importelm)章节和 [PVS Agent](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#pvs) 章节
+- 2021年4月7日：
+  - **VMware Unified Access Gateway** – 针对 [UAG 2103.1](https://my.vmware.com/web/vmware/downloads/details?downloadGroup=UAG-21031&productId=1131&rPId=63705) 更新了[导入 OVF 章节](https://www.carlstalhood.com/vmware-unified-access-gateway/#importovf)
+  - **Citrix StoreFront**[部署 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#receivers) – 针对 [Workspace app 2104 for Mac](https://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest.html) 进行了更新
+- 2021年4月4日：
+  - **Citrix Delivery Groups**– [RDSH 计划重启](https://www.carlstalhood.com/catalogs-delivery-groups/#restart) – 在排空用户后重启
+- 2021年3月29日：
+  - **Citrix Gateway RADIUS 身份验证** – 添加了[高级（nFactor）双因素策略](https://www.carlstalhood.com/citrix-gateway-radius-authentication/#advanced2fa)
+- 2021年3月28日：
+  - **Citrix FAS** – 添加了用于 Citrix Gateway AAA 组的 [SAML nFactor LDAP 组提取](https://www.carlstalhood.com/citrix-federated-authentication-service-saml/#nfactorsamlldapgroupextract)。
+  - **VMware Horizon** – 新增[自动持久完全克隆](https://www.carlstalhood.com/vmware-horizon-8-virtual-desktop-pools/#persistentfullclones)章节。
+- 2021年3月27日：
+  - **Citrix Director**[Probe Agent 2103](https://www.carlstalhood.com/director-cr/#installprobeagent)
+- 2021年3月23日：
+  - 针对 [Workspace app 2103.1](https://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html) 更新了整篇 [Citrix Workspace app 文章](https://www.carlstalhood.com/workspace-app-for-windows/)
+- 2021年3月19日：
+  - 添加了在 Citrix Gateway 上配置 SAML 的 [nFactor 方法](https://www.carlstalhood.com/citrix-federated-authentication-service-saml/#nfactormethod)。
+- 2021年3月18日：
+  - **Citrix Profile Management 2103** [开始菜单漫游](https://docs.citrix.com/en-us/profile-management/current-release/profile-management-best-practices.html#start-menu-roaming) 中，**AppData\Local\Packages** 和 **usrclass.dat** 的**自动配置**在 RDSH 与 Windows 10 上有所不同。
+- 2021年3月16日：
+  - 针对 [Workspace app 2103](https://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html) 更新了 [Citrix Workspace app](https://www.carlstalhood.com/workspace-app-for-windows/) 文章
+- 2021年3月15日：
+  - [Microsoft Edge](https://www.carlstalhood.com/group-policy-objects-vda-computer-settings/#edge) – 更新了指向 Kasper Johansen [Citrix 中的 Microsoft Edge – 焕然一新](https://virtualwarlock.net/microsoft-edge-in-citrix-revamped/) 的链接
+- 2021年3月8日：
+  - **Citrix App Layering** – 针对 [Layering 2102](https://www.citrix.com/downloads/citrix-app-layering/product-software/citrix-app-layering-2102.html) 更新了[升级](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#upgradeelm)章节、[导入设备](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#importelm)章节和 [PVS Agent](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#pvs) 章节
+- 2021年3月3日：
+  - **Citrix StoreFront**[Beacons](https://www.carlstalhood.com/storefront-cr-basic-configuration/#beacons) – 从外部 Beacons 中移除了 **ping.citrix.com**
+- 2021年3月1日：
+  - **Citrix StoreFront** – [部署 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#receivers) – 针对 [Workspace app 2102 for Mac](https://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest.html) 进行了更新
+- 2021年2月25日：
+  - [OneDrive](https://www.carlstalhood.com/group-policy-objects-vda-computer-settings/#onedriveadmx) – 添加了指向 CTP James Rankin [在 Citrix Virtual Apps and Desktops 上管理 OneDrive](https://james-rankin.com/articles/managing-onedrive-on-citrix-virtual-apps-and-desktops/) 的链接
+  - **Citrix 运行状况检查** – [Citrix ADC](https://www.carlstalhood.com/citrix-health-check/#adc) – 策略使用的是高级表达式而非经典表达式。（来源 = [CTX296948](https://support.citrix.com/article/CTX296948)）
+- 2021年2月24日：
+  - **Citrix 7.15 CU7** 及更高版本支持 vSphere 7.0 Update 1（来源 = CTX131239 [虚拟桌面 (XenDesktop) 和 Provisioning (Provisioning Services) 受支持的管理程序](https://support.citrix.com/article/CTX131239#vSphere-VirtualDesktops)）
+- 2021年2月22日：
+  - **Citrix App Layering**[层概述](https://www.carlstalhood.com/app-layering-os-layer/#overview) – 添加了指向 Citrix 博客文章 [如何着手设计应用分层策略](https://www.citrix.com/blogs/2021/02/22/how-to-approach-designing-your-app-layering-strategy/) 的链接
+  - **Citrix ADC**[升级固件](https://www.carlstalhood.com/system-configuration-citrix-adc-13/#upgrade) – 添加了用于支持 [ISSU](https://docs.citrix.com/en-us/citrix-adc/current-release/upgrade-downgrade-citrix-adc-appliance/issu-high-availability.html) 的 HA Sync VLAN
+- 2021年2月5日：
+  - **Citrix Gateway**[VPN 客户端](https://www.carlstalhood.com/citrix-gateway-ssl-vpn/#vpnclientsettings) – 添加了来自 [13.0-71.44 发行说明](https://docs.citrix.com/en-us/citrix-adc/downloads/release-notes-13-0-71-44.html) 的 **SecureDNS** 信息
+- 2021年2月2日：
+  - **Citrix VDA** – [Mac/Linux 客户端的打印驱动程序](https://www.carlstalhood.com/citrix-virtual-delivery-agent-vda-1912-ltsr/#printdriver) – 添加了来自 CTX283355 [从 Linux/MAC 进行客户端打印在 Windows Server 2016 和 2019 上无法正常工作](https://support.citrix.com/article/CTX283355) 的信息
+- 2021年2月1日：
+  - 针对 [Workspace app 2102](https://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html) 更新了 [Citrix Workspace app](https://www.carlstalhood.com/workspace-app-for-windows/) 文章
+  - **Citrix ADC 原生 OTP**[第一因素](https://www.carlstalhood.com/native-one-time-passwords-otp-citrix-gateway-13/#firstfactor) – 添加了来自 Samuel LEGRAND [Citrix ADC 13 上的原生 OTP 问题](https://tech-addict.fr/native-otp-issues-on-citrix-adc-13/) 的信息
+- 2021年1月29日：
+  - **Citrix Session Recording** – [负载均衡](https://www.carlstalhood.com/session-recording-cr/#loadbalancing) – 添加了指向 [在现有部署中配置负载均衡](https://docs.citrix.com/en-us/session-recording/current-release/configure-load-balancing-in-an-existing-deployment.html#step-3-configure-load-balancing-in-citrix-adc) 的链接
+  - **Citrix XenDesktop** [7.15.6000 安全更新](https://www.carlstalhood.com/virtual-delivery-agent-vda-7-15-ltsr/#cu6securityfixes) – 针对 [Hotfix 6005](https://support.citrix.com/article/CTX291361) 进行了更新
+  - **Citrix GSLB** – [RPC 节点](https://www.carlstalhood.com/global-server-load-balancing-gslb-citrix-adc/#rpc) – 添加了指向 Citrix CTX292743 [升级到 13.0 64.x\12.1 61.x 后配置同步、传播和 MEP 传播可能失败](https://support.citrix.com/article/CTX292743) 的链接
+- 2021年1月28日：
+  - **Citrix StoreFront** – [部署 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#receivers) – 针对 [Workspace app 2101 for Mac](https://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest.html) 进行了更新
+- 2021年1月20日：
+  - [Citrix Workspace app 版本](https://www.carlstalhood.com/workspace-app-for-windows/#versions) – 针对 [Workspace app 1912 LTSR Cumulative Update 3](https://www.citrix.com/downloads/workspace-app/workspace-app-for-windows-long-term-service-release/workspace-app-for-windows-1912ltsr.html) 进行了更新
+  - **Citrix StoreFront** – [HTML5 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#html5) – 已使用 [Workspace app for HTML5 2101](https://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-latest.html) 更新
+- 2021年1月10日：
+  - [VMware Horizon Connection Server 升级](https://www.carlstalhood.com/vmware-horizon-8-connection-server/#upgrade) – 添加了指向 VMware 80781 [用于填充 view Events 数据库中新列的知识 DML 脚本](https://kb.vmware.com/s/article/80781) 的链接
+  - 在 VMware Horizon 2012 (8.1) 及更高版本中[禁用已发布应用程序](https://www.carlstalhood.com/vmware-horizon-8-rds-farms-pools/#disableapp)。
+  - [VMware Integrated Printing GPO 设置](https://www.carlstalhood.com/horizon-group-policy-and-profiles/#advancedprinting) – 使用新的 Horizon 2012 (8.1) GPO 设置进行了更新。
+    - 某些 GPO 设置（例如 Blast Clipboard）在 Horizon 2012 (8.1) 中已被移动。
+  - [Horizon Client 软件更新](https://www.carlstalhood.com/horizon-clients/#clientupdate) 现在可以在有新的客户端可用时自动弹出升级消息。
+  - [即时克隆 ESXi 维护](https://www.carlstalhood.com/vmware-horizon-8-virtual-desktop-pools/#maintenance) – VUM 新增 **Disable ParentVMs** 功能
+- 2020年12月27日：
+  - **VMware Unified Access Gateway** – 针对 [UAG 20.12 (2012)](https://my.vmware.com/group/vmware/downloads/details?downloadGroup=UAG-2012&productId=1102&rPId=57554) 更新了[导入 OVF 章节](https://www.carlstalhood.com/vmware-unified-access-gateway/#importovf)
+- 2020年12月18日：
+  - [Citrix Workspace app](https://www.carlstalhood.com/workspace-app-for-windows/) – 针对 [Workspace app 2012.1](https://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html) 更新了整篇文章
+- 2020年12月8日：
+  - [Citrix Workspace app](https://www.carlstalhood.com/workspace-app-for-windows/) – 针对 [Workspace app 2012](https://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html) 更新了整篇文章
+- 2020年12月2日：
+  - **Citrix StoreFront** – [部署 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#receivers) – 针对 [Workspace app 2012 for Mac](https://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest.html) 进行了更新
+- 2020年12月1日：
+  - **Citrix App Layering** – 针对 [Layering 2011](https://www.citrix.com/downloads/citrix-app-layering/product-software/citrix-app-layering-2011.html) 更新了[升级](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#upgradeelm)章节、[导入设备](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#importelm)章节和 [PVS Agent](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#pvs) 章节
+- 2020年11月10日：
+  - [Citrix VDA 1912 CU1 安全更新](https://www.carlstalhood.com/citrix-virtual-delivery-agent-vda-1912-ltsr/#cu1securityfixes)
+  - [Citrix VDA 7.15.6000 安全更新](https://www.carlstalhood.com/virtual-delivery-agent-vda-7-15-ltsr/#cu6securityfixes)
+- 2020年11月2日：
+  - [Citrix Workspace app](https://www.carlstalhood.com/workspace-app-for-windows/) – 针对 [Workspace app 2010](https://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html) 更新了整篇文章
+- 2020年10月24日：
+  - [VMware Horizon 7.10](https://www.carlstalhood.com/vmware-horizon-7-connection-server/) – 更新了 [Horizon 7.10.3 (ESB)](https://my.vmware.com/group/vmware/downloads/info/slug/desktop_end_user_computing/vmware_horizon/7_10) 的下载链接（安全修复）
+- 2020年10月18日：
+  - [VMware DEM 2009 新功能](https://communities.vmware.com/message/2991222#2991222)
+  - [VMware Horizon 7.13 新功能](https://techzone.vmware.com/blog/whats-new-horizon-713-client-552009-app-volumes-4-2009-and-dynamic-environment-manager-2009)
+- 2020年10月15日：
+  - [Citrix Workspace app 版本](https://www.carlstalhood.com/workspace-app-for-windows/#versions) – 针对 [Workspace app 1912 LTSR Cumulative Update 2](https://www.citrix.com/downloads/workspace-app/workspace-app-for-windows-long-term-service-release/workspace-app-for-windows-1912ltsr.html) 进行了更新
+  - [Microsoft Teams](https://www.carlstalhood.com/group-policy-objects-vda-computer-settings/#teams) – 用于为每个用户禁用 GPU 的 [Citrix 脚本](https://discussions.citrix.com/topic/410823-powershell-command-that-can-be-used-to-disable-gpu-in-teams-settings/)
+- 2020年10月13日：
+  - **Citrix Gateway nFactor**[概述](https://www.carlstalhood.com/nfactor-authentication-citrix-gateway-13/#overview) – 添加了一些关于 ADC Standard Edition 的信息。
+- 2020年10月9日：
+  - [Citrix HTML5 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#html5) – 已使用 [Workspace app for HTML5 2010](https://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-latest.html) 更新
+- 2020年10月6日：
+  - [Office 2016/365/2019 组策略模板](https://www.carlstalhood.com/group-policy-objects-vda-user-settings/#officeadmxtemplates) – 针对 [build 5077](https://www.microsoft.com/en-us/download/details.aspx?id=49030) 进行了更新
+- 2020年10月1日：
+  - [Citrix Virtual Apps and Desktops (CVAD) 2009](https://www.carlstalhood.com/citrix-virtual-apps-and-desktops-cr/)
+- 2020年9月30日：
+  - [VMware Unified Access Gateway](https://www.carlstalhood.com/vmware-unified-access-gateway/) – 针对 UAG 20.09 进行了更新
+- 2020年9月29日：
+  - [Citrix App Layering 2009](https://www.carlstalhood.com/app-layering/)
+- 2020年9月24日：
+  - **Citrix StoreFront**：[部署 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#receivers) – 针对 [Workspace app 2009 for Mac](https://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest.html) 进行了更新
+  - [Citrix Workspace app](https://www.carlstalhood.com/workspace-app-for-windows/) – 针对 [Workspace app 2009.5](https://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html)
+- 2020年9月19日：
+  - [Citrix App Layering 2008.3](https://www.carlstalhood.com/app-layering/)
+- 2020年9月17日：
+  - [Citrix ADC 运行状况检查](https://www.carlstalhood.com/citrix-health-check/#adc) – [CTX281474](https://support.citrix.com/article/CTX281474) Citrix ADC 漏洞
+- 2020年9月15日：
+  - [Citrix Workspace app](https://www.carlstalhood.com/workspace-app-for-windows/#versions) – 针对 [Workspace app for Windows 2009](https://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html) 更新了整篇文章
+  - [Citrix HTML5 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#html5) – 已使用 [Workspace app for HTML5 2009](https://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-latest.html) 更新
+  - [VMware Horizon Client](https://www.carlstalhood.com/horizon-clients/#install) – 针对 [Horizon Client 5.4.4](https://my.vmware.com/en/web/vmware/info/slug/desktop_end_user_computing/vmware_horizon_clients/5_0) 进行了更新
+- 2020年9月9日：
+  - **Citrix 运行状况检查**：[VDA 主镜像](https://www.carlstalhood.com/citrix-health-check/#vdamasterimage) – 定期升级 Teams（无自动更新）
+- 2020年9月8日：
+  - **Citrix ADC** [nFactor EPA](https://www.carlstalhood.com/smartaccess-smartcontrol-citrix-gateway/#nfactorepa) – 添加了来自 [CTX278960 Gateway Vserver（CVPN、Full VPN 和 ICA Proxy）中 AAA GROUP 表达式的用例](https://support.citrix.com/article/CTX278960) 的信息
+  - **Citrix 运行状况检查**：[StoreFront 服务器](https://www.carlstalhood.com/citrix-health-check/#storefrontservers) – 添加了来自 CTX277455 [Citrix StoreFront 安全更新](https://support.citrix.com/article/CTX277455) 的信息
+  - [Citrix StoreFront 3.0](https://www.carlstalhood.com/storefront-basic-configuration/) – 针对 [StoreFront 3.0.8001](https://support.citrix.com/article/CTX277537) 更新了文章，以修复安全漏洞
+- 2020年9月7日：
+  - [Citrix WEM Agent](https://www.carlstalhood.com/workspace-environment-management/#installwemagent) – 添加了指向 CTP James Kindon [Citrix WEM 缓存问题……又来了](https://jkindon.com/2020/09/07/citrix-wem-cache-problems-again/) 的链接
+  - **Citrix Gateway ICA Proxy** – 针对 ADC 13.0 build 64 及更高版本新增[流量策略](https://www.carlstalhood.com/citrix-gateway-ica-proxy/#trafficpolicy)章节。
+- 2020年8月26日：
+  - [Citrix Workspace app](https://www.carlstalhood.com/workspace-app-for-windows/) – 针对 [Workspace app 2008](https://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html) 更新了整篇文章
+- 2020年8月25日：
+  - **Citrix App Layering** – 针对 [Layering 2008](https://www.citrix.com/downloads/citrix-app-layering/product-software/citrix-app-layering-2008.html) 更新了[升级](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#upgradeelm)章节、[导入设备](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#importelm)章节和 [PVS Agent](https://www.carlstalhood.com/app-layering-enterprise-layer-manager/#pvs) 章节
+- 2020年8月15日：
+  - [VMware Horizon 2006（又名 8.0）](https://www.carlstalhood.com/vmware-horizon/vmware-horizon-8/)
+- 2020年7月29日：
+  - [VMware UAG 负载均衡](https://www.carlstalhood.com/vmware-horizon-unified-access-gateway-load-balancing-citrix-adc/) – 移除了 /broker/xml 监控（来源 = [VMware 56636](https://kb.vmware.com/s/article/56636?lang=en_US)）
+- 2020年7月28日：
+  - **Citrix ADC**：[SSL 配置文件](https://www.carlstalhood.com/ssl-virtual-servers-citrix-adc-13/#sslprofile) – ADC 13.0 build 61 支持 Extended Master Secret (EMS)
+- 2020年7月27日：
+  - **Citrix StoreFront**：[部署 Receiver](https://www.carlstalhood.com/storefront-cr-basic-configuration/#receivers) – 针对 [Workspace app 2007 for Mac](https://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest.html) 进行了更新
+- 2020年7月22日：
+  - **Citrix StoreFront** – [HTML5 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#html5) – 已使用 [Workspace app for HTML5 2007](https://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-latest.html) 更新
+- 2020年7月21日：
+  - [Citrix 运行状况检查](https://www.carlstalhood.com/citrix-health-check/) – [CTX277662](https://support.citrix.com/article/CTX277662) Citrix Workspace app 漏洞
+- 2020年7月15日：
+  - **Citrix Workspace App**[版本](https://www.carlstalhood.com/workspace-app-for-windows/#versions) – 针对 [Workspace app 1912 LTSR, Cumulative Update 1](https://www.citrix.com/downloads/workspace-app/workspace-app-for-windows-long-term-service-release/workspace-app-for-windows-1912ltsr.html) 进行了更新
+- 2020年7月14日：
+  - **Citrix App Layering**[OS 层](https://www.carlstalhood.com/app-layering-os-layer/#importoslayer) – 添加了指向 CTX255870 [Windows 10 v2004 – Citrix 已知问题](https://support.citrix.com/article/CTX255870) 的链接
+- 2020年7月11日：
+  - **VMware Unified Access Gateway** – 针对 [UAG 3.10](https://my.vmware.com/web/vmware/downloads/details?downloadGroup=UAG-310&productId=1023&rPId=48645) 更新了[导入 OVF 章节](https://www.carlstalhood.com/vmware-unified-access-gateway/#importovf)
+- 2020年7月9日：
+  - [组策略计算机设置](https://www.carlstalhood.com/group-policy-objects-vda-computer-settings/#computer) – 对于使用早于 VDA 2006 的 Citrix VDA 的 Windows 10 版本 2004，**Use WDDM graphics display driver for Remote Desktop Connections** = 已禁用。来源 = [Windows 10 v2004 – Citrix 已知问题](https://support.citrix.com/article/CTX255870)
+- 2020年7月8日：
+  - [Citrix App Layering 2005](https://www.carlstalhood.com/app-layering/)
+- 2020年7月2日：
+  - [安装 Horizon Agent](https://www.carlstalhood.com/vmware-horizon-7-master-virtual-desktop/#agent) – 添加了来自 VMware 78434 [使用 VMware VMTools 11.x 时 Horizon 7 的性能问题](https://kb.vmware.com/s/article/78434) 的信息
+  - 升级 Citrix 目录 – [Citrix Provisioning Services 已知问题](https://docs.citrix.com/en-us/provisioning/current-release/known-issues.html) 指出 PVS 无法与 1811 目录配合使用
+- 2020年7月1日：
+  - [Citrix HTML5 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#html5) – 已使用 [Workspace app for HTML5 2006](https://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-latest.html) 更新
+- 2020年6月28日：
+  - **Citrix SmartAccess** – 添加了 [nFactor EPA](https://www.carlstalhood.com/smartaccess-smartcontrol-citrix-gateway/#nfactorepa) 章节，介绍如何使用 nFactor EPA 实现 SmartAccess。
+- 2020年6月25日：
+  - [防病毒](https://www.carlstalhood.com/citrix-virtual-delivery-agent-vda-1912-ltsr/#antivirus) – 添加了指向 [为非持久 VDI 计算机配置 Microsoft Defender 防病毒](https://techcommunity.microsoft.com/t5/microsoft-defender-atp/configuring-microsoft-defender-antivirus-for-non-persistent-vdi/ba-p/1489633) – Microsoft 博客 的链接
+- 2020年6月24日：
+  - [Citrix Profile Management 排除项](https://www.carlstalhood.com/citrix-profile-management/#exclusions55) – 添加了 [Citrix 的 Teams 排除项列表](https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/multimedia/opt-ms-teams.html#best-practices)。
+- 2020年6月23日：
+  - [VDAS 的组策略计算机设置](https://www.carlstalhood.com/group-policy-objects-vda-computer-settings/#computer) – 为 [Director](https://docs.citrix.com/en-us/citrix-virtual-apps-desktops-service/monitor/troubleshoot-deployments/user-issues/user-logon.html#logon-process-phases) 添加了 **审核进程跟踪**。
+- 2020年6月19日：
+  - [Citrix RDSH 计划重启](https://www.carlstalhood.com/catalogs-delivery-groups/#restart) – 添加了指向 Citrix 文档中 [维护模式下计算机的计划重启](https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/install-configure/delivery-groups-manage.html#scheduled-restarts-for-machines-in-maintenance-mode) 的链接
+- 2020年6月17日：
+  - [Citrix StoreFront 负载均衡监视器](https://www.carlstalhood.com/storefront-load-balancing-citrix-adc/#monitor) – 添加了指向 [配置为从 SNIP 地址发出 Citrix ADC FreeBSD 数据流量](https://docs.citrix.com/en-us/citrix-adc/13/networking/source-citrix-adc-freebsd-traffic-from-snip.html) 的链接
+- 2020年6月12日：
+  - [Microsoft 365 Apps / Office 365 / Office 2019 / Office 2016 组策略模板](https://www.carlstalhood.com/group-policy-objects-vda-user-settings/#officeadmxtemplates) – 针对 [build 5029](https://www.microsoft.com/en-us/download/details.aspx?id=49030) 进行了更新
+- 2020年6月9日：
+  - **Citrix ADM** – 针对 ADM 13.0 build 58.30 更新了[升级](https://www.carlstalhood.com/citrix-application-delivery-management-adm-13/#upgrade)/安装
+- 2020年6月3日：
+  - [Citrix Workspace app](https://www.carlstalhood.com/workspace-app-for-windows/) – 针对 [Workspace app 2006](https://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html) 更新了整篇文章
+- 2020年5月28日：
+  - [FSLogix](https://www.carlstalhood.com/group-policy-objects-vda-computer-settings/#fslogix) – 添加了指向 CTP James Kindon [探索 FSLogix 容器的 Azure 存储选项](https://jkindon.com/2020/05/27/navigating-azure-storage-options-for-fslogix-containers/) 的链接
+  - **Citrix StoreFront：**[部署 Receiver](https://www.carlstalhood.com/storefront-cr-basic-configuration/#receivers) – 针对 [Workspace app 2005 for Mac](https://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest.html) 进行了更新
+- 2020年5月21日：
+  - [Citrix HTML5 Workspace app](https://www.carlstalhood.com/storefront-cr-basic-configuration/#html5) – 已使用 [Workspace app for HTML5 2005](https://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-latest.html) 更新
+- 2020年5月11日：
+  - [配置 DEM](https://www.carlstalhood.com/vmware-user-environment-manager/#configureuem) – 添加了指向 [批量将现有快捷方式转换为 Dynamic Environment Manager](https://www.ivandemes.com/bulk-convert-shortcuts-to-dynamic-environment-manager/) – Ivan de Mes 的链接
+- 2020年5月7日：
+  - [配置文件排除项](https://www.carlstalhood.com/citrix-profile-management/#exclusions55) – Microsoft [建议](https://docs.microsoft.com/en-us/microsoftteams/teams-for-vdi#teams-cached-content-exclusion-list-for-non-persistent-setup)将 Teams 的 **Media-Stack** 文件夹排除在配置文件漫游之外。
+  - [Citrix Virtual Apps and Desktops (CVAD) 1912 LTSR, Cumulative Update 1](https://www.carlstalhood.com/xaxd/citrix-virtual-apps-and-desktops-cvad-1912-ltsr/)
+- 2020年5月6日：
+  - [防病毒](https://www.carlstalhood.com/citrix-virtual-delivery-agent-vda-1912-ltsr/#antivirus) – 添加了指向 [使用 Microsoft Defender ATP 载入和维护非持久 VDI 计算机](https://techcommunity.microsoft.com/t5/microsoft-defender-atp/onboarding-and-servicing-non-persistent-vdi-machines-with/ba-p/1360721) 的链接
+- 2020年5月1日：
+  - [FSLogix](https://www.carlstalhood.com/citrix-virtual-delivery-agent-vda-1912-ltsr/#fslogix) 更新至版本 [2.9.7349.30108](https://social.msdn.microsoft.com/Forums/en-US/e82cb114-2459-4a99-bcbf-50b7d314b5b9/release-notes-for-fslogix-apps-release-2004-29734930108?forum=FSLogix)
+  -
