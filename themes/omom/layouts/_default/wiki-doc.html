@@ -58,7 +58,7 @@
       </div>
     </aside>
 
-    <main class="wiki-main">
+    <div class="wiki-main">
       <header class="wiki-doc-head">
         <p class="wiki-doc-head__eyebrow">WIKI · {{ $b.name }}</p>
         <h1 class="wiki-doc-head__title">{{ .Title }}</h1>
@@ -85,7 +85,7 @@
         </a>
         {{- else }}<span class="is-empty"></span>{{ end }}
       </nav>
-    </main>
+    </div>
 
     {{- with .TableOfContents }}{{ if in (string .) "<ul>" }}
     <aside class="toc wiki-doc-toc" data-toc aria-label="本页目录">

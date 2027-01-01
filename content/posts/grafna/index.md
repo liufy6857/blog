@@ -316,7 +316,7 @@ docker run -d --restart always -p 80:3000 --name=grafana --volume "/root/grafana
 
 ![image-20230803114017316](img_009.webp)
 
-下面的 Dashborad 是根据官方的微调的，可以统一查看 VS、Pool 和 Server 的变化，[点我下载](/output/Avi-Controller.json)
+下面的 Dashborad 是根据官方的微调的，可以统一查看 VS、Pool 和 Server 的变化。
 
 ![image-20230804163701229](img_010.webp)
 

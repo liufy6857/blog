@@ -1,0 +1,31 @@
+{{- $limit := 30 -}}
+{{- $pages := .Pages -}}
+{{- if .IsHome }}{{ $pages = where site.RegularPages "Type" "posts" }}{{ end -}}
+{{- $pages = first $limit $pages -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ if eq .Title site.Title }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}</description>
+    <generator>Hugo -- gohugo.io</generator>
+    {{- with site.Language.Locale }}<language>{{ . }}</language>{{ end }}
+    {{- with site.Copyright }}<copyright>{{ . }}</copyright>{{ end }}
+    {{- if not .Date.IsZero }}<lastBuildDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>{{ end }}
+    {{- with .OutputFormats.Get "RSS" }}
+    {{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}
+    {{- end }}
+    {{- range $pages }}
+    <item>
+      <title>{{ .Title }}</title>
+      <link>{{ .Permalink }}</link>
+      <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
+      {{- with .Params.author | default site.Params.author }}<author>{{ . }}</author>{{ end }}
+      <guid>{{ .Permalink }}</guid>
+      {{- $itemDesc := partial "clean-summary.html" . | truncate 200 -}}
+      {{- if not $itemDesc }}{{ $itemDesc = site.Params.description }}{{ end -}}
+      <description>{{ $itemDesc | transform.XMLEscape | safeHTML }}</description>
+    </item>
+    {{- end }}
+  </channel>
+</rss>

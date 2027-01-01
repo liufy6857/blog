@@ -29,11 +29,11 @@ After successful authentication, change your Kubernetes context to the POC names
 kubectl config use-context poc
 ```
 
->Note: See the [Authenticate](../Authenticate%20to%20TKG/Instructions.md) lab for a more detailed refresher on the procedures.
+>Note: See the Authenticate to TKG lab for a more detailed refresher on the procedures.
 
 #### Step 2 - Build a TKC Manifest
 
-Start with the [alpha-cluster](alpha-cluster.yaml) YAML template provided in this GIT repository. Save the YAML file to your local workstation and prepare to edit the contents for your environment.
+Start with the `alpha-cluster.yaml` YAML template provided in this GIT repository. Save the YAML file to your local workstation and prepare to edit the contents for your environment.
 
 ``` yaml
 apiVersion: run.tanzu.vmware.com/v1alpha2

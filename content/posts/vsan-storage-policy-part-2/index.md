@@ -13,7 +13,7 @@ tags: ["VMware", "vSAN", "存储", "存储策略"]
 
 在上一篇文章中，我介绍了 [VM Storage policy](https://blog.yahyazahedi.com/2023/08/06/vsan-storage-policy-part-1/)（虚拟机存储策略）的第一个选项卡，现在我想继续讲解 <strong>VM Storage Policy</strong> 的其余部分，并探讨其提供的各种选项。
 
-![图片](img_001.gif)
+![图片](img_001.webp)
 
 在 <strong>Storage Rules</strong>（存储规则）选项卡中，您可以针对加密、空间利用效率和存储层首选项设置相应的规则。
 

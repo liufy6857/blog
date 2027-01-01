@@ -18,7 +18,7 @@ A <strong>VM storage policy</strong> serves as a blueprint for defining how virt
 
 As mentioned earlier, every virtual machine in a vSAN datastore comes with a <strong>VM Storage Policy</strong>, even if you didn’t explicitly select one during its creatio, it automatically uses the <strong>vSAN Default Storage Policy</strong>. Therefore, every virtual machine has a VM storage policy associated with it. Now, let’s take a closer look at what this policy entails and what settings are included in it.
 
-![图片](img_002.gif)
+![图片](img_002.webp)
 
 As you can see, there are four different tabs that allow you to define availability and redundancy, performance and capacity, security features, and some advanced settings. Additionally, you have the option to set storage affinity according to your preferences.
 

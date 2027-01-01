@@ -64,7 +64,7 @@ https://customerconnect.vmware.com/de/downloads/info/slug/datacenter_cloud_infra
 
 The following GIF demonstrates all of these steps.
 
-![图片](img_004.gif)
+![图片](img_004.webp)
 
 9- Select destination networks for the <strong>management network</strong> and <strong>Secondary Network</strong> and Click <strong>Next</strong>.
 
@@ -74,7 +74,7 @@ The following GIF demonstrates all of these steps.
 
 11- Review the page and click <strong>Finish</strong>. It may take some time for the virtual machine to be deployed.
 
-![图片](img_005.gif)
+![图片](img_005.webp)
 
 12- After the deployment is finished, power on the virtual appliance to initiate the initialization process, which may take a few minutes to complete. As you can see, there are two IPv4 addresses: one for <strong>management</strong>and the other for <strong>vSAN traffic</strong>.
 
@@ -106,7 +106,7 @@ Now vSAN Wintess appliance is ready! let’s configure cluster.
 
 The following GIF demonstrates all of these steps.
 
-![图片](img_009.gif)
+![图片](img_009.webp)
 
 6- The cluster will appear in the vCenter Server inventory and show the <strong>Quickstart</strong> workflow. You can use the <strong>Quickstart</strong>workflow to quickly configure a cluster. Under <strong>Add hosts card</strong> click on <strong>ADD</strong> to open Add hosts wizard.
 
@@ -116,7 +116,7 @@ The following GIF demonstrates all of these steps.
 
 9- Verify the host settings and click <strong>Next</strong>and then click <strong>Finish</strong> on the next page.
 
-![图片](img_011.gif)
+![图片](img_011.webp)
 
 11- A quick and comprehensive test will be conducted, and if any issues are found, they will be displayed here. I have received some warnings, however, since this is a nested lab environment, these warnings are not a significant concern as they are no errors. On the <strong>Configure cluster</strong>card, click <strong>Configure</strong> to open the cluster configuration wizard.
 
@@ -132,7 +132,7 @@ Referring to the diagram I shared previously, I have already created a distribut
 
 This mapping to the distributed switches is applied to all hosts in the cluster.
 
-![图片](img_014.gif)
+![图片](img_014.webp)
 
 13- On this page, you configure IP address information for <strong>vMotion traffic</strong>, you can enter the IP address manually for the first host, and then utilize the <strong>AutoFill</strong> feature to automatically populate the information for the second host or type it manually and click <strong>Next</strong>.
 
@@ -152,7 +152,7 @@ This mapping to the distributed switches is applied to all hosts in the cluster.
 
 17- Choose the host that you have added to the vCenter inventory to act as a<strong>witness host</strong>, and then click <strong>Next</strong>. On the Review page, review the cluster settings, and once you’re satisfied, click <strong>Finish</strong>.
 
-![图片](img_019.gif)
+![图片](img_019.webp)
 
 <strong>vSAN</strong>has been completely configured, is now <strong>up</strong> and <strong>running</strong>, and is ready to host virtual machines. Consequently, we can proceed to create a new virtual machine and select the <strong>vSAN datastore</strong> as the storage solution. This will allow us to explore the object layout on vSAN for further examination.
 
@@ -162,7 +162,7 @@ After creating a Linux virtual machine with a single hard disk, I navigated to t
 - Virtual Machine Swap Object 1: This object is created beacuse the virtual machine is powered on and its memory is not reserved.
 - VM Home: This object is a directory where all VM small files are stored including .nvram, .vmsd, .vmx, .vmx-*, .vswp, .log, and .hlog files.
 
-![图片](img_020.gif)
+![图片](img_020.webp)
 
 As you can observe in the GIF above, when I click on <strong>View Placement Details</strong> for Hard Disk 1, it displays <strong>RAID 1</strong> in front of Hard Disk 1. This indicates that the hard disk is protected using RAID 1, which means that there are<strong>two data components</strong> associated with this hard disk and <strong>one witness</strong>. One of these components acts as a replica and is hosted on a second host, ensuring tolerance to a single failure. The witness does<strong>not store any data</strong>; it only contains metadata necessary for achieving quorum.
 
@@ -178,7 +178,7 @@ In the event that the vSAN Witness becomes unavailable or gets partitioned from 
 
 As an experiment, I powered down the vSAN appliance to observe the behavior of virtual machines in the cluster. Consequently, the witness status changed to <strong>absent</strong>, but the virtual machines continued to function properly and both data components are healthy.
 
-![图片](img_022.gif)
+![图片](img_022.webp)
 
 ### The ESXi host is not available!!
 
@@ -186,7 +186,7 @@ In the event that one host fails or is partitioned, vSAN powers off the virtual 
 
 Now, I will turn off the ESXi host on which the CentOS virtual machine is hosted, and let’s see what happens. As you can see, initially, ESXi01 became <strong>unresponsive</strong>, which resulted in the virtual machine becoming <strong>inaccessible</strong>. However, after a few seconds, the virtual machine powered on successfully on <strong>another host</strong>.
 
-![图片](img_023.gif)
+![图片](img_023.webp)
 
 In this post, I have made an effort to present a comprehensive, step-by-step guide on how to configure a two-node vSAN cluster and demonstrate its behavior during failures. In the upcoming post, I will walk you through the process of setting up a standard vSAN cluster, which will act as the basis for the subsequent posts in this series.
 

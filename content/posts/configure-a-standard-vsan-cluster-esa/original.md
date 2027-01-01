@@ -55,7 +55,7 @@ The procedure closely follows our previous approach for the two-node vSAN cluste
 
 The following GIF demonstrates all of these steps.
 
-![图片](img_003.gif)
+![图片](img_003.webp)
 
 6- After creating the cluster, the <strong>Quickstart</strong>workflow will be displayed, allowing you to quickly configure a cluster. Simply click on <strong>ADD</strong> in the <strong>Add hosts card</strong> to open the Add Hosts wizard.
 
@@ -65,7 +65,7 @@ The following GIF demonstrates all of these steps.
 
 8- There is no need to select or import images as this step was completed during the cluster creation process and click <strong>Next</strong>. Verify the host settings and then click <strong>Finish</strong>.
 
-![图片](img_005.gif)
+![图片](img_005.webp)
 
 9- Now that we have successfully added hosts to the cluster, it is time to configure them. Click on <strong>Configure</strong> to initiate the configuration wizard, which will guide you through the necessary setup steps.
 
@@ -91,7 +91,7 @@ For the physical adapter, I assigned vmnic 4 and 5 to the <strong>vMotion Distri
 
 14- On the Claim disks page, select storage devices to create the vSAN datastore. If you are using verified and compatible disks, you can enable<strong>I want vSAN to manage the disks</strong>. Otherwise, you should select manually. Each of my hosts is equipped with 4 NVMe disks, with a capacity of 300 GB, resulting in a total storage size of approximately 3.5 TB.
 
-![图片](img_010.gif)
+![图片](img_010.webp)
 
 15- If you take a look at the network configuration, you will notice that two distributed switches have been created, along with their corresponding VMKernel automatically. To proceed, you simply need to move the <strong>production</strong>and <strong>management</strong>networks to the virtual switch.
 
@@ -107,7 +107,7 @@ As I’m using a nested lab, it’s normal to encounter some warnings, such as m
 
 Now, after rerunning the test and checking the vSAN service, everything appears to be in order. This indicates that we are now ready to host virtual machines and perform various tasks related to vSAN ESA. When examining the <strong>virtual objects</strong>, all of them should be <strong>healthy</strong>and displayed in <strong>green</strong>. Additionally, under the <strong>Configure</strong>tab, and then <strong>vSAN –> Services</strong>, you can find the current settings and their respective statuses.
 
-![图片](img_014.gif)
+![图片](img_014.webp)
 
 ### Conclusion
 

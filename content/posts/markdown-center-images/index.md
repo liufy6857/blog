@@ -27,7 +27,7 @@ aliases:
 <center>
     <img style="border-radius: 0.3125em;
     box-shadow: 0 2px 4px 0 rgba(34,36,38,.12),0 2px 10px 0 rgba(34,36,38,.08);"
-    src="markdown-e6-b7-bb-e5-8a-a0-e5-9b-be-e7-89-87-e5-b9-b6-e5-b1-85-e4-b8-ad_assets/img_001.webp">
+    src="img_001.webp" alt="Markdown 图片居中效果图" loading="lazy" decoding="async">
     <br>
     <div style="color:orange; border-bottom: 1px solid #d9d9d9;
     display: inline-block;

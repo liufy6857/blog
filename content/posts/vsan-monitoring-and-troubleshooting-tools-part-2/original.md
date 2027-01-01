@@ -42,7 +42,7 @@ Let’s click on <strong>View Placement Details</strong> to open the <strong>Phy
 
 However, the <strong>Capacity leg</strong> as I expected, is RAID 5 and and it includes three RAID 0 components, each placed on a separate host. You can also group components for easier viewing.
 
-![图片](img_002.gif)
+![图片](img_002.webp)
 
 If you select an object in the <strong>Virtual Objects</strong> section and click <strong>View Performance</strong>, you can monitor the workload for your specific objects or the entire virtual machine. Select a time range and click <strong>Show Results</strong>, will display performance charts for object or virtual machine depending on which tab are you on. These performance charts include IOPS, throughput, latency and etc which help you to identify the bottlenecks and performance-related issues within vSAN. Since it is a home lab, I have simulated some random IO to generate IOPS to provide a bit meaningful data in the performance section. As you may notice I am facing a high latency on hard disk 1.
 
@@ -50,7 +50,7 @@ If you select an object in the <strong>Virtual Objects</strong> section and clic
 >
 > dd if=/dev/zero of=/tmp/vsantest bs=1G count=3000 oflag=dsync
 
-![图片](img_003.gif)
+![图片](img_003.webp)
 
 When one or more hosts are unable to communication with others, you will observe some objects changing their states, such as becoming inaccessible or unhealthy or reduced availability and so on. Similarly, if one or more physical disks encounter issues, certain objects may encounter failure.
 
@@ -82,7 +82,7 @@ Before I see what might happen, let’t think about the scenario: on one hand, p
 
 > Putting two out of three hosts into maintenance mode is not recommended. I only do in my lab to see see the outcome! This test should never be performed in a production environment! otherwise you are putting your data at a great risk!
 
-![图片](img_008.gif)
+![图片](img_008.webp)
 
 I put it into maintenance mode, and after that, I conducted some tests on my VM. As shown in above GIF, I have access to the VM, and simulating write and read operations worked well.
 

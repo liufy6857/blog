@@ -12,7 +12,7 @@ This is part of the VMware vSAN guide post series. By using the following link, 
 
 In the previous post, I provided an explanation about the first tab of the [VM Storage policy](https://blog.yahyazahedi.com/2023/08/06/vsan-storage-policy-part-1/), now I want to explain the rest of the <strong>VM Storage Policy</strong> and explore the different options it offers.
 
-![图片](img_001.gif)
+![图片](img_001.webp)
 
 In the<strong>Storage Rules</strong> tab, you have the opportunity to establish rules for encryption, space efficiency, and storage tier preferences.
 

@@ -46,7 +46,7 @@ ProvisioningFailed csi.vsphere.vmware.com failed to provision volume with Storag
 
 现在，我们将看到如何将此存储类更改为“默认”
 
-PS注意：我无法通过以[\[email protected\]](/cdn-cgi/l/email-protection#cbaaafa6a2a5a2b8bfb9aabfa4b98bbdb8bba3aeb9aee5a7a4a8aaa7)用户身份登录kubectl来更改默认存储类。
+PS注意：我无法通过以administrator@vsphere.local用户身份登录kubectl来更改默认存储类。
 
 因此，我必须以root用户身份登录“ Supervisor Master”，以更改默认存储类。
 

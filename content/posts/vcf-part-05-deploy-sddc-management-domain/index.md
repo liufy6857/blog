@@ -792,7 +792,7 @@ systemctl restart vcf-bringup
 
 部署过程的全部任务（之前截图）。
 
-![图片](img_018.gif)
+![图片](img_018.webp)
 
 DOWNLOAD 部署报告，用了 2 小时。
 

@@ -10,7 +10,7 @@ aliases:
   - "/posts/wordpress编辑器中添加-上传到chevereto图床/"
 ---
 ## 效果图
-[![Chevereto](/images/2021/03/02/Chevereto.webp)](/images/2021/03/02/Chevereto.png)
+[![Chevereto](/images/2021/03/02/Chevereto.webp)](/images/2021/03/02/Chevereto.webp)
 `支持多张图片上传`
 ## 获取 API Key
 准备一个 Chevereto 搭建的图床，转到仪表盘-设置-API，将 API v1 key 记录下来，一会儿要用

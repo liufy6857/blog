@@ -29,13 +29,13 @@ tags: ["VMware", "vSAN", "存储", "vSAN ESA"]
 
 输入新主机的信息或从清单中列出的现有主机中选择。由于我已经将该主机添加到 vCenter 中，我将从现有主机中选择并单击“<strong>Next</strong>”（下一步）。在 Host summary（主机摘要）页面上，验证主机设置并单击“<strong>Next</strong>”（下一步）。在 Import Image（导入映像）页面上，您可以选择是否导入新映像。由于我的群集目前通过 <strong>使用 Lifecycle Manager 的单一映像进行管理</strong>（如上图所示），我将不导入任何新映像。在 Review（复查）页面上，验证设置并单击“<strong>Finish</strong>”（完成）。
 
-![图片](img_004.gif)
+![图片](img_004.webp)
 
 正如您在下面的动图中所见，新主机已成功添加，现在可以配置此新主机了。选择“<strong>Configure</strong>”（配置），将打开一个新向导，在窗口顶部会显示实际容量 (900GB)。选择新主机上的磁盘以加入存储池。与 vSAN OSA 不同，由于引入了全新的 <strong>[存储池 (storage pool)](https://blog.yahyazahedi.com/2023/02/27/an-introduction-to-how-vsan-stores-and-reads-data-in-osa-and-esa/)</strong> 概念，这里没有选择缓存或容量盘的选项。
 
 在 Create fault domains（创建故障域）页面上，您可以为可能同时发生故障的主机定义故障域。由于我没有此需求，因此将跳过此步骤。在 Review（复查）页面上，请验证群集设置，然后单击“<strong>Finish</strong>”（完成）以结束该流程。
 
-![图片](img_005.gif)
+![图片](img_005.webp)
 
 现在，如果我返回 vSAN 数据存储并检查容量，就会发现群集容量已成功扩充。
 
@@ -55,7 +55,7 @@ tags: ["VMware", "vSAN", "存储", "vSAN ESA"]
 
 单击 <strong>CLAIM UNUSED DISKS</strong> 后，将打开一个新向导，在其中选择要声明的磁盘并单击“<strong>Create</strong>”（创建）。正如你在下面的动图中看到的，每个主机都有一块磁盘，我已选择所有这些磁盘进行声明。单击“<strong>Create</strong>”后，vSAN 会声明选定的磁盘并将其组织到存储池中。
 
-![图片](img_009.gif)
+![图片](img_009.webp)
 
 如果我返回到 vSAN 数据存储，会发现集群已成功完成扩容。
 

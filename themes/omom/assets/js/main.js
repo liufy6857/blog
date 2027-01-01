@@ -226,7 +226,6 @@
     });
   }
   if (discoveryRefresh) discoveryRefresh.addEventListener("click", randomPost);
-  if (discoveryLink) randomPost();
 
   /* ---------- 头条轮播 ---------- */
   var carousel = document.querySelector("[data-carousel]");

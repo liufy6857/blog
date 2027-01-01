@@ -3,10 +3,9 @@
  * - index.json：网络优先，保证搜索索引及时更新
  * - 同源静态资源：缓存优先（Hugo 指纹文件适合长期缓存）
  */
-var CACHE = "omom-v1";
+var CACHE = "omom-v2";
 var CORE = [
   "/",
-  "/index.json",
   "/manifest.webmanifest",
   "/icons/pwa/icon-192.png",
   "/icons/pwa/icon-512.png"

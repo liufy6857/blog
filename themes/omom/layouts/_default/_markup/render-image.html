@@ -2,4 +2,6 @@
 {{- $src := .Destination | safeURL }}
 {{- $alt := .PlainText | default "" }}
 {{- $title := .Title }}
-<img src="{{ $src }}"{{ with $alt }} alt="{{ . }}"{{ end }}{{ with $title }} title="{{ . }}"{{ end }} loading="lazy" decoding="async">
+{{- $w := "" }}{{ $h := "" }}
+{{- with .Page.Resources.GetMatch .Destination }}{{ if reflect.IsImageResourceWithMeta . }}{{ $w = .Width }}{{ $h = .Height }}{{ end }}{{ end }}
+<img src="{{ $src }}" alt="{{ $alt }}"{{ with $title }} title="{{ . }}"{{ end }}{{ with $w }} width="{{ . }}"{{ end }}{{ with $h }} height="{{ . }}"{{ end }} loading="lazy" decoding="async">

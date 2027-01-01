@@ -53,7 +53,7 @@ tags: ["VMware", "vSAN", "存储", "存储策略"]
 
 8- 从可用策略列表中选择刚刚创建的自定义策略，然后点击 <strong>OK</strong>。您会注意到几秒钟后，虚拟机存储策略将更改为新策略。
 
-![图片](img_007.gif)
+![图片](img_007.webp)
 
 9- 随后，如果您在 <strong>vSAN monitor</strong>（vSAN 监控）选项卡中查看虚拟对象的放置情况，会发现性能分支（performance leg）采用 RAID 1，容量分支（capacity leg）也采用 RAID 1。正如前面的文章所提到的，性能分支始终使用 RAID 1，而容量分支则取决于所使用的 vSAN 策略。
 
@@ -72,7 +72,7 @@ tags: ["VMware", "vSAN", "存储", "存储策略"]
 - <strong>允许的故障数（Failures to tolerate）：</strong>1 次故障 – RAID-5（纠删码）
 - <strong>空间利用效率（Space Efficiency）：</strong>禁用压缩（Compression disabled）。
 
-![图片](img_010.gif)
+![图片](img_010.webp)
 
 2- 您可以在编辑后立即应用新的 vSAN 策略设置，也可以选择稍后再应用。在本场景中，我立即将其重新应用到了虚拟机（此例中指单个虚拟机）。完成后，您就可以在 Storage Policies（存储策略）卡片下看到新的 vSAN 策略。
 

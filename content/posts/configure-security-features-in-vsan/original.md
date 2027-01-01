@@ -33,7 +33,7 @@ VMware offers a Native Key Provider since vSphere 7.0 U2, so let us see how to a
 9. Click <strong>Back Up Key Provider</strong> and the browser automatically downloads the backup file in PKCS#12 (P12) format.
 10. The status of the NKP changes from <strong>Not Backed Up</strong> to <strong>Active</strong>, which means that the information has been pushed to all the hosts and <strong>NKP is ready</strong>!
 
-![图片](img_002.gif)
+![图片](img_002.webp)
 
 ### Change Key Provider
 

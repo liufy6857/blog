@@ -1,0 +1,18 @@
+{{- /* 从正文生成干净摘要：剔除代码块、图片、HTML 与常见 Markdown 标记 */ -}}
+{{- $raw := .RawContent -}}
+{{- $raw = replaceRE "(?s)```.*?```" " " $raw -}}
+{{- $raw = replaceRE "(?s)~~~.*?~~~" " " $raw -}}
+{{- $raw = replaceRE "(?s)<!--.*?-->" " " $raw -}}
+{{- $raw = replaceRE `\{\{[<%].*?[%>]\}\}` " " $raw -}}
+{{- $raw = replaceRE `!\[[^\]]*\]\([^)]*\)` " " $raw -}}
+{{- $raw = replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" $raw -}}
+{{- $raw = replaceRE `\[([^\]]+)\]\[[^\]]*\]` "$1" $raw -}}
+{{- $raw = replaceRE "(?m)^\\s{0,3}#{1,6}\\s*" "" $raw -}}
+{{- $raw = replaceRE "(?m)^\\s*[-*+]\\s+" "" $raw -}}
+{{- $raw = replaceRE "(?m)^\\s*>\\s?" "" $raw -}}
+{{- $raw = replaceRE "`([^`]*)`" "$1" $raw -}}
+{{- $raw = replaceRE `\*\*([^*]+)\*\*` "$1" $raw -}}
+{{- $raw = replaceRE `__([^_]+)__` "$1" $raw -}}
+{{- $raw = replaceRE `(?m)^\s*\|?(\s*:?-{3,}:?\s*\|)+\s*:?-{3,}:?\s*\|?\s*$` " " $raw -}}
+{{- $raw = $raw | plainify | htmlUnescape | replaceRE "[[:space:]]+" " " | strings.TrimSpace -}}
+{{- return $raw -}}

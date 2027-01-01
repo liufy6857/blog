@@ -56,7 +56,7 @@ tags: ["VMware", "vSAN", "存储", "vSAN ESA"]
 
 下面的 GIF 演示了所有这些步骤。
 
-![图片](img_003.gif)
+![图片](img_003.webp)
 
 6- 创建群集后，将显示 <strong>Quickstart</strong>（快速入门）工作流，可让您快速配置群集。只需在 <strong>Add hosts card</strong>（添加主机卡片）中单击 <strong>ADD</strong>（添加），即可打开“添加主机”向导。
 
@@ -66,7 +66,7 @@ tags: ["VMware", "vSAN", "存储", "vSAN ESA"]
 
 8- 无需选择或导入映像，因为该步骤已在群集创建过程中完成，点击<strong>下一步 (Next)</strong>。验证主机设置，然后点击<strong>完成 (Finish)</strong>。
 
-![图片](img_005.gif)
+![图片](img_005.webp)
 
 9- 现在我们已成功将主机添加到群集中，接下来需要对其进行配置。点击<strong>配置 (Configure)</strong>启动配置向导，它将引导您完成必要的设置步骤。
 
@@ -92,7 +92,7 @@ tags: ["VMware", "vSAN", "存储", "vSAN ESA"]
 
 14- 在“声明磁盘 (Claim disks)”页面上，选择用于创建 vSAN 数据存储的存储设备。如果您使用的是经过验证且兼容的磁盘，可以启用<strong>我希望 vSAN 管理磁盘 (I want vSAN to manage the disks)</strong>。否则，应手动进行选择。我的每台主机都配备了 4 块容量为 300 GB 的 NVMe 磁盘，总存储大小约为 3.5 TB。
 
-![图片](img_010.gif)
+![图片](img_010.webp)
 
 15- 如果查看网络配置，您会发现已创建了两个分布式交换机，并且它们对应的 VMKernel 也已自动创建。若要继续，您只需将<strong>生产 (production)</strong>网络和<strong>管理 (management)</strong>网络移动到该虚拟交换机即可。
 
@@ -108,7 +108,7 @@ tags: ["VMware", "vSAN", "存储", "vSAN ESA"]
 
 现在，在重新运行测试并检查 vSAN 服务后，一切看起来都恢复正常了。这表明我们现在已经准备好托管虚拟机并执行与 vSAN ESA 相关的各项任务。在检查<strong>虚拟对象（virtual objects）</strong>时，所有对象都应处于<strong>正常（healthy）</strong>状态并显示为<strong>绿色</strong>。此外，在 <strong>Configure</strong> 选项卡下的 <strong>vSAN –> Services</strong> 中，您可以查看当前设置及其各自的状态。
 
-![图片](img_014.gif)
+![图片](img_014.webp)
 
 ### 结语
 

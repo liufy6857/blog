@@ -692,7 +692,7 @@ Pod CIDR：10.244.0.0/21（默认）
 
 ![屏幕截图2020-05-01 at 10.34.46 AM](img_120.webp)
 
-使用<strong>编辑</strong>角色将权限授予<strong>[\[email protected\]](/cdn-cgi/l/email-protection#97d6f3fafef9fee4e3e5f6e3f8e5d7e1e4e7fff2e5f2b9fbf8f4f6fb)</strong>。
+使用<strong>编辑</strong>角色将权限授予<strong>Administrator@vsphere.local</strong>。
 
 ![屏幕截图2020-05-01 at 10.35.11 AM](img_121.webp)
 

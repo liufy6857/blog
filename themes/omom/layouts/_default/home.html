@@ -4,6 +4,7 @@
 {{- $paginator := .Paginate $pages 18 }}
 
 <div class="container">
+  <h1 class="sr-only">{{ site.Params.description }}</h1>
   {{- if and $hero (eq $paginator.PageNumber 1) }}
   <section class="hero" data-carousel aria-label="头条推荐">
     <div class="hero-track" data-track>

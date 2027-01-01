@@ -28,13 +28,13 @@ In the vSphere Client, navigate to the vSAN cluster and click on the <strong>Con
 
 Enter information for new hosts or select from existing hosts listed in the inventory. Since I have already added this host to the vCenter, I will choose from the existing hosts and click ‘<strong>Next</strong>‘. On the Host summary page, verify the host settings and click ‘<strong>Next</strong>‘. On the Import Image page, you can choose to import a new image or not. Since my cluster is currently managed with <strong>one image using lifecycle manager</strong> (as shown in the above image), I won’t import any new images. On the Review page, verify the settings and click ‘<strong>Finish</strong>‘.
 
-![图片](img_004.gif)
+![图片](img_004.webp)
 
 As you can see in the following gif, a new host has been added successfully, and now it is time to configure this new host. Select ‘<strong>Configure</strong>‘ and a new wizard will open, on the top of the new window, the actual capacity is shown (900GB). Select the disk on the new host for the storage pool. Unlike vSAN OSA, there is no option to select for cache or capacity, as the new concept of <strong>[storage pool](https://blog.yahyazahedi.com/2023/02/27/an-introduction-to-how-vsan-stores-and-reads-data-in-osa-and-esa/)</strong> has been introduced.
 
 On the Create fault domains page, you can define fault domains for hosts that can fail together. Since I don’t have this requirement, I will skip this step. On the Review page, please verify the cluster settings, and then click ‘<strong>Finish</strong>‘ to complete the process.
 
-![图片](img_005.gif)
+![图片](img_005.webp)
 
 Now, if I go back to the vSAN datastore and check the capacity, I will notice that the cluster has been successfully expanded.
 
@@ -54,7 +54,7 @@ If you want to automatically claim disks, click ‘<strong>CHANGE DISK CLAIM MOD
 
 After clicking on <strong>CLAIM UNUSED DISKS</strong>, a new wizard will open, where you should select the disks you want to claim and click ‘<strong>Create</strong>‘. As you can see in the following gif, there is one disk for every host, and I have selected all these disks to claim. After clicking ‘<strong>Create</strong>‘ vSAN claims the selected disks and organizes them into a storage pool.
 
-![图片](img_009.gif)
+![图片](img_009.webp)
 
 if I navigate back to the vSAN datastore, I will notice that the cluster has been successfully expanded.
 

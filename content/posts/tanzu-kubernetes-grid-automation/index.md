@@ -272,7 +272,7 @@ kube-system                         kube-scheduler-tkg-mgmt-cluster-controlplane
 
 #### TKG CLI
 
-编辑`config.yaml`使用无论是vi或纳米编辑和更新`VSPHERE_SERVER`您的VMC的vCenter Server的内部IP地址（例如10.2.224.4）和可变`VSPHERE_PASSWORD`变量与[\[email protected\]](/cdn-cgi/l/email-protection#781b14170d1c191c151116380e151b5614171b1914)帐户和保存当你完成了文件的凭据。如果您有其他与本示例有所不同的更改，请确保也进行更新，包括K8和HA Proxy vSphere模板的名称。
+编辑`config.yaml`使用无论是vi或纳米编辑和更新`VSPHERE_SERVER`您的VMC的vCenter Server的内部IP地址（例如10.2.224.4）和可变`VSPHERE_PASSWORD`变量与cloudadmin@vmc.local帐户和保存当你完成了文件的凭据。如果您有其他与本示例有所不同的更改，请确保也进行更新，包括K8和HA Proxy vSphere模板的名称。
 
 ```bash
 VSPHERE_SERVER: '10.2.224.4'

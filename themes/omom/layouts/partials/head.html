@@ -16,20 +16,26 @@
   {{- if eq .Data.Singular "category" }}{{ with index hugo.Data.categories (.Title | urlize) }}{{ with .name }}{{ $title = . }}{{ end }}{{ end }}{{ end }}
   {{- if eq .Data.Singular "series" }}{{ range first 1 .Pages }}{{ with .Params.series }}{{ $title = (index . 0) }}{{ end }}{{ end }}{{ end }}
   {{- if eq .Data.Singular "tag" }}{{ $title = partial "tag-display.html" (lower .Data.Term) }}{{ end }}
-  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $title }} | {{ site.Title }}{{ end }}</title>
+  {{- $paginator := false }}
+  {{- if .IsHome }}{{ $paginator = .Paginate (where site.RegularPages "Type" "posts") 18 }}
+  {{- else if and (eq .Kind "section") (gt (len .RegularPages) 0) }}{{ $paginator = .Paginator }}{{ end }}
+  {{- $pageNum := 0 }}
+  {{- with $paginator }}{{ $pageNum = .PageNumber }}{{ end }}
+  <title>{{ if .IsHome }}{{ if gt $pageNum 1 }}第 {{ $pageNum }} 页 - {{ end }}{{ site.Title }}{{ else }}{{ $title }}{{ if gt $pageNum 1 }} - 第 {{ $pageNum }} 页{{ end }} | {{ site.Title }}{{ end }}</title>
 
-  {{- /* ---- 描述：description > 分类简介 > 摘要 > 站点描述 ---- */}}
+  {{- /* ---- 描述：description > 分类简介 > 正文干净摘要 > 站点描述 ---- */}}
   {{- $desc := .Description }}
   {{- if not $desc }}{{ if eq .Data.Singular "category" }}{{ with index hugo.Data.categories (.Title | urlize) }}{{ with .desc }}{{ $desc = . }}{{ end }}{{ end }}{{ end }}{{ end }}
-  {{- if not $desc }}{{ $desc = .Summary }}{{ end }}
+  {{- if not $desc }}{{ $desc = partial "clean-summary.html" . }}{{ end }}
   {{- if not $desc }}{{ $desc = site.Params.description }}{{ end }}
-  {{- $desc = $desc | plainify | replaceRE "[[:space:]]+" " " | strings.TrimSpace | truncate 155 }}
+  {{- $desc = $desc | plainify | htmlUnescape | replaceRE "[[:space:]]+" " " | strings.TrimSpace | truncate 155 }}
   <meta name="description" content="{{ $desc }}">
 
   <meta name="author" content="{{ site.Params.author | default site.Title }}">
   <meta name="color-scheme" content="light dark">
   <meta name="baidu-site-verification" content="codeva-bl8LpVZSJq">
   {{- $canonical := or (.Params.canonical) .Permalink }}
+  {{- if gt $pageNum 1 }}{{ $canonical = $paginator.URL | absURL }}{{ end }}
   <link rel="canonical" href="{{ $canonical }}">
   {{- if or (and (eq .Kind "term") (eq .Data.Singular "tag")) .Params.noindex }}<meta name="robots" content="noindex, follow">{{ end }}
   <link rel="icon" type="image/svg+xml" href="{{ "images/logo.svg" | relURL }}">
@@ -55,6 +61,7 @@
   <meta property="og:site_name" content="{{ site.Title }}">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:image" content="{{ $ogImage | absURL }}">
+  <meta property="og:image:alt" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $title }}{{ end }}">
   {{- if $isPost }}
   <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">
   <meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}">
@@ -108,7 +115,7 @@
     {{- with $catPage }}{{ $catURL = .Permalink }}{{ end }}
     {{- $items = $items | append (dict "@type" "ListItem" "position" 2 "name" $catName "item" $catURL) }}
   {{- end }}
-  {{- $items = $items | append (dict "@type" "ListItem" "position" (cond $catName 3 2) "name" .Title) }}
+  {{- $items = $items | append (dict "@type" "ListItem" "position" (cond $catName 3 2) "name" .Title "item" .Permalink) }}
   {{- dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items | jsonify | safeJS }}
   </script>
   {{- end }}

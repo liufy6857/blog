@@ -27,7 +27,8 @@
     <p class="rail-intro">换个方向，发现一篇好文章。</p>
     <div class="discovery-pick">
       <span class="discovery-pick__label">随手拾一篇</span>
-      <a class="discovery-pick__link" data-discovery-link href="#">{{ if $pages }}{{ (index $pages 0).Title }}{{ end }}</a>
+      {{- $first := index $pages 0 }}
+      <a class="discovery-pick__link" data-discovery-link href="{{ with $first }}{{ .RelPermalink }}{{ else }}#{{ end }}">{{ with $first }}{{ .Title }}{{ end }}</a>
     </div>
     <div class="discovery-actions">
       <button class="discovery-refresh" type="button" data-discovery-refresh>↻ 换一篇</button>

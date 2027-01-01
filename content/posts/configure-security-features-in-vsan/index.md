@@ -34,7 +34,7 @@ VMware 自 vSphere 7.0 U2 起提供了原生密钥提供程序，下面让我们
 9. 点击<strong>备份密钥提供程序 (Back Up Key Provider)</strong>，浏览器将自动下载 PKCS#12 (P12) 格式的备份文件。
 10. NKP 的状态从<strong>未备份 (Not Backed Up)</strong>变为<strong>活动 (Active)</strong>，这意味着信息已推送至所有主机，<strong>NKP 已准备就绪</strong>！
 
-![图片](img_002.gif)
+![图片](img_002.webp)
 
 ### 更改密钥提供程序
 
