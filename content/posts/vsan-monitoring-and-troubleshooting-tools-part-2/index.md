@@ -43,7 +43,7 @@ tags: ["VMware", "vSAN", "存储", "监控", "排错"]
 
 然而，正如我所预期的那样，<strong>Capacity leg</strong>（容量分流/容量分支）采用的是 RAID 5，它包含三个 RAID 0 组件，分别放置在不同主机上。你还可以对组件进行分组，以便更直观地查看。
 
-![图片](img_002.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="486" role="img" aria-label="图片"><source src="img_002.mp4" type="video/mp4"></video>
 
 如果在 <strong>Virtual Objects</strong> 区域中选择一个对象并点击 <strong>View Performance</strong>，你可以监控特定对象或整台虚拟机的工作负载。选择时间范围并点击 <strong>Show Results</strong> 后，系统将根据你当前所在的标签页显示该对象或虚拟机的性能图表。这些性能图表包括 IOPS、吞吐量、延迟等，可帮助你识别 vSAN 内部的瓶颈和性能相关问题。由于这是家庭实验环境（home lab），我模拟了一些随机 IO 来产生 IOPS，以便在性能部分呈现一些有参考价值的数据。你可能已经注意到，硬盘 1 上出现了较高的延迟。
 
@@ -51,7 +51,7 @@ tags: ["VMware", "vSAN", "存储", "监控", "排错"]
 >
 > dd if=/dev/zero of=/tmp/vsantest bs=1G count=3000 oflag=dsync
 
-![图片](img_003.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="522" role="img" aria-label="图片"><source src="img_003.mp4" type="video/mp4"></video>
 
 当一台或多台主机无法与其他主机通信时，你会观察到某些对象的状态发生变化，例如变为不可访问（inaccessible）、异常（unhealthy）或可用性降低（reduced availability）等。同样，如果一个或多个物理磁盘出现问题，某些对象也可能会发生故障。
 
@@ -83,7 +83,7 @@ https://knowledge.broadcom.com/external/article?legacyId=2108319
 
 > 极不建议将三台主机中的两台置于维护模式。我只是在实验环境中进行此操作以观察结果！切勿在生产环境中执行此测试！否则会使您的数据面临巨大的风险！
 
-![图片](img_008.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="400" role="img" aria-label="图片"><source src="img_008.mp4" type="video/mp4"></video>
 
 我将其置于维护模式，之后在虚拟机上进行了一些测试。如上图 GIF 所示，我能够正常访问虚拟机，并且模拟的读写操作也运行良好。
 

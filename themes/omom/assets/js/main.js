@@ -245,10 +245,29 @@
       var idx = currentIndex();
       dots.forEach(function (d, i) { d.classList.toggle("is-active", i === idx); });
     }
+    function loadSlide(slide) {
+      if (!slide) return;
+      var pic = slide.querySelector(".hero-picture");
+      if (pic) {
+        if (pic.getAttribute("data-loaded")) return;
+        pic.setAttribute("data-loaded", "1");
+        var source = pic.querySelector("source");
+        if (source && source.getAttribute("data-srcset")) {
+          source.setAttribute("srcset", source.getAttribute("data-srcset"));
+          source.removeAttribute("data-srcset");
+        }
+        var img = pic.querySelector("img");
+        if (img && img.getAttribute("data-src")) {
+          img.setAttribute("src", img.getAttribute("data-src"));
+          img.removeAttribute("data-src");
+        }
+      }
+    }
     function slideBy(dir) {
       var w = carouselTrack.clientWidth;
       var idx = currentIndex();
       var target = (idx + dir + slides.length) % slides.length;
+      loadSlide(slides[target]);
       carouselTrack.scrollTo({ left: target * w, behavior: "smooth" });
     }
     if (prev) prev.addEventListener("click", function () { slideBy(-1); });
@@ -256,11 +275,21 @@
     dots.forEach(function (dot, i) {
       dot.addEventListener("click", function () {
         var w = carouselTrack.clientWidth || 1;
+        loadSlide(slides[i]);
         carouselTrack.scrollTo({ left: i * w, behavior: "smooth" });
       });
     });
-    carouselTrack.addEventListener("scroll", function () { if (dotsWrap) updateDots(); }, { passive: true });
+    carouselTrack.addEventListener("scroll", function () {
+      if (dotsWrap) updateDots();
+      loadSlide(slides[currentIndex()]);
+    }, { passive: true });
     window.addEventListener("resize", updateDots);
+    loadSlide(slides[currentIndex()]);
+    window.addEventListener("load", function () {
+      var preloadNext = function () { loadSlide(slides[(currentIndex() + 1) % slides.length]); };
+      if ("requestIdleCallback" in window) window.requestIdleCallback(preloadNext, { timeout: 3000 });
+      else setTimeout(preloadNext, 1500);
+    });
     updateDots();
   }
 

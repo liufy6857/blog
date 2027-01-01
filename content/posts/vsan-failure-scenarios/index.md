@@ -10,7 +10,7 @@ aliases:
   - "/posts/vsan-故障场景/"
 ---
 vSAN 提供适合各种类型和规模的企业的企业级规模和性能。在设计 vSAN 集群时，需要考虑几个方面，例如硬件、网络和 vSAN 架构。[vSAN 设计和规模调整指南](https://storagehub.vmware.com/t/vmware-vsan/vmware-r-vsan-tm-design-and-sizing-guide-2/ "vSAN 设计和规模调整指南")是一个很好的起点， 但在做出设计决策时，了解 vSAN 如何响应各种故障场景非常重要。这篇文章确定了一些更常见的故障场景、vSAN 如何响应以及对虚拟机的总体影响。
-![vSAN 故障](img_001.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="1280" height="720" role="img" aria-label="vSAN 故障"><source src="img_001.mp4" type="video/mp4"></video>
 ## 失败场景
 对于大多数存储系统，故障通常被识别为临时的、永久的或未知的。vSAN 将故障分类为“不存在”，即所有路径故障 (APD)，或“降级”，即物理设备丢失 (PDL)。
 

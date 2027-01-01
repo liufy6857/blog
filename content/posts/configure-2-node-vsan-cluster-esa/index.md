@@ -65,7 +65,7 @@ https://customerconnect.vmware.com/de/downloads/info/slug/datacenter_cloud_infra
 
 下面的 GIF 动图演示了所有这些步骤。
 
-![图片](img_004.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="518" role="img" aria-label="图片"><source src="img_004.mp4" type="video/mp4"></video>
 
 9- 为<strong>管理网络</strong>和<strong>次要网络（Secondary Network）</strong>选择目标网络，然后点击 <strong>Next</strong>（下一步）。
 
@@ -75,7 +75,7 @@ https://customerconnect.vmware.com/de/downloads/info/slug/datacenter_cloud_infra
 
 11- 检查配置页面并单击 <strong>Finish</strong>。部署虚拟机可能需要一些时间。
 
-![图片](img_005.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="518" role="img" aria-label="图片"><source src="img_005.mp4" type="video/mp4"></video>
 
 12- 部署完成后，打开虚拟设备电源以启动初始化过程，这可能需要几分钟才能完成。如图所示，有两个 IPv4 地址：一个用于 <strong>管理 (management)</strong>，另一个用于 <strong>vSAN 流量 (vSAN traffic)</strong>。
 
@@ -107,7 +107,7 @@ https://customerconnect.vmware.com/de/downloads/info/slug/datacenter_cloud_infra
 
 以下 GIF 演示了所有这些步骤。
 
-![图片](img_009.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="518" role="img" aria-label="图片"><source src="img_009.mp4" type="video/mp4"></video>
 
 6- 集群将显示在 vCenter Server 清单中，并显示 <strong>Quickstart</strong> 工作流。您可以使用 <strong>Quickstart</strong> 工作流快速配置集群。在 <strong>Add hosts card</strong>（添加主机卡片）下，单击 <strong>ADD</strong> 以打开“添加主机”向导。
 
@@ -117,7 +117,7 @@ https://customerconnect.vmware.com/de/downloads/info/slug/datacenter_cloud_infra
 
 9- 验证主机设置并单击 <strong>Next</strong>，然后在下一页上单击 <strong>Finish</strong>。
 
-![图片](img_011.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="518" role="img" aria-label="图片"><source src="img_011.mp4" type="video/mp4"></video>
 
 11- 系统将执行一次快速而全面的测试，如果发现任何问题，都会显示在此处。我收到了一些警告，不过由于这是一个嵌套实验环境，只要没有错误，这些警告就无大碍。在 <strong>Configure cluster</strong> 卡片上，单击 <strong>Configure</strong> 打开集群配置向导。
 
@@ -133,27 +133,27 @@ https://customerconnect.vmware.com/de/downloads/info/slug/datacenter_cloud_infra
 
 这种与分布式交换机的映射关系将应用到集群中的所有主机。
 
-![图片](img_014.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="484" role="img" aria-label="图片"><source src="img_014.mp4" type="video/mp4"></video>
 
 13- 在此页面上，为 <strong>vMotion traffic</strong>（vMotion 流量）配置 IP 地址信息。你可以为第一台主机手动输入 IP 地址，然后利用 <strong>AutoFill</strong>（自动填充）功能自动填充第二台主机的信息，或者手动输入，然后点击 <strong>Next</strong>（下一步）。
 
-![图片](img_015.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="484" role="img" aria-label="图片"><source src="img_015.mp4" type="video/mp4"></video>
 
 14- 在 Storage traffic（存储流量）页面上，为 <strong>Storage traffic</strong>（存储流量）配置 IP 地址信息。你可以为第一台主机手动输入 IP 地址，然后利用 <strong>AutoFill</strong>（自动填充）功能自动填充第二台主机的信息，或者手动输入，然后点击 <strong>Next</strong>（下一步）。
 
-![图片](img_016.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="484" role="img" aria-label="图片"><source src="img_016.mp4" type="video/mp4"></video>
 
 15- 在 <strong>Advanced Options</strong>（高级选项）页面上，输入集群设置信息，包括 DRS、HA、vSAN、主机选项和 EVC。我保留默认配置，仅在 <strong>vSAN options</strong>（vSAN 选项）部分中，将部署类型选择为 <strong>Two node vSAN cluster</strong>（双节点 vSAN 集群），然后点击 <strong>Next</strong>（下一步）。
 
-![图片](img_017.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="484" role="img" aria-label="图片"><source src="img_017.mp4" type="video/mp4"></video>
 
 16- 在 Claim disks（声明磁盘）页面上，选择用于创建 vSAN 数据存储的存储设备。如果你使用的是经过验证且兼容的磁盘，可以启用 <strong>I want vSAN to manage the disks</strong>（我想让 vSAN 管理磁盘）。否则，你应该手动选择。我在上一篇文章中提到过，至少需要 4 块 NVMe 磁盘，但在我的实验环境中，我只使用了一块。尽管会显示警告，但我忽略了它，选择了第一块 NVMe 300 GB 磁盘并点击 <strong>Next</strong>（下一步）。如你所见，总计声明的空间为 600 GB。
 
-![图片](img_018.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="484" role="img" aria-label="图片"><source src="img_018.mp4" type="video/mp4"></video>
 
 17- 选择已添加到 vCenter 清单中充当 <strong>witness host</strong>（见证主机）的主机，然后点击 <strong>Next</strong>（下一步）。在 Review（复核）页面上，检查集群设置，确认无误后，点击 <strong>Finish</strong>（完成）。
 
-![图片](img_019.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="484" role="img" aria-label="图片"><source src="img_019.mp4" type="video/mp4"></video>
 
 <strong>vSAN</strong> 现已完全配置完毕，处于 <strong>正常</strong> <strong>运行</strong> 状态，并准备好托管虚拟机。因此，我们可以继续创建新的虚拟机，并选择 <strong>vSAN datastore</strong>（vSAN 数据存储）作为存储解决方案。这样我们便能探索 vSAN 上的对象布局以进行进一步检查。
 
@@ -163,7 +163,7 @@ https://customerconnect.vmware.com/de/downloads/info/slug/datacenter_cloud_infra
 - Virtual Machine Swap Object 1（虚拟机交换对象 1）：由于虚拟机已开机且未预留其内存，因此会创建该对象。
 - VM Home（虚拟机主目录）：该对象是一个目录，其中存储了所有虚拟机小文件，包括 .nvram、.vmsd、.vmx、.vmx-*、.vswp、.log 和 .hlog 文件。
 
-![图片](img_020.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="480" role="img" aria-label="图片"><source src="img_020.mp4" type="video/mp4"></video>
 
 正如您在上面的 GIF 中所观察到的，当我点击 Hard Disk 1 的 <strong>View Placement Details</strong> 时，Hard Disk 1 前面显示为 <strong>RAID 1</strong>。这表明该硬盘使用 RAID 1 进行保护，这意味着与该硬盘关联的有<strong>两个数据组件</strong>和<strong>一个见证组件 (witness)</strong>。其中一个组件充当副本并托管在第二台主机上，从而确保能够容忍单点故障。见证组件<strong>不存储任何数据</strong>；它仅包含达成仲裁 (quorum) 所需的元数据。
 
@@ -179,7 +179,7 @@ https://customerconnect.vmware.com/de/downloads/info/slug/datacenter_cloud_infra
 
 作为一项实验，我关闭了 vSAN 设备以观察集群中虚拟机的行为。结果，见证状态变为了 <strong>absent</strong>，但虚拟机仍在正常运行，且两个数据组件均处于正常状态。
 
-![图片](img_022.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="480" role="img" aria-label="图片"><source src="img_022.mp4" type="video/mp4"></video>
 
 ### ESXi 主机不可用！！
 
@@ -187,7 +187,7 @@ https://customerconnect.vmware.com/de/downloads/info/slug/datacenter_cloud_infra
 
 现在，我将关闭托管 CentOS 虚拟机的 ESXi 主机，看看会发生什么。正如您所见，起初 ESXi01 变为 <strong>unresponsive</strong>，这导致虚拟机变为 <strong>inaccessible</strong>。然而，几秒钟后，虚拟机在<strong>另一台主机</strong>上成功开机启动。
 
-![图片](img_023.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="480" role="img" aria-label="图片"><source src="img_023.mp4" type="video/mp4"></video>
 
 在这篇文章中，我努力提供了一份详尽的分步指南，介绍如何配置双节点 vSAN 集群并演示其在故障期间的行为。在接下来的文章中，我将引导您完成标准 vSAN 集群的搭建过程，这也将作为本系列后续文章的基础。
 

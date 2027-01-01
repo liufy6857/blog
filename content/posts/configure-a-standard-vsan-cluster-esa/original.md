@@ -55,7 +55,7 @@ The procedure closely follows our previous approach for the two-node vSAN cluste
 
 The following GIF demonstrates all of these steps.
 
-![图片](img_003.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="424" role="img" aria-label="图片"><source src="img_003.mp4" type="video/mp4"></video>
 
 6- After creating the cluster, the <strong>Quickstart</strong>workflow will be displayed, allowing you to quickly configure a cluster. Simply click on <strong>ADD</strong> in the <strong>Add hosts card</strong> to open the Add Hosts wizard.
 
@@ -65,7 +65,7 @@ The following GIF demonstrates all of these steps.
 
 8- There is no need to select or import images as this step was completed during the cluster creation process and click <strong>Next</strong>. Verify the host settings and then click <strong>Finish</strong>.
 
-![图片](img_005.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="424" role="img" aria-label="图片"><source src="img_005.mp4" type="video/mp4"></video>
 
 9- Now that we have successfully added hosts to the cluster, it is time to configure them. Click on <strong>Configure</strong> to initiate the configuration wizard, which will guide you through the necessary setup steps.
 
@@ -75,23 +75,23 @@ The following GIF demonstrates all of these steps.
 
 For the physical adapter, I assigned vmnic 4 and 5 to the <strong>vMotion Distributed Switch</strong>, and vmnic 6 and 7 to the <strong>vSAN Distributed Switch</strong>, as clearly demonstrated in the GIF. Once the configurations are in place, click <strong>Next</strong>. This mapping to the distributed switches is applied to all hosts in the cluster.
 
-![图片](img_007.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="450" role="img" aria-label="图片"><source src="img_007.mp4" type="video/mp4"></video>
 
 11- Configure IP address information for <strong>vMotion traffic</strong>, you can enter the IP address manually for the first host, and then utilize the <strong>AutoFill</strong> feature to automatically populate the information for the second host or type it manually and click <strong>Next</strong>.
 
 12 – Configure IP address information for <strong>Storage traffic</strong>, you can enter the IP address manually for the first host, and then utilize the <strong>AutoFill</strong> feature to automatically populate the information for the second host or type it manually and click <strong>Next</strong>.
 
-![图片](img_008.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="498" role="img" aria-label="图片"><source src="img_008.mp4" type="video/mp4"></video>
 
 13- On the <strong>Advanced Options</strong> page, you can enter information for cluster settings, including DRS, HA, vSAN, host options, and EVC. Some of these features are active because you enabled them when creating the vSAN cluster. I maintained the default settings, except in the vSAN options section, where I selected <strong>Single Site Cluster</strong> as the deployment type and enabled <strong>Data-at-Rest encryption</strong> before proceeding to the next step.
 
 > Data-at-rest encryption is a security features which protects data on the storage devices in case a storage device is removed from the cluster, I will expain it later in upcomming posts.
 
-![图片](img_009.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="486" role="img" aria-label="图片"><source src="img_009.mp4" type="video/mp4"></video>
 
 14- On the Claim disks page, select storage devices to create the vSAN datastore. If you are using verified and compatible disks, you can enable<strong>I want vSAN to manage the disks</strong>. Otherwise, you should select manually. Each of my hosts is equipped with 4 NVMe disks, with a capacity of 300 GB, resulting in a total storage size of approximately 3.5 TB.
 
-![图片](img_010.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="486" role="img" aria-label="图片"><source src="img_010.mp4" type="video/mp4"></video>
 
 15- If you take a look at the network configuration, you will notice that two distributed switches have been created, along with their corresponding VMKernel automatically. To proceed, you simply need to move the <strong>production</strong>and <strong>management</strong>networks to the virtual switch.
 
@@ -99,7 +99,7 @@ For the physical adapter, I assigned vmnic 4 and 5 to the <strong>vMotion Distri
 
 This is what my network configuration looks like for hosts inside the vSAN cluster.
 
-![图片](img_012.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="380" role="img" aria-label="图片"><source src="img_012.mp4" type="video/mp4"></video>
 
 As I’m using a nested lab, it’s normal to encounter some warnings, such as my NVMe devices not being certified. However, for the purposes of the lab, I can ignore (<strong>Sielence Alerts</strong>) these warnings. In a real production environment, everything should ideally be green, without any errors or warnings. Once you’ve ensured a clean environment, you can proceed with confidence to host virtual machines in vSAN datastores
 
@@ -107,7 +107,7 @@ As I’m using a nested lab, it’s normal to encounter some warnings, such as m
 
 Now, after rerunning the test and checking the vSAN service, everything appears to be in order. This indicates that we are now ready to host virtual machines and perform various tasks related to vSAN ESA. When examining the <strong>virtual objects</strong>, all of them should be <strong>healthy</strong>and displayed in <strong>green</strong>. Additionally, under the <strong>Configure</strong>tab, and then <strong>vSAN –> Services</strong>, you can find the current settings and their respective statuses.
 
-![图片](img_014.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="504" role="img" aria-label="图片"><source src="img_014.mp4" type="video/mp4"></video>
 
 ### Conclusion
 

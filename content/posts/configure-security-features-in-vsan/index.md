@@ -34,7 +34,7 @@ VMware 自 vSphere 7.0 U2 起提供了原生密钥提供程序，下面让我们
 9. 点击<strong>备份密钥提供程序 (Back Up Key Provider)</strong>，浏览器将自动下载 PKCS#12 (P12) 格式的备份文件。
 10. NKP 的状态从<strong>未备份 (Not Backed Up)</strong>变为<strong>活动 (Active)</strong>，这意味着信息已推送至所有主机，<strong>NKP 已准备就绪</strong>！
 
-![图片](img_002.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="440" role="img" aria-label="图片"><source src="img_002.mp4" type="video/mp4"></video>
 
 ### 更改密钥提供程序
 
@@ -46,7 +46,7 @@ VMware 自 vSphere 7.0 U2 起提供了原生密钥提供程序，下面让我们
 4. 在密钥提供程序设置中，从下拉菜单中选择新的密钥提供程序，然后点击<strong>应用 (Apply)</strong>。
 5. 这会将新信息推送到 vSAN 集群中的每台主机，vSAN 集群将更新为使用新的密钥提供程序。
 
-![图片](img_003.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="440" role="img" aria-label="图片"><source src="img_003.mp4" type="video/mp4"></video>
 
 ### 传输中数据加密（Data-In-Transit encryption）
 
@@ -73,7 +73,7 @@ VMware 自 vSphere 7.0 U2 起提供了原生密钥提供程序，下面让我们
 5. 勾选第一个复选框以执行 <strong>Deep Rekey</strong>。（vSAN 8 U1 中不支持此操作）
 6. 正如你在“<strong>Recent Tasks</strong>（近期任务）”部分所见，vCenter 会生成一个新的 KEK 并将其推送到 vSAN 集群中的所有主机。
 
-![图片](img_005.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="448" role="img" aria-label="图片"><source src="img_005.mp4" type="video/mp4"></video>
 
 > 针对 vSAN ESA 的 <strong>Deep Rekey</strong> 操作仅在 vSAN 8 U2 及更高版本中可用。由于此测试实验环境运行的是 vSAN 8 U1，我计划升级该环境。升级完成后，我将返回并相应更新此文章。
 

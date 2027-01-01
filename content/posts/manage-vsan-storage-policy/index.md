@@ -27,7 +27,7 @@ tags: ["VMware", "vSAN", "存储", "存储策略"]
 
 1- 导航至 <strong>Policies and Profiles</strong>（策略和配置文件）部分，并选择 <strong>VM Storage Policies</strong>（虚拟机存储策略）。在此处，您可以创建和管理 vSAN 存储策略。点击 <strong>Create a new VM storage policy</strong>（创建虚拟机存储策略）。
 
-![图片](img_001.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="574" role="img" aria-label="图片"><source src="img_001.mp4" type="video/mp4"></video>
 
 2- 为此存储策略输入名称和描述，然后点击 <strong>Next</strong>（下一步）。
 
@@ -39,7 +39,7 @@ tags: ["VMware", "vSAN", "存储", "存储策略"]
 
 4- 在我之前的文章中，已经对所有这些选项进行了详细说明。现在，根据指定的 vSAN 策略要求，我将按 GIF 动图所示继续进行选择，然后点击 Next（下一步）。
 
-![图片](img_004.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="614" role="img" aria-label="图片"><source src="img_004.mp4" type="video/mp4"></video>
 
 5- 您会看到与此策略匹配的数据存储列表，点击 <strong>Next</strong>（下一步）。
 
@@ -53,7 +53,7 @@ tags: ["VMware", "vSAN", "存储", "存储策略"]
 
 8- 从可用策略列表中选择刚刚创建的自定义策略，然后点击 <strong>OK</strong>。您会注意到几秒钟后，虚拟机存储策略将更改为新策略。
 
-![图片](img_007.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="466" role="img" aria-label="图片"><source src="img_007.mp4" type="video/mp4"></video>
 
 9- 随后，如果您在 <strong>vSAN monitor</strong>（vSAN 监控）选项卡中查看虚拟对象的放置情况，会发现性能分支（performance leg）采用 RAID 1，容量分支（capacity leg）也采用 RAID 1。正如前面的文章所提到的，性能分支始终使用 RAID 1，而容量分支则取决于所使用的 vSAN 策略。
 
@@ -72,7 +72,7 @@ tags: ["VMware", "vSAN", "存储", "存储策略"]
 - <strong>允许的故障数（Failures to tolerate）：</strong>1 次故障 – RAID-5（纠删码）
 - <strong>空间利用效率（Space Efficiency）：</strong>禁用压缩（Compression disabled）。
 
-![图片](img_010.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="610" role="img" aria-label="图片"><source src="img_010.mp4" type="video/mp4"></video>
 
 2- 您可以在编辑后立即应用新的 vSAN 策略设置，也可以选择稍后再应用。在本场景中，我立即将其重新应用到了虚拟机（此例中指单个虚拟机）。完成后，您就可以在 Storage Policies（存储策略）卡片下看到新的 vSAN 策略。
 

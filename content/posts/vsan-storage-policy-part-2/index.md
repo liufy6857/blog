@@ -82,7 +82,7 @@ vSAN 的优势不仅在于性能和可扩展性，它还提供了一套安全功
 
 - <strong>每个对象的磁盘条带数 (Number of disk stripes per object)</strong>：将对象分割为数据块并分布在更多容量设备上。允许您指定每个对象在存储到 vSAN 集群时应划分为多少个条带（最大值为 12）。通过将对象的数据分布在不同物理磁盘上的多个磁盘条带中，vSAN 可以利用读写操作中的并行性，从而提高 I/O 性能。例如，如下面的 GIF 所示，我应用了包含 4 个磁盘条带的 vSAN 策略，并将每个对象分为了 4 个组件。
 
-![图片](img_011.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="464" role="img" aria-label="图片"><source src="img_011.mp4" type="video/mp4"></video>
 
 如下面的屏幕截图和上面的 GIF 所示，只有 <strong>性能分支 (performance leg)</strong> 为每个对象创建了四个组件。在 <strong>容量分支 (capacity leg)</strong> 中，我使用的是 RAID-5 纠删码，该部分保持不变。这种行为是由于条带宽度策略发生变更而引起的，该变更自 vSAN 7 Update 1 起实施。但如果在类似情况下使用 RAID 1，则会在容量分支内为每个对象创建四个组件。如需了解更多信息，建议阅读以下博文。
 
@@ -109,7 +109,7 @@ https://core.vmware.com/blog/stripe-width-improvements-vsan-7-u1
 
 您可以利用标签建立个性化的存储功能，并在为虚拟机制定存储策略时将它们作为参考。假设您的数据中心包含两个 vSAN 集群。当您构建存储策略时，它可能同时匹配这两个 vSAN 集群。但是，如果您的意图是为每个 vSAN 数据存储创建不同的策略，则可以采用基于标签的方法。
 
-![图片](img_013.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="544" role="img" aria-label="图片"><source src="img_013.mp4" type="video/mp4"></video>
 
 在这种情况下，您可以为每个 vSAN 数据存储分配一个唯一的标签并进行相应的关联。随后，您可以选择在虚拟机存储策略中包含此特定标签，从而确保策略与目标 vSAN 数据存储完全对齐。这种对标签的策略性利用可以实现对存储策略分配的更大控制权，从而优化您的虚拟机存储管理。
 

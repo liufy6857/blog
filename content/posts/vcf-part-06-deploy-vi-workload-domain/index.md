@@ -401,7 +401,7 @@ NSX 传输节点配置文件名称，绑定策略选择“负载均衡源”，�
 
 部署过程的全部任务。
 
-![图片](img_067.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="1280" height="716" role="img" aria-label="图片"><source src="img_067.mp4" type="video/mp4"></video>
 
 ## 五、VI 域相关信息
 

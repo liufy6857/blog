@@ -33,7 +33,7 @@ VMware offers a Native Key Provider since vSphere 7.0 U2, so let us see how to a
 9. Click <strong>Back Up Key Provider</strong> and the browser automatically downloads the backup file in PKCS#12 (P12) format.
 10. The status of the NKP changes from <strong>Not Backed Up</strong> to <strong>Active</strong>, which means that the information has been pushed to all the hosts and <strong>NKP is ready</strong>!
 
-![图片](img_002.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="440" role="img" aria-label="图片"><source src="img_002.mp4" type="video/mp4"></video>
 
 ### Change Key Provider
 
@@ -45,7 +45,7 @@ Consider the scenario where either your backup key or encryption keys have been 
 4. In the Key Provider settings, select the new Key Provider from the drop-down menu and click <strong>Apply</strong>.
 5. This will push new information to every host in the vSAN cluster and the vSAN cluster will be updated with the new Key Provider.
 
-![图片](img_003.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="440" role="img" aria-label="图片"><source src="img_003.mp4" type="video/mp4"></video>
 
 ### Data-In-Transit encryption
 
@@ -72,7 +72,7 @@ During a <strong>Shallow Rekey,</strong> a new <strong>KEK</strong>is generated,
 5. Select the first check box to perform a <strong>Deep Rekey</strong>. (It is not supported in vSAN 8 U1)
 6. As you see in “<strong>Recent Tasks”</strong> section, vCenter generates a new KEK and pushes it to all hosts in the vSAN cluster.
 
-![图片](img_005.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="448" role="img" aria-label="图片"><source src="img_005.mp4" type="video/mp4"></video>
 
 > A <strong>Deep Rekey</strong> operation for vSAN ESA is only available in vSAN 8 U2 and newer, Since this test lab is running vSAN 8 U1, I plan to upgrde this environment. Once the upgrade is complete, I will return to update this post accordingly.
 

@@ -81,7 +81,7 @@ The next tab is <strong>Advanced Policy Rules</strong>, in which you can define 
 
 - <strong>Number of disk stripes per object</strong> split the objects into chunks of data across more capacity devices. Allows you to specify how many stripes each object should be divided (maximum value is 12) into when it’s stored on the vSAN cluster. By distributing an object’s data across multiple disk stripes on different physical disks, vSAN can take advantage of parallelism in read and write operations, resulting in improved I/O performance. For instance, as demonstrated in the following GIF, I implemented a vSAN policy with 4 disk stripes and divided each object into 4 components.
 
-![图片](img_011.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="464" role="img" aria-label="图片"><source src="img_011.mp4" type="video/mp4"></video>
 
 As demonstrated in the screenshot below and the GIF above, only the <strong>performance leg</strong> creates four components for each object. In the <strong>capacity leg</strong> I am utilizing of RAID-5 erasure code which remains unchanged. This behavior arises due to modification in the stripe width policy, a change implemented since vSAN 7 Update 1. But if I employ RAID 1 in a similar situation, resulting in the creation of four components for each object within the capacity leg. For more information, I would recommend you to read the following blog post.
 
@@ -108,7 +108,7 @@ https://core.vmware.com/blog/stripe-width-improvements-vsan-7-u1
 
 You can leverage tags to establish personalized storage capabilities, using them as references while formulating storage policies for virtual machines. Consider a scenario where your data center encompasses two vSAN clusters. When you construct a storage policy, it might match both vSAN clusters. However, if your intention is to create distinct policies for each vSAN datastore, you can adopt a tag-based approach.
 
-![图片](img_013.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="544" role="img" aria-label="图片"><source src="img_013.mp4" type="video/mp4"></video>
 
 In this context, you can assign a unique tag to each vSAN datastore and associate it accordingly. Subsequently, you have the option to incorporate this specific tag within the VM Storage Policy, ensuring that the policy aligns precisely with the intended vSAN datastore. This strategic utilization of tags enables more control over storage policy assignment, thereby optimizing your virtual machine storage management.
 

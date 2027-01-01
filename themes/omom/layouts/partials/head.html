@@ -128,6 +128,9 @@
   {{- $css := resources.Get "css/main.css" | resources.Minify | resources.Fingerprint }}
   <link rel="preload" href="{{ $css.RelPermalink }}" as="style">
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+  {{- $raw := string .RawContent }}
+  {{- if or (strings.Contains $raw "```") (strings.Contains $raw "~~~") (strings.Contains (lower $raw) "<pre") (strings.Contains (lower $raw) "language-") }}
   {{- $syntax := resources.Get "css/syntax.css" | resources.Minify | resources.Fingerprint }}
   <link rel="stylesheet" href="{{ $syntax.RelPermalink }}">
+  {{- end }}
 </head>

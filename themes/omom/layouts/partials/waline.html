@@ -1,27 +1,45 @@
-{{- /* Waline 全局引导:加载本地化 UMD + 评论数/浏览量批量统计。
-     在 head.html 中引入,使 window.__walineReady 对评论组件可用。
-     评论数与浏览量通过页面里带 data-path 的 .waline-comment-count /
-     .waline-pageview-count 元素填充;文章页(存在 #waline)会累加浏览量。 */ -}}
+{{- /* Waline 全局引导:按需加载本地化 UMD/CSS + 评论数/浏览量统计。
+     仅在评论区接近视口时才加载脚本，避免首页和文章首屏加载约 300KB 资源。 */ -}}
 {{- with site.Params.walineServerURL -}}
 <script>
 (function () {
   var SERVER = {{ . | jsonify | safeJS }};
   var UMD = {{ "vendor/waline/waline.umd.js" | relURL | jsonify | safeJS }};
+  var CSS = {{ "vendor/waline/waline.css" | relURL | jsonify | safeJS }};
   var queue = [];
+  var loading = false;
+  var cssAdded = false;
+
+  function addCss() {
+    if (cssAdded) return;
+    cssAdded = true;
+    var link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href = CSS;
+    document.head.appendChild(link);
+  }
+
+  function flush() {
+    var q = queue;
+    queue = [];
+    q.forEach(function (f) { try { f(); } catch (e) {} });
+  }
+
+  function load() {
+    addCss();
+    if (window.Waline) { flush(); return; }
+    if (loading) return;
+    loading = true;
+    var s = document.createElement("script");
+    s.src = UMD;
+    s.async = true;
+    s.addEventListener("load", function () { flush(); });
+    document.head.appendChild(s);
+  }
 
   function ready(fn) {
-    if (window.Waline) { fn(); return; }
+    if (window.Waline) { try { fn(); } catch (e) {} return; }
     queue.push(fn);
-    if (!window.__walineLoading) {
-      window.__walineLoading = true;
-      var s = document.createElement("script");
-      s.src = UMD;
-      s.addEventListener("load", function () {
-        var q = queue; queue = [];
-        q.forEach(function (f) { try { f(); } catch (e) {} });
-      });
-      document.head.appendChild(s);
-    }
   }
   window.__walineReady = ready;
 
@@ -41,10 +59,26 @@
     }
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", function () { ready(updateCounts); });
-  } else {
+  function init() {
+    if (!document.querySelector("#waline, .waline-comment-count, .waline-pageview-count")) return;
     ready(updateCounts);
+    var target = document.querySelector("#waline") || document.querySelector(".waline-comment-count") || document.querySelector(".waline-pageview-count");
+    if ("IntersectionObserver" in window && target) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { io.disconnect(); load(); }
+        });
+      }, { rootMargin: "400px 0px" });
+      io.observe(target);
+    } else {
+      window.addEventListener("load", function () { setTimeout(load, 0); });
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
   }
 })();
 </script>

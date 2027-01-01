@@ -3,11 +3,15 @@
 {{- $catName := $cat }}{{ with index hugo.Data.categories $cat }}{{ with .name }}{{ $catName = . }}{{ end }}{{ end -}}
 {{- $c := index hugo.Data.categories $cat | default (dict "from" "#6366f1" "to" "#4338ca") -}}
 {{- $cover := $p.Params.cover | default "" -}}
-{{- if not $cover }}{{ with $p.Resources.ByType "image" }}{{ with index . 0 }}{{ $cover = .RelPermalink }}{{ end }}{{ end }}{{ end -}}
+{{- $res := false -}}
+{{- if $cover }}{{ with $p.Resources.GetMatch $cover }}{{ if and (reflect.IsImageResourceWithMeta .) (ne .MediaType.SubType "gif") }}{{ $res = . }}{{ end }}{{ end }}{{ end -}}
+{{- if not $cover }}{{ with $p.Resources.ByType "image" }}{{ with index . 0 }}{{ if and (reflect.IsImageResourceWithMeta .) (ne .MediaType.SubType "gif") }}{{ $res = . }}{{ end }}{{ $cover = .RelPermalink }}{{ end }}{{ end }}{{ end -}}
 {{- if not $cover }}{{ range findRESubmatch `!\[[^\]]*\]\(\s*([^)\s]+)` $p.RawContent }}{{ $src := index . 1 }}{{ if and (not (in $src "/icons")) (not (hasPrefix $src "img_")) }}{{ $cover = $src }}{{ break }}{{ end }}{{ end }}{{ end -}}
 {{- if $cover }}
+{{- $src := $cover }}{{ $w := 0 }}{{ $h := 0 -}}
+{{- with $res }}{{ $thumb := .Fill "640x400 Center webp q72 firstFrameOnly" }}{{ $src = $thumb.RelPermalink }}{{ $w = $thumb.Width }}{{ $h = $thumb.Height }}{{ end -}}
 <div class="cover cover--img">
-  <img class="cover__img" src="{{ $cover }}" alt="" loading="lazy" decoding="async">
+  <img class="cover__img" src="{{ $src }}"{{ with $w }} width="{{ . }}"{{ end }}{{ with $h }} height="{{ . }}"{{ end }} alt="" loading="lazy" decoding="async">
   <span class="cover-cat">{{ $catName }}</span>
   <span class="cover-shine" aria-hidden="true"></span>
 </div>

@@ -12,9 +12,31 @@
       {{- $cat := index $p.Params.categories 0 | default "other" }}
       {{- $catName := $cat }}{{ with index hugo.Data.categories $cat }}{{ with .name }}{{ $catName = . }}{{ end }}{{ end }}
       {{- $c := index hugo.Data.categories $cat | default (dict "from" "#6366f1" "to" "#4338ca") }}
-      {{- $cover := $p.Params.cover | default "" }}{{ if not $cover }}{{ with $p.Resources.ByType "image" }}{{ with index . 0 }}{{ $cover = .RelPermalink }}{{ end }}{{ end }}{{ end }}{{ if not $cover }}{{ range findRESubmatch `!\[[^\]]*\]\(\s*([^)\s]+)` $p.RawContent }}{{ $src := index . 1 }}{{ if and (not (in $src "/icons")) (not (hasPrefix $src "img_")) }}{{ $cover = $src }}{{ break }}{{ end }}{{ end }}{{ end }}
+      {{- $cover := $p.Params.cover | default "" }}
+      {{- $res := false }}
+      {{- if $cover }}{{ with $p.Resources.GetMatch $cover }}{{ if and (reflect.IsImageResourceWithMeta .) (ne .MediaType.SubType "gif") }}{{ $res = . }}{{ end }}{{ end }}{{ end }}
+      {{- if not $cover }}{{ with $p.Resources.ByType "image" }}{{ with index . 0 }}{{ if and (reflect.IsImageResourceWithMeta .) (ne .MediaType.SubType "gif") }}{{ $res = . }}{{ end }}{{ $cover = .RelPermalink }}{{ end }}{{ end }}{{ end }}
+      {{- if not $cover }}{{ range findRESubmatch `!\[[^\]]*\]\(\s*([^)\s]+)` $p.RawContent }}{{ $src := index . 1 }}{{ if and (not (in $src "/icons")) (not (hasPrefix $src "img_")) }}{{ $cover = $src }}{{ break }}{{ end }}{{ end }}{{ end }}
       <article class="hero-slide">
+        {{- if $res }}
+        {{- $heroDesktop := $res.Fill "1440x420 Center webp q70 firstFrameOnly" }}
+        {{- $heroMobile := $res.Fill "800x560 Center webp q70 firstFrameOnly" }}
+        <div class="hero-bg">
+          {{- if eq $i 0 }}
+          <picture>
+            <source media="(max-width: 720px)" srcset="{{ $heroMobile.RelPermalink }}">
+            <img class="hero-bg__img" src="{{ $heroDesktop.RelPermalink }}" width="{{ $heroDesktop.Width }}" height="{{ $heroDesktop.Height }}" alt="" fetchpriority="high" decoding="async">
+          </picture>
+          {{- else }}
+          <picture class="hero-picture" data-mobile-src="{{ $heroMobile.RelPermalink }}" data-desktop-src="{{ $heroDesktop.RelPermalink }}">
+            <source media="(max-width: 720px)" data-srcset="{{ $heroMobile.RelPermalink }}">
+            <img class="hero-bg__img" data-src="{{ $heroDesktop.RelPermalink }}" width="{{ $heroDesktop.Width }}" height="{{ $heroDesktop.Height }}" alt="" loading="lazy" decoding="async">
+          </picture>
+          {{- end }}
+        </div>
+        {{- else }}
         <div class="hero-bg" style="{{ if $cover }}background-image:url('{{ $cover }}'){{ else }}background-image: linear-gradient(135deg, {{ $c.from }}, {{ $c.to }}){{ end }}"></div>
+        {{- end }}
         {{- if not $cover }}<span class="hero-watermark" aria-hidden="true">{{ replaceRE "^(.).*" "$1" $p.Title }}</span>{{ end }}
         <a class="hero-copy" href="{{ $p.Permalink }}">
           <span class="hero-badge">{{ $catName }}</span>

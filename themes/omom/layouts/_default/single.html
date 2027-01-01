@@ -50,9 +50,9 @@
           <span>约 {{ .ReadingTime }} 分钟</span>
           {{- if site.Params.walineServerURL }}
           <span class="cat-hero__sep">·</span>
-          <span><span class="waline-pageview-count">0</span> 阅读</span>
+          <span><span class="waline-pageview-count">—</span> 阅读</span>
           <span class="cat-hero__sep">·</span>
-          <span><span class="waline-comment-count" data-path="{{ .RelPermalink }}">0</span> 评论</span>
+          <span><span class="waline-comment-count" data-path="{{ .RelPermalink }}">—</span> 评论</span>
           {{- end }}
         </div>
         {{- with $orig }}
@@ -64,9 +64,9 @@
           <span>{{ .ReadingTime }} min read</span>
           {{- if site.Params.walineServerURL }}
           <span class="cat-hero__sep">·</span>
-          <span><span class="waline-pageview-count">0</span> views</span>
+          <span><span class="waline-pageview-count">—</span> views</span>
           <span class="cat-hero__sep">·</span>
-          <span><span class="waline-comment-count" data-path="{{ $.RelPermalink }}">0</span> comments</span>
+          <span><span class="waline-comment-count" data-path="{{ $.RelPermalink }}">—</span> comments</span>
           {{- end }}
         </div>
         <div class="article-lang" data-lang-switch data-doc-title-zh="{{ $.Title }} | {{ site.Title }}" data-doc-title-{{ $origLang }}="{{ with $orig }}{{ .Title }} | {{ site.Title }}{{ end }}">

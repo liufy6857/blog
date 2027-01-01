@@ -26,7 +26,7 @@ I want to create a new vSAN policy with the following requirements:
 
 1- Navigate to the <strong>Policies and Profiles</strong> section, and select <strong>VM Storage Policies</strong>. Here, you can create and manage your vSAN storage policies. Click the <strong>Create a new VM storage policy</strong>.
 
-![图片](img_001.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="574" role="img" aria-label="图片"><source src="img_001.mp4" type="video/mp4"></video>
 
 2- Enter a name and a description for this storage policy and click <strong>Next</strong>.
 
@@ -38,7 +38,7 @@ I want to create a new vSAN policy with the following requirements:
 
 4- In my previous posts, I have explained all of these options. Now, in accordance with the specified vSAN policy requirements, I will proceed to select them as demonstrated in the GIF, and then click Next.
 
-![图片](img_004.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="614" role="img" aria-label="图片"><source src="img_004.mp4" type="video/mp4"></video>
 
 5- You see the list of datastores that match this policy and click <strong>Next</strong>.
 
@@ -52,7 +52,7 @@ I want to create a new vSAN policy with the following requirements:
 
 8- From the list of available policies, select the custom policy you’ve just created, and click <strong>OK</strong>. You will notice that the VM Storage policy will be changed to the new one after a few seconds.
 
-![图片](img_007.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="466" role="img" aria-label="图片"><source src="img_007.mp4" type="video/mp4"></video>
 
 9- After that, If you examine the virtual object placements in the<strong>vSAN monitor</strong> tab, you will notice that the performance leg employs RAID 1, and the capacity leg also uses RAID 1. As mentioned in the earlier posts, the Performance leg always uses RAID 1, while the capacity leg depends on the vSAN policy in use.
 
@@ -71,7 +71,7 @@ New requirements:
 - <strong>Failures to tolerate:</strong>1 failure – RAID-5 (Erasure Coding)
 - <strong>Space Efficiency:</strong>Compression disabled.
 
-![图片](img_010.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="610" role="img" aria-label="图片"><source src="img_010.mp4" type="video/mp4"></video>
 
 2- You can either apply the new vSAN policy settings immediately after editing or choose to do so at a later time. In this scenario, I reapplied it to the VMs (which, in this case, refers to a single virtual machine) immediately. Once you’ve done that, you’ll be able to see the new vSAN policy under the Storage Policies card.
 

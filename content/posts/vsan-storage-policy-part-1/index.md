@@ -19,7 +19,7 @@ tags: ["VMware", "vSAN", "存储", "存储策略"]
 
 如前所述，vSAN 数据存储中的每个虚拟机都会附带一个 <strong>虚拟机存储策略（VM Storage Policy）</strong>，即使您在创建过程中没有明确选择策略，它也会自动使用 <strong>vSAN 默认存储策略（vSAN Default Storage Policy）</strong>。因此，每个虚拟机都有一个与之关联的虚拟机存储策略。现在，让我们仔细了解一下该策略的具体内容及其包含的设置。
 
-![图片](img_002.webp)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="800" height="550" role="img" aria-label="图片"><source src="img_002.mp4" type="video/mp4"></video>
 
 如您所见，共有四个不同的选项卡，允许您定义可用性与冗余、性能与容量、安全功能以及一些高级设置。此外，您还可以根据自己的偏好设置存储关联性（storage affinity）。
 

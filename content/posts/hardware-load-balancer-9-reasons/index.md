@@ -42,8 +42,8 @@ aliases:
 ------------
 ## 健身器材
 工作之余，练练肌肉
-![](/images/2021/11/04/benchpress-load-balancer.gif)
-![](/images/2021/11/04/arm-curl-load-balancer.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="360" height="640"><source src="/images/2021/11/04/benchpress-load-balancer.mp4" type="video/mp4"></video>
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="360" height="640"><source src="/images/2021/11/04/arm-curl-load-balancer.mp4" type="video/mp4"></video>
 
 ------------
 ## 垫脚石

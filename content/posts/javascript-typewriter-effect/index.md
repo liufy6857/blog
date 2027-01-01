@@ -10,7 +10,7 @@ aliases:
   - "/posts/用javascript实现动态打字机效果/"
 ---
 ## 效果图
-[![20200626173048](img_001.gif)
+[<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="502" height="240" role="img" aria-label="20200626173048"><source src="img_001.mp4" type="video/mp4"></video>
 ## 代码
 ```css
    <div id="chakhsu">

@@ -106,4 +106,4 @@ jQuery('#up_to_chevereto').change(function() {
 style 里的样式可以根据自己偏好自定义
 
 这里我的编辑器用的是 WP Editor.md，界面不同但不影响上传按钮的使用
-![29cc590dd171182f21d9772b635f8f64](/images/2021/03/02/29cc590dd171182f21d9772b635f8f64.gif)
+<video class="article-gif" autoplay loop muted playsinline preload="metadata" width="1280" height="904" role="img" aria-label="29cc590dd171182f21d9772b635f8f64"><source src="/images/2021/03/02/29cc590dd171182f21d9772b635f8f64.mp4" type="video/mp4"></video>
