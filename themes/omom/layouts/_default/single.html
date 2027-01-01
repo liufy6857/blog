@@ -100,14 +100,6 @@
         </p>
         {{- end }}
         {{- end }}
-        {{- if not $orig }}{{ with .Params.source_url }}
-        {{- $srcURL := . }}
-        {{- $srcName := "" }}{{ with $.Params.source_name }}{{ $srcName = . }}{{ end }}
-        {{- $srcHost := "" }}{{ with urls.Parse $srcURL }}{{ $srcHost = .Host }}{{ end }}
-        <p class="article-source" data-lang-block="zh" lang="zh-CN">
-          本文转载自 <a href="{{ $srcURL }}" target="_blank" rel="noopener noreferrer">{{ $srcName | default $srcHost }}</a>，版权归原作者所有。原文：<a href="{{ $srcURL }}" target="_blank" rel="noopener noreferrer">查看原文</a>
-        </p>
-        {{- end }}{{ end }}
 
         {{- if $isPost }}{{ with .Params.tags }}
         <footer class="article-footer">
