@@ -19,8 +19,8 @@
       {{- if not $cover }}{{ range findRESubmatch `!\[[^\]]*\]\(\s*([^)\s]+)` $p.RawContent }}{{ $src := index . 1 }}{{ if and (not (in $src "/icons")) (not (hasPrefix $src "img_")) }}{{ $cover = $src }}{{ break }}{{ end }}{{ end }}{{ end }}
       <article class="hero-slide">
         {{- if $res }}
-        {{- $heroDesktop := $res.Fill "1440x420 Center webp q70 firstFrameOnly" }}
-        {{- $heroMobile := $res.Fill "800x560 Center webp q70 firstFrameOnly" }}
+        {{- $heroDesktop := $res.Fill "1440x420 Center webp q62 firstFrameOnly" }}
+        {{- $heroMobile := $res.Fill "720x504 Center webp q58 firstFrameOnly" }}
         <div class="hero-bg">
           {{- if eq $i 0 }}
           <picture>

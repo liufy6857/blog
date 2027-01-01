@@ -125,7 +125,8 @@
   </script>
   {{- end }}
 
-  {{- $css := resources.Get "css/main.css" | resources.Minify | resources.Fingerprint }}
+  {{- $cssFile := cond .IsHome "css/home.css" "css/main.css" }}
+  {{- $css := resources.Get $cssFile | resources.Minify | resources.Fingerprint }}
   <link rel="preload" href="{{ $css.RelPermalink }}" as="style">
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">
   {{- $raw := string .RawContent }}
