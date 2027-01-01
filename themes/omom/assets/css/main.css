@@ -467,6 +467,8 @@ a.page-btn:hover { color: var(--accent); border-color: var(--accent); }
 .article-content ul, .article-content ol { padding-left: 1.6em; }
 .article-content li { margin: .35em 0; }
 .article-content table { border-collapse: collapse; width: 100%; margin: 1.2em 0; font-size: .95em; }
+.article-content > table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.article-content > table th, .article-content > table td { min-width: 5.5em; }
 .article-content th, .article-content td { padding: 9px 13px; border-bottom: 1px solid var(--border); text-align: left; }
 .article-content th { background: var(--bg-soft); font-weight: 600; color: var(--text-strong); border-bottom: 2px solid var(--border-strong); }
 .article-content tr:hover td { background: var(--bg-soft); }
