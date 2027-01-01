@@ -2,6 +2,7 @@
 title: "How to Deploy NSX-T Bare Metal Edge with NVIDIA Networking"
 date: 2022-03-08
 source_url: "https://networking-docs.nvidia.com/sol/howto-deploy-nsx-t-bare-metal-edge-with-nvidia-network"
+source_name: "NVIDIA Networking Docs"
 source_lang: "en"
 ---
 

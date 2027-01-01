@@ -91,9 +91,12 @@
         <div class="article-content" data-lang-block="{{ $origLang }}" lang="{{ $origLang }}" hidden>
           {{- $origHtml | safeHTML }}
         </div>
+        {{- $srcName := "" }}{{ with .Params.source_name }}{{ $srcName = . }}{{ end }}
         {{- with .Params.source_url }}
+        {{- $srcURL := . }}
+        {{- $srcHost := "" }}{{ with urls.Parse $srcURL }}{{ $srcHost = .Host }}{{ end }}
         <p class="article-source" data-lang-block="{{ $origLang }}" lang="{{ $origLang }}" hidden>
-          First published on <a href="{{ . }}" target="_blank" rel="noopener noreferrer">NVIDIA Networking Docs</a>.
+          First published on <a href="{{ $srcURL }}" target="_blank" rel="noopener noreferrer">{{ $srcName | default $srcHost }}</a>.
         </p>
         {{- end }}
         {{- end }}
