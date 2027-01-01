@@ -3,7 +3,7 @@ title: "手把手教程 -- 在NSX-T 3.0 VDS上部署vSphere 7 with kubernetes和
 date: 2020-07-06T05:20:42+08:00
 categories:
   - "cloud-native"
-tags: ["VMware", "vSphere", "vSphere 7", "Kubernetes", "NSX-T", "Tanzu", "VDS", "部署"]
+tags: ["VMware", "vSphere", "vSphere 7", "Kubernetes", "NSX-T", "Tanzu", "vDS", "部署"]
 ---
 
 ![图片](img_001.webp)
