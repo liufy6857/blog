@@ -62,7 +62,7 @@ def process(content):
                 result.append(ln)
                 continue
         # 代码围栏
-        if re.match(r'^ {0,3}(`{3,}|~{3,})', ln):
+        if re.match(r'^\s*(`{3,}|~{3,})', ln):
             if not in_fence:
                 in_fence = True
             else:
