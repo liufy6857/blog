@@ -1,0 +1,78 @@
+# 工具箱数据
+# 新增工具：在 tools 列表追加一项即可，页面会自动按 category 分组并生成筛选/搜索。
+# 注意：tools[].category 必须对应 categories 中的某个 id。
+
+categories:
+  - id: windows
+    name: Windows 系统工具
+    short: WIN
+    desc: 系统诊断、排错与日常维护
+    from: "#2563eb"
+    to: "#1d4ed8"
+  - id: linux
+    name: Linux 运维
+    short: LNX
+    desc: 服务器运维、监控与命令行效率工具
+    from: "#059669"
+    to: "#047857"
+  - id: virtualization
+    name: 虚拟化
+    short: VM
+    desc: VMware / Hyper-V / KVM 等虚拟化平台工具
+    from: "#7c3aed"
+    to: "#5b21b6"
+  - id: network
+    name: 网络与排错
+    short: NET
+    desc: 抓包、连通性测试与网络诊断
+    from: "#0891b2"
+    to: "#0e7490"
+  - id: storage
+    name: 存储与备份
+    short: STO
+    desc: 磁盘、文件系统、备份与数据恢复
+    from: "#d97706"
+    to: "#b45309"
+  - id: security
+    name: 安全与应急
+    short: SEC
+    desc: 扫描、审计、应急响应与取证
+    from: "#dc2626"
+    to: "#991b1b"
+  - id: devops
+    name: 开发与运维
+    short: OPS
+    desc: 开发调试、自动化与日常效率
+    from: "#4f46e5"
+    to: "#3730a3"
+  - id: resources
+    name: 资源与文档
+    short: REF
+    desc: 官方文档、标准与常用资源站
+    from: "#475569"
+    to: "#334155"
+
+tools:
+  - id: sysinternals-suite
+    name: Sysinternals Suite
+    category: windows
+    platforms:
+      - Windows
+    summary: 微软官方系统诊断与排错工具套件，覆盖进程、启动项、网络、文件与系统监控，是 Windows 排错工具箱里的常备套装。
+    highlights:
+      - "Process Explorer：查看进程树、句柄、DLL 与资源占用"
+      - "Autoruns：排查开机启动项、服务与计划任务自启动"
+      - "Process Monitor：实时监控文件、注册表、进程与网络活动"
+      - "TCPView / Sysmon：网络连接查看与系统事件采集"
+    tags:
+      - 系统排错
+      - 进程
+      - 启动项
+      - 网络
+      - 微软官方
+    official_url: https://learn.microsoft.com/en-us/sysinternals/downloads/
+    download_url: https://download.sysinternals.com/files/SysinternalsSuite.zip
+    docs_url: https://learn.microsoft.com/en-us/sysinternals/
+    license: 免费 · 微软官方
+    featured: true
+    checked_at: "2026-12-21"

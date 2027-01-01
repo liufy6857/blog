@@ -66,6 +66,10 @@ menu:
       name: 知识库
       url: wiki/
       weight: 5
+    - identifier: tools
+      name: 工具箱
+      url: tools/
+      weight: 7
     - identifier: archives
       name: 归档
       url: archives/
