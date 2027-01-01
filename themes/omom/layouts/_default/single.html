@@ -1,5 +1,26 @@
 {{- define "main" }}
 {{- $isPost := eq .Type "posts" }}
+{{- $orig := false }}
+{{- if $isPost }}{{ $orig = .Resources.GetMatch "original.md" }}{{ end }}
+{{- $origLang := "en" }}{{ with $orig }}{{ with .Params.source_lang }}{{ $origLang = . }}{{ end }}{{ end }}
+{{- $langNames := dict "en" "English" "it" "Italiano" "fr" "Français" "de" "Deutsch" "es" "Español" "ja" "日本語" }}
+{{- $origLabel := index $langNames $origLang | default "原文" }}
+{{- $origHtml := "" }}
+{{- $origToc := "" }}
+{{- with $orig }}
+  {{- $prefix := printf "%s-" $origLang }}
+  {{- $raw := string .Content }}
+  {{- $raw = replaceRE `(\sid=")([^"]+)(")` (printf `${1}%s${2}${3}` $prefix) $raw }}
+  {{- $raw = replaceRE `(\shref="#)([^"]+)(")` (printf `${1}%s${2}${3}` $prefix) $raw }}
+  {{- $origHtml = $raw }}
+  {{- with .TableOfContents }}
+    {{- if in (string .) "<ul>" }}
+      {{- $t := replaceRE ` id="TableOfContents"` "" (string .) }}
+      {{- $t = replaceRE `(href="#)([^"]+)(")` (printf `${1}%s${2}${3}` $prefix) $t }}
+      {{- $origToc = $t }}
+    {{- end }}
+  {{- end }}
+{{- end }}
 {{- $cat := "" }}{{ if $isPost }}{{ $cat = index .Params.categories 0 }}{{ end }}
 {{- $catPage := false }}{{ if $isPost }}{{ $catPage = site.GetPage (printf "/categories/%s" $cat) }}{{ end }}
 {{- $catName := $cat }}{{ if $isPost }}{{ with index hugo.Data.categories $cat }}{{ with .name }}{{ $catName = . }}{{ end }}{{ end }}{{ end }}
@@ -10,15 +31,18 @@
       <nav class="breadcrumb" aria-label="面包屑">
         <a href="{{ site.Home.RelPermalink }}">首页</a>
         {{- if $isPost }}{{ with $catPage }}<span class="breadcrumb-sep">/</span><a href="{{ .RelPermalink }}">{{ $catName }}</a>{{ end }}{{ end }}
-        <span class="breadcrumb-sep">/</span><span>{{ .Title }}</span>
+        <span class="breadcrumb-sep">/</span><span><span data-lang-text="zh">{{ .Title }}</span>{{- with $orig }}<span data-lang-text="{{ $origLang }}" hidden>{{ .Title }}</span>{{ end }}</span>
       </nav>
 
       {{- if $isPost }}
       <header class="cat-hero article-hero" style="--cf:{{ $from }};--ct:{{ $to }}">
         <div class="cat-hero__glow"></div>
         <p class="cat-hero__eyebrow">{{ $catName }}</p>
-        <h1 class="cat-hero__title">{{ .Title }}</h1>
-        <div class="cat-hero__meta">
+        <h1 class="cat-hero__title">
+          <span data-lang-text="zh">{{ .Title }}</span>
+          {{- with $orig }}<span data-lang-text="{{ $origLang }}" lang="{{ $origLang }}" hidden>{{ .Title }}</span>{{ end }}
+        </h1>
+        <div class="cat-hero__meta" data-lang-block="zh" lang="zh-CN">
           <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
           <span class="cat-hero__sep">·</span>
           <span>{{ .WordCount }} 字</span>
@@ -31,6 +55,28 @@
           <span><span class="waline-comment-count" data-path="{{ .RelPermalink }}">0</span> 评论</span>
           {{- end }}
         </div>
+        {{- with $orig }}
+        <div class="cat-hero__meta" data-lang-block="{{ $origLang }}" lang="{{ $origLang }}" hidden>
+          <time datetime="{{ $.Date.Format "2006-01-02" }}">{{ $.Date.Format "2006-01-02" }}</time>
+          <span class="cat-hero__sep">·</span>
+          <span>{{ .WordCount }} words</span>
+          <span class="cat-hero__sep">·</span>
+          <span>{{ .ReadingTime }} min read</span>
+          {{- if site.Params.walineServerURL }}
+          <span class="cat-hero__sep">·</span>
+          <span><span class="waline-pageview-count">0</span> views</span>
+          <span class="cat-hero__sep">·</span>
+          <span><span class="waline-comment-count" data-path="{{ $.RelPermalink }}">0</span> comments</span>
+          {{- end }}
+        </div>
+        <div class="article-lang" data-lang-switch data-doc-title-zh="{{ $.Title }} | {{ site.Title }}" data-doc-title-{{ $origLang }}="{{ with $orig }}{{ .Title }} | {{ site.Title }}{{ end }}">
+          <span class="article-lang__label">语言 / Language</span>
+          <div class="article-lang__seg" role="group" aria-label="语言切换 / Language">
+            <button type="button" class="article-lang__btn is-active" data-set-lang="zh" aria-pressed="true">中文</button>
+            <button type="button" class="article-lang__btn" data-set-lang="{{ $origLang }}" aria-pressed="false">{{ $origLabel }}</button>
+          </div>
+        </div>
+        {{- end }}
       </header>
       {{- end }}
 
@@ -38,13 +84,23 @@
 
       <article class="article">
         {{- if not $isPost }}<h1 class="article-title">{{ .Title }}</h1>{{ end }}
-        <div class="article-content">
+        <div class="article-content" data-lang-block="zh" lang="zh-CN">
           {{- .Content }}
         </div>
+        {{- with $orig }}
+        <div class="article-content" data-lang-block="{{ $origLang }}" lang="{{ $origLang }}" hidden>
+          {{- $origHtml | safeHTML }}
+        </div>
+        {{- with .Params.source_url }}
+        <p class="article-source" data-lang-block="{{ $origLang }}" lang="{{ $origLang }}" hidden>
+          First published on <a href="{{ . }}" target="_blank" rel="noopener noreferrer">NVIDIA Networking Docs</a>.
+        </p>
+        {{- end }}
+        {{- end }}
 
         {{- if $isPost }}{{ with .Params.tags }}
         <footer class="article-footer">
-          <span class="article-footer__label">标签</span>
+          <span class="article-footer__label"><span data-lang-text="zh">标签</span>{{ if $orig }}<span data-lang-text="{{ $origLang }}" hidden>Tags</span>{{ end }}</span>
           <div class="article-tags">
             {{- range . }}{{ $tag := . }}{{ with site.GetPage (printf "/tags/%s" ($tag | urlize)) }}<a class="tag-chip" href="{{ .RelPermalink }}">{{ $tag }}</a>{{ end }}{{ end }}
           </div>
@@ -62,12 +118,18 @@
       {{- if $isPost }}{{ partial "comments.html" . }}{{ end }}
     </div>
 
-    {{- if $isPost }}{{ with .TableOfContents }}{{ if in (string .) "<ul>" }}
+    {{- $zhToc := "" }}{{ with .TableOfContents }}{{ if in (string .) "<ul>" }}{{ $zhToc = replaceRE ` id="TableOfContents"` "" (string .) }}{{ end }}{{ end }}
+    {{- if or $zhToc $origToc }}
     <aside class="toc" data-toc aria-label="文章目录">
-      <span class="toc-title">目录</span>
-      {{ . }}
+      <span class="toc-title"><span data-lang-text="zh">目录</span>{{ if $orig }}<span data-lang-text="{{ $origLang }}" hidden>Contents</span>{{ end }}</span>
+      {{- with $zhToc }}
+      <div class="toc-lang" data-lang-block="zh" data-toc-lang="zh">{{ . | safeHTML }}</div>
+      {{- end }}
+      {{- with $origToc }}
+      <div class="toc-lang" data-lang-block="{{ $origLang }}" data-toc-lang="{{ $origLang }}" hidden>{{ . | safeHTML }}</div>
+      {{- end }}
     </aside>
-    {{- end }}{{ end }}{{ end }}
+    {{- end }}
   </div>
 </div>
 {{- end }}

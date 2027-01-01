@@ -289,29 +289,101 @@
     updateProgress();
   }
 
+  /* ---------- 文章双语切换 ---------- */
+  (function () {
+    var sw = document.querySelector("[data-lang-switch]");
+    if (!sw) return;
+    var buttons = Array.prototype.slice.call(sw.querySelectorAll("[data-set-lang]"));
+    var LANGS = buttons.map(function (b) { return b.getAttribute("data-set-lang"); });
+    var blocks = Array.prototype.slice.call(document.querySelectorAll("[data-lang-block]"));
+    var texts = Array.prototype.slice.call(document.querySelectorAll("[data-lang-text]"));
+    var docTitles = {};
+    LANGS.forEach(function (code) {
+      var t = sw.getAttribute("data-doc-title-" + code);
+      if (t) docTitles[code] = t;
+    });
+    function applyLang(lang, persist) {
+      if (LANGS.indexOf(lang) === -1) lang = "zh";
+      blocks.forEach(function (el) {
+        el.hidden = el.getAttribute("data-lang-block") !== lang;
+      });
+      texts.forEach(function (el) {
+        el.hidden = el.getAttribute("data-lang-text") !== lang;
+      });
+      buttons.forEach(function (btn) {
+        var on = btn.getAttribute("data-set-lang") === lang;
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      document.documentElement.lang = lang === "zh" ? "zh-CN" : lang;
+      if (docTitles[lang]) document.title = docTitles[lang];
+      if (persist) trySet("omom-article-lang", lang);
+      try {
+        var url = new URL(location.href);
+        if (lang === "zh") url.searchParams.delete("lang");
+        else url.searchParams.set("lang", lang);
+        history.replaceState(null, "", url.pathname + url.search + url.hash);
+      } catch (e) {}
+      window.dispatchEvent(new CustomEvent("omom:langchange", { detail: { lang: lang } }));
+    }
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var lang = btn.getAttribute("data-set-lang");
+        applyLang(lang, true);
+        track("post_lang", { lang: lang });
+      });
+    });
+    var initial = "zh";
+    try {
+      var params = new URLSearchParams(location.search);
+      var q = (params.get("lang") || "").toLowerCase();
+      var saved = (tryGet("omom-article-lang") || "").toLowerCase();
+      if (q && LANGS.indexOf(q) !== -1) initial = q;
+      else if (saved && LANGS.indexOf(saved) !== -1) initial = saved;
+    } catch (e) {}
+    applyLang(initial, false);
+    window.addEventListener("popstate", function () {
+      try {
+        var p = (new URLSearchParams(location.search).get("lang") || "").toLowerCase();
+        applyLang(p && LANGS.indexOf(p) !== -1 ? p : "zh", false);
+      } catch (e) {}
+    });
+  })();
+
   /* ---------- 文章目录高亮 ---------- */
   var tocBox = document.querySelector("[data-toc]");
   if (tocBox) {
-    var tocLinks = Array.prototype.slice.call(tocBox.querySelectorAll("a[href^='#']"));
-    var tocTargets = tocLinks.map(function (a) {
-      return document.getElementById(decodeURIComponent(a.getAttribute("href").slice(1)));
-    }).filter(Boolean);
+    var tocLinks = [];
+    var tocTargets = [];
     var tocActive = -1;
+    function syncTocScope() {
+      var scopes = Array.prototype.slice.call(tocBox.querySelectorAll("[data-toc-lang]"));
+      var active = scopes.filter(function (el) { return !el.hidden; })[0] || tocBox;
+      tocLinks = Array.prototype.slice.call(active.querySelectorAll("a[href^='#']"));
+      tocTargets = tocLinks.map(function (a) {
+        return document.getElementById(decodeURIComponent(a.getAttribute("href").slice(1)));
+      });
+      tocActive = -1;
+    }
     function highlightToc() {
       var pos = window.scrollY + 120;
       var current = -1;
       for (var i = 0; i < tocTargets.length; i++) {
-        if (tocTargets[i].offsetTop <= pos) current = i;
+        var target = tocTargets[i];
+        if (target && target.offsetTop <= pos) current = i;
       }
       if (current !== tocActive) {
         tocActive = current;
         tocLinks.forEach(function (a, i) { a.classList.toggle("is-active", i === current); });
       }
     }
-    if (tocTargets.length) {
-      window.addEventListener("scroll", highlightToc, { passive: true });
+    syncTocScope();
+    window.addEventListener("scroll", highlightToc, { passive: true });
+    window.addEventListener("omom:langchange", function () {
+      syncTocScope();
       highlightToc();
-    }
+    });
+    highlightToc();
   }
 
   /* ---------- 代码块：语言头栏 + 一键复制 ---------- */
@@ -373,8 +445,11 @@
 
   /* ---------- 图片灯箱 ---------- */
   var lightbox = null;
-  var lbItems = Array.prototype.slice.call(document.querySelectorAll(".article-content img"))
-    .filter(function (img) { return !img.closest("a"); });
+  function lbVisibleItems() {
+    return Array.prototype.slice.call(document.querySelectorAll(".article-content img"))
+      .filter(function (img) { return !img.closest("a") && !img.closest("[hidden]"); });
+  }
+  var lbItems = lbVisibleItems();
   var lbIndex = -1;
   var lbZoom = 1, lbPanX = 0, lbPanY = 0;
   var lbDrag = null, lbMoved = false, lbWheelTimer = null;
@@ -508,12 +583,13 @@
     lbApply(true);
   }
 
-  if (lbItems.length) {
+  if (document.querySelector(".article-content img")) {
     document.addEventListener("click", function (e) {
       var t = e.target;
       if (!t || !t.closest) return;
       var el = t.closest(".article-content img");
       if (el && !el.closest("a")) {
+        lbItems = lbVisibleItems();
         var idx = lbItems.indexOf(el);
         if (idx >= 0) { lbOpen(idx); return; }
       }
