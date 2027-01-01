@@ -24,7 +24,7 @@
   <div class="stat-strip">
     <div class="stat"><b class="stat__num">{{ $total }}</b><span class="stat__label">文章总数</span></div>
     <div class="stat"><b class="stat__num">{{ $years }}</b><span class="stat__label">创作年份</span></div>
-    <div class="stat"><b class="stat__num">{{ div $total $years }}</b><span class="stat__label">年均篇数</span></div>
+    <div class="stat"><b class="stat__num">{{ math.Round (div (float $total) (float $years)) }}</b><span class="stat__label">年均篇数</span></div>
     <div class="stat"><b class="stat__num">{{ $last }}</b><span class="stat__label">最近更新</span></div>
   </div>
 

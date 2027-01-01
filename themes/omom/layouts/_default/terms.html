@@ -93,7 +93,7 @@
       {{- range first 1 $sorted }}
       <div class="stat"><b class="stat__num">{{ .count }}</b><span class="stat__label">最多 · {{ .disp }}</span></div>
       {{- end }}
-      <div class="stat"><b class="stat__num">{{ div $totalPosts (len $sorted) }}</b><span class="stat__label">平均每类</span></div>
+      <div class="stat"><b class="stat__num">{{ math.Round (div (float $totalPosts) (float (len $sorted))) }}</b><span class="stat__label">平均每类</span></div>
     </div>
 
     <div class="cat-grid">
