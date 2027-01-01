@@ -4,8 +4,6 @@ date: 2021-12-07T23:46:00+08:00
 categories:
   - "cloud-native"
 tags: ["Docker", "容器", "云原生", "虚拟化"]
-series: ["Docker 入门系列"]
-series_order: 1
 source_name: "博客园 · SkyBiuBiu"
 source_url: "https://www.cnblogs.com/Skybiubiu/p/15659478.html"
 ---

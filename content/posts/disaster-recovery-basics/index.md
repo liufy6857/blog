@@ -5,8 +5,6 @@ lastmod: 2021-11-03T17:11:00+08:00
 categories:
   - "storage"
 tags: ["华为", "HCIE", "灾备", "备份", "容灾", "RPO", "RTO"]
-series: ["云计算灾备"]
-series_order: 1
 source_name: "博客园 · SkyBiuBiu"
 source_url: "https://www.cnblogs.com/Skybiubiu/p/14992848.html"
 ---

@@ -5,8 +5,6 @@ lastmod: 2021-10-28T16:29:00+08:00
 categories:
   - "linux"
 tags: ["Ansible", "自动化运维", "Linux", "Playbook"]
-series: ["Ansible 自动化运维"]
-series_order: 1
 source_name: "博客园 · SkyBiuBiu"
 source_url: "https://www.cnblogs.com/Skybiubiu/p/14979190.html"
 ---

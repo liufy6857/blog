@@ -5,8 +5,6 @@ lastmod: 2021-12-09T22:55:00+08:00
 categories:
   - "cloud-native"
 tags: ["Docker", "容器", "云原生", "镜像", "Dockerfile"]
-series: ["Docker 入门系列"]
-series_order: 3
 source_name: "博客园 · SkyBiuBiu"
 source_url: "https://www.cnblogs.com/Skybiubiu/p/15665314.html"
 ---

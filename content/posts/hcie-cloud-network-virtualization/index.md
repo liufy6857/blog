@@ -5,8 +5,6 @@ lastmod: 2021-06-28T20:21:00+08:00
 categories:
   - "network"
 tags: ["华为", "HCIE", "云计算", "网络虚拟化", "SDN"]
-series: ["HCIE-Cloud 虚拟化"]
-series_order: 2
 source_name: "博客园 · SkyBiuBiu"
 source_url: "https://www.cnblogs.com/Skybiubiu/p/14589328.html"
 ---

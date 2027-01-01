@@ -5,8 +5,6 @@ lastmod: 2021-06-28T20:22:00+08:00
 categories:
   - "virtualization"
 tags: ["华为", "HCIE", "云计算", "虚拟化", "CPU虚拟化"]
-series: ["HCIE-Cloud 虚拟化"]
-series_order: 1
 source_name: "博客园 · SkyBiuBiu"
 source_url: "https://www.cnblogs.com/Skybiubiu/p/14527171.html"
 ---

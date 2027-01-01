@@ -4,8 +4,6 @@ date: 2021-12-10T18:08:00+08:00
 categories:
   - "cloud-native"
 tags: ["Docker", "容器", "云原生", "镜像", "OverlayFS"]
-series: ["Docker 入门系列"]
-series_order: 2
 source_name: "博客园 · SkyBiuBiu"
 source_url: "https://www.cnblogs.com/Skybiubiu/p/15673175.html"
 ---

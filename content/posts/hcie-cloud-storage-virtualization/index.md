@@ -5,8 +5,6 @@ lastmod: 2021-06-28T20:21:00+08:00
 categories:
   - "storage"
 tags: ["华为", "HCIE", "云计算", "存储虚拟化", "存储"]
-series: ["HCIE-Cloud 虚拟化"]
-series_order: 3
 source_name: "博客园 · SkyBiuBiu"
 source_url: "https://www.cnblogs.com/Skybiubiu/p/14532841.html"
 ---

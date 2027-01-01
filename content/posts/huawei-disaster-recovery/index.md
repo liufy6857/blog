@@ -5,8 +5,6 @@ lastmod: 2021-10-28T16:28:00+08:00
 categories:
   - "storage"
 tags: ["华为", "HCIE", "eBackup", "BCManager", "eReplication", "灾备"]
-series: ["云计算灾备"]
-series_order: 2
 source_name: "博客园 · SkyBiuBiu"
 source_url: "https://www.cnblogs.com/Skybiubiu/p/15000268.html"
 ---
