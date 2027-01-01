@@ -1,0 +1,92 @@
+{{- define "main" }}
+{{- $cats := hugo.Data.tools.categories }}
+{{- $groups := hugo.Data.tools.groups }}
+{{- $cat := dict "id" .Params.category "name" .Params.category "short" "TOOL" "from" "#2563eb" "to" "#1d4ed8" }}
+{{- with where $cats "id" .Params.category }}{{ $cat = index . 0 }}{{ end }}
+{{- $groupName := .Params.group }}
+{{- with where $groups "id" .Params.group }}{{ $groupName = (index . 0).name }}{{ end }}
+{{- $primary := dict }}
+{{- range .Params.downloads }}{{ if .primary }}{{ $primary = . }}{{ end }}{{ end }}
+<div class="container toolbox-detail">
+  <nav class="breadcrumb" aria-label="面包屑">
+    <a href="{{ site.Home.RelPermalink }}">首页</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <a href="{{ "tools/" | relURL }}">工具箱</a>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span>{{ $cat.name }}</span>
+    <span class="breadcrumb-sep" aria-hidden="true">/</span>
+    <span>{{ .Title }}</span>
+  </nav>
+
+  <header class="tool-detail-hero">
+    <div class="tool-detail-hero__main">
+      <div class="tool-detail-hero__meta">
+        <span class="tool-detail-mark" style="background: linear-gradient(135deg, {{ $cat.from }}, {{ $cat.to }});" aria-hidden="true">{{ $cat.short }}</span>
+        <span class="tool-detail-cat">{{ $cat.name }}</span>
+        <span class="tool-detail-group">{{ $groupName }}</span>
+        {{- if .Params.featured }}<span class="toolbox-card__badge">常用工具</span>{{ end }}
+      </div>
+      <h1 class="tool-detail-title">{{ .Title }}{{ with .Params.version }} <span class="tool-detail-version">{{ . }}</span>{{ end }}</h1>
+      <p class="tool-detail-summary">{{ .Params.tool_summary }}</p>
+      {{- with .Params.tool_tags }}
+      <div class="tool-detail-tags">
+        {{- range . }}<span class="toolbox-tag">#{{ . }}</span>{{ end }}
+      </div>
+      {{- end }}
+    </div>
+    <div class="tool-detail-hero__actions">
+      {{- with $primary }}
+      <a class="tool-detail-btn tool-detail-btn--primary" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+        <span class="tool-detail-btn__icon" aria-hidden="true">↓</span>
+        <span class="tool-detail-btn__text"><strong>{{ .label }}</strong><small>微软官方{{ if eq .kind "github" }} GitHub {{ else }}直链{{ end }} · 点击直接下载</small></span>
+      </a>
+      {{- end }}
+      {{- with .Params.docs_url }}
+      <a class="tool-detail-btn" href="{{ . }}" target="_blank" rel="noopener noreferrer">
+        <span class="tool-detail-btn__icon" aria-hidden="true">↗</span>
+        <span class="tool-detail-btn__text"><strong>官方使用说明</strong><small>Microsoft Learn 官方文档</small></span>
+      </a>
+      {{- end }}
+    </div>
+  </header>
+
+  <div class="tool-detail-layout">
+    <article class="tool-detail-body">
+      {{ .Content }}
+      <p class="tool-detail-back"><a href="{{ "tools/" | relURL }}">← 返回工具箱</a></p>
+    </article>
+
+    <aside class="tool-detail-side">
+      <section class="tool-side-card">
+        <h2 class="tool-side-card__title">下载与文档</h2>
+        <div class="tool-download-list">
+          {{- range .Params.downloads }}
+          <a class="tool-download-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+            <span class="tool-download-link__text">{{ .label }}</span>
+            <span class="tool-download-link__kind tool-download-link__kind--{{ .kind }}">{{- if eq .kind "direct" }}官方直链{{ else if eq .kind "live" }}Live{{ else }}GitHub{{ end -}}</span>
+          </a>
+          {{- end }}
+        </div>
+        {{- with .Params.docs_url }}
+        <a class="tool-side-doc-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">查看 Microsoft 官方使用说明 <span aria-hidden="true">↗</span></a>
+        {{- end }}
+        <p class="tool-side-note">下载地址均指向微软官方或微软官方 GitHub 仓库，本站不托管安装包。</p>
+      </section>
+
+      <section class="tool-side-card">
+        <h2 class="tool-side-card__title">工具信息</h2>
+        <dl class="tool-meta-list">
+          <div><dt>分类</dt><dd><a href="{{ "tools/" | relURL }}">{{ $cat.name }}</a></dd></div>
+          <div><dt>用途</dt><dd>{{ $groupName }}</dd></div>
+          {{- with .Params.version }}<div><dt>版本</dt><dd>{{ . }}</dd></div>{{ end }}
+          {{- with .Params.official_updated }}<div><dt>官方更新</dt><dd>{{ . }}</dd></div>{{ end }}
+          {{- with .Params.platforms }}<div><dt>平台</dt><dd>{{ delimit . " / " }}</dd></div>{{ end }}
+          {{- with .Params.license }}<div><dt>许可</dt><dd>{{ . }}</dd></div>{{ end }}
+          {{- with .Params.checked_at }}<div><dt>核对日期</dt><dd>{{ . }}</dd></div>{{ end }}
+          {{- with .Params.official_url }}<div><dt>来源</dt><dd><a href="{{ . }}" target="_blank" rel="noopener noreferrer">Sysinternals 官方目录 <span aria-hidden="true">↗</span></a></dd></div>{{ end }}
+        </dl>
+      </section>
+    </aside>
+  </div>
+</div>
+{{- end }}

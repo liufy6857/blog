@@ -1,15 +1,19 @@
 {{- define "main" }}
 {{- $cats := hugo.Data.tools.categories }}
-{{- $tools := hugo.Data.tools.tools }}
+{{- $groups := hugo.Data.tools.groups }}
+{{- $allTools := where site.RegularPages "Section" "tools" }}
+{{- $tools := sort $allTools "Params.weight" "asc" }}
 {{- $total := len $tools }}
 {{- $catCount := 0 }}
-{{- range $cats }}{{ if gt (len (where $tools "category" .id)) 0 }}{{ $catCount = add $catCount 1 }}{{ end }}{{ end }}
+{{- range $cats }}{{ if gt (len (where $tools "Params.category" .id)) 0 }}{{ $catCount = add $catCount 1 }}{{ end }}{{ end }}
+{{- $groupMap := dict }}
+{{- range $groups }}{{ $groupMap = merge $groupMap (dict .id .name) }}{{ end }}
 <div class="container toolbox" data-toolbox>
   <header class="toolbox-hero">
     <div class="toolbox-hero__copy">
       <span class="page-eyebrow">TOOLBOX · 工具导航</span>
       <h1 class="page-title">{{ .Title }}</h1>
-      <p class="toolbox-hero__desc">常用系统工具、排错利器与运维资源索引。只收录官方来源，按用途分类，持续补充。</p>
+      <p class="toolbox-hero__desc">常用系统工具、排错利器与运维资源索引。每个工具都有独立详情页、官方使用说明与官方直链下载，持续补充。</p>
     </div>
     <div class="toolbox-hero__stats" aria-label="工具箱统计">
       <div class="toolbox-stat"><strong>{{ $total }}</strong><span>收录工具</span></div>
@@ -25,10 +29,20 @@
       <input type="search" placeholder="搜索工具名称、用途或标签…" aria-label="搜索工具" autocomplete="off" data-tool-search>
       <button class="toolbox-search__clear" type="button" aria-label="清空搜索" data-tool-clear hidden>×</button>
     </div>
+    <label class="toolbox-select">
+      <span>用途</span>
+      <select data-tool-group aria-label="按用途筛选">
+        <option value="all">全部用途</option>
+        {{- range $groups }}
+        {{- $gTools := where $tools "Params.group" .id }}
+        {{- if gt (len $gTools) 0 }}<option value="{{ .id }}">{{ .name }}（{{ len $gTools }}）</option>{{ end }}
+        {{- end }}
+      </select>
+    </label>
     <div class="toolbox-filters" role="group" aria-label="按分类筛选工具">
       <button class="toolbox-chip is-active" type="button" aria-pressed="true" data-tool-filter="all">全部 <span>{{ $total }}</span></button>
       {{- range $cats }}
-      {{- $catTools := where $tools "category" .id }}
+      {{- $catTools := where $tools "Params.category" .id }}
       {{- if gt (len $catTools) 0 }}
       <button class="toolbox-chip" type="button" aria-pressed="false" data-tool-filter="{{ .id }}">{{ .name }} <span>{{ len $catTools }}</span></button>
       {{- end }}
@@ -42,7 +56,7 @@
 
   <div class="toolbox-sections">
     {{- range $cat := $cats }}
-    {{- $catTools := where $tools "category" $cat.id }}
+    {{- $catTools := where $tools "Params.category" $cat.id }}
     {{- if gt (len $catTools) 0 }}
     <section class="toolbox-section" data-tool-section>
       <div class="toolbox-section__head">
@@ -55,61 +69,35 @@
       </div>
       <div class="toolbox-grid">
         {{- range $tool := $catTools }}
-        {{- $searchText := lower (printf "%s %s %s %s %s %s" $tool.name $cat.name $tool.summary (delimit ($tool.tags | default slice) " ") (delimit ($tool.platforms | default slice) " ") (delimit ($tool.highlights | default slice) " ")) }}
-        <article class="toolbox-card" data-tool-card data-category="{{ $cat.id }}" data-search="{{ $searchText }}">
+        {{- $groupName := index $groupMap $tool.Params.group | default $tool.Params.group }}
+        {{- $primary := dict }}
+        {{- range $tool.Params.downloads }}{{ if .primary }}{{ $primary = . }}{{ end }}{{ end }}
+        {{- $searchText := lower (printf "%s %s %s %s %s %s %s %s" $tool.Title $cat.name $groupName $tool.Params.tool_summary $tool.Params.usage (delimit ($tool.Params.tool_tags | default slice) " ") (delimit ($tool.Params.platforms | default slice) " ")) }}
+        <article class="toolbox-card" data-tool-card data-category="{{ $cat.id }}" data-group="{{ $tool.Params.group }}" data-search="{{ $searchText }}">
           <div class="toolbox-card__top">
             <span class="toolbox-card__mark" style="background: linear-gradient(135deg, {{ $cat.from }}, {{ $cat.to }});" aria-hidden="true">{{ $cat.short }}</span>
             <div class="toolbox-card__heading">
               <div class="toolbox-card__meta">
-                <span class="toolbox-card__cat">{{ $cat.name }}</span>
-                {{- if $tool.featured }}<span class="toolbox-card__badge">推荐</span>{{ end }}
+                <span class="toolbox-card__cat">{{ $groupName }}</span>
+                {{- with $tool.Params.version }}<span class="toolbox-card__version">{{ . }}</span>{{ end }}
+                {{- if $tool.Params.featured }}<span class="toolbox-card__badge">常用</span>{{ end }}
               </div>
-              <h3 class="toolbox-card__name">
-                {{- if $tool.official_url }}<a href="{{ $tool.official_url }}" target="_blank" rel="noopener noreferrer">{{ $tool.name }}</a>
-                {{- else }}{{ $tool.name }}{{ end -}}
-              </h3>
+              <h3 class="toolbox-card__name"><a href="{{ $tool.RelPermalink }}">{{ $tool.Title }}</a></h3>
             </div>
           </div>
 
-          <p class="toolbox-card__summary">{{ $tool.summary }}</p>
+          <p class="toolbox-card__summary">{{ $tool.Params.tool_summary }}</p>
 
-          {{- with $tool.highlights }}
-          <ul class="toolbox-card__highlights">
-            {{- range . }}<li>{{ . }}</li>{{ end }}
-          </ul>
-          {{- end }}
-
-          {{- with $tool.tags }}
+          {{- with $tool.Params.tool_tags }}
           <div class="toolbox-card__tags">
             {{- range . }}<span class="toolbox-tag">#{{ . }}</span>{{ end }}
           </div>
           {{- end }}
 
-          <div class="toolbox-card__info">
-            {{- with $tool.platforms }}
-            <div class="toolbox-card__info-row">
-              <span class="toolbox-card__label">平台</span>
-              <span class="toolbox-card__platforms">{{- range $i, $p := . }}{{ if $i }} · {{ end }}{{ $p }}{{ end }}</span>
-            </div>
-            {{- end }}
-            {{- with $tool.license }}
-            <div class="toolbox-card__info-row">
-              <span class="toolbox-card__label">许可</span>
-              <span>{{ . }}</span>
-            </div>
-            {{- end }}
-            {{- with $tool.checked_at }}
-            <div class="toolbox-card__info-row">
-              <span class="toolbox-card__label">核对</span>
-              <span>{{ . }}</span>
-            </div>
-            {{- end }}
-          </div>
-
           <div class="toolbox-card__actions">
-            {{- with $tool.official_url }}<a class="toolbox-btn toolbox-btn--primary" href="{{ . }}" target="_blank" rel="noopener noreferrer">官方页面 <span aria-hidden="true">↗</span></a>{{ end }}
-            {{- with $tool.download_url }}<a class="toolbox-btn" href="{{ . }}" target="_blank" rel="noopener noreferrer">下载 <span aria-hidden="true">↓</span></a>{{ end }}
-            {{- with $tool.docs_url }}<a class="toolbox-btn" href="{{ . }}" target="_blank" rel="noopener noreferrer">文档 <span aria-hidden="true">↗</span></a>{{ end }}
+            <a class="toolbox-btn toolbox-btn--primary" href="{{ $tool.RelPermalink }}">查看详情 <span aria-hidden="true">→</span></a>
+            {{- with $primary }}<a class="toolbox-btn" href="{{ .url }}" target="_blank" rel="noopener noreferrer">直接下载 <span aria-hidden="true">↓</span></a>{{ end }}
+            {{- with $tool.Params.docs_url }}<a class="toolbox-btn" href="{{ . }}" target="_blank" rel="noopener noreferrer">官方说明 <span aria-hidden="true">↗</span></a>{{ end }}
           </div>
         </article>
         {{- end }}
@@ -121,7 +109,7 @@
 
   <div class="toolbox-empty" data-tool-empty hidden>
     <strong>没有找到匹配的工具</strong>
-    <p>换个关键词，或者清空搜索、切换分类试试。</p>
+    <p>换个关键词，或者清空搜索、切换分类和用途试试。</p>
   </div>
 </div>
 <script>
@@ -131,6 +119,7 @@
     var cards = Array.prototype.slice.call(root.querySelectorAll('[data-tool-card]'));
     var sections = Array.prototype.slice.call(root.querySelectorAll('[data-tool-section]'));
     var chips = Array.prototype.slice.call(root.querySelectorAll('[data-tool-filter]'));
+    var groupSelect = root.querySelector('[data-tool-group]');
     var input = root.querySelector('[data-tool-search]');
     var clearBtn = root.querySelector('[data-tool-clear]');
     var empty = root.querySelector('[data-tool-empty]');
@@ -139,12 +128,14 @@
     function apply() {
       var query = input ? input.value.trim().toLowerCase() : '';
       var terms = query ? query.split(/\s+/) : [];
+      var activeGroup = groupSelect ? groupSelect.value : 'all';
       var shown = 0;
       cards.forEach(function (card) {
         var catOk = activeCat === 'all' || card.getAttribute('data-category') === activeCat;
+        var groupOk = activeGroup === 'all' || card.getAttribute('data-group') === activeGroup;
         var haystack = card.getAttribute('data-search') || '';
         var textOk = terms.every(function (term) { return haystack.indexOf(term) !== -1; });
-        var visible = catOk && textOk;
+        var visible = catOk && groupOk && textOk;
         card.hidden = !visible;
         if (visible) shown++;
       });
@@ -167,6 +158,7 @@
         apply();
       });
     });
+    if (groupSelect) groupSelect.addEventListener('change', apply);
     if (input) input.addEventListener('input', apply);
     if (clearBtn) {
       clearBtn.addEventListener('click', function () {

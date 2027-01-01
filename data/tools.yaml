@@ -1,6 +1,7 @@
-# 工具箱数据
-# 新增工具：在 tools 列表追加一项即可，页面会自动按 category 分组并生成筛选/搜索。
-# 注意：tools[].category 必须对应 categories 中的某个 id。
+# 工具箱配置
+# 工具条目现在位于 content/tools/<slug>.md（一个工具一个详情页）。
+# 新增工具：在 content/tools/ 下新建 Markdown，front matter 参考现有工具页；
+# category 对应下方 categories 的 id，group 对应 groups 的 id。
 
 categories:
   - id: windows
@@ -15,6 +16,12 @@ categories:
     desc: 服务器运维、监控与命令行效率工具
     from: "#059669"
     to: "#047857"
+  - id: crossplatform
+    name: 跨平台工具
+    short: MAC
+    desc: Linux / macOS 等跨平台命令行工具
+    from: "#0d9488"
+    to: "#115e59"
   - id: virtualization
     name: 虚拟化
     short: VM
@@ -52,27 +59,24 @@ categories:
     from: "#475569"
     to: "#334155"
 
-tools:
-  - id: sysinternals-suite
-    name: Sysinternals Suite
-    category: windows
-    platforms:
-      - Windows
-    summary: 微软官方系统诊断与排错工具套件，覆盖进程、启动项、网络、文件与系统监控，是 Windows 排错工具箱里的常备套装。
-    highlights:
-      - "Process Explorer：查看进程树、句柄、DLL 与资源占用"
-      - "Autoruns：排查开机启动项、服务与计划任务自启动"
-      - "Process Monitor：实时监控文件、注册表、进程与网络活动"
-      - "TCPView / Sysmon：网络连接查看与系统事件采集"
-    tags:
-      - 系统排错
-      - 进程
-      - 启动项
-      - 网络
-      - 微软官方
-    official_url: https://learn.microsoft.com/en-us/sysinternals/downloads/
-    download_url: https://download.sysinternals.com/files/SysinternalsSuite.zip
-    docs_url: https://learn.microsoft.com/en-us/sysinternals/
-    license: 免费 · 微软官方
-    featured: true
-    checked_at: "2026-12-21"
+groups:
+  - id: process
+    name: 进程与系统
+  - id: startup
+    name: 启动项与登录
+  - id: disk
+    name: 文件与磁盘
+  - id: memory
+    name: 内存分析
+  - id: network
+    name: 网络诊断
+  - id: security
+    name: 安全与审计
+  - id: ad
+    name: 活动目录
+  - id: remote
+    name: 远程管理
+  - id: monitor
+    name: 监控与调试
+  - id: desktop
+    name: 桌面与效率
