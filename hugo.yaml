@@ -51,8 +51,20 @@ markup:
     lineNos: true
     lineNumbersInTable: true
 
+mediaTypes:
+  text/plain:
+    suffixes:
+      - txt
+
+outputFormats:
+  llms:
+    mediaType: text/plain
+    baseName: llms
+    isPlainText: true
+    notAlternative: true
+
 outputs:
-  home: ['HTML', 'RSS', 'JSON']
+  home: ['HTML', 'RSS', 'JSON', 'LLMS']
 
 menu:
   main:

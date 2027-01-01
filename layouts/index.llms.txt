@@ -1,0 +1,42 @@
+{{- $site := site -}}
+{{- $posts := where $site.RegularPages "Type" "posts" -}}
+{{- $tools := where $site.RegularPages "Section" "tools" -}}
+# {{ $site.Title }}
+
+> {{ $site.Params.description }}。内容以亲测可用的实操经验为主，覆盖 VMware ESXi / vSphere / NSX / vSAN、网络协议、服务器存储、Linux 运维、容器与云原生等主题。
+
+- 站点：{{ $site.Home.Permalink }}
+- 语言：简体中文
+- 关于：{{ with $site.GetPage "/about" }}{{ .Permalink }}{{ end }}
+
+## 主要页面
+
+- [首页]({{ $site.Home.Permalink }}): 技术博客首页，展示最新文章与专题内容
+- [知识库]({{ with $site.GetPage "/wiki" }}{{ .Permalink }}{{ end }}): Nginx、Docker、Kubernetes、Python 系统化学习笔记
+- [工具箱]({{ with $site.GetPage "/tools" }}{{ .Permalink }}{{ end }}): {{ len $tools }} 款系统工具与运维资源索引
+- [归档]({{ with $site.GetPage "/archives" }}{{ .Permalink }}{{ end }}): 按时间浏览全部 {{ len $posts }} 篇文章
+- [分类]({{ with $site.GetPage "/categories" }}{{ .Permalink }}{{ end }}): 按技术方向浏览文章
+- [标签]({{ with $site.GetPage "/tags" }}{{ .Permalink }}{{ end }}): 按关键词浏览文章
+- [RSS]({{ "index.xml" | absURL }}): 最近 30 篇文章的订阅源
+- [全站搜索索引]({{ "index.json" | absURL }}): 文章与知识库的 JSON 索引，包含标题、链接、日期与摘要
+
+## 知识库
+
+{{- range sort hugo.Data.wiki "order" }}
+{{- $book := . }}
+{{- with $site.GetPage (printf "/wiki/%s" $book.slug) }}
+- [{{ $book.name }}]({{ .Permalink }}): {{ $book.docs_count }} 篇学习笔记{{ with $book.description }}，{{ . }}{{ end }}
+{{- end }}
+{{- end }}
+
+## 工具箱
+
+{{- range $tools }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Params.tool_summary | default .Params.description | default .Title }}
+{{- end }}
+
+## 最近文章
+
+{{- range first 30 $posts }}
+- [{{ .Title }}]({{ .Permalink }}): {{ partial "clean-summary.html" . | truncate 140 }}
+{{- end }}
