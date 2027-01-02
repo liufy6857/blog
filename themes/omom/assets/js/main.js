@@ -22,7 +22,7 @@
     document.documentElement.dataset.theme = dark ? "dark" : "light";
     document.documentElement.dataset.themeMode = mode;
     var themeColor = document.querySelector('meta[name="theme-color"]');
-    if (themeColor) themeColor.setAttribute("content", dark ? "#121417" : "#ffffff");
+    if (themeColor) themeColor.setAttribute("content", dark ? "#000000" : "#f5f5f7");
   }
   var schemeMedia = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
   function onSchemeChange() {
