@@ -638,6 +638,78 @@
     });
   }
 
+  /* ---------- 聚光灯 Spotlight：文章卡片跟随指针的柔和光晕 ---------- */
+  (function () {
+    var cards = document.querySelectorAll(".post-card");
+    if (!cards.length) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (window.matchMedia && !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    var active = null, px = 0, py = 0, raf = 0;
+    function apply() {
+      raf = 0;
+      if (!active) return;
+      var rect = active.getBoundingClientRect();
+      active.style.setProperty("--spot-x", (px - rect.left) + "px");
+      active.style.setProperty("--spot-y", (py - rect.top) + "px");
+    }
+    document.addEventListener("pointermove", function (e) {
+      var card = e.target && e.target.closest ? e.target.closest(".post-card") : null;
+      if (!card) {
+        if (active) {
+          active.style.removeProperty("--spot-x");
+          active.style.removeProperty("--spot-y");
+          active = null;
+        }
+        return;
+      }
+      active = card; px = e.clientX; py = e.clientY;
+      if (!raf) raf = requestAnimationFrame(apply);
+    }, { passive: true });
+  })();
+
+  /* ---------- 数字递增 Count Up：统计数字进入视口时滚动到目标值 ---------- */
+  (function () {
+    var els = document.querySelectorAll(".stat__num, .toolbox-stat strong");
+    if (!els.length) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!("IntersectionObserver" in window)) return;
+    var items = new WeakMap();
+    function format(n, comma) { return comma ? n.toLocaleString("en-US") : String(n); }
+    function run(it) {
+      var start = null, duration = 1100;
+      function tick(ts) {
+        if (start === null) start = ts;
+        var p = Math.min(1, (ts - start) / duration);
+        var eased = 1 - Math.pow(1 - p, 3);
+        it.el.textContent = format(Math.round(it.target * eased), it.comma);
+        if (p < 1) requestAnimationFrame(tick);
+        else it.el.textContent = format(it.target, it.comma);
+      }
+      requestAnimationFrame(tick);
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var it = items.get(en.target);
+        if (!it) return;
+        io.unobserve(en.target);
+        run(it);
+      });
+    }, { threshold: 0.35 });
+    Array.prototype.forEach.call(els, function (el) {
+      var raw = (el.textContent || "").trim();
+      if (!/^[\d,\s]+$/.test(raw)) return;
+      var target = parseInt(raw.replace(/[,\s]/g, ""), 10);
+      if (!isFinite(target) || target <= 0) return;
+      if (raw.indexOf(",") === -1 && target >= 1900 && target <= 2100) return;
+      var comma = raw.indexOf(",") !== -1;
+      el.style.fontVariantNumeric = "tabular-nums";
+      el.textContent = format(0, comma);
+      items.set(el, { el: el, target: target, comma: comma });
+      io.observe(el);
+    });
+  })();
+
   /* ---------- 动效 #149 Hide-on-scroll header ----------
      Motion Prompt #149 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#149 */
   (function () {

@@ -239,13 +239,23 @@ button { font-family: inherit; cursor: pointer; }
 .card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 
 .post-card {
-  min-width: 0;
+  position: relative; isolation: isolate; min-width: 0;
   display: flex; flex-direction: column; border-radius: var(--radius);
   background: var(--bg-elevated); border: 1px solid var(--border);
   overflow: hidden; box-shadow: var(--shadow-sm);
-  transition: transform .22s ease, box-shadow .22s ease;
+  transition: transform .24s cubic-bezier(.22,1,.36,1), box-shadow .24s ease;
 }
-.post-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.post-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+/* 聚光灯 Spotlight：鼠标位置由 main.js 写入 CSS 变量 */
+.post-card::after {
+  content: ""; position: absolute; inset: 0; z-index: 2; border-radius: inherit;
+  background: radial-gradient(240px circle at var(--spot-x, 50%) var(--spot-y, 50%), rgba(37,99,235,.13), transparent 68%);
+  opacity: 0; pointer-events: none; transition: opacity .22s ease;
+}
+.post-card:hover::after { opacity: 1; }
+[data-theme="dark"] .post-card::after {
+  background: radial-gradient(240px circle at var(--spot-x, 50%) var(--spot-y, 50%), rgba(96,165,250,.16), transparent 68%);
+}
 /* 动效 #074 Fade-in on scroll · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#074 */
 .post-card.reveal-ready { opacity: 0; transform: translateY(28px); transition: none; }
 
@@ -293,6 +303,27 @@ button { font-family: inherit; cursor: pointer; }
   border-radius: var(--radius); background: var(--bg-elevated);
   border: 1px solid var(--border); padding: 22px; box-shadow: var(--shadow-sm);
 }
+/* 边缘流光 Beam：置顶推荐卡片边框循环光效 */
+@property --beam-angle {
+  syntax: "<angle>"; inherits: false; initial-value: 0deg;
+}
+.rail-card--pinned { position: relative; overflow: hidden; isolation: isolate; }
+.rail-card--pinned::before {
+  content: ""; position: absolute; inset: 0; z-index: 3; padding: 1.5px;
+  border-radius: inherit; pointer-events: none;
+  background: conic-gradient(from var(--beam-angle),
+    transparent 0deg 246deg,
+    color-mix(in srgb, var(--accent) 35%, transparent) 286deg,
+    var(--accent) 328deg,
+    color-mix(in srgb, #fff 75%, var(--accent)) 342deg,
+    transparent 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  animation: beam-spin 6s linear infinite;
+}
+@keyframes beam-spin { to { --beam-angle: 360deg; } }
 .rail-card__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
 .rail-eyebrow { margin: 0 0 4px; font-size: .68rem; letter-spacing: 2px; color: var(--text-faint); font-weight: 700; }
 .rail-title { margin: 0; font-size: 1.12rem; font-weight: 700; color: var(--text-strong); }
@@ -592,6 +623,7 @@ html { scroll-behavior: smooth; }
 /* 尊重用户"减少动态效果"偏好 */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+  .rail-card--pinned::before { animation: none; }
 }
 .series-rail-intro { margin: 0 0 10px; font-size: .84rem; color: var(--text-muted); line-height: 1.6; }
 .series-rail-list { display: flex; flex-direction: column; gap: 4px; }
